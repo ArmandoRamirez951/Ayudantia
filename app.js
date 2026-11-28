@@ -368,11 +368,12 @@ document.addEventListener("DOMContentLoaded", () => {
             const frameCenterY = rect.top + rect.height * 0.5;
 
             // Condición A: El centro de la diapositiva debe estar bien alineado con el centro del recuadro guía
-            // (máximo ±24% de desviación respecto al ancho/alto del recuadro)
+            // Usamos histéresis: estricto para activar (24%), y ligeramente más tolerante (30%) cuando ya está activa para evitar parpadeos por pulso de la mano
+            const factorCentro = animacionMostradaEnCuadro ? 0.30 : 0.24;
             const desvX = Math.abs(centro.x - frameCenterX);
             const desvY = Math.abs(centro.y - frameCenterY);
-            const maxDesvX = rect.width * 0.24;
-            const maxDesvY = rect.height * 0.24;
+            const maxDesvX = rect.width * factorCentro;
+            const maxDesvY = rect.height * factorCentro;
 
             if (desvX > maxDesvX || desvY > maxDesvY) {
                 return {
@@ -382,11 +383,11 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             // Condición B: La diapositiva debe tener un tamaño en pantalla cercano al del recuadro guía
-            // (entre 48% y 132% del ancho del recuadro para que no salga si está muy lejos o demasiado cerca)
-            const minAncho = rect.width * 0.48;
-            const maxAncho = rect.width * 1.32;
+            const minAncho = rect.width * (animacionMostradaEnCuadro ? 0.42 : 0.48);
+            const maxAncho = rect.width * (animacionMostradaEnCuadro ? 1.42 : 1.32);
+            const minAlto = rect.height * (animacionMostradaEnCuadro ? 0.28 : 0.34);
 
-            if (anchoDiapoPx < minAncho || altoDiapoPx < rect.height * 0.35) {
+            if (anchoDiapoPx < minAncho || altoDiapoPx < minAlto) {
                 return {
                     enfocado: false,
                     motivo: '🔍 Acerca la cámara o usa el Zoom para llenar el recuadro'
@@ -407,7 +408,8 @@ document.addEventListener("DOMContentLoaded", () => {
             const normLen = Math.hypot(nx, ny, nz);
             if (normLen > 0.0001) {
                 const cosFrontal = Math.abs(nz) / normLen;
-                if (cosFrontal < 0.58) {
+                const minCos = animacionMostradaEnCuadro ? 0.50 : 0.58;
+                if (cosFrontal < minCos) {
                     return {
                         enfocado: false,
                         motivo: '📐 Enfoca la diapositiva más de frente'

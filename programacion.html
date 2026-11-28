@@ -2356,7 +2356,8 @@
         function intentarEliminarAnimacion() {
             const sesion = obtenerSesionActual();
             if (!sesion) return;
-            if (sesion.rol !== 'Administrador Principal') {
+            const esAdminPrincipal = sesion.usuario === 'admin' || sesion.rol === 'Administrador Principal';
+            if (!esAdminPrincipal) {
                 alert("🔒 Permiso Restringido: Solo el 'Administrador Principal' puede eliminar animaciones del sistema.");
                 return;
             }
@@ -3015,7 +3016,8 @@
 
                 const diapSafe = escaparHTML(item.nombreDiapositiva || '');
                 const presSafe = escaparHTML(item.nombrePresentacion || '');
-                const fotoSafe = escaparHTML(item.foto || '');
+                const cacheBust = encodeURIComponent(item.fechaActualizacion || item.fechaCreacion || '1');
+                const fotoSafe = escaparHTML((item.foto || '') + (item.foto && !item.foto.includes('?') ? `?v=${cacheBust}` : ''));
                 const idSafe = escaparHTML(item.id || '');
                 const autorSafe = escaparHTML(autorResponsable);
                 const fechaSafe = escaparHTML(fechaMostrada);
@@ -3070,7 +3072,8 @@
             const presSafe = escaparHTML(currentItem.nombrePresentacion || '');
             const diapSafe = escaparHTML(currentItem.nombreDiapositiva || '');
             const idSafe = escaparHTML(currentItem.id || '');
-            const fotoSafe = escaparHTML(currentItem.foto || '');
+            const cacheBustDetalle = encodeURIComponent(currentItem.fechaActualizacion || currentItem.fechaCreacion || '1');
+            const fotoSafe = escaparHTML((currentItem.foto || '') + (currentItem.foto && !currentItem.foto.includes('?') ? `?v=${cacheBustDetalle}` : ''));
             const mindSafe = escaparHTML(currentItem.mindFile || '');
             const descConfirmadaSafe = escaparHTML(currentItem.descripcionDiapositiva || '');
 
@@ -3561,16 +3564,24 @@
             const confirmMsg = esEdicion ? "¿Guardar cambios en esta animación?" : "¿Guardar esta nueva animación?";
             if (!confirm(confirmMsg)) return;
 
-            // Solo si se subió una foto nueva, mostramos la pantalla de carga y creamos el archivo .mind
+            // Solo si se subió una foto nueva, mostramos la pantalla de carga, creamos el archivo .mind y actualizamos el análisis de la imagen
+            let nuevoAnalisisEdicion = null;
             if (subioNuevaImagen) {
                 try {
                     const nombreArchivoMind = construirNombreArchivoMind(nombrePres, nombreDiap);
                     mostrarPantallaCargaMind(
                         'Creando archivo .mind...',
-                        `Generando <code>${nombreArchivoMind}</code> desde la imagen de la diapositiva...`,
+                        `Generando <code>${nombreArchivoMind}</code> desde la nueva imagen de la diapositiva...`,
                         2
                     );
-                    mindFile = await crearArchivoMindDesdeFoto(foto, nombrePres, nombreDiap);
+                    const [mindGenerado, analisisGenerado] = await Promise.all([
+                        crearArchivoMindDesdeFoto(foto, nombrePres, nombreDiap),
+                        window.SlideCreatorEngine && window.SlideCreatorEngine.SlideAnalyzerEngine
+                            ? window.SlideCreatorEngine.SlideAnalyzerEngine.analizarDiapositiva(foto, nombrePres, nombreDiap)
+                            : Promise.resolve(null)
+                    ]);
+                    mindFile = mindGenerado;
+                    nuevoAnalisisEdicion = analisisGenerado;
                     mostrarPantallaCargaMind(
                         'Guardando diapositiva y archivo .mind...',
                         `Almacenando <code>Modelos_AR/${nombreArchivoMind}</code>...`,
@@ -3590,6 +3601,10 @@
             formData.append('nombreDiapositiva', nombreDiap);
             if (subioNuevaImagen) formData.append('foto', foto);
             if (subioNuevaImagen && mindFile) formData.append('mindFile', mindFile);
+            if (nuevoAnalisisEdicion && nuevoAnalisisEdicion.analisisSistema) {
+                formData.append('analisisSistema', nuevoAnalisisEdicion.analisisSistema);
+                formData.append('descripcionDiapositiva', nuevoAnalisisEdicion.analisisSistema);
+            }
             formData.append('codigoAnimacion', codigo);
             formData.append('usuarioAutor', sesionAutor ? sesionAutor.usuario : 'admin');
             formData.append('nombreAutor', sesionAutor ? sesionAutor.nombre : 'Administrador General');
@@ -3605,14 +3620,19 @@
                 ocultarPantallaCargaMind();
 
                 if(response.ok) {
+                    respaldoOriginalItemEdicion = null;
                     notificarActualizacionCatalogoACamara();
-                    salidaAutorizada = true;
                     if (subioNuevaImagen) {
                         alert("¡Diapositiva guardada y archivo .mind creado correctamente!");
                     } else {
                         alert("¡Datos actualizados correctamente!");
                     }
-                    window.location.reload();
+                    document.getElementById('modal-agregar').style.display = 'none';
+                    cerrarSelectorNuevaAnimacionEdicionSilencioso();
+                    await cargarDatos();
+                    if (esEdicion && id) {
+                        abrirDetalle(id);
+                    }
                 } else {
                     alert("Error en el servidor local.");
                 }
@@ -3636,9 +3656,9 @@
 
                 if(response.ok) {
                     notificarActualizacionCatalogoACamara();
-                    salidaAutorizada = true;
                     alert("¡Eliminado correctamente!");
-                    window.location.reload();
+                    cerrarDetalle();
+                    await cargarDatos();
                 } else {
                     alert("Error en el servidor local.");
                 }
