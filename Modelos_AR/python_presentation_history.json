@@ -291,7 +291,7 @@
     "idDiapositiva": "Presentacion__Diapositiva",
     "nombrePresentacion": "Presentacion",
     "nombreDiapositiva": "Diapositiva",
-    "targetIndex": 0,
+    "targetIndex": 2,
     "arquetipoId": "arq_6_comparativo",
     "modoCoreografia": "conceptos_definiciones",
     "direccionEntrada": "cascada_lateral_stagger",
@@ -301,6 +301,6 @@
     "elementoVisualId": "hero_arquitectura_estrategica",
     "secundariosClave": "sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
     "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutQuad|pal_coral_cobalto|hero_arquitectura_estrategica|sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
-    "timestamp": 1796066242
+    "timestamp": 1796066293
   }
 ]

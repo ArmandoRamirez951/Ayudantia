@@ -14,7 +14,173 @@
       "fechaActualizacion": "20/11/26, 4:22 p.m.",
       "ultimoEstado": "Actualizado",
       "es_portada": true,
-      "esPortada": true
+      "esPortada": true,
+      "diseno": {
+        "esPortada": true,
+        "es_portada": true,
+        "coreografia": {
+          "motor": "Java21_Python311_HybridWebAR_v4",
+          "motorJavaActivo": true,
+          "cinematicaJava": {
+            "barHeights": [
+              1.069,
+              0.913,
+              1.044,
+              1.118
+            ],
+            "barCenterY": [
+              0.014,
+              -0.064,
+              0.002,
+              0.039
+            ],
+            "trendAngleDeg": 1.957,
+            "trendLength": 1.721,
+            "gearDurationsMs": [
+              5200,
+              4018,
+              2954
+            ],
+            "keplerOrbitDurationsMs": [
+              3600,
+              4615,
+              5710
+            ]
+          },
+          "targetIndex": 0,
+          "es_portada": true,
+          "esPortada": true,
+          "mostrarTextoEnAR": true,
+          "textoAnimado": {
+            "tituloPrincipal": "Bienvenidos a Presentacion Interactiva",
+            "subtituloBienvenida": "Fundamentos  |  Analisis  |  Evidencia  |  Sintesis",
+            "insigniaPortada": "PORTADA - PRESENTACION INTERACTIVA"
+          },
+          "categoriaTematica": "estrategia_educacion",
+          "etiquetaTema": "Estrategia, Negocios, Educación y Síntesis Conceptual",
+          "modoCoreografia": "conceptos_definiciones",
+          "etiquetaCoreografia": "Arquitectura Escalonada, Brújula Estratégica y Nodos Conectores",
+          "conceptosClave": [
+            "Fundamentos",
+            "Analisis",
+            "Evidencia",
+            "Sintesis"
+          ],
+          "cifrasDetectadas": [
+            "84%",
+            "65%",
+            "81%",
+            "90%"
+          ],
+          "valoresNumericos": [
+            84.0,
+            65.0,
+            81.0,
+            90.0
+          ],
+          "descriptorEscenaCompuesta": {
+            "heroObject": {
+              "id": "hero_arquitectura_estrategica",
+              "nombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
+              "categoriaId": "estrategia_educacion",
+              "posicion": [
+                1.75,
+                1.52,
+                1.08
+              ]
+            },
+            "secondaryElements": [
+              {
+                "id": "sec_plataformas_escalonadas",
+                "orden": 1,
+                "posicion": [
+                  -2.15,
+                  2.35,
+                  0.96
+                ],
+                "staggerMs": 0
+              },
+              {
+                "id": "sec_nodos_conectores_orbitales",
+                "orden": 2,
+                "posicion": [
+                  -2.15,
+                  0.42,
+                  1.02
+                ],
+                "staggerMs": 340
+              },
+              {
+                "id": "sec_ondas_armonicas",
+                "orden": 3,
+                "posicion": [
+                  1.75,
+                  3.22,
+                  0.86
+                ],
+                "staggerMs": 680
+              }
+            ],
+            "extraccionSemantica": {
+              "sustantivosClave": [
+                "Fundamentos",
+                "Analisis",
+                "Evidencia",
+                "Sintesis"
+              ],
+              "accionesDetectadas": [
+                "analizar",
+                "proyectar",
+                "integrar"
+              ],
+              "herramientasDetectadas": [
+                "estrategia_educacion"
+              ],
+              "metaforaVisual": "Arquitectura Estratégica y Planetario Conceptual"
+            },
+            "jerarquiaEspacial": "Formación en Diamante Orbital 360°",
+            "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+          },
+          "arquetipoId": "arq_6_comparativo",
+          "arquetipoIndice": 6,
+          "arquetipoNombre": "Variante 7 • Bóveda de Ciberseguridad, Escudo Multicapa con Escáner Láser y Candado 3D",
+          "elementoVisualId": "hero_arquitectura_estrategica",
+          "elementoVisualNombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
+          "secundariosIds": [
+            "sec_plataformas_escalonadas",
+            "sec_nodos_conectores_orbitales",
+            "sec_ondas_armonicas"
+          ],
+          "zonaElementoId": "diamante_orbital",
+          "zonaElementoEtiqueta": "Formación en Diamante Orbital 360°",
+          "paleta": {
+            "id": "pal_coral_cobalto",
+            "nombre": "Coral Energético & Cobalto",
+            "primario": "#f43f5e",
+            "secundario": "#38bdf8",
+            "acento": "#fbbf24",
+            "contraste": "#10b981",
+            "hudBg": "#160612",
+            "badgeBg": "#881337"
+          },
+          "direccionEntrada": "cascada_lateral_stagger",
+          "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+          "disposicionEspacial": "diamante_orbital",
+          "disposicionEtiqueta": "Formación en Diamante Orbital 360°",
+          "patronMovimiento": "easeInOutQuad",
+          "staggerMs": 340,
+          "durBase": 1850,
+          "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutQuad|pal_coral_cobalto|hero_arquitectura_estrategica|sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
+          "recursoVisualPython": {
+            "generadoCon": "matplotlib+pillow",
+            "archivoRelativo": "Modelos_AR/python_assets/py_holo_Presentacion_Diapositiva_pal_coral_cobalto.png"
+          },
+          "fragmentosAFrame": {
+            "elemento3DTematicoHtml": "\n    <!-- MICRO-ESCENA 3D COMPUESTA (JAVA + PYTHON): HERO OBJECT (Composición Arquitectónica Escalonada con Brújula Orbital) + 3 ELEMENTOS SECUNDARIOS -->\n    <a-entity id=\"py_hero_hero_arquitectura_estrategica_8788\" class=\"ar-thematic-visual-element ar-hero-composite-scene\"\n        data-python-generated=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"hero_arquitectura_estrategica\"\n        data-visual-category=\"estrategia_educacion\"\n        data-visual-zone=\"diamante_orbital\"\n        position=\"1.78 1.54 1.1\"\n        animation=\"property: position; from: 1.42 1.46 1.1; to: 1.94 1.66 1.18; dir: alternate; dur: 1850; loop: true; easing: easeInOutQuad\">\n        \n        <!-- HERO OBJECT: COMPOSICIÓN ARQUITECTÓNICA ESCALONADA Y BRÚJULA ESTRATÉGICA 3D -->\n        <a-cylinder radius=\"0.72\" height=\"0.12\" position=\"0 -0.58 0\" material=\"color: #881337; emissive: #f43f5e; emissiveIntensity: 0.7; metalness: 0.85\"></a-cylinder>\n        <a-cylinder radius=\"0.52\" height=\"0.14\" position=\"0 -0.4 0\" material=\"color: #160612; emissive: #38bdf8; emissiveIntensity: 0.85; metalness: 0.85\"\n            animation=\"property: scale; from: 0.94 1 0.94; to: 1.08 1 1.08; dir: alternate; dur: 1600; loop: true\"></a-cylinder>\n        <a-cylinder radius=\"0.34\" height=\"0.16\" position=\"0 -0.2 0\" material=\"color: #881337; emissive: #fbbf24; emissiveIntensity: 0.95\"></a-cylinder>\n        <!-- Giroscopio / Brújula Estratégica Central -->\n        <a-entity position=\"0 0.35 0\">\n            <a-torus-knot radius=\"0.32\" radius-tubular=\"0.048\" p=\"2\" q=\"3\"\n                material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35; metalness: 0.85\"\n                animation=\"property: rotation; to: 360 360 0; dur: 5800; loop: true; easing: linear\"></a-torus-knot>\n            <a-torus radius=\"0.58\" radius-tubular=\"0.022\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.3\"\n                animation=\"property: rotation; to: 0 360 360; dur: 4600; loop: true; easing: linear\"></a-torus>\n        </a-entity>\n    </a-entity>\n    \n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #1: sec_plataformas_escalonadas -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_plataformas_escalonadas\"\n        position=\"-2.126 2.395 0.98\"\n        rotation=\"6.0 20.0 0.0\"\n        animation=\"property: position; from: -2.126 2.27 0.98; to: -2.126 2.56 1.06; dir: alternate; dur: 1850; delay: 0; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #2: sec_nodos_conectores_orbitales -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_nodos_conectores_orbitales\"\n        position=\"-2.102 0.435 1.04\"\n        rotation=\"-6.0 20.0 0.0\"\n        animation=\"property: position; from: -2.102 0.32 1.04; to: -2.102 0.59 1.12; dir: alternate; dur: 2090; delay: 340; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #3: sec_ondas_armonicas -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_ondas_armonicas\"\n        position=\"1.702 3.225 0.88\"\n        rotation=\"9.5 -16.0 0.0\"\n        animation=\"property: position; from: 1.702 3.1 0.88; to: 1.702 3.39 0.96; dir: alternate; dur: 2330; delay: 680; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    \n    <!-- CALIBRACION CINEMATICA Y TELEMETRIA 3D CALCULADA POR JAVA (OpenJDK 21) -->\n    <a-entity class=\"ar-java-precision-rig\" data-java-solver=\"BoundingSphere_Kepler_GearRatio_v1\">\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"3.150 -1.94 0.000\" rotation=\"0 -0.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 0; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"2.728 -1.94 1.575\" rotation=\"0 -30.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 140; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"1.575 -1.94 2.728\" rotation=\"0 -60.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 280; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"0.000 -1.94 3.150\" rotation=\"0 -90.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 420; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-1.575 -1.94 2.728\" rotation=\"0 -120.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 560; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-2.728 -1.94 1.575\" rotation=\"0 -150.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 700; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-3.150 -1.94 0.000\" rotation=\"0 -180.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 840; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-2.728 -1.94 -1.575\" rotation=\"0 -210.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 980; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-1.575 -1.94 -2.728\" rotation=\"0 -240.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1120; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-0.000 -1.94 -3.150\" rotation=\"0 -270.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1260; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"1.575 -1.94 -2.728\" rotation=\"0 -300.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1400; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"2.728 -1.94 -1.575\" rotation=\"0 -330.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1540; loop: true; easing: easeInOutSine\"></a-box>\n        <a-octahedron radius=\"0.065\" position=\"-0.173 1.968 1.040\" material=\"color: #ffffff; emissive: #f43f5e; emissiveIntensity: 1.75\" animation=\"property: position; from: 0.921 1.728 1.074; to: -1.267 2.207 1.006; dir: alternate; dur: 1350; delay: 0; loop: true; easing: easeInOutQuad\"></a-octahedron>\n        <a-octahedron radius=\"0.065\" position=\"-0.161 0.988 1.070\" material=\"color: #ffffff; emissive: #fbbf24; emissiveIntensity: 1.75\" animation=\"property: position; from: 0.926 1.297 1.087; to: -1.248 0.678 1.053; dir: alternate; dur: 1630; delay: 220; loop: true; easing: easeInOutQuad\"></a-octahedron>\n        <a-octahedron radius=\"0.065\" position=\"1.741 2.383 0.990\" material=\"color: #ffffff; emissive: #38bdf8; emissiveIntensity: 1.75\" animation=\"property: position; from: 1.763 1.911 1.052; to: 1.719 2.854 0.928; dir: alternate; dur: 1910; delay: 440; loop: true; easing: easeInOutQuad\"></a-octahedron>\n    </a-entity>",
+            "panelHolograficoPythonHtml": "\n    <!-- HOLOGRAMA VISUAL CIENTÍFICO PURO RENDERIZADO POR PYTHON (Cero Texto) -->\n    <a-entity id=\"python_holo_chart_705\" class=\"ar-python-hologram-panel\"\n        position=\"-0.16 1.48 0.76\" rotation=\"0.0 4.0 0.0\"\n        animation=\"property: position; from: -0.16 1.4 0.76; to: -0.16 1.6 0.82; dir: alternate; dur: 2450; loop: true; easing: easeInOutSine\">\n        <a-plane width=\"2.24\" height=\"1.38\" position=\"0 0 -0.02\"\n            material=\"color: #160612; opacity: 0.9; transparent: true; side: double\"></a-plane>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 0.69 0\"\n            material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\"></a-box>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 -0.69 0\"\n            material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.2\"></a-box>\n        <a-image src=\"Modelos_AR/python_assets/py_holo_Presentacion_Diapositiva_pal_coral_cobalto.png\" width=\"2.14\" height=\"1.24\" position=\"0 0 0.015\"></a-image>\n    </a-entity>"
+          }
+        }
+      }
     },
     {
       "id": "1795739676516",
@@ -163,7 +329,177 @@
         }
       },
       "es_portada": false,
-      "esPortada": false
+      "esPortada": false,
+      "diseno": {
+        "esPortada": false,
+        "es_portada": false,
+        "coreografia": {
+          "motor": "Java21_Python311_HybridWebAR_v4",
+          "motorJavaActivo": true,
+          "cinematicaJava": {
+            "barHeights": [
+              1.069,
+              0.913,
+              1.044,
+              1.118
+            ],
+            "barCenterY": [
+              0.014,
+              -0.064,
+              0.002,
+              0.039
+            ],
+            "trendAngleDeg": 1.957,
+            "trendLength": 1.721,
+            "gearDurationsMs": [
+              5200,
+              4018,
+              2954
+            ],
+            "keplerOrbitDurationsMs": [
+              3600,
+              4615,
+              5710
+            ]
+          },
+          "targetIndex": 1,
+          "es_portada": false,
+          "esPortada": false,
+          "mostrarTextoEnAR": false,
+          "textoAnimado": null,
+          "categoriaTematica": "estrategia_educacion",
+          "etiquetaTema": "Estrategia, Negocios, Educación y Síntesis Conceptual",
+          "modoCoreografia": "conceptos_definiciones",
+          "etiquetaCoreografia": "Arquitectura Escalonada, Brújula Estratégica y Nodos Conectores",
+          "conceptosClave": [
+            "Fundamentos",
+            "Analisis",
+            "Evidencia",
+            "Sintesis"
+          ],
+          "cifrasDetectadas": [
+            "84%",
+            "65%",
+            "81%",
+            "90%"
+          ],
+          "valoresNumericos": [
+            84.0,
+            65.0,
+            81.0,
+            90.0
+          ],
+          "descriptorEscenaCompuesta": {
+            "heroObject": {
+              "id": "hero_arquitectura_estrategica",
+              "nombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
+              "categoriaId": "estrategia_educacion",
+              "posicion": [
+                1.75,
+                1.52,
+                1.08
+              ]
+            },
+            "secondaryElements": [
+              {
+                "id": "sec_plataformas_escalonadas",
+                "orden": 1,
+                "posicion": [
+                  -2.15,
+                  2.35,
+                  0.96
+                ],
+                "staggerMs": 0
+              },
+              {
+                "id": "sec_nodos_conectores_orbitales",
+                "orden": 2,
+                "posicion": [
+                  -2.15,
+                  0.42,
+                  1.02
+                ],
+                "staggerMs": 340
+              },
+              {
+                "id": "sec_ondas_armonicas",
+                "orden": 3,
+                "posicion": [
+                  1.75,
+                  3.22,
+                  0.86
+                ],
+                "staggerMs": 680
+              }
+            ],
+            "extraccionSemantica": {
+              "sustantivosClave": [
+                "Fundamentos",
+                "Analisis",
+                "Evidencia",
+                "Sintesis"
+              ],
+              "accionesDetectadas": [
+                "analizar",
+                "proyectar",
+                "integrar"
+              ],
+              "herramientasDetectadas": [
+                "estrategia_educacion"
+              ],
+              "metaforaVisual": "Arquitectura Estratégica y Planetario Conceptual"
+            },
+            "jerarquiaEspacial": "Formación en Diamante Orbital 360°",
+            "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+          },
+          "arquetipoId": "arq_6_comparativo",
+          "arquetipoIndice": 6,
+          "arquetipoNombre": "Variante 7 • Bóveda de Ciberseguridad, Escudo Multicapa con Escáner Láser y Candado 3D",
+          "elementoVisualId": "hero_arquitectura_estrategica",
+          "elementoVisualNombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
+          "secundariosIds": [
+            "sec_plataformas_escalonadas",
+            "sec_nodos_conectores_orbitales",
+            "sec_ondas_armonicas"
+          ],
+          "zonaElementoId": "diamante_orbital",
+          "zonaElementoEtiqueta": "Formación en Diamante Orbital 360°",
+          "paleta": {
+            "id": "pal_coral_cobalto",
+            "nombre": "Coral Energético & Cobalto",
+            "primario": "#f43f5e",
+            "secundario": "#38bdf8",
+            "acento": "#fbbf24",
+            "contraste": "#10b981",
+            "hudBg": "#160612",
+            "badgeBg": "#881337"
+          },
+          "direccionEntrada": "cascada_lateral_stagger",
+          "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+          "disposicionEspacial": "diamante_orbital",
+          "disposicionEtiqueta": "Formación en Diamante Orbital 360°",
+          "patronMovimiento": "easeInOutQuad",
+          "staggerMs": 340,
+          "durBase": 1850,
+          "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutQuad|pal_coral_cobalto|hero_arquitectura_estrategica|sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
+          "recursoVisualPython": {
+            "generadoCon": "matplotlib+pillow",
+            "archivoRelativo": "Modelos_AR/python_assets/py_holo_Presentacion_Diapositiva_pal_coral_cobalto.png"
+          },
+          "fragmentosAFrame": {
+            "elemento3DTematicoHtml": "\n    <!-- MICRO-ESCENA 3D COMPUESTA (JAVA + PYTHON): HERO OBJECT (Composición Arquitectónica Escalonada con Brújula Orbital) + 3 ELEMENTOS SECUNDARIOS -->\n    <a-entity id=\"py_hero_hero_arquitectura_estrategica_8788\" class=\"ar-thematic-visual-element ar-hero-composite-scene\"\n        data-python-generated=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"hero_arquitectura_estrategica\"\n        data-visual-category=\"estrategia_educacion\"\n        data-visual-zone=\"diamante_orbital\"\n        position=\"1.78 1.54 1.1\"\n        animation=\"property: position; from: 1.42 1.46 1.1; to: 1.94 1.66 1.18; dir: alternate; dur: 1850; loop: true; easing: easeInOutQuad\">\n        \n        <!-- HERO OBJECT: COMPOSICIÓN ARQUITECTÓNICA ESCALONADA Y BRÚJULA ESTRATÉGICA 3D -->\n        <a-cylinder radius=\"0.72\" height=\"0.12\" position=\"0 -0.58 0\" material=\"color: #881337; emissive: #f43f5e; emissiveIntensity: 0.7; metalness: 0.85\"></a-cylinder>\n        <a-cylinder radius=\"0.52\" height=\"0.14\" position=\"0 -0.4 0\" material=\"color: #160612; emissive: #38bdf8; emissiveIntensity: 0.85; metalness: 0.85\"\n            animation=\"property: scale; from: 0.94 1 0.94; to: 1.08 1 1.08; dir: alternate; dur: 1600; loop: true\"></a-cylinder>\n        <a-cylinder radius=\"0.34\" height=\"0.16\" position=\"0 -0.2 0\" material=\"color: #881337; emissive: #fbbf24; emissiveIntensity: 0.95\"></a-cylinder>\n        <!-- Giroscopio / Brújula Estratégica Central -->\n        <a-entity position=\"0 0.35 0\">\n            <a-torus-knot radius=\"0.32\" radius-tubular=\"0.048\" p=\"2\" q=\"3\"\n                material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35; metalness: 0.85\"\n                animation=\"property: rotation; to: 360 360 0; dur: 5800; loop: true; easing: linear\"></a-torus-knot>\n            <a-torus radius=\"0.58\" radius-tubular=\"0.022\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.3\"\n                animation=\"property: rotation; to: 0 360 360; dur: 4600; loop: true; easing: linear\"></a-torus>\n        </a-entity>\n    </a-entity>\n    \n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #1: sec_plataformas_escalonadas -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_plataformas_escalonadas\"\n        position=\"-2.126 2.395 0.98\"\n        rotation=\"6.0 20.0 0.0\"\n        animation=\"property: position; from: -2.126 2.27 0.98; to: -2.126 2.56 1.06; dir: alternate; dur: 1850; delay: 0; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #2: sec_nodos_conectores_orbitales -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_nodos_conectores_orbitales\"\n        position=\"-2.102 0.435 1.04\"\n        rotation=\"-6.0 20.0 0.0\"\n        animation=\"property: position; from: -2.102 0.32 1.04; to: -2.102 0.59 1.12; dir: alternate; dur: 2090; delay: 340; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #3: sec_ondas_armonicas -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_ondas_armonicas\"\n        position=\"1.702 3.225 0.88\"\n        rotation=\"9.5 -16.0 0.0\"\n        animation=\"property: position; from: 1.702 3.1 0.88; to: 1.702 3.39 0.96; dir: alternate; dur: 2330; delay: 680; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    \n    <!-- CALIBRACION CINEMATICA Y TELEMETRIA 3D CALCULADA POR JAVA (OpenJDK 21) -->\n    <a-entity class=\"ar-java-precision-rig\" data-java-solver=\"BoundingSphere_Kepler_GearRatio_v1\">\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"3.150 -1.94 0.000\" rotation=\"0 -0.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 0; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"2.728 -1.94 1.575\" rotation=\"0 -30.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 140; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"1.575 -1.94 2.728\" rotation=\"0 -60.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 280; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"0.000 -1.94 3.150\" rotation=\"0 -90.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 420; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-1.575 -1.94 2.728\" rotation=\"0 -120.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 560; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-2.728 -1.94 1.575\" rotation=\"0 -150.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 700; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-3.150 -1.94 0.000\" rotation=\"0 -180.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 840; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-2.728 -1.94 -1.575\" rotation=\"0 -210.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 980; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-1.575 -1.94 -2.728\" rotation=\"0 -240.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1120; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-0.000 -1.94 -3.150\" rotation=\"0 -270.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1260; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"1.575 -1.94 -2.728\" rotation=\"0 -300.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1400; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"2.728 -1.94 -1.575\" rotation=\"0 -330.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1540; loop: true; easing: easeInOutSine\"></a-box>\n        <a-octahedron radius=\"0.065\" position=\"-0.173 1.968 1.040\" material=\"color: #ffffff; emissive: #f43f5e; emissiveIntensity: 1.75\" animation=\"property: position; from: 0.921 1.728 1.074; to: -1.267 2.207 1.006; dir: alternate; dur: 1350; delay: 0; loop: true; easing: easeInOutQuad\"></a-octahedron>\n        <a-octahedron radius=\"0.065\" position=\"-0.161 0.988 1.070\" material=\"color: #ffffff; emissive: #fbbf24; emissiveIntensity: 1.75\" animation=\"property: position; from: 0.926 1.297 1.087; to: -1.248 0.678 1.053; dir: alternate; dur: 1630; delay: 220; loop: true; easing: easeInOutQuad\"></a-octahedron>\n        <a-octahedron radius=\"0.065\" position=\"1.741 2.383 0.990\" material=\"color: #ffffff; emissive: #38bdf8; emissiveIntensity: 1.75\" animation=\"property: position; from: 1.763 1.911 1.052; to: 1.719 2.854 0.928; dir: alternate; dur: 1910; delay: 440; loop: true; easing: easeInOutQuad\"></a-octahedron>\n    </a-entity>",
+            "panelHolograficoPythonHtml": "\n    <!-- HOLOGRAMA VISUAL CIENTÍFICO PURO RENDERIZADO POR PYTHON (Cero Texto) -->\n    <a-entity id=\"python_holo_chart_705\" class=\"ar-python-hologram-panel\"\n        position=\"-0.16 1.48 0.76\" rotation=\"0.0 4.0 0.0\"\n        animation=\"property: position; from: -0.16 1.4 0.76; to: -0.16 1.6 0.82; dir: alternate; dur: 2450; loop: true; easing: easeInOutSine\">\n        <a-plane width=\"2.24\" height=\"1.38\" position=\"0 0 -0.02\"\n            material=\"color: #160612; opacity: 0.9; transparent: true; side: double\"></a-plane>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 0.69 0\"\n            material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\"></a-box>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 -0.69 0\"\n            material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.2\"></a-box>\n        <a-image src=\"Modelos_AR/python_assets/py_holo_Presentacion_Diapositiva_pal_coral_cobalto.png\" width=\"2.14\" height=\"1.24\" position=\"0 0 0.015\"></a-image>\n    </a-entity>"
+          }
+        },
+        "modoVisualPuro": true,
+        "ocultarTextoAR": true,
+        "mostrarTitulo": false,
+        "mostrarSubtitulo": false,
+        "mostrarContenido": false,
+        "mostrarBadges": false,
+        "mostrarMetricas": false,
+        "mostrarFooter": false
+      }
     },
     {
       "id": "1796063362593",
@@ -316,6 +652,176 @@
           "elemento3DTematicoHtml": "\n    <!-- MICRO-ESCENA 3D COMPUESTA PYTHON: HERO OBJECT (Microscopio Óptico Articulado 3D con Platina Móvil y Lente Láser) + 3 ELEMENTOS SECUNDARIOS -->\n    <a-entity id=\"py_hero_hero_microscopio_articulado_6611\" class=\"ar-thematic-visual-element ar-hero-composite-scene\"\n        data-python-generated=\"true\"\n        data-visual-element=\"hero_microscopio_articulado\"\n        data-visual-category=\"ciencia_investigacion\"\n        data-visual-zone=\"constelacion_multicapa_z\"\n        position=\"0.0 1.75 1.22\"\n        animation=\"property: position; from: 0.0 1.37 1.22; to: 0.0 1.97 1.32; dir: alternate; dur: 2100; loop: true; easing: easeInOutSine\">\n        \n        <!-- HERO OBJECT: MICROSCOPIO ÓPTICO ARTICULADO EN MOVIMIENTO -->\n        <a-cylinder radius=\"0.62\" height=\"0.12\" position=\"0 -0.68 0\" material=\"color: #065f46; metalness: 0.85; roughness: 0.2\"></a-cylinder>\n        <a-ring radius-inner=\"0.48\" radius-outer=\"0.64\" position=\"0 -0.61 0\" rotation=\"-90 0 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.2; side: double\"></a-ring>\n        <!-- Columna y Brazo Curvo Articulado -->\n        <a-box width=\"0.18\" height=\"1.28\" depth=\"0.22\" position=\"-0.34 -0.02 -0.08\" rotation=\"0 0 -12\" material=\"color: #334155; metalness: 0.85\"></a-box>\n        <a-cylinder radius=\"0.1\" height=\"0.42\" position=\"-0.38 0.22 -0.08\" rotation=\"90 0 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 0.9\"\n            animation=\"property: rotation; from: 90 0 0; to: 90 360 0; dur: 3600; loop: true; easing: linear\"></a-cylinder>\n        <!-- Platina Móvil que sube y baja enfocando la muestra -->\n        <a-entity position=\"0.06 -0.12 0.04\"\n            animation=\"property: position; from: 0.06 -0.22 0.04; to: 0.06 0.04 0.04; dir: alternate; dur: 2100; loop: true; easing: easeInOutSine\">\n            <a-box width=\"0.82\" height=\"0.055\" depth=\"0.68\" material=\"color: #0f172a; metalness: 0.9\"></a-box>\n            <a-plane width=\"0.48\" height=\"0.22\" position=\"0 0.035 0\" rotation=\"-90 0 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.3; opacity: 0.85; transparent: true; side: double\"></a-plane>\n            <a-ring radius-inner=\"0.06\" radius-outer=\"0.22\" position=\"0 0.045 0\" rotation=\"-90 0 0\"\n                material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.5; side: double\"\n                animation=\"property: scale; from: 0.75 0.75 0.75; to: 1.35 1.35 1.35; dir: alternate; dur: 1100; loop: true\"></a-ring>\n        </a-entity>\n        <!-- Cabezal Óptico, Revólver Giratorio de 3 Lentes y Haz Láser de Observación -->\n        <a-entity position=\"0.08 0.56 0.04\"\n            animation=\"property: position; from: 0.08 0.62 0.04; to: 0.08 0.46 0.04; dir: alternate; dur: 2100; loop: true; easing: easeInOutSine\">\n            <a-cylinder radius=\"0.14\" height=\"0.62\" rotation=\"0 0 -18\" position=\"-0.06 0.25 0\" material=\"color: #1e293b; metalness: 0.85\"></a-cylinder>\n            <a-cylinder radius=\"0.09\" height=\"0.28\" rotation=\"0 0 -18\" position=\"0.04 0.62 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 0.8\"></a-cylinder>\n            <!-- Revólver de objetivos girando -->\n            <a-entity position=\"0.02 -0.08 0\" animation=\"property: rotation; to: 0 360 0; dur: 5200; loop: true; easing: linear\">\n                <a-cylinder radius=\"0.22\" height=\"0.07\" material=\"color: #475569; metalness: 0.9\"></a-cylinder>\n                <a-cylinder radius=\"0.05\" height=\"0.26\" position=\"0.12 -0.14 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.1\"></a-cylinder>\n                <a-cylinder radius=\"0.05\" height=\"0.3\" position=\"-0.08 -0.16 0.1\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.1\"></a-cylinder>\n                <a-cylinder radius=\"0.05\" height=\"0.32\" position=\"-0.08 -0.17 -0.1\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.1\"></a-cylinder>\n            </a-entity>\n            <!-- Haz Láser de Enfoque Vertical -->\n            <a-cone radius-bottom=\"0.24\" radius-top=\"0.03\" height=\"0.58\" position=\"0.02 -0.38 0\"\n                material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.4; opacity: 0.35; transparent: true; side: double\"></a-cone>\n        </a-entity>\n    </a-entity>\n    \n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #1: sec_molecula_enlazada -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_molecula_enlazada\"\n        position=\"-2.45 2.15 0.58\"\n        rotation=\"6 20 0\"\n        animation=\"property: position; from: -2.45 2.03 0.58; to: -2.45 2.31 0.66; dir: alternate; dur: 2100; delay: 0; loop: true; easing: easeInOutSine\">\n        \n        <!-- SECUNDARIO: ESTRUCTURA MOLECULAR TETRAÉDRICA ENLAZADA -->\n        <a-entity animation=\"property: rotation; to: 360 360 0; dur: 5400; loop: true; easing: linear\">\n            <a-sphere radius=\"0.16\" position=\"0 0 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.4\"></a-sphere>\n            <a-cylinder radius=\"0.025\" height=\"0.52\" position=\"0 0.26 0\" material=\"color: #e2e8f0\"></a-cylinder>\n            <a-sphere radius=\"0.11\" position=\"0 0.52 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.4\"></a-sphere>\n            <a-cylinder radius=\"0.025\" height=\"0.52\" position=\"-0.22 -0.14 0.12\" rotation=\"0 0 -58\" material=\"color: #e2e8f0\"></a-cylinder>\n            <a-sphere radius=\"0.11\" position=\"-0.44 -0.26 0.22\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"></a-sphere>\n            <a-cylinder radius=\"0.025\" height=\"0.52\" position=\"0.22 -0.14 -0.12\" rotation=\"0 0 58\" material=\"color: #e2e8f0\"></a-cylinder>\n            <a-sphere radius=\"0.11\" position=\"0.44 -0.26 -0.22\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.4\"></a-sphere>\n        </a-entity>\n    </a-entity>\n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #2: sec_anillos_atomicos -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_anillos_atomicos\"\n        position=\"2.45 2.15 0.58\"\n        rotation=\"6 -20 0\"\n        animation=\"property: position; from: 2.45 2.03 0.58; to: 2.45 2.31 0.66; dir: alternate; dur: 2340; delay: 260; loop: true; easing: easeInOutSine\">\n        \n        <!-- SECUNDARIO: ANILLOS ATÓMICOS ORBITALES CON ELECTRONES -->\n        <a-sphere radius=\"0.14\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.5\"></a-sphere>\n        <a-entity rotation=\"40 20 0\" animation=\"property: rotation; to: 40 380 360; dur: 3800; loop: true; easing: linear\">\n            <a-torus radius=\"0.46\" radius-tubular=\"0.016\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3\"></a-torus>\n            <a-sphere radius=\"0.065\" position=\"0.46 0 0\" material=\"color: #ffffff; emissive: #38bdf8; emissiveIntensity: 1.8\"></a-sphere>\n        </a-entity>\n        <a-entity rotation=\"-40 -20 60\" animation=\"property: rotation; to: -40 -380 420; dur: 4400; loop: true; easing: linear\">\n            <a-torus radius=\"0.46\" radius-tubular=\"0.016\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.3\"></a-torus>\n            <a-sphere radius=\"0.065\" position=\"-0.46 0 0\" material=\"color: #ffffff; emissive: #fbbf24; emissiveIntensity: 1.8\"></a-sphere>\n        </a-entity>\n    </a-entity>\n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #3: sec_matraces_burbujas -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_matraces_burbujas\"\n        position=\"0.0 -0.55 1.28\"\n        rotation=\"-12 0 0\"\n        animation=\"property: position; from: 0.0 -0.67 1.28; to: 0.0 -0.39 1.36; dir: alternate; dur: 2580; delay: 520; loop: true; easing: easeInOutSine\">\n        \n        <!-- SECUNDARIO: MATRAZ ERLENMEYER DE LABORATORIO CON BURBUJAS ASCENDENTES -->\n        <a-cone radius-bottom=\"0.38\" radius-top=\"0.11\" height=\"0.52\" position=\"0 -0.15 0\"\n            material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 0.7; opacity: 0.48; transparent: true; side: double\"></a-cone>\n        <a-cylinder radius=\"0.11\" height=\"0.24\" position=\"0 0.22 0\"\n            material=\"color: #e2e8f0; opacity: 0.55; transparent: true\"></a-cylinder>\n        <a-torus radius=\"0.12\" radius-tubular=\"0.02\" position=\"0 0.34 0\" rotation=\"90 0 0\"\n            material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.2\"></a-torus>\n        <!-- Líquido Reactivo Luminoso -->\n        <a-cone radius-bottom=\"0.33\" radius-top=\"0.18\" height=\"0.26\" position=\"0 -0.25 0\"\n            material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35; opacity: 0.88; transparent: true\"></a-cone>\n        <!-- Burbujas Ascendentes con desfase -->\n        <a-sphere radius=\"0.055\" position=\"-0.06 -0.2 0\" material=\"color: #ffffff; emissive: #38bdf8; emissiveIntensity: 1.8\"\n            animation=\"property: position; from: -0.06 -0.24 0; to: -0.02 0.48 0; dur: 1250; delay: 0; loop: true; easing: easeInQuad\"></a-sphere>\n        <a-sphere radius=\"0.045\" position=\"0.07 -0.2 0.04\" material=\"color: #ffffff; emissive: #10b981; emissiveIntensity: 1.8\"\n            animation=\"property: position; from: 0.07 -0.24 0.04; to: 0.03 0.52 0.02; dur: 1450; delay: 420; loop: true; easing: easeInQuad\"></a-sphere>\n        <a-sphere radius=\"0.04\" position=\"0 -0.2 -0.04\" material=\"color: #ffffff; emissive: #f43f5e; emissiveIntensity: 1.8\"\n            animation=\"property: position; from: 0 -0.24 -0.04; to: 0 0.55 -0.02; dur: 1650; delay: 840; loop: true; easing: easeInQuad\"></a-sphere>\n    </a-entity>",
           "panelHolograficoPythonHtml": "\n    <!-- HOLOGRAMA VISUAL CIENTÍFICO PURO RENDERIZADO POR PYTHON (Cero Texto) -->\n    <a-entity id=\"python_holo_chart_6430\" class=\"ar-python-hologram-panel\"\n        position=\"0.0 3.28 0.78\" rotation=\"8 0 0\"\n        animation=\"property: position; from: 0.0 3.2 0.78; to: 0.0 3.4 0.84; dir: alternate; dur: 2450; loop: true; easing: easeInOutSine\">\n        <a-plane width=\"2.24\" height=\"1.38\" position=\"0 0 -0.02\"\n            material=\"color: #021510; opacity: 0.9; transparent: true; side: double\"></a-plane>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 0.69 0\"\n            material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\"></a-box>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 -0.69 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.2\"></a-box>\n        <a-image src=\"Modelos_AR/python_assets/py_holo_Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_3_pal_esmeralda_solar.png\" width=\"2.14\" height=\"1.24\" position=\"0 0 0.015\"></a-image>\n    </a-entity>"
         }
+      },
+      "diseno": {
+        "esPortada": false,
+        "es_portada": false,
+        "coreografia": {
+          "motor": "Java21_Python311_HybridWebAR_v4",
+          "motorJavaActivo": true,
+          "cinematicaJava": {
+            "barHeights": [
+              1.069,
+              0.913,
+              1.044,
+              1.118
+            ],
+            "barCenterY": [
+              0.014,
+              -0.064,
+              0.002,
+              0.039
+            ],
+            "trendAngleDeg": 1.957,
+            "trendLength": 1.721,
+            "gearDurationsMs": [
+              5200,
+              4018,
+              2954
+            ],
+            "keplerOrbitDurationsMs": [
+              3600,
+              4615,
+              5710
+            ]
+          },
+          "targetIndex": 2,
+          "es_portada": false,
+          "esPortada": false,
+          "mostrarTextoEnAR": false,
+          "textoAnimado": null,
+          "categoriaTematica": "estrategia_educacion",
+          "etiquetaTema": "Estrategia, Negocios, Educación y Síntesis Conceptual",
+          "modoCoreografia": "conceptos_definiciones",
+          "etiquetaCoreografia": "Arquitectura Escalonada, Brújula Estratégica y Nodos Conectores",
+          "conceptosClave": [
+            "Fundamentos",
+            "Analisis",
+            "Evidencia",
+            "Sintesis"
+          ],
+          "cifrasDetectadas": [
+            "84%",
+            "65%",
+            "81%",
+            "90%"
+          ],
+          "valoresNumericos": [
+            84.0,
+            65.0,
+            81.0,
+            90.0
+          ],
+          "descriptorEscenaCompuesta": {
+            "heroObject": {
+              "id": "hero_arquitectura_estrategica",
+              "nombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
+              "categoriaId": "estrategia_educacion",
+              "posicion": [
+                1.75,
+                1.52,
+                1.08
+              ]
+            },
+            "secondaryElements": [
+              {
+                "id": "sec_plataformas_escalonadas",
+                "orden": 1,
+                "posicion": [
+                  -2.15,
+                  2.35,
+                  0.96
+                ],
+                "staggerMs": 0
+              },
+              {
+                "id": "sec_nodos_conectores_orbitales",
+                "orden": 2,
+                "posicion": [
+                  -2.15,
+                  0.42,
+                  1.02
+                ],
+                "staggerMs": 340
+              },
+              {
+                "id": "sec_ondas_armonicas",
+                "orden": 3,
+                "posicion": [
+                  1.75,
+                  3.22,
+                  0.86
+                ],
+                "staggerMs": 680
+              }
+            ],
+            "extraccionSemantica": {
+              "sustantivosClave": [
+                "Fundamentos",
+                "Analisis",
+                "Evidencia",
+                "Sintesis"
+              ],
+              "accionesDetectadas": [
+                "analizar",
+                "proyectar",
+                "integrar"
+              ],
+              "herramientasDetectadas": [
+                "estrategia_educacion"
+              ],
+              "metaforaVisual": "Arquitectura Estratégica y Planetario Conceptual"
+            },
+            "jerarquiaEspacial": "Formación en Diamante Orbital 360°",
+            "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+          },
+          "arquetipoId": "arq_6_comparativo",
+          "arquetipoIndice": 6,
+          "arquetipoNombre": "Variante 7 • Bóveda de Ciberseguridad, Escudo Multicapa con Escáner Láser y Candado 3D",
+          "elementoVisualId": "hero_arquitectura_estrategica",
+          "elementoVisualNombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
+          "secundariosIds": [
+            "sec_plataformas_escalonadas",
+            "sec_nodos_conectores_orbitales",
+            "sec_ondas_armonicas"
+          ],
+          "zonaElementoId": "diamante_orbital",
+          "zonaElementoEtiqueta": "Formación en Diamante Orbital 360°",
+          "paleta": {
+            "id": "pal_coral_cobalto",
+            "nombre": "Coral Energético & Cobalto",
+            "primario": "#f43f5e",
+            "secundario": "#38bdf8",
+            "acento": "#fbbf24",
+            "contraste": "#10b981",
+            "hudBg": "#160612",
+            "badgeBg": "#881337"
+          },
+          "direccionEntrada": "cascada_lateral_stagger",
+          "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+          "disposicionEspacial": "diamante_orbital",
+          "disposicionEtiqueta": "Formación en Diamante Orbital 360°",
+          "patronMovimiento": "easeInOutQuad",
+          "staggerMs": 340,
+          "durBase": 1850,
+          "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutQuad|pal_coral_cobalto|hero_arquitectura_estrategica|sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
+          "recursoVisualPython": {
+            "generadoCon": "matplotlib+pillow",
+            "archivoRelativo": "Modelos_AR/python_assets/py_holo_Presentacion_Diapositiva_pal_coral_cobalto.png"
+          },
+          "fragmentosAFrame": {
+            "elemento3DTematicoHtml": "\n    <!-- MICRO-ESCENA 3D COMPUESTA (JAVA + PYTHON): HERO OBJECT (Composición Arquitectónica Escalonada con Brújula Orbital) + 3 ELEMENTOS SECUNDARIOS -->\n    <a-entity id=\"py_hero_hero_arquitectura_estrategica_8788\" class=\"ar-thematic-visual-element ar-hero-composite-scene\"\n        data-python-generated=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"hero_arquitectura_estrategica\"\n        data-visual-category=\"estrategia_educacion\"\n        data-visual-zone=\"diamante_orbital\"\n        position=\"1.78 1.54 1.1\"\n        animation=\"property: position; from: 1.42 1.46 1.1; to: 1.94 1.66 1.18; dir: alternate; dur: 1850; loop: true; easing: easeInOutQuad\">\n        \n        <!-- HERO OBJECT: COMPOSICIÓN ARQUITECTÓNICA ESCALONADA Y BRÚJULA ESTRATÉGICA 3D -->\n        <a-cylinder radius=\"0.72\" height=\"0.12\" position=\"0 -0.58 0\" material=\"color: #881337; emissive: #f43f5e; emissiveIntensity: 0.7; metalness: 0.85\"></a-cylinder>\n        <a-cylinder radius=\"0.52\" height=\"0.14\" position=\"0 -0.4 0\" material=\"color: #160612; emissive: #38bdf8; emissiveIntensity: 0.85; metalness: 0.85\"\n            animation=\"property: scale; from: 0.94 1 0.94; to: 1.08 1 1.08; dir: alternate; dur: 1600; loop: true\"></a-cylinder>\n        <a-cylinder radius=\"0.34\" height=\"0.16\" position=\"0 -0.2 0\" material=\"color: #881337; emissive: #fbbf24; emissiveIntensity: 0.95\"></a-cylinder>\n        <!-- Giroscopio / Brújula Estratégica Central -->\n        <a-entity position=\"0 0.35 0\">\n            <a-torus-knot radius=\"0.32\" radius-tubular=\"0.048\" p=\"2\" q=\"3\"\n                material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35; metalness: 0.85\"\n                animation=\"property: rotation; to: 360 360 0; dur: 5800; loop: true; easing: linear\"></a-torus-knot>\n            <a-torus radius=\"0.58\" radius-tubular=\"0.022\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.3\"\n                animation=\"property: rotation; to: 0 360 360; dur: 4600; loop: true; easing: linear\"></a-torus>\n        </a-entity>\n    </a-entity>\n    \n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #1: sec_plataformas_escalonadas -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_plataformas_escalonadas\"\n        position=\"-2.126 2.395 0.98\"\n        rotation=\"6.0 20.0 0.0\"\n        animation=\"property: position; from: -2.126 2.27 0.98; to: -2.126 2.56 1.06; dir: alternate; dur: 1850; delay: 0; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #2: sec_nodos_conectores_orbitales -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_nodos_conectores_orbitales\"\n        position=\"-2.102 0.435 1.04\"\n        rotation=\"-6.0 20.0 0.0\"\n        animation=\"property: position; from: -2.102 0.32 1.04; to: -2.102 0.59 1.12; dir: alternate; dur: 2090; delay: 340; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #3: sec_ondas_armonicas -->\n    <a-entity class=\"ar-secondary-visual-element\"\n        data-secondary-id=\"sec_ondas_armonicas\"\n        position=\"1.702 3.225 0.88\"\n        rotation=\"9.5 -16.0 0.0\"\n        animation=\"property: position; from: 1.702 3.1 0.88; to: 1.702 3.39 0.96; dir: alternate; dur: 2330; delay: 680; loop: true; easing: easeInOutQuad\">\n        \n        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->\n        <a-box width=\"0.52\" height=\"0.1\" depth=\"0.52\" position=\"0 -0.22 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.0\"></a-box>\n        <a-octahedron radius=\"0.2\" position=\"0 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4\"\n            animation=\"property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear\"></a-octahedron>\n        <a-ring radius-inner=\"0.34\" radius-outer=\"0.4\" position=\"0 0.12 0\"\n            material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.3; side: double\"\n            animation=\"property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear\"></a-ring>\n    </a-entity>\n    \n    <!-- CALIBRACION CINEMATICA Y TELEMETRIA 3D CALCULADA POR JAVA (OpenJDK 21) -->\n    <a-entity class=\"ar-java-precision-rig\" data-java-solver=\"BoundingSphere_Kepler_GearRatio_v1\">\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"3.150 -1.94 0.000\" rotation=\"0 -0.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 0; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"2.728 -1.94 1.575\" rotation=\"0 -30.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 140; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"1.575 -1.94 2.728\" rotation=\"0 -60.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 280; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"0.000 -1.94 3.150\" rotation=\"0 -90.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 420; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-1.575 -1.94 2.728\" rotation=\"0 -120.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 560; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-2.728 -1.94 1.575\" rotation=\"0 -150.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 700; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-3.150 -1.94 0.000\" rotation=\"0 -180.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 840; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-2.728 -1.94 -1.575\" rotation=\"0 -210.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 980; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-1.575 -1.94 -2.728\" rotation=\"0 -240.000 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1120; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"-0.000 -1.94 -3.150\" rotation=\"0 -270.000 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1260; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"1.575 -1.94 -2.728\" rotation=\"0 -300.000 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1400; loop: true; easing: easeInOutSine\"></a-box>\n        <a-box width=\"0.18\" height=\"0.035\" depth=\"0.045\" position=\"2.728 -1.94 -1.575\" rotation=\"0 -330.000 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.35\" animation=\"property: scale; from: 0.75 1 0.75; to: 1.35 1.8 1.35; dir: alternate; dur: 1450; delay: 1540; loop: true; easing: easeInOutSine\"></a-box>\n        <a-octahedron radius=\"0.065\" position=\"-0.173 1.968 1.040\" material=\"color: #ffffff; emissive: #f43f5e; emissiveIntensity: 1.75\" animation=\"property: position; from: 0.921 1.728 1.074; to: -1.267 2.207 1.006; dir: alternate; dur: 1350; delay: 0; loop: true; easing: easeInOutQuad\"></a-octahedron>\n        <a-octahedron radius=\"0.065\" position=\"-0.161 0.988 1.070\" material=\"color: #ffffff; emissive: #fbbf24; emissiveIntensity: 1.75\" animation=\"property: position; from: 0.926 1.297 1.087; to: -1.248 0.678 1.053; dir: alternate; dur: 1630; delay: 220; loop: true; easing: easeInOutQuad\"></a-octahedron>\n        <a-octahedron radius=\"0.065\" position=\"1.741 2.383 0.990\" material=\"color: #ffffff; emissive: #38bdf8; emissiveIntensity: 1.75\" animation=\"property: position; from: 1.763 1.911 1.052; to: 1.719 2.854 0.928; dir: alternate; dur: 1910; delay: 440; loop: true; easing: easeInOutQuad\"></a-octahedron>\n    </a-entity>",
+            "panelHolograficoPythonHtml": "\n    <!-- HOLOGRAMA VISUAL CIENTÍFICO PURO RENDERIZADO POR PYTHON (Cero Texto) -->\n    <a-entity id=\"python_holo_chart_705\" class=\"ar-python-hologram-panel\"\n        position=\"-0.16 1.48 0.76\" rotation=\"0.0 4.0 0.0\"\n        animation=\"property: position; from: -0.16 1.4 0.76; to: -0.16 1.6 0.82; dir: alternate; dur: 2450; loop: true; easing: easeInOutSine\">\n        <a-plane width=\"2.24\" height=\"1.38\" position=\"0 0 -0.02\"\n            material=\"color: #160612; opacity: 0.9; transparent: true; side: double\"></a-plane>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 0.69 0\"\n            material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.35\"></a-box>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 -0.69 0\"\n            material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.2\"></a-box>\n        <a-image src=\"Modelos_AR/python_assets/py_holo_Presentacion_Diapositiva_pal_coral_cobalto.png\" width=\"2.14\" height=\"1.24\" position=\"0 0 0.015\"></a-image>\n    </a-entity>"
+          }
+        },
+        "modoVisualPuro": true,
+        "ocultarTextoAR": true,
+        "mostrarTitulo": false,
+        "mostrarSubtitulo": false,
+        "mostrarContenido": false,
+        "mostrarBadges": false,
+        "mostrarMetricas": false,
+        "mostrarFooter": false
       }
     }
   ]
