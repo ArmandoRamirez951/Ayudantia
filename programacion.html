@@ -8,9 +8,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
     <!-- Compilador nativo CPU para generar el archivo .mind en ~3 segundos sin bloqueos de WebGL -->
-    <script src="mind-compiler.js?v=20261130_v5"></script>
+    <script src="mind-compiler.js?v=20261130_v6"></script>
     <!-- Motor de Lógica de Negocio: Máquina de Estados, Analizador Local de Diapositiva y Generador 3D A-Frame -->
-    <script src="slide-creator-engine.js?v=20261130_v5"></script>
+    <script src="slide-creator-engine.js?v=20261130_v6"></script>
     <style>
         :root {
             --uabc-blue: #092468;
@@ -1852,9 +1852,6 @@
                         Cancelar
                     </button>
                     <div style="display: flex; gap: 10px;">
-                        <button type="button" class="btn" onclick="generarOtraAnimacionEnFlujo()">
-                            🔄 Crear otra animación
-                        </button>
                         <button type="button" class="btn btn-primary" onclick="confirmarSeleccionAnimacionEImplementar()">
                             Confirmar ➜
                         </button>
@@ -2050,9 +2047,6 @@
                         Cancelar y Volver a Editar
                     </button>
                     <div style="display: flex; gap: 10px;">
-                        <button type="button" class="btn" onclick="generarSiguienteVarianteEnEdicion()">
-                            🔄 Crear otra animación
-                        </button>
                         <button type="button" class="btn btn-primary" onclick="aplicarNuevaAnimacionEnEdicion()">
                             ✅ Seleccionar esta Animación
                         </button>

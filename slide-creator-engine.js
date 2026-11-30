@@ -880,6 +880,33 @@
         };
     }
 
+    async function llamarEndpointPythonConFallbackLocalhost(ruta, payload) {
+        if (typeof fetch !== 'function') return null;
+        const bodyStr = JSON.stringify(payload || {});
+        const urls = [ruta];
+        if (typeof window !== 'undefined' && window.location && window.location.port !== '3000') {
+            urls.push(`http://localhost:3000${ruta}`);
+        } else {
+            urls.push(`http://localhost:3000${ruta}`);
+        }
+        for (const url of urls) {
+            try {
+                const resp = await fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: bodyStr
+                });
+                if (resp && resp.ok) {
+                    const data = await resp.json();
+                    if (data && data.ok) return data;
+                }
+            } catch (eUrl) {
+                // Intentar siguiente URL
+            }
+        }
+        return null;
+    }
+
     class SlideAnalyzerEngine {
         static async analizarDiapositiva(archivoFoto, nombrePresentacion, nombreDiapositiva) {
             return new Promise((resolve) => {
@@ -891,59 +918,50 @@
                         const metricas = analizarEstructuraVisualProfundaCanvas(img);
 
                         // 1. Intentar primero el análisis profundo en Python + Windows Native Runtime OCR (es-MX) + OpenCV 2x Cubic/CLAHE
-                        if (typeof fetch === 'function') {
-                            try {
-                                const respPy = await fetch('/api/python/analizar-diapositiva', {
-                                    method: 'POST',
-                                    headers: { 'Content-Type': 'application/json' },
-                                    body: JSON.stringify({
-                                        nombrePresentacion,
-                                        nombreDiapositiva,
-                                        fotoDataUrl: dataUrl,
-                                        metricasVisuales: metricas
-                                    })
+                        try {
+                            const pyData = await llamarEndpointPythonConFallbackLocalhost('/api/python/analizar-diapositiva', {
+                                nombrePresentacion,
+                                nombreDiapositiva,
+                                fotoDataUrl: dataUrl,
+                                metricasVisuales: metricas
+                            });
+                            if (pyData && pyData.ok && pyData.analisisSistema) {
+                                const domLocal = detectarDominioTematico(
+                                    `${pyData.textoExtraidoOCR || ''} ${pyData.deQueTrataLaDiapositiva || ''} ${nombrePresentacion} ${nombreDiapositiva}`
+                                );
+                                return resolve({
+                                    fotoDataUrl: dataUrl,
+                                    analisisSistema: pyData.analisisSistema,
+                                    descripcionEditableSugerida: pyData.descripcionEditableSugerida || pyData.analisisSistema,
+                                    textoExtraidoOCR: pyData.textoExtraidoOCR || '',
+                                    lineasDetectadasOCR: Array.isArray(pyData.lineasDetectadasOCR) ? pyData.lineasDetectadasOCR : [],
+                                    bloquesInformacion: Array.isArray(pyData.bloquesInformacion) ? pyData.bloquesInformacion : [],
+                                    tituloDetectadoEnImagen: pyData.tituloDetectadoEnImagen || nombreDiapositiva,
+                                    subtituloDetectado: pyData.subtituloDetectado || nombrePresentacion,
+                                    deQueTrataLaDiapositiva: pyData.deQueTrataLaDiapositiva || '',
+                                    informacionQueProporciona: Array.isArray(pyData.informacionQueProporciona) ? pyData.informacionQueProporciona : [],
+                                    temaDetectado: pyData.temaDetectado || domLocal.nombre,
+                                    subtemasDetectados: Array.isArray(pyData.subtemasDetectados) && pyData.subtemasDetectados.length > 0
+                                        ? pyData.subtemasDetectados
+                                        : domLocal.subtemasDefault,
+                                    datosClaveDetectados: Array.isArray(pyData.datosClaveDetectados) && pyData.datosClaveDetectados.length > 0
+                                        ? pyData.datosClaveDetectados
+                                        : domLocal.datosClaveDefault,
+                                    cifrasDetectadas: Array.isArray(pyData.cifrasDetectadas) ? pyData.cifrasDetectadas : [],
+                                    modoCoreografiaDetectado: pyData.modoCoreografiaDetectado || 'conceptos_definiciones',
+                                    categoriaVisualDetectada: pyData.categoriaVisualDetectada || 'ciencia_investigacion',
+                                    conceptoVisualPrincipal: pyData.conceptoVisualPrincipal || '',
+                                    metadatosVisualesSemanticos: null,
+                                    dominioId: domLocal.id,
+                                    conceptosClave: Array.isArray(pyData.conceptosClave) && pyData.conceptosClave.length > 0
+                                        ? pyData.conceptosClave
+                                        : domLocal.conceptosDefault,
+                                    pasosFlujo: domLocal.pasosDefault.slice(0, 4),
+                                    metricasVisuales: metricas
                                 });
-                                if (respPy && respPy.ok) {
-                                    const pyData = await respPy.json();
-                                    if (pyData && pyData.ok && pyData.analisisSistema) {
-                                        const domLocal = detectarDominioTematico(
-                                            `${pyData.textoExtraidoOCR || ''} ${pyData.deQueTrataLaDiapositiva || ''} ${nombrePresentacion} ${nombreDiapositiva}`
-                                        );
-                                        return resolve({
-                                            fotoDataUrl: dataUrl,
-                                            analisisSistema: pyData.analisisSistema,
-                                            descripcionEditableSugerida: pyData.descripcionEditableSugerida || pyData.analisisSistema,
-                                            textoExtraidoOCR: pyData.textoExtraidoOCR || '',
-                                            lineasDetectadasOCR: Array.isArray(pyData.lineasDetectadasOCR) ? pyData.lineasDetectadasOCR : [],
-                                            bloquesInformacion: Array.isArray(pyData.bloquesInformacion) ? pyData.bloquesInformacion : [],
-                                            tituloDetectadoEnImagen: pyData.tituloDetectadoEnImagen || nombreDiapositiva,
-                                            subtituloDetectado: pyData.subtituloDetectado || nombrePresentacion,
-                                            deQueTrataLaDiapositiva: pyData.deQueTrataLaDiapositiva || '',
-                                            informacionQueProporciona: Array.isArray(pyData.informacionQueProporciona) ? pyData.informacionQueProporciona : [],
-                                            temaDetectado: pyData.temaDetectado || domLocal.nombre,
-                                            subtemasDetectados: Array.isArray(pyData.subtemasDetectados) && pyData.subtemasDetectados.length > 0
-                                                ? pyData.subtemasDetectados
-                                                : domLocal.subtemasDefault,
-                                            datosClaveDetectados: Array.isArray(pyData.datosClaveDetectados) && pyData.datosClaveDetectados.length > 0
-                                                ? pyData.datosClaveDetectados
-                                                : domLocal.datosClaveDefault,
-                                            cifrasDetectadas: Array.isArray(pyData.cifrasDetectadas) ? pyData.cifrasDetectadas : [],
-                                            modoCoreografiaDetectado: pyData.modoCoreografiaDetectado || 'conceptos_definiciones',
-                                            categoriaVisualDetectada: pyData.categoriaVisualDetectada || 'ciencia_investigacion',
-                                            conceptoVisualPrincipal: pyData.conceptoVisualPrincipal || '',
-                                            metadatosVisualesSemanticos: null,
-                                            dominioId: domLocal.id,
-                                            conceptosClave: Array.isArray(pyData.conceptosClave) && pyData.conceptosClave.length > 0
-                                                ? pyData.conceptosClave
-                                                : domLocal.conceptosDefault,
-                                            pasosFlujo: domLocal.pasosDefault.slice(0, 4),
-                                            metricasVisuales: metricas
-                                        });
-                                    }
-                                }
-                            } catch (ePyAnalyze) {
-                                // Continuar con el motor OCR en navegador si se ejecuta offline
                             }
+                        } catch (ePyAnalyze) {
+                            // Continuar con el motor OCR en navegador si se ejecuta offline
                         }
 
                         // 2. Fallback local (Tesseract.js en navegador + analizador semántico local)
@@ -1266,35 +1284,35 @@
         }
     ];
 
-    // Zonas de Ubicación Espacial Equilibradas respecto al marcador .mind (sin tapar ni obstruir el HUD ni las tarjetas de texto)
+    // Zonas de Ubicación Espacial sobre el Escenario Central del Marcador .mind (a nivel visual sobre pedestal, nunca enterradas ni flotando en el cielo)
     const ZONAS_ELEMENTO_VISUAL = [
         {
             id: 'zona_corona_superior',
-            etiqueta: 'Corona Superior en Relieve 3D sobre el Marcador',
-            pos: [0, 3.38, 1.08],
-            rot: [6, 0, 0],
-            escala: [1.05, 1.05, 1.05]
+            etiqueta: 'Pedestal Central Protagonista sobre Escenario',
+            pos: [0, -0.14, 0.72],
+            rot: [3, 0, 0],
+            escala: [1.32, 1.32, 1.32]
         },
         {
             id: 'zona_flanco_izquierdo_alto',
-            etiqueta: 'Flanco Superior Izquierdo Flotante en Paralelo',
-            pos: [-2.42, 2.75, 1.12],
-            rot: [6, 18, 0],
-            escala: [0.96, 0.96, 0.96]
+            etiqueta: 'Escenario Central con Perspectiva Izquierda',
+            pos: [0, -0.14, 0.74],
+            rot: [3, 12, 0],
+            escala: [1.32, 1.32, 1.32]
         },
         {
             id: 'zona_flanco_derecho_alto',
-            etiqueta: 'Flanco Superior Derecho Flotante en Paralelo',
-            pos: [2.42, 2.75, 1.12],
-            rot: [6, -18, 0],
-            escala: [0.96, 0.96, 0.96]
+            etiqueta: 'Escenario Central con Perspectiva Derecha',
+            pos: [0, -0.14, 0.74],
+            rot: [3, -12, 0],
+            escala: [1.32, 1.32, 1.32]
         },
         {
             id: 'zona_relieve_frontal_bajo',
-            etiqueta: 'Podio Frontal en Relieve Z Delante de la Plataforma',
-            pos: [0, -1.55, 1.52],
-            rot: [-10, 0, 0],
-            escala: [0.94, 0.94, 0.94]
+            etiqueta: 'Podio Central en Primer Plano sobre Plataforma',
+            pos: [0, -0.12, 0.78],
+            rot: [2, 0, 0],
+            escala: [1.35, 1.35, 1.35]
         }
     ];
 
@@ -2595,55 +2613,99 @@
         });
     }
 
-    // Construye un ensamblaje 3D articulado de alta densidad (sin texto) cuando se opera en modo local sin servidor Python
-    function construirConstelacionGeometricaSinTexto(combinacion) {
+    // Construye elementos laterales 3D coherentes con el tema real de la diapositiva (sin texto) cuando se opera sin servidor Python
+    function construirConstelacionGeometricaSinTexto(combinacion, datos) {
         const pal = combinacion.paleta;
         const ritmo = combinacion.ritmo;
         const colores = [pal.primario, pal.acento, pal.secundario, pal.contraste];
+        const textoContexto = normalizarMinusculas(
+            `${(datos && datos.valorHUD) || ''} ${(datos && datos.subtituloHUD) || ''} ${(datos && datos.conceptos && datos.conceptos.join(' ')) || ''}`
+        );
+        const esBiologia = /\b(biologia|adn|genetica|celula|celular|salud|medicina)\b/.test(textoContexto);
 
-        // 1. Doble Hélice Molecular Paramétrica de 10 Pares de Bases (Izquierda)
-        let heliceHtml = `<a-entity position="-1.55 -0.25 0.92" animation="property: rotation; to: 0 360 0; dur: 8800; loop: true; easing: linear">`;
-        for (let r = 0; r < 10; r++) {
-            const theta = r * (Math.PI / 4.2);
-            const ry = (-0.75 + r * 0.16).toFixed(3);
-            const x1 = (0.34 * Math.cos(theta)).toFixed(3);
-            const z1 = (0.34 * Math.sin(theta)).toFixed(3);
-            const x2 = (-0.34 * Math.cos(theta)).toFixed(3);
-            const z2 = (-0.34 * Math.sin(theta)).toFixed(3);
-            const rotY = (-theta * 180 / Math.PI).toFixed(2);
-            const cA = colores[r % colores.length];
-            const cB = colores[(r + 1) % colores.length];
-            heliceHtml += `
-            <a-sphere radius="0.068" position="${x1} ${ry} ${z1}" material="color: ${cA}; metalness: 0.72; roughness: 0.2; emissive: ${cA}; emissiveIntensity: 0.3"></a-sphere>
-            <a-sphere radius="0.068" position="${x2} ${ry} ${z2}" material="color: ${cB}; metalness: 0.72; roughness: 0.2; emissive: ${cB}; emissiveIntensity: 0.3"></a-sphere>
-            <a-cylinder radius="0.018" height="0.66" position="0 ${ry} 0" rotation="0 ${rotY} 90" material="color: #cbd5e1; metalness: 0.85; roughness: 0.2"></a-cylinder>`;
+        // Pedestales laterales y central para que ningún objeto flote desconectado en el aire
+        const pedestalesHtml = `
+        <a-cylinder radius="0.92" height="0.14" position="0 -1.12 0.74" material="color: #1e293b; metalness: 0.85; roughness: 0.2"></a-cylinder>
+        <a-torus radius="0.94" radius-tubular="0.022" rotation="90 0 0" position="0 -1.05 0.74" material="color: ${pal.primario}; metalness: 0.8; roughness: 0.2; emissive: ${pal.primario}; emissiveIntensity: 0.3"></a-torus>
+        <a-cylinder radius="0.68" height="0.12" position="-2.25 -1.12 0.48" material="color: #1e293b; metalness: 0.85; roughness: 0.2"></a-cylinder>
+        <a-torus radius="0.70" radius-tubular="0.018" rotation="90 0 0" position="-2.25 -1.06 0.48" material="color: ${pal.acento}; metalness: 0.8; roughness: 0.2; emissive: ${pal.acento}; emissiveIntensity: 0.28"></a-torus>
+        <a-cylinder radius="0.68" height="0.12" position="2.25 -1.12 0.48" material="color: #1e293b; metalness: 0.85; roughness: 0.2"></a-cylinder>
+        <a-torus radius="0.70" radius-tubular="0.018" rotation="90 0 0" position="2.25 -1.06 0.48" material="color: ${pal.secundario}; metalness: 0.8; roughness: 0.2; emissive: ${pal.secundario}; emissiveIntensity: 0.28"></a-torus>
+        <a-box width="1.45" height="0.035" depth="0.08" position="-1.12 -1.06 0.60" rotation="0 -10 0" material="color: ${pal.primario}; metalness: 0.85; roughness: 0.2"></a-box>
+        <a-box width="1.45" height="0.035" depth="0.08" position="1.12 -1.06 0.60" rotation="0 10 0" material="color: ${pal.secundario}; metalness: 0.85; roughness: 0.2"></a-box>`;
+
+        // Flanco Izquierdo: Libro Abierto 3D de Metodología/Marco Conceptual sobre Atril (o ADN SOLO si la diapositiva es de Biología/Salud)
+        let flancoIzquierdoHtml = '';
+        if (esBiologia) {
+            flancoIzquierdoHtml = `<a-entity position="-2.25 -0.25 0.48" animation="property: rotation; to: 0 360 0; dur: 8800; loop: true; easing: linear">`;
+            for (let r = 0; r < 10; r++) {
+                const theta = r * (Math.PI / 4.2);
+                const ry = (-0.75 + r * 0.16).toFixed(3);
+                const x1 = (0.32 * Math.cos(theta)).toFixed(3);
+                const z1 = (0.32 * Math.sin(theta)).toFixed(3);
+                const rotY = (-theta * 180 / Math.PI).toFixed(2);
+                const cA = colores[r % colores.length];
+                const cB = colores[(r + 1) % colores.length];
+                flancoIzquierdoHtml += `
+                <a-sphere radius="0.062" position="${x1} ${ry} ${z1}" material="color: ${cA}; metalness: 0.72; roughness: 0.2; emissive: ${cA}; emissiveIntensity: 0.28"></a-sphere>
+                <a-sphere radius="0.062" position="${(-x1).toFixed ? (-parseFloat(x1)).toFixed(3) : -x1} ${ry} ${(-parseFloat(z1)).toFixed(3)}" material="color: ${cB}; metalness: 0.72; roughness: 0.2; emissive: ${cB}; emissiveIntensity: 0.28"></a-sphere>
+                <a-cylinder radius="0.016" height="0.62" position="0 ${ry} 0" rotation="0 ${rotY} 90" material="color: #cbd5e1; metalness: 0.85; roughness: 0.2"></a-cylinder>`;
+            }
+            flancoIzquierdoHtml += `</a-entity>`;
+        } else {
+            // Libro Abierto 3D de Marco Conceptual y Estudio Teórico sobre Pedestal Izquierdo
+            flancoIzquierdoHtml = `
+            <a-entity position="-2.25 -0.42 0.48" rotation="22 22 0"
+                animation="property: position; from: -2.25 -0.46 0.48; to: -2.25 -0.34 0.48; dir: alternate; dur: 2600; loop: true; easing: easeInOutSine">
+                <a-cylinder radius="0.055" height="0.95" rotation="90 0 0" material="color: ${pal.acento}; metalness: 0.85; roughness: 0.2"></a-cylinder>
+                <a-box width="0.68" height="0.05" depth="0.92" position="-0.33 0.04 0" rotation="0 0 12" material="color: #f8fafc; roughness: 0.55; metalness: 0.1"></a-box>
+                <a-box width="0.72" height="0.04" depth="0.96" position="-0.35 0.00 0" rotation="0 0 12" material="color: ${pal.badgeBg}; metalness: 0.75; roughness: 0.25"></a-box>
+                <a-box width="0.68" height="0.05" depth="0.92" position="0.33 0.04 0" rotation="0 0 -12" material="color: #f8fafc; roughness: 0.55; metalness: 0.1"></a-box>
+                <a-box width="0.72" height="0.04" depth="0.96" position="0.35 0.00 0" rotation="0 0 -12" material="color: ${pal.badgeBg}; metalness: 0.75; roughness: 0.25"></a-box>
+                <a-torus radius="0.32" radius-tubular="0.018" position="0 0.42 0" rotation="68 0 0" material="color: ${pal.primario}; metalness: 0.8; roughness: 0.2; emissive: ${pal.primario}; emissiveIntensity: 0.3"
+                    animation="property: rotation; to: 68 360 0; dur: 5400; loop: true; easing: linear"></a-torus>
+            </a-entity>`;
         }
-        heliceHtml += `</a-entity>`;
 
-        // 2. Balanza Analítica de Precisión y Astrolabio de 3 Ejes (Derecha)
-        const balanzaHtml = `
-        <a-entity position="1.55 -0.82 0.95" rotation="0 -18 0">
-            <a-cylinder radius="0.38" height="0.10" position="0 -0.55 0" material="color: #1e293b; metalness: 0.85; roughness: 0.2"></a-cylinder>
-            <a-cylinder radius="0.055" height="1.15" position="0 0.02 0" material="color: #94a3b8; metalness: 0.9; roughness: 0.15"></a-cylinder>
-            <a-sphere radius="0.09" position="0 0.62 0" material="color: ${pal.acento}; metalness: 0.85; roughness: 0.18"></a-sphere>
-            <a-entity position="0 0.62 0" animation="property: rotation; from: 0 0 -11; to: 0 0 11; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: easeInOutSine">
-                <a-cylinder radius="0.028" height="1.32" rotation="0 0 90" material="color: ${pal.acento}; metalness: 0.85; roughness: 0.2"></a-cylinder>
-                <a-cylinder radius="0.012" height="0.48" position="-0.62 -0.24 0" material="color: #e2e8f0; metalness: 0.8"></a-cylinder>
-                <a-cylinder radius="0.22" height="0.04" position="-0.62 -0.48 0" material="color: ${pal.primario}; metalness: 0.75; roughness: 0.2"></a-cylinder>
-                <a-dodecahedron radius="0.12" position="-0.62 -0.36 0" material="color: ${pal.primario}; metalness: 0.65; roughness: 0.2; emissive: ${pal.primario}; emissiveIntensity: 0.32"></a-dodecahedron>
-                <a-cylinder radius="0.012" height="0.48" position="0.62 -0.24 0" material="color: #e2e8f0; metalness: 0.8"></a-cylinder>
-                <a-cylinder radius="0.22" height="0.04" position="0.62 -0.48 0" material="color: ${pal.secundario}; metalness: 0.75; roughness: 0.2"></a-cylinder>
-                <a-octahedron radius="0.13" position="0.62 -0.35 0" material="color: ${pal.secundario}; metalness: 0.65; roughness: 0.2; emissive: ${pal.secundario}; emissiveIntensity: 0.32"></a-octahedron>
+        // Flanco Derecho: Balanza Analítica de Clasificación Dual (Empíricos vs. Teórico-Lógicos / Análisis Comparativo)
+        const flancoDerechoHtml = `
+        <a-entity position="2.25 -0.48 0.48" rotation="0 -22 0">
+            <a-cylinder radius="0.36" height="0.10" position="0 -0.52 0" material="color: #1e293b; metalness: 0.85; roughness: 0.2"></a-cylinder>
+            <a-cylinder radius="0.052" height="1.10" position="0 0.02 0" material="color: #94a3b8; metalness: 0.9; roughness: 0.15"></a-cylinder>
+            <a-sphere radius="0.085" position="0 0.58 0" material="color: ${pal.acento}; metalness: 0.85; roughness: 0.18"></a-sphere>
+            <a-entity position="0 0.58 0" animation="property: rotation; from: 0 0 -10; to: 0 0 10; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: easeInOutSine">
+                <a-cylinder radius="0.026" height="1.24" rotation="0 0 90" material="color: ${pal.acento}; metalness: 0.85; roughness: 0.2"></a-cylinder>
+                <a-cylinder radius="0.012" height="0.44" position="-0.58 -0.22 0" material="color: #e2e8f0; metalness: 0.8"></a-cylinder>
+                <a-cylinder radius="0.20" height="0.04" position="-0.58 -0.44 0" material="color: ${pal.primario}; metalness: 0.75; roughness: 0.2"></a-cylinder>
+                <a-dodecahedron radius="0.11" position="-0.58 -0.33 0" material="color: ${pal.primario}; metalness: 0.65; roughness: 0.2; emissive: ${pal.primario}; emissiveIntensity: 0.3"></a-dodecahedron>
+                <a-cylinder radius="0.012" height="0.44" position="0.58 -0.22 0" material="color: #e2e8f0; metalness: 0.8"></a-cylinder>
+                <a-cylinder radius="0.20" height="0.04" position="0.58 -0.44 0" material="color: ${pal.secundario}; metalness: 0.75; roughness: 0.2"></a-cylinder>
+                <a-octahedron radius="0.12" position="0.58 -0.32 0" material="color: ${pal.secundario}; metalness: 0.65; roughness: 0.2; emissive: ${pal.secundario}; emissiveIntensity: 0.3"></a-octahedron>
             </a-entity>
         </a-entity>`;
 
-        return `${heliceHtml}\n${balanzaHtml}`;
+        // Frente Central: Escalera Progresiva de 5 Pasos/Niveles del Método o Temario (1.1 -> 1.5)
+        let escaleraPasosHtml = `<a-entity position="0 -1.04 1.16">`;
+        for (let st = 0; st < 5; st++) {
+            const sx = (-1.20 + st * 0.60).toFixed(2);
+            const sh = (0.10 + st * 0.075).toFixed(3);
+            const sy = (parseFloat(sh) / 2.0).toFixed(3);
+            const sCol = colores[st % colores.length];
+            escaleraPasosHtml += `
+            <a-box width="0.46" height="${sh}" depth="0.34" position="${sx} ${sy} 0" material="color: ${sCol}; metalness: 0.8; roughness: 0.2; emissive: ${sCol}; emissiveIntensity: 0.26"></a-box>`;
+        }
+        escaleraPasosHtml += `
+            <a-sphere radius="0.085" position="-1.20 0.24 0" material="color: #ffffff; metalness: 0.6; roughness: 0.15; emissive: ${pal.acento}; emissiveIntensity: 0.45"
+                animation="property: position; from: -1.20 0.22 0; to: 1.20 0.52 0; dir: alternate; dur: 3200; loop: true; easing: easeInOutSine"></a-sphere>
+        </a-entity>`;
+
+        return `${pedestalesHtml}\n${flancoIzquierdoHtml}\n${flancoDerechoHtml}\n${escaleraPasosHtml}`;
     }
 
     // Ensamblador maestro que construye la escena 3D completa única para la diapositiva
     // - Si es Portada (targetIndex === 0): incluye HUD de bienvenida y tarjetas animadas.
     // - Si NO es Portada (targetIndex > 0): aplica la regla estricta de CERO TEXTO en AR,
-    //   proyectando exclusivamente la micro-escena 3D articulada (Java 21 + Python 3.11) y hologramas gráficos.
+    //   proyectando exclusivamente la micro-escena 3D articulada (Java 21 + Python 3.11) sin elementos decorativos inconexos.
     function ensamblarEscenaCoreografiadaUnica(datos, combinacion, pythonCoreo = null, esPortada = false) {
         const pal = combinacion.paleta;
         const uid = (combinacion.seed % 90000) + 10000;
@@ -2653,9 +2715,11 @@
             pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml
         );
 
-        const escenarioRaw = (!esPortada && tieneEscenaCompuestaPython)
-            ? ''
-            : construirEscenarioPorArquetipo(datos, combinacion);
+        // En diapositivas internas (esPortada === false) NUNCA se agrega construirEscenarioPorArquetipo
+        // para evitar arcos flotantes, ruedas o figuras decorativas ajenas al tema de la lámina.
+        const escenarioRaw = esPortada
+            ? construirEscenarioPorArquetipo(datos, combinacion)
+            : '';
         const elementoVisualRaw = tieneEscenaCompuestaPython
             ? pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml
             : construirElementoVisualTematico3D(datos, combinacion);
@@ -2663,13 +2727,13 @@
             ? pythonCoreo.fragmentosAFrame.panelHolograficoPythonHtml
             : '';
 
-        const escenarioArquetipoHtml = esPortada ? escenarioRaw : eliminarTodoTextoDeEscenaAFrame(escenarioRaw);
+        const escenarioArquetipoHtml = esPortada ? escenarioRaw : '';
         const elementoVisualTematicoHtml = esPortada ? elementoVisualRaw : eliminarTodoTextoDeEscenaAFrame(elementoVisualRaw);
         const panelHolograficoPythonHtml = esPortada ? panelPythonRaw : eliminarTodoTextoDeEscenaAFrame(panelPythonRaw);
 
         const bloquesComplementariosHtml = esPortada
             ? `${construirTarjetasCoreografiadas(datos, combinacion)}\n${construirModuloCoreograficoInferior(datos, combinacion)}\n${construirPanelHUDCoreografiado(datos, combinacion)}`
-            : (tieneEscenaCompuestaPython ? '' : construirConstelacionGeometricaSinTexto(combinacion));
+            : (tieneEscenaCompuestaPython ? '' : construirConstelacionGeometricaSinTexto(combinacion, datos));
 
         const elemId = combinacion.elementoVisual ? combinacion.elementoVisual.id : 'elem_ciencia_atomo_orbital';
         const zonaId = combinacion.zonaElemento ? combinacion.zonaElemento.id : 'zona_corona_superior';
@@ -2878,39 +2942,30 @@
             const targetIdx = (context && typeof context.targetIndex === 'number') ? context.targetIndex : (esPortada ? 0 : 1);
             let pythonCoreo = null;
 
-            if (typeof fetch === 'function') {
-                try {
-                    const resp = await fetch('/api/python/generar-animacion', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({
-                            id: context && context.id ? context.id : undefined,
-                            nombrePresentacion: (context && context.nombrePresentacion) || 'Presentacion',
-                            nombreDiapositiva: (context && context.nombreDiapositiva) || 'Diapositiva',
-                            descripcionConfirmada: descripcionConfirmada || (context && context.analisisSistema) || '',
-                            textoExtraidoOCR: (context && !context.modoInformacionManual && context.textoExtraidoOCR) ? context.textoExtraidoOCR : '',
-                            bloquesInformacion: (context && !context.modoInformacionManual && Array.isArray(context.bloquesInformacion)) ? context.bloquesInformacion : [],
-                            deQueTrataLaDiapositiva: (context && !context.modoInformacionManual && context.deQueTrataLaDiapositiva) ? context.deQueTrataLaDiapositiva : '',
-                            informacionQueProporciona: (context && !context.modoInformacionManual && Array.isArray(context.informacionQueProporciona)) ? context.informacionQueProporciona : [],
-                            subtemasDetectados: (context && Array.isArray(context.subtemasDetectados)) ? context.subtemasDetectados : [],
-                            datosClaveDetectados: (context && Array.isArray(context.datosClaveDetectados)) ? context.datosClaveDetectados : [],
-                            conceptosClave: (context && Array.isArray(context.conceptosClave)) ? context.conceptosClave : [],
-                            cifrasDetectadas: (context && Array.isArray(context.cifrasDetectadas)) ? context.cifrasDetectadas : [],
-                            targetIndex: targetIdx,
-                            es_portada: esPortada,
-                            esPortada,
-                            varianteIndex: offset
-                        })
-                    });
-                    if (resp && resp.ok) {
-                        const data = await resp.json();
-                        if (data && data.ok && data.coreografia) {
-                            pythonCoreo = data.coreografia;
-                        }
-                    }
-                } catch (ePy) {
-                    // Fallback limpio al motor procedural local si se ejecuta offline en GitHub Pages
+            try {
+                const data = await llamarEndpointPythonConFallbackLocalhost('/api/python/generar-animacion', {
+                    id: context && context.id ? context.id : undefined,
+                    nombrePresentacion: (context && context.nombrePresentacion) || 'Presentacion',
+                    nombreDiapositiva: (context && context.nombreDiapositiva) || 'Diapositiva',
+                    descripcionConfirmada: descripcionConfirmada || (context && context.analisisSistema) || '',
+                    textoExtraidoOCR: (context && !context.modoInformacionManual && context.textoExtraidoOCR) ? context.textoExtraidoOCR : '',
+                    bloquesInformacion: (context && !context.modoInformacionManual && Array.isArray(context.bloquesInformacion)) ? context.bloquesInformacion : [],
+                    deQueTrataLaDiapositiva: (context && !context.modoInformacionManual && context.deQueTrataLaDiapositiva) ? context.deQueTrataLaDiapositiva : '',
+                    informacionQueProporciona: (context && !context.modoInformacionManual && Array.isArray(context.informacionQueProporciona)) ? context.informacionQueProporciona : [],
+                    subtemasDetectados: (context && Array.isArray(context.subtemasDetectados)) ? context.subtemasDetectados : [],
+                    datosClaveDetectados: (context && Array.isArray(context.datosClaveDetectados)) ? context.datosClaveDetectados : [],
+                    conceptosClave: (context && Array.isArray(context.conceptosClave)) ? context.conceptosClave : [],
+                    cifrasDetectadas: (context && Array.isArray(context.cifrasDetectadas)) ? context.cifrasDetectadas : [],
+                    targetIndex: targetIdx,
+                    es_portada: esPortada,
+                    esPortada,
+                    varianteIndex: offset
+                });
+                if (data && data.ok && data.coreografia) {
+                    pythonCoreo = data.coreografia;
                 }
+            } catch (ePy) {
+                // Fallback limpio al motor procedural local si se ejecuta offline en GitHub Pages
             }
 
             return SlideAnimationGenerator.generarAnimacion3D(context, descripcionConfirmada, offset, pythonCoreo);

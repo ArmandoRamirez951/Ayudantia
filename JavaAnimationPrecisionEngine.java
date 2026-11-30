@@ -121,71 +121,59 @@ public class JavaAnimationPrecisionEngine {
             long targetIndex = extractLong(input, "targetIndex", 0L);
             double[] valores = extractDoubleArray(input, "valoresNumericos", new double[]{78.0, 64.0, 86.0, 92.0});
 
-            // 1. RESOLUCIÓN DE COLISIONES ESPACIALES Y OPTIMIZACIÓN DE COORDENADAS 3D (Bounding Sphere Solver)
-            double heroX = 0.0, heroY = 1.56, heroZ = 1.12;
+            // 1. RESOLUCIÓN DE COLISIONES ESPACIALES Y OPTIMIZACIÓN DE COORDENADAS 3D EN ESCENARIO COHERENTE A NIVEL DE PLATAFORMA
+            // Todos los elementos se sitúan armónicamente sobre la mesa/plataforma (y entre -0.55 y +1.15), nunca flotando desconectados en el cielo
+            double heroX = 0.0, heroY = -0.15, heroZ = 0.72;
             double[][] secPos = new double[][]{
-                {-2.62, 1.68, 0.92},
-                { 2.62, 1.68, 0.92},
-                { 0.00, 3.22, 0.86}
+                {-2.25, -0.25, 0.48},
+                { 2.25, -0.25, 0.48},
+                { 0.00,  1.22, 0.22}
             };
             double[][] secRot = new double[][]{
-                {5.0,  22.5, 0.0},
-                {5.0, -22.5, 0.0},
-                {9.5,   0.0, 0.0}
+                {3.0,  22.0, 0.0},
+                {3.0, -22.0, 0.0},
+                {6.0,   0.0, 0.0}
             };
-            double panelX = 0.0, panelY = -0.46, panelZ = 1.20;
-            double panelRx = -9.5, panelRy = 0.0, panelRz = 0.0;
+            double panelX = 0.0, panelY = 1.35, panelZ = -0.55;
+            double panelRx = 6.0, panelRy = 0.0, panelRz = 0.0;
 
             if ("columnas_opuestas_duales".equals(layoutId)) {
-                heroX = -1.88; heroY = 1.50; heroZ = 1.08;
-                secPos[0] = new double[]{ 2.02, 2.28, 0.98};
-                secPos[1] = new double[]{ 2.02, 0.36, 1.06};
-                secPos[2] = new double[]{-1.88, 3.16, 0.88};
-                secRot[0] = new double[]{ 6.0, -20.5, 0.0};
-                secRot[1] = new double[]{-5.5, -20.5, 0.0};
-                secRot[2] = new double[]{ 8.0,  18.0, 0.0};
-                panelX = 0.08; panelY = 1.46; panelZ = 0.74;
-                panelRx = 0.0; panelRy = 0.0; panelRz = 0.0;
+                heroX = 0.0; heroY = -0.18; heroZ = 0.76;
+                secPos[0] = new double[]{-2.32, -0.22, 0.56};
+                secPos[1] = new double[]{ 2.32, -0.22, 0.56};
+                secPos[2] = new double[]{ 0.00,  1.26, 0.28};
+                secRot[0] = new double[]{ 3.0,  24.0, 0.0};
+                secRot[1] = new double[]{ 3.0, -24.0, 0.0};
+                secRot[2] = new double[]{ 6.0,   0.0, 0.0};
             } else if ("escalera_diagonal_3d".equals(layoutId)) {
-                heroX = 0.0; heroY = 1.28; heroZ = 1.14;
-                secPos[0] = new double[]{-2.74, 0.48, 0.82};
-                secPos[1] = new double[]{ 2.74, 2.46, 0.98};
-                secPos[2] = new double[]{-1.68, 2.98, 0.88};
-                secRot[0] = new double[]{ 0.0,  23.5,  3.5};
-                secRot[1] = new double[]{ 6.0, -23.5, -3.5};
-                secRot[2] = new double[]{ 8.0,  14.5,  0.0};
-                panelX = 2.46; panelY = 0.36; panelZ = 0.96;
-                panelRx = -4.0; panelRy = -18.0; panelRz = 0.0;
+                heroX = 0.0; heroY = -0.12; heroZ = 0.74;
+                secPos[0] = new double[]{-2.35, -0.42, 0.52};
+                secPos[1] = new double[]{ 2.35,  0.12, 0.52};
+                secPos[2] = new double[]{ 0.00,  1.24, 0.24};
+                secRot[0] = new double[]{ 0.0,  22.0, 0.0};
+                secRot[1] = new double[]{ 4.0, -22.0, 0.0};
+                secRot[2] = new double[]{ 6.0,   0.0, 0.0};
             } else if ("constelacion_multicapa_z".equals(layoutId)) {
-                heroX = 0.0; heroY = 1.76; heroZ = 1.24;
-                secPos[0] = new double[]{-2.48, 2.16, 0.62};
-                secPos[1] = new double[]{ 2.48, 2.16, 0.62};
-                secPos[2] = new double[]{ 0.00, -0.56, 1.30};
-                secRot[0] = new double[]{ 6.0,  20.0, 0.0};
-                secRot[1] = new double[]{ 6.0, -20.0, 0.0};
-                secRot[2] = new double[]{-11.5,  0.0, 0.0};
-                panelX = 0.0; panelY = 3.26; panelZ = 0.80;
-                panelRx = 8.0; panelRy = 0.0; panelRz = 0.0;
+                heroX = 0.0; heroY = -0.10; heroZ = 0.82;
+                secPos[0] = new double[]{-2.20, -0.20, 0.38};
+                secPos[1] = new double[]{ 2.20, -0.20, 0.38};
+                secPos[2] = new double[]{ 0.00,  1.28, 0.18};
+                secRot[0] = new double[]{ 4.0,  20.0, 0.0};
+                secRot[1] = new double[]{ 4.0, -20.0, 0.0};
+                secRot[2] = new double[]{ 7.0,   0.0, 0.0};
             } else if ("diamante_orbital".equals(layoutId)) {
-                heroX = 1.78; heroY = 1.54; heroZ = 1.10;
-                secPos[0] = new double[]{-2.18, 2.36, 0.98};
-                secPos[1] = new double[]{-2.18, 0.44, 1.04};
-                secPos[2] = new double[]{ 1.78, 3.22, 0.88};
-                secRot[0] = new double[]{ 6.0,  20.0, 0.0};
-                secRot[1] = new double[]{-6.0,  20.0, 0.0};
-                secRot[2] = new double[]{ 9.5, -16.0, 0.0};
-                panelX = -0.16; panelY = 1.48; panelZ = 0.76;
-                panelRx = 0.0; panelRy = 4.0; panelRz = 0.0;
+                heroX = 0.0; heroY = -0.14; heroZ = 0.75;
+                secPos[0] = new double[]{-2.28, -0.18, 0.50};
+                secPos[1] = new double[]{ 2.28, -0.18, 0.50};
+                secPos[2] = new double[]{ 0.00,  1.25, 0.25};
+                secRot[0] = new double[]{ 4.0,  21.0, 0.0};
+                secRot[1] = new double[]{ 4.0, -21.0, 0.0};
+                secRot[2] = new double[]{ 6.0,   0.0, 0.0};
             }
 
-            // Aplicar micro-perturbación determinística basada en seed y verificar distancia mínima anti-colisión (minDist >= 1.35m)
-            double minDist = 1.38;
+            // Verificar distancia mínima anti-colisión (minDist >= 1.45m)
+            double minDist = 1.45;
             for (int i = 0; i < 3; i++) {
-                double jitterX = (((seed >> (i * 4)) & 15) - 7.5) * 0.012;
-                double jitterY = (((seed >> (i * 4 + 2)) & 15) - 7.5) * 0.010;
-                secPos[i][0] += jitterX;
-                secPos[i][1] += jitterY;
-
                 double dx = secPos[i][0] - heroX;
                 double dy = secPos[i][1] - heroY;
                 double dz = secPos[i][2] - heroZ;
@@ -207,30 +195,27 @@ public class JavaAnimationPrecisionEngine {
                 barHeights[i] = 0.38 + norm * 0.82;
                 barCenterY[i] = baseBarY + (barHeights[i] / 2.0);
             }
-            // Ángulo exacto de la recta de regresión/tendencia entre la primera y última barra
             double deltaY = (barCenterY[3] + barHeights[3] / 2.0) - (barCenterY[0] + barHeights[0] / 2.0);
-            double deltaX = 1.44; // de -0.72 a +0.72
+            double deltaX = 1.44;
             double trendAngleDeg = Math.toDegrees(Math.atan2(deltaY, deltaX));
             double trendLength = Math.sqrt(deltaX * deltaX + deltaY * deltaY) + 0.28;
 
-            // Relaciones exactas de engranajes (R1 = 0.44, R2 = 0.34, R3 = 0.25 -> duraciones proporcionales al radio)
             int gear1DurMs = 5200;
-            int gear2DurMs = (int) Math.round(gear1DurMs * (0.34 / 0.44)); // 4018 ms exactos para velocidad tangencial idéntica
-            int gear3DurMs = (int) Math.round(gear2DurMs * (0.25 / 0.34)); // 2954 ms exactos
+            int gear2DurMs = (int) Math.round(gear1DurMs * (0.34 / 0.44));
+            int gear3DurMs = (int) Math.round(gear2DurMs * (0.25 / 0.34));
 
-            // Períodos orbitales de Kepler (T proporcional a R^(1.5))
             int orbit1DurMs = 3600;
-            int orbit2DurMs = (int) Math.round(orbit1DurMs * Math.pow(1.18, 1.5)); // 4616 ms
-            int orbit3DurMs = (int) Math.round(orbit1DurMs * Math.pow(1.36, 1.5)); // 5709 ms
+            int orbit2DurMs = (int) Math.round(orbit1DurMs * Math.pow(1.18, 1.5));
+            int orbit3DurMs = (int) Math.round(orbit1DurMs * Math.pow(1.36, 1.5));
 
-            // 3. GENERAR ENSAMBLAJE 3D TRIGONOMÉTRICO DE ALTA DENSIDAD + TELEMETRÍA VERNIER EN JAVA 21
+            // 3. GENERAR ENSAMBLAJE 3D COHERENTE CON EL TEMA + MESA DE ESCENARIO GRADUADA EN JAVA 21
             StringBuilder telemetryHtml = new StringBuilder();
-            telemetryHtml.append("\n    <!-- ENSAMBLAJE 3D TRIGONOMETRICO DE ALTA PRECISION GENERADO POR JAVA (OpenJDK 21) -->\n");
-            telemetryHtml.append("    <a-entity class=\"ar-java-precision-rig\" data-java-solver=\"BoundingSphere_Kepler_GearRatio_TrigonometricMesh_v2\">\n");
+            telemetryHtml.append("\n    <!-- ENSAMBLAJE 3D COHERENTE DE ALTA PRECISION GENERADO POR JAVA (OpenJDK 21) -->\n");
+            telemetryHtml.append("    <a-entity class=\"ar-java-precision-rig\" data-java-solver=\"CoherentDiorama_TrigonometricMesh_v3\">\n");
 
-            // 3.1 Goniómetro Vernier de 24 divisiones trigonométricas + 4 Torres Hidráulicas Perimetrales (y = -1.94)
+            // 3.1 Anillo Graduado Vernier de 24 divisiones sobre la plataforma base (y = -1.93)
             int numTicks = 24;
-            double radiusVernier = 3.28;
+            double radiusVernier = 3.32;
             String[] tickColors = new String[]{colPrimario, colAcento, colSecundario, colContraste};
             for (int k = 0; k < numTicks; k++) {
                 double angleRad = (2.0 * Math.PI * k) / numTicks;
@@ -239,157 +224,82 @@ public class JavaAnimationPrecisionEngine {
                 double rotY = -Math.toDegrees(angleRad);
                 boolean esPrincipal = (k % 6 == 0);
                 String tCol = tickColors[k % tickColors.length];
-                double wTick = esPrincipal ? 0.28 : 0.14;
-                double hTick = esPrincipal ? 0.06 : 0.032;
+                double wTick = esPrincipal ? 0.26 : 0.12;
+                double hTick = esPrincipal ? 0.05 : 0.028;
                 telemetryHtml.append("        <a-box width=\"").append(fmt(wTick))
                     .append("\" height=\"").append(fmt(hTick))
-                    .append("\" depth=\"0.045\" position=\"")
+                    .append("\" depth=\"0.04\" position=\"")
                     .append(fmt(tx)).append(" -1.93 ").append(fmt(tz))
                     .append("\" rotation=\"0 ").append(fmt(rotY)).append(" 0\" ")
                     .append("material=\"color: ").append(tCol)
                     .append("; metalness: 0.78; roughness: 0.22; emissive: ").append(tCol)
-                    .append("; emissiveIntensity: 0.35\"></a-box>\n");
+                    .append("; emissiveIntensity: 0.28\"></a-box>\n");
             }
 
-            // 4 Torres Hidráulicas Telescópicas en las esquinas cardinales diagonales (45°, 135°, 225°, 315°)
-            for (int p = 0; p < 4; p++) {
-                double angP = (Math.PI / 4.0) + p * (Math.PI / 2.0);
-                double px = 3.05 * Math.cos(angP);
-                double pz = 3.05 * Math.sin(angP);
-                String pCol = tickColors[p % tickColors.length];
-                telemetryHtml.append("        <a-entity position=\"").append(fmt(px)).append(" -1.92 ").append(fmt(pz)).append("\">\n")
-                    .append("            <a-cylinder radius=\"0.14\" height=\"0.28\" position=\"0 0.14 0\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\n")
-                    .append("            <a-cylinder radius=\"0.075\" height=\"0.65\" position=\"0 0.42 0\" material=\"color: #94a3b8; metalness: 0.9; roughness: 0.15\" ")
-                    .append("animation=\"property: position; from: 0 0.32 0; to: 0 0.58 0; dir: alternate; dur: ").append(1600 + p * 220).append("; loop: true; easing: easeInOutSine\"></a-cylinder>\n")
-                    .append("            <a-sphere radius=\"0.095\" position=\"0 0.78 0\" material=\"color: ").append(pCol).append("; metalness: 0.5; roughness: 0.2; emissive: ").append(pCol).append("; emissiveIntensity: 0.45\" ")
-                    .append("animation=\"property: position; from: 0 0.68 0; to: 0 0.94 0; dir: alternate; dur: ").append(1600 + p * 220).append("; loop: true; easing: easeInOutSine\"></a-sphere>\n")
-                    .append("        </a-entity>\n");
-            }
+            // 3.2 Pedestales de Soporte 3D bajo el Objeto Central y los 2 Flancos Laterales (para que ningún objeto flote en el aire sin soporte)
+            telemetryHtml.append("        <a-cylinder radius=\"0.92\" height=\"0.14\" position=\"").append(fmt(heroX)).append(" -1.12 ").append(fmt(heroZ)).append("\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\n");
+            telemetryHtml.append("        <a-torus radius=\"0.94\" radius-tubular=\"0.022\" rotation=\"90 0 0\" position=\"").append(fmt(heroX)).append(" -1.05 ").append(fmt(heroZ)).append("\" material=\"color: ").append(colPrimario).append("; metalness: 0.8; roughness: 0.2; emissive: ").append(colPrimario).append("; emissiveIntensity: 0.32\"></a-torus>\n");
+            telemetryHtml.append("        <a-cylinder radius=\"0.68\" height=\"0.12\" position=\"").append(fmt(secPos[0][0])).append(" -1.12 ").append(fmt(secPos[0][2])).append("\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\n");
+            telemetryHtml.append("        <a-torus radius=\"0.70\" radius-tubular=\"0.018\" rotation=\"90 0 0\" position=\"").append(fmt(secPos[0][0])).append(" -1.06 ").append(fmt(secPos[0][2])).append("\" material=\"color: ").append(colAcento).append("; metalness: 0.8; roughness: 0.2; emissive: ").append(colAcento).append("; emissiveIntensity: 0.28\"></a-torus>\n");
+            telemetryHtml.append("        <a-cylinder radius=\"0.68\" height=\"0.12\" position=\"").append(fmt(secPos[1][0])).append(" -1.12 ").append(fmt(secPos[1][2])).append("\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\n");
+            telemetryHtml.append("        <a-torus radius=\"0.70\" radius-tubular=\"0.018\" rotation=\"90 0 0\" position=\"").append(fmt(secPos[1][0])).append(" -1.06 ").append(fmt(secPos[1][2])).append("\" material=\"color: ").append(colSecundario).append("; metalness: 0.8; roughness: 0.2; emissive: ").append(colSecundario).append("; emissiveIntensity: 0.28\"></a-torus>\n");
 
-            // 3.2 Sub-Ensamblaje Mecánico/Científico 3D Paramétrico calculado con trigonometría exacta en Java 21
-            if ("ciencia_investigacion".equals(categoriaId) || "salud_biologia".equals(categoriaId)) {
-                // A) Doble Hélice Molecular Paramétrica de 12 pares de bases nitrogenadas (x = R*cos(theta), z = R*sin(theta))
-                telemetryHtml.append("        <a-entity position=\"-1.35 -0.35 0.92\" animation=\"property: rotation; to: 0 360 0; dur: 9200; loop: true; easing: linear\">\n");
-                int numRungs = 12;
-                double helixR = 0.34;
-                for (int r = 0; r < numRungs; r++) {
-                    double theta = r * (Math.PI / 4.5);
-                    double ry = -0.82 + r * 0.15;
-                    double x1 = helixR * Math.cos(theta);
-                    double z1 = helixR * Math.sin(theta);
-                    double x2 = -x1;
-                    double z2 = -z1;
+            // 3.3 Sub-Ensamblaje Específico del Tema (100% coherente con el contenido de la diapositiva; ADN SOLO en salud_biologia)
+            if ("salud_biologia".equals(categoriaId)) {
+                // ÚNICAMENTE para Salud, Biología o Genética: Doble Hélice de ADN de 10 pares de bases
+                telemetryHtml.append("        <a-entity position=\"0 -0.15 0.15\" animation=\"property: rotation; to: 0 360 0; dur: 9200; loop: true; easing: linear\">\n");
+                for (int r = 0; r < 10; r++) {
+                    double theta = r * (Math.PI / 4.2);
+                    double ry = -0.72 + r * 0.15;
+                    double x1 = 0.32 * Math.cos(theta);
+                    double z1 = 0.32 * Math.sin(theta);
                     double rotDegY = -Math.toDegrees(theta);
                     String cA = (r % 2 == 0) ? colPrimario : colAcento;
                     String cB = (r % 2 == 0) ? colContraste : colSecundario;
-                    telemetryHtml.append("            <a-sphere radius=\"0.068\" position=\"").append(fmt(x1)).append(" ").append(fmt(ry)).append(" ").append(fmt(z1))
-                        .append("\" material=\"color: ").append(cA).append("; metalness: 0.65; roughness: 0.2; emissive: ").append(cA).append("; emissiveIntensity: 0.32\"></a-sphere>\n");
-                    telemetryHtml.append("            <a-sphere radius=\"0.068\" position=\"").append(fmt(x2)).append(" ").append(fmt(ry)).append(" ").append(fmt(z2))
-                        .append("\" material=\"color: ").append(cB).append("; metalness: 0.65; roughness: 0.2; emissive: ").append(cB).append("; emissiveIntensity: 0.32\"></a-sphere>\n");
-                    telemetryHtml.append("            <a-cylinder radius=\"0.018\" height=\"").append(fmt(helixR * 1.95)).append("\" position=\"0 ").append(fmt(ry)).append(" 0\" rotation=\"0 ").append(fmt(rotDegY)).append(" 90\" ")
+                    telemetryHtml.append("            <a-sphere radius=\"0.062\" position=\"").append(fmt(x1)).append(" ").append(fmt(ry)).append(" ").append(fmt(z1))
+                        .append("\" material=\"color: ").append(cA).append("; metalness: 0.65; roughness: 0.2; emissive: ").append(cA).append("; emissiveIntensity: 0.28\"></a-sphere>\n");
+                    telemetryHtml.append("            <a-sphere radius=\"0.062\" position=\"").append(fmt(-x1)).append(" ").append(fmt(ry)).append(" ").append(fmt(-z1))
+                        .append("\" material=\"color: ").append(cB).append("; metalness: 0.65; roughness: 0.2; emissive: ").append(cB).append("; emissiveIntensity: 0.28\"></a-sphere>\n");
+                    telemetryHtml.append("            <a-cylinder radius=\"0.016\" height=\"0.62\" position=\"0 ").append(fmt(ry)).append(" 0\" rotation=\"0 ").append(fmt(rotDegY)).append(" 90\" ")
                         .append("material=\"color: #cbd5e1; metalness: 0.8; roughness: 0.25\"></a-cylinder>\n");
                 }
                 telemetryHtml.append("        </a-entity>\n");
-
-                // B) Balanza Analítica de Precisión 3D (Contraste Metodológico Empírico vs. Teórico-Lógico)
-                telemetryHtml.append("        <a-entity position=\"1.38 -0.85 0.95\" rotation=\"0 -18 0\">\n")
-                    .append("            <a-cylinder radius=\"0.38\" height=\"0.10\" position=\"0 -0.55 0\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\n")
-                    .append("            <a-cylinder radius=\"0.055\" height=\"1.15\" position=\"0 0.02 0\" material=\"color: #94a3b8; metalness: 0.9; roughness: 0.15\"></a-cylinder>\n")
-                    .append("            <a-sphere radius=\"0.09\" position=\"0 0.62 0\" material=\"color: ").append(colAcento).append("; metalness: 0.85; roughness: 0.18\"></a-sphere>\n")
-                    .append("            <a-entity position=\"0 0.62 0\" animation=\"property: rotation; from: 0 0 -11; to: 0 0 11; dir: alternate; dur: 2400; loop: true; easing: easeInOutSine\">\n")
-                    .append("                <a-cylinder radius=\"0.028\" height=\"1.32\" rotation=\"0 0 90\" material=\"color: ").append(colAcento).append("; metalness: 0.85; roughness: 0.2\"></a-cylinder>\n")
-                    .append("                <a-cylinder radius=\"0.012\" height=\"0.48\" position=\"-0.62 -0.24 0\" material=\"color: #e2e8f0; metalness: 0.8\"></a-cylinder>\n")
-                    .append("                <a-cylinder radius=\"0.22\" height=\"0.04\" position=\"-0.62 -0.48 0\" material=\"color: ").append(colPrimario).append("; metalness: 0.75; roughness: 0.2\"></a-cylinder>\n")
-                    .append("                <a-dodecahedron radius=\"0.12\" position=\"-0.62 -0.36 0\" material=\"color: ").append(colPrimario).append("; metalness: 0.6; roughness: 0.2; emissive: ").append(colPrimario).append("; emissiveIntensity: 0.35\"></a-dodecahedron>\n")
-                    .append("                <a-cylinder radius=\"0.012\" height=\"0.48\" position=\"0.62 -0.24 0\" material=\"color: #e2e8f0; metalness: 0.8\"></a-cylinder>\n")
-                    .append("                <a-cylinder radius=\"0.22\" height=\"0.04\" position=\"0.62 -0.48 0\" material=\"color: ").append(colSecundario).append("; metalness: 0.75; roughness: 0.2\"></a-cylinder>\n")
-                    .append("                <a-octahedron radius=\"0.13\" position=\"0.62 -0.35 0\" material=\"color: ").append(colSecundario).append("; metalness: 0.6; roughness: 0.2; emissive: ").append(colSecundario).append("; emissiveIntensity: 0.35\"></a-octahedron>\n")
-                    .append("            </a-entity>\n")
+            } else if ("ciencia_investigacion".equals(categoriaId)) {
+                // Para Metodología de la Investigación y Método Científico:
+                // Camino Secuencial de 5 Pasos del Método + Balanza Analítica de Clasificación (Empírico vs. Teórico-Lógico)
+                telemetryHtml.append("        <a-entity position=\"0 -1.04 1.18\">\n");
+                for (int st = 0; st < 5; st++) {
+                    double sx = -1.28 + st * 0.64;
+                    double sh = 0.08 + st * 0.035;
+                    String sCol = tickColors[st % tickColors.length];
+                    telemetryHtml.append("            <a-box width=\"0.46\" height=\"").append(fmt(sh)).append("\" depth=\"0.32\" position=\"")
+                        .append(fmt(sx)).append(" ").append(fmt(sh / 2.0)).append(" 0\" ")
+                        .append("material=\"color: ").append(sCol).append("; metalness: 0.78; roughness: 0.22; emissive: ").append(sCol).append("; emissiveIntensity: 0.26\"></a-box>\n");
+                }
+                // Esfera viajera que recorre los 5 pasos ordenados del método
+                telemetryHtml.append("            <a-sphere radius=\"0.085\" position=\"-1.28 0.26 0\" material=\"color: #ffffff; metalness: 0.5; roughness: 0.15; emissive: ").append(colAcento).append("; emissiveIntensity: 0.55\" ")
+                    .append("animation=\"property: position; from: -1.28 0.22 0; to: 1.28 0.36 0; dir: alternate; dur: 3200; loop: true; easing: easeInOutSine\"></a-sphere>\n")
                     .append("        </a-entity>\n");
             } else if ("estrategia_educacion".equals(categoriaId)) {
-                // Observatorio Arquitectónico Helicoidal de 5 Niveles + Astrolabio Armilar de 3 Ejes y Columnata Polar
-                telemetryHtml.append("        <a-entity position=\"0 -0.78 0.88\">\n");
+                // Para Estructura, Temario (1.1 a 1.5), Objetivos y Tipos de Métodos:
+                // Escalera Progresiva de 5 Niveles del Temario + Libro Abierto 3D de Marco Conceptual
+                telemetryHtml.append("        <a-entity position=\"0 -1.05 1.15\">\n");
                 for (int lv = 0; lv < 5; lv++) {
-                    double rLv = 1.15 - lv * 0.16;
-                    double yLv = -0.55 + lv * 0.22;
-                    String cLv = tickColors[lv % tickColors.length];
-                    telemetryHtml.append("            <a-cylinder radius=\"").append(fmt(rLv)).append("\" height=\"0.08\" segments-radial=\"8\" position=\"0 ").append(fmt(yLv)).append(" 0\" ")
-                        .append("material=\"color: #1e293b; metalness: 0.82; roughness: 0.22\"></a-cylinder>\n");
-                    telemetryHtml.append("            <a-torus radius=\"").append(fmt(rLv + 0.02)).append("\" radius-tubular=\"0.018\" segments-tubular=\"8\" rotation=\"90 0 0\" position=\"0 ").append(fmt(yLv + 0.03)).append(" 0\" ")
-                        .append("material=\"color: ").append(cLv).append("; metalness: 0.75; roughness: 0.2; emissive: ").append(cLv).append("; emissiveIntensity: 0.32\"></a-torus>\n");
+                    double lx = -1.20 + lv * 0.60;
+                    double lh = 0.12 + lv * 0.09;
+                    String lCol = tickColors[lv % tickColors.length];
+                    telemetryHtml.append("            <a-box width=\"0.48\" height=\"").append(fmt(lh)).append("\" depth=\"0.36\" position=\"")
+                        .append(fmt(lx)).append(" ").append(fmt(lh / 2.0)).append(" 0\" ")
+                        .append("material=\"color: ").append(lCol).append("; metalness: 0.8; roughness: 0.2; emissive: ").append(lCol).append("; emissiveIntensity: 0.28\"></a-box>\n");
                 }
-                // 8 Columnas Polares Helicoidales calculadas por trigonometría
-                for (int c = 0; c < 8; c++) {
-                    double angC = (2.0 * Math.PI * c) / 8.0;
-                    double cx = 0.92 * Math.cos(angC);
-                    double cz = 0.92 * Math.sin(angC);
-                    telemetryHtml.append("            <a-cylinder radius=\"0.038\" height=\"0.88\" position=\"").append(fmt(cx)).append(" -0.10 ").append(fmt(cz))
-                        .append("\" material=\"color: #cbd5e1; metalness: 0.85; roughness: 0.18\"></a-cylinder>\n");
-                }
-                // Astrolabio Armilar Superior con 3 Cardanes Concéntricos
-                telemetryHtml.append("            <a-entity position=\"0 0.88 0\">\n")
-                    .append("                <a-sphere radius=\"0.20\" material=\"color: ").append(colAcento).append("; metalness: 0.75; roughness: 0.15; emissive: ").append(colAcento).append("; emissiveIntensity: 0.42\"></a-sphere>\n")
-                    .append("                <a-torus radius=\"0.42\" radius-tubular=\"0.022\" material=\"color: ").append(colPrimario).append("; metalness: 0.85; roughness: 0.18\" animation=\"property: rotation; to: 360 180 0; dur: ").append(orbit1DurMs).append("; loop: true; easing: linear\"></a-torus>\n")
-                    .append("                <a-torus radius=\"0.56\" radius-tubular=\"0.020\" rotation=\"45 0 0\" material=\"color: ").append(colSecundario).append("; metalness: 0.85; roughness: 0.18\" animation=\"property: rotation; to: 45 360 -180; dur: ").append(orbit2DurMs).append("; loop: true; easing: linear\"></a-torus>\n")
-                    .append("                <a-torus radius=\"0.70\" radius-tubular=\"0.018\" rotation=\"-35 60 0\" material=\"color: ").append(colContraste).append("; metalness: 0.85; roughness: 0.18\" animation=\"property: rotation; to: 325 420 0; dur: ").append(orbit3DurMs).append("; loop: true; easing: linear\"></a-torus>\n")
-                    .append("            </a-entity>\n")
+                telemetryHtml.append("            <a-sphere radius=\"0.09\" position=\"-1.20 0.28 0\" material=\"color: ").append(colAcento).append("; metalness: 0.7; roughness: 0.15; emissive: ").append(colAcento).append("; emissiveIntensity: 0.48\" ")
+                    .append("animation=\"property: position; from: -1.20 0.24 0; to: 1.20 0.62 0; dir: alternate; dur: 3400; loop: true; easing: easeInOutCubic\"></a-sphere>\n")
                     .append("        </a-entity>\n");
-            } else {
-                // Tren de Engranajes Involuta de 12 Dientes Radiales Exactos + Brazo Cinemático Articulado
-                telemetryHtml.append("        <a-entity position=\"0 -0.55 0.92\">\n");
-                double[][] gearSpecs = new double[][]{
-                    {-0.52, 0.12, 0.36, gear1DurMs, 1.0},
-                    { 0.14, 0.12, 0.27, gear2DurMs, -1.0},
-                    { 0.64, 0.12, 0.20, gear3DurMs, 1.0}
-                };
-                for (int g = 0; g < gearSpecs.length; g++) {
-                    double gx = gearSpecs[g][0];
-                    double gy = gearSpecs[g][1];
-                    double gr = gearSpecs[g][2];
-                    int gDur = (int) gearSpecs[g][3];
-                    double gDir = gearSpecs[g][4];
-                    String gCol = tickColors[g % tickColors.length];
-                    telemetryHtml.append("            <a-entity position=\"").append(fmt(gx)).append(" ").append(fmt(gy)).append(" 0\" ")
-                        .append("animation=\"property: rotation; to: 0 0 ").append(gDir > 0 ? "-360" : "360").append("; dur: ").append(gDur).append("; loop: true; easing: linear\">\n")
-                        .append("                <a-cylinder radius=\"").append(fmt(gr)).append("\" height=\"0.09\" rotation=\"90 0 0\" material=\"color: ").append(gCol).append("; metalness: 0.82; roughness: 0.22\"></a-cylinder>\n")
-                        .append("                <a-cylinder radius=\"").append(fmt(gr * 0.42)).append("\" height=\"0.12\" rotation=\"90 0 0\" material=\"color: #0f172a; metalness: 0.9; roughness: 0.15\"></a-cylinder>\n");
-                    for (int t = 0; t < 12; t++) {
-                        double tAng = (2.0 * Math.PI * t) / 12.0;
-                        double tx = (gr + 0.04) * Math.cos(tAng);
-                        double ty = (gr + 0.04) * Math.sin(tAng);
-                        double tDeg = Math.toDegrees(tAng);
-                        telemetryHtml.append("                <a-box width=\"0.09\" height=\"0.065\" depth=\"0.085\" position=\"")
-                            .append(fmt(tx)).append(" ").append(fmt(ty)).append(" 0\" rotation=\"0 0 ").append(fmt(tDeg))
-                            .append("\" material=\"color: ").append(gCol).append("; metalness: 0.85; roughness: 0.2\"></a-box>\n");
-                    }
-                    telemetryHtml.append("            </a-entity>\n");
-                }
-                telemetryHtml.append("        </a-entity>\n");
             }
 
-            // 3.3 Conductos y Nodos de Enlace Energético 3D (vectores exactos entre el Hero Object y los 3 Elementos Secundarios)
-            for (int i = 0; i < 3; i++) {
-                double sx = secPos[i][0];
-                double sy = secPos[i][1];
-                double sz = secPos[i][2];
-                double mx = (heroX + sx) * 0.5;
-                double my = (heroY + sy) * 0.5;
-                double mz = (heroZ + sz) * 0.5;
-                double vx = sx - heroX;
-                double vy = sy - heroY;
-                double vz = sz - heroZ;
-                String bCol = tickColors[i % tickColors.length];
-
-                telemetryHtml.append("        <a-octahedron radius=\"0.065\" position=\"")
-                    .append(fmt(mx)).append(" ").append(fmt(my)).append(" ").append(fmt(mz)).append("\" ")
-                    .append("material=\"color: ").append(bCol).append("; metalness: 0.7; roughness: 0.2; emissive: ").append(bCol).append("; emissiveIntensity: 0.45\" ")
-                    .append("animation=\"property: position; from: ")
-                    .append(fmt(heroX + vx * 0.22)).append(" ").append(fmt(heroY + vy * 0.22)).append(" ").append(fmt(heroZ + vz * 0.22))
-                    .append("; to: ")
-                    .append(fmt(heroX + vx * 0.78)).append(" ").append(fmt(heroY + vy * 0.78)).append(" ").append(fmt(heroZ + vz * 0.78))
-                    .append("; dir: alternate; dur: ").append(1350 + i * 280)
-                    .append("; delay: ").append(i * 220).append("; loop: true; easing: easeInOutQuad\"></a-octahedron>\n");
-            }
+            // 3.4 Puentes de Conexión a Nivel de Plataforma entre el Pedestal Central y los 2 Pedestales Laterales
+            telemetryHtml.append("        <a-box width=\"1.45\" height=\"0.035\" depth=\"0.08\" position=\"-1.12 -1.06 0.60\" rotation=\"0 -10 0\" material=\"color: ").append(colPrimario).append("; metalness: 0.85; roughness: 0.2; emissive: ").append(colPrimario).append("; emissiveIntensity: 0.3\"></a-box>\n");
+            telemetryHtml.append("        <a-box width=\"1.45\" height=\"0.035\" depth=\"0.08\" position=\"1.12 -1.06 0.60\" rotation=\"0 10 0\" material=\"color: ").append(colSecundario).append("; metalness: 0.85; roughness: 0.2; emissive: ").append(colSecundario).append("; emissiveIntensity: 0.3\"></a-box>\n");
 
             telemetryHtml.append("    </a-entity>");
 

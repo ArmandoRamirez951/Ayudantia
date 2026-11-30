@@ -575,63 +575,63 @@ DIRECCIONES_ENTRADA = [
 DISPOSICIONES_ESPACIALES = [
     {
         "id": "arco_panoramico",
-        "etiqueta": "Central con Satélites en Arco Panorámico",
-        "heroPos": [0.0, 1.55, 1.08],
+        "etiqueta": "Central con Satélites en Arco Panorámico sobre Pedestales",
+        "heroPos": [0.0, -0.15, 0.72],
         "secSlots": [
-            {"pos": [-2.65, 1.65, 0.88], "rot": [4, 22, 0]},
-            {"pos": [2.65, 1.65, 0.88], "rot": [4, -22, 0]},
-            {"pos": [0.0, 3.25, 0.82], "rot": [10, 0, 0]}
+            {"pos": [-2.25, -0.25, 0.48], "rot": [3, 22, 0]},
+            {"pos": [2.25, -0.25, 0.48], "rot": [3, -22, 0]},
+            {"pos": [0.0, 1.22, 0.22], "rot": [6, 0, 0]}
         ],
-        "panelPythonPos": [0.0, -0.45, 1.18],
-        "panelPythonRot": [-10, 0, 0]
+        "panelPythonPos": [0.0, 1.35, -0.55],
+        "panelPythonRot": [6, 0, 0]
     },
     {
         "id": "columnas_opuestas_duales",
-        "etiqueta": "Diorama Escalonado en Flancos Opuestos",
-        "heroPos": [-1.85, 1.48, 1.06],
+        "etiqueta": "Diorama Comparativo en Flancos Opuestos sobre Escenario",
+        "heroPos": [0.0, -0.18, 0.76],
         "secSlots": [
-            {"pos": [1.95, 2.25, 0.96], "rot": [6, -20, 0]},
-            {"pos": [1.95, 0.35, 1.04], "rot": [-6, -20, 0]},
-            {"pos": [-1.85, 3.18, 0.85], "rot": [8, 18, 0]}
+            {"pos": [-2.32, -0.22, 0.56], "rot": [3, 24, 0]},
+            {"pos": [2.32, -0.22, 0.56], "rot": [3, -24, 0]},
+            {"pos": [0.0, 1.26, 0.28], "rot": [6, 0, 0]}
         ],
-        "panelPythonPos": [0.05, 1.45, 0.72],
-        "panelPythonRot": [0, 0, 0]
+        "panelPythonPos": [0.0, 1.38, -0.52],
+        "panelPythonRot": [5, 0, 0]
     },
     {
         "id": "escalera_diagonal_3d",
-        "etiqueta": "Flujo Diagonal Ascendente en 3 Niveles",
-        "heroPos": [0.0, 1.25, 1.12],
+        "etiqueta": "Flujo Progresivo Escalonado en 3 Pedestales",
+        "heroPos": [0.0, -0.12, 0.74],
         "secSlots": [
-            {"pos": [-2.75, 0.45, 0.78], "rot": [0, 24, 4]},
-            {"pos": [2.75, 2.45, 0.98], "rot": [6, -24, -4]},
-            {"pos": [-1.65, 2.95, 0.86], "rot": [8, 14, 0]}
+            {"pos": [-2.35, -0.42, 0.52], "rot": [0, 22, 0]},
+            {"pos": [2.35, 0.12, 0.52], "rot": [4, -22, 0]},
+            {"pos": [0.0, 1.24, 0.24], "rot": [6, 0, 0]}
         ],
-        "panelPythonPos": [2.45, 0.35, 0.94],
-        "panelPythonRot": [-4, -18, 0]
+        "panelPythonPos": [0.0, 1.36, -0.54],
+        "panelPythonRot": [6, 0, 0]
     },
     {
         "id": "constelacion_multicapa_z",
-        "etiqueta": "Capas de Profundidad Z Concéntricas",
-        "heroPos": [0.0, 1.75, 1.22],
+        "etiqueta": "Capas de Profundidad Z sobre Plataforma",
+        "heroPos": [0.0, -0.10, 0.82],
         "secSlots": [
-            {"pos": [-2.45, 2.15, 0.58], "rot": [6, 20, 0]},
-            {"pos": [2.45, 2.15, 0.58], "rot": [6, -20, 0]},
-            {"pos": [0.0, -0.55, 1.28], "rot": [-12, 0, 0]}
+            {"pos": [-2.20, -0.20, 0.38], "rot": [4, 20, 0]},
+            {"pos": [2.20, -0.20, 0.38], "rot": [4, -20, 0]},
+            {"pos": [0.0, 1.28, 0.18], "rot": [7, 0, 0]}
         ],
-        "panelPythonPos": [0.0, 3.28, 0.78],
-        "panelPythonRot": [8, 0, 0]
+        "panelPythonPos": [0.0, 1.40, -0.58],
+        "panelPythonRot": [6, 0, 0]
     },
     {
         "id": "diamante_orbital",
-        "etiqueta": "Formación en Diamante Orbital 360°",
-        "heroPos": [1.75, 1.52, 1.08],
+        "etiqueta": "Formación Simétrica en Escenario 360°",
+        "heroPos": [0.0, -0.14, 0.75],
         "secSlots": [
-            {"pos": [-2.15, 2.35, 0.96], "rot": [6, 20, 0]},
-            {"pos": [-2.15, 0.42, 1.02], "rot": [-6, 20, 0]},
-            {"pos": [1.75, 3.22, 0.86], "rot": [10, -16, 0]}
+            {"pos": [-2.28, -0.18, 0.50], "rot": [4, 21, 0]},
+            {"pos": [2.28, -0.18, 0.50], "rot": [4, -21, 0]},
+            {"pos": [0.0, 1.25, 0.25], "rot": [6, 0, 0]}
         ],
-        "panelPythonPos": [-0.15, 1.48, 0.75],
-        "panelPythonRot": [0, 4, 0]
+        "panelPythonPos": [0.0, 1.36, -0.52],
+        "panelPythonRot": [5, 0, 0]
     }
 ]
 
