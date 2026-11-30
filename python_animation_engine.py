@@ -1322,7 +1322,7 @@ def guardar_historial_python(historial: list) -> None:
         pass
 
 
-def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_variante: int = 0) -> dict:
+def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_variante: int = 0, registrar_historial: bool = True) -> dict:
     historial = cargar_historial_python()
     nombre_pres = str(payload.get("nombrePresentacion") or "Presentacion").strip()
     nombre_diap = str(payload.get("nombreDiapositiva") or "Diapositiva").strip()
@@ -1337,23 +1337,25 @@ def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_
     hist_global = [h for h in historial if h.get("idDiapositiva") != id_actual]
     ultima = hist_pres[-1] if hist_pres else (hist_global[-1] if hist_global else None)
 
-    usados_hero = {h.get("elementoVisualId") for h in hist_pres}
-    usados_pal = {h.get("paletaId") for h in hist_pres}
-    usados_dir = {h.get("direccionEntrada") for h in hist_pres}
-    usados_disp = {h.get("disposicionEspacial") for h in hist_pres}
-    usados_arq = {h.get("arquetipoId") for h in hist_pres}
-    usados_sec = {h.get("secundariosClave") for h in hist_pres}
+    usados_hero = {h.get("elementoVisualId") for h in hist_global}
+    usados_pal = {h.get("paletaId") for h in hist_global}
+    usados_dir = {h.get("direccionEntrada") for h in hist_global}
+    usados_disp = {h.get("disposicionEspacial") for h in hist_global}
+    usados_arq = {h.get("arquetipoId") for h in hist_global}
+    usados_sec = {h.get("secundariosClave") for h in hist_global}
 
-    # 1. Seleccionar Hero Object (Objeto Protagonista articulado) evitando cualquiera ya usado en la presentación
+    # 1. Seleccionar Hero Object (Objeto Protagonista articulado) evitando cualquiera ya usado en la presentación o catálogo
     cand_hero = []
     for idx, h_obj in enumerate(CATALOGO_HERO_OBJECTS):
         sc = 0
         if h_obj["categoriaId"] == cat_id:
             sc += 85
         elif len(semantica["rankingCategorias"]) > 1 and h_obj["categoriaId"] == semantica["rankingCategorias"][1]:
-            sc += 30
+            sc += 35
         if h_obj["id"] not in usados_hero:
-            sc += 55
+            sc += 95
+        else:
+            sc -= 260
         if ultima and ultima.get("elementoVisualId") == h_obj["id"]:
             sc -= 400
         sc += ((seed >> 3) + idx * 17) % 19
@@ -1455,12 +1457,13 @@ def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_
         "timestamp": int(time.time())
     }
 
-    idx_exist = next((i for i, h in enumerate(historial) if h.get("idDiapositiva") == id_actual), -1)
-    if idx_exist >= 0:
-        historial[idx_exist] = nuevo_reg
-    else:
-        historial.append(nuevo_reg)
-    guardar_historial_python(historial)
+    if registrar_historial:
+        idx_exist = next((i for i, h in enumerate(historial) if h.get("idDiapositiva") == id_actual), -1)
+        if idx_exist >= 0:
+            historial[idx_exist] = nuevo_reg
+        else:
+            historial.append(nuevo_reg)
+        guardar_historial_python(historial)
 
     return {
         "arquetipo": arquetipo_elegido,
@@ -2183,7 +2186,7 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
     payload_enriquecido["conceptosClave"] = sintesis["conceptosClaveExtraidos"]
 
     semantica = clasificar_semantica_diapositiva(payload_enriquecido)
-    combinacion = seleccionar_combinacion_unica_python(payload_enriquecido, semantica, 0)
+    combinacion = seleccionar_combinacion_unica_python(payload_enriquecido, semantica, 0, registrar_historial=False)
 
     metricas_vis = payload.get("metricasVisuales") if isinstance(payload.get("metricasVisuales"), dict) else {}
     ancho = metricas_vis.get("anchoOriginal") or 1280
