@@ -12,7 +12,9 @@
       "fechaCreacion": "10/11/2026, 10:30 p.m.",
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "20/11/26, 4:22 p.m.",
-      "ultimoEstado": "Actualizado"
+      "ultimoEstado": "Actualizado",
+      "es_portada": true,
+      "esPortada": true
     },
     {
       "id": "1795739676516",
@@ -90,7 +92,9 @@
           "elemento3DTematicoHtml": "\n    <!-- ELEMENTO 3D TEMÁTICO GENERADO POR PYTHON (Estructura Molecular/Atómica 3D en Rotación con Electrones) -->\n    <a-entity id=\"py_elem_elem_ciencia_atomo_orbital_5381\" class=\"ar-thematic-visual-element\"\n        data-python-generated=\"true\"\n        data-visual-element=\"elem_ciencia_atomo_orbital\"\n        data-visual-category=\"ciencia_educacion\"\n        data-visual-zone=\"zona_corona_superior\"\n        position=\"0.0 2.85 1.05\"\n        rotation=\"6 0 0\"\n        scale=\"1.18 1.18 1.18\"\n        animation=\"property: position; from: 0.0 2.75 1.05; to: 0.0 2.99 1.13; dir: alternate; dur: 2250; loop: true; easing: easeInOutSine\">\n        \n        <a-sphere radius=\"0.23\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.45\"\n            animation=\"property: scale; from: 0.9 0.9 0.9; to: 1.2 1.2 1.2; dir: alternate; dur: 1350; loop: true\"></a-sphere>\n        <a-entity rotation=\"35 20 0\" animation=\"property: rotation; to: 35 380 360; dur: 4200; loop: true; easing: linear\">\n            <a-torus radius=\"0.62\" radius-tubular=\"0.018\" material=\"color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.25\"></a-torus>\n            <a-sphere radius=\"0.08\" position=\"0.62 0 0\" material=\"color: #ffffff; emissive: #00f0ff; emissiveIntensity: 1.7\"></a-sphere>\n        </a-entity>\n        <a-entity rotation=\"-35 -20 60\" animation=\"property: rotation; to: -35 -380 420; dur: 4800; loop: true; easing: linear\">\n            <a-torus radius=\"0.62\" radius-tubular=\"0.018\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 1.25\"></a-torus>\n            <a-sphere radius=\"0.08\" position=\"-0.62 0 0\" material=\"color: #ffffff; emissive: #10b981; emissiveIntensity: 1.7\"></a-sphere>\n        </a-entity>\n    </a-entity>",
           "panelHolograficoPythonHtml": "\n    <!-- HOLOGRAMA VISUAL CIENTÍFICO PURO RENDERIZADO POR PYTHON (Cero Texto) -->\n    <a-entity id=\"python_holo_chart_9358\" class=\"ar-python-hologram-panel\"\n        position=\"0.0 0.62 0.92\" rotation=\"0 0 0\"\n        animation=\"property: position; from: 0.0 0.54 0.92; to: 0.0 0.74 0.98; dir: alternate; dur: 2450; loop: true; easing: easeInOutSine\">\n        <a-plane width=\"2.24\" height=\"1.38\" position=\"0 0 -0.02\"\n            material=\"color: #030712; opacity: 0.9; transparent: true; side: double\"></a-plane>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 0.69 0\"\n            material=\"color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.35\"></a-box>\n        <a-box width=\"2.28\" height=\"0.038\" depth=\"0.03\" position=\"0 -0.69 0\"\n            material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.2\"></a-box>\n        <a-image src=\"Modelos_AR/python_assets/py_holo_Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_2_pal_cian_esmeralda.png\" width=\"2.14\" height=\"1.24\" position=\"0 0 0.015\"></a-image>\n    </a-entity>"
         }
-      }
+      },
+      "es_portada": false,
+      "esPortada": false
     }
   ]
 }

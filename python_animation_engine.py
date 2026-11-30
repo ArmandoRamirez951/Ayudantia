@@ -74,11 +74,20 @@ def hash_deterministico(texto: str) -> int:
 
 def determinar_es_portada(payload: dict) -> bool:
     """
-    Determina si la diapositiva corresponde a la portada (targetIndex == 0 / primera diapositiva).
-    Todas las demás diapositivas (targetIndex > 0) se tratan como diapositivas internas (CERO TEXTO).
+    Determina si la diapositiva corresponde a una portada según la casilla seleccionada
+    por el usuario (es_portada / esPortada: true | false), o por defecto si es targetIndex == 0.
     """
+    if "es_portada" in payload and payload["es_portada"] is not None:
+        val = payload["es_portada"]
+        if isinstance(val, str):
+            return val.strip().lower() in ("true", "1", "yes", "si")
+        return bool(val)
+
     if "esPortada" in payload and payload["esPortada"] is not None:
-        return bool(payload["esPortada"])
+        val = payload["esPortada"]
+        if isinstance(val, str):
+            return val.strip().lower() in ("true", "1", "yes", "si")
+        return bool(val)
 
     if "targetIndex" in payload and payload["targetIndex"] is not None:
         try:
@@ -1135,7 +1144,7 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     """
     offset = int(payload.get("varianteIndex") or 0)
     es_portada = determinar_es_portada(payload)
-    target_index = 0 if es_portada else max(1, int(payload.get("targetIndex") or 1))
+    target_index = int(payload.get("targetIndex") or 0)
 
     semantica = clasificar_semantica_diapositiva(payload)
     combinacion = seleccionar_combinacion_unica_python(payload, semantica, offset)
@@ -1153,12 +1162,13 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
             "insigniaPortada": f"{nombre_diap.upper()} - {nombre_pres.upper()}"[:36]
         }
     else:
-        # REGLA ESTRICTA DE CERO TEXTO EN DIAPOSITIVAS INTERNAS (targetIndex > 0)
+        # REGLA ESTRICTA DE CERO TEXTO CUANDO es_portada == False
         texto_animado = None
 
     coreografia_json = {
         "motor": "PythonHybridWebAR_v2_ZeroTextInternal",
         "targetIndex": target_index,
+        "es_portada": es_portada,
         "esPortada": es_portada,
         "mostrarTextoEnAR": es_portada,
         "textoAnimado": texto_animado,

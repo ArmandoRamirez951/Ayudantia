@@ -108,5 +108,37 @@
     "zonaElementoId": "zona_corona_superior",
     "firma": "arq_0_lab|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeOutBack|pal_purpura_neon|elem_ciencia_atomo_orbital|zona_corona_superior",
     "timestamp": 1796043088
+  },
+  {
+    "idDiapositiva": "test_portada_checkbox",
+    "nombrePresentacion": "Test_Checkbox_Portada",
+    "nombreDiapositiva": "Lamina Seleccionada como Portada",
+    "targetIndex": 2,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "elem_ciencia_capas_z",
+    "zonaElementoId": "zona_flanco_izquierdo_alto",
+    "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|diamante_orbital|easeInOutQuad|pal_esmeralda_solar|elem_ciencia_capas_z|zona_flanco_izquierdo_alto",
+    "timestamp": 1796043564
+  },
+  {
+    "idDiapositiva": "test_interna_checkbox",
+    "nombrePresentacion": "Test_Checkbox_Portada",
+    "nombreDiapositiva": "Lamina Interna Sin Texto",
+    "targetIndex": 0,
+    "arquetipoId": "arq_1_cyber",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "elem_tech_esfera_particulas",
+    "zonaElementoId": "zona_relieve_frontal_bajo",
+    "firma": "arq_1_cyber|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_cian_esmeralda|elem_tech_esfera_particulas|zona_relieve_frontal_bajo",
+    "timestamp": 1796043568
   }
 ]

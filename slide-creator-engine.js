@@ -67,9 +67,10 @@
             conceptosClave: [],
             pasosFlujo: [],
             metricasVisuales: null,
-            kodeAnimacionGenerado: '',
             codigoAnimacionGenerado: '',
             pythonCoreografiaActual: null,
+            esPortada: false,
+            es_portada: false,
             varianteIndex: 0,
             nombreVarianteActual: '',
             firmaAnimacionActual: '',
@@ -2429,11 +2430,17 @@
     </a-entity>`;
     }
 
-    // Determina si el contexto corresponde a la Portada (primera diapositiva / targetIndex === 0)
-    // o a una diapositiva interna (targetIndex > 0, donde se aplica la regla estricta de CERO TEXTO en AR).
+    // Determina si el contexto corresponde a una Portada según la casilla seleccionada por el usuario (es_portada / esPortada)
+    // o por defecto si es la primera diapositiva (targetIndex === 0).
     function esDiapositivaPortada(context, pythonCoreo = null) {
+        if (pythonCoreo && typeof pythonCoreo.es_portada === 'boolean') {
+            return pythonCoreo.es_portada;
+        }
         if (pythonCoreo && typeof pythonCoreo.esPortada === 'boolean') {
             return pythonCoreo.esPortada;
+        }
+        if (context && typeof context.es_portada === 'boolean') {
+            return context.es_portada;
         }
         if (context && typeof context.esPortada === 'boolean') {
             return context.esPortada;
@@ -2674,6 +2681,7 @@
 
             return {
                 codigoAnimacion: codigo,
+                es_portada: esPortada,
                 esPortada,
                 mostrarTextoEnAR: esPortada,
                 varianteIndex: offset,
@@ -2695,7 +2703,7 @@
         static async generarAnimacionHibridaPython3D(context, descripcionConfirmada, varianteIndex = 0) {
             const offset = typeof varianteIndex === 'number' && varianteIndex >= 0 ? varianteIndex : 0;
             const esPortada = esDiapositivaPortada(context, null);
-            const targetIdx = esPortada ? 0 : Math.max(1, (context && typeof context.targetIndex === 'number') ? context.targetIndex : 1);
+            const targetIdx = (context && typeof context.targetIndex === 'number') ? context.targetIndex : (esPortada ? 0 : 1);
             let pythonCoreo = null;
 
             if (typeof fetch === 'function') {
@@ -2711,6 +2719,7 @@
                             conceptosClave: (context && context.conceptosClave) || [],
                             cifrasDetectadas: (context && context.cifrasDetectadas) || [],
                             targetIndex: targetIdx,
+                            es_portada: esPortada,
                             esPortada,
                             varianteIndex: offset
                         })

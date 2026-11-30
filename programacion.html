@@ -1762,6 +1762,17 @@
                                 style="flex: 1; min-height: 255px; background: #f1f5f9; color: #94a3b8; border: 2px solid #cbd5e1; border-radius: 12px; padding: 14px; font-family: 'Inter', sans-serif; font-size: 0.88rem; line-height: 1.55; resize: vertical; cursor: not-allowed; transition: all 0.22s ease;"></textarea>
                         </div>
                     </div>
+
+                    <!-- Casilla de verificación para indicar manualmente si esta diapositiva es Portada (es_portada: true / false) -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; background: #f8fafc; border: 2px solid var(--border-strong); border-left: 5px solid var(--uabc-gold); padding: 12px 16px; border-radius: 12px;">
+                        <label for="flow-checkbox-es-portada" style="display: flex; align-items: center; gap: 10px; cursor: pointer; color: var(--uabc-blue); font-size: 0.9rem; font-weight: 700; margin: 0; user-select: none;">
+                            <input type="checkbox" id="flow-checkbox-es-portada" onchange="actualizarIndicadorCasillaPortada(this.checked)" style="width: 18px; height: 18px; accent-color: var(--uabc-green); cursor: pointer; margin: 0;">
+                            <span>Es diapositiva de portada (mostrar texto en la animación AR)</span>
+                        </label>
+                        <span id="flow-badge-es-portada" style="font-size: 0.75rem; font-weight: 800; padding: 4px 12px; border-radius: 999px; background: #e0f2fe; color: var(--uabc-blue); border: 1px solid #bae6fd;">
+                            🎨 Modo Contenido: Solo elementos visuales 3D (Cero Texto)
+                        </span>
+                    </div>
                 </div>
 
                 <div class="modal-buttons" style="justify-content: space-between;">
@@ -3340,6 +3351,11 @@
                     const idxTarget = (currentItem && Array.isArray(dbData))
                         ? Math.max(0, dbData.findIndex((d) => d.id === currentItem.id))
                         : 0;
+                    const esPortadaEdicion = (currentItem && typeof currentItem.es_portada === 'boolean')
+                        ? currentItem.es_portada
+                        : ((currentItem && typeof currentItem.esPortada === 'boolean')
+                            ? currentItem.esPortada
+                            : (idxTarget === 0));
                     const genFn = window.SlideCreatorEngine.SlideAnimationGenerator.generarAnimacionHibridaPython3D
                         || window.SlideCreatorEngine.SlideAnimationGenerator.generarAnimacion3D;
                     const resultado = await genFn.call(
@@ -3347,6 +3363,8 @@
                         {
                             id: currentItem ? currentItem.id : undefined,
                             targetIndex: idxTarget,
+                            esPortada: esPortadaEdicion,
+                            es_portada: esPortadaEdicion,
                             nombrePresentacion: nombrePres,
                             nombreDiapositiva: nombreDiap,
                             analisisSistema: descripcionRef,
@@ -3794,6 +3812,7 @@
             const txtSistema = document.getElementById('flow-textarea-sistema');
             const txtProg = document.getElementById('flow-textarea-programador');
             const chkManual = document.getElementById('flow-checkbox-info-manual');
+            const chkPortada = document.getElementById('flow-checkbox-es-portada');
             const txtCode = document.getElementById('flow-anim-code-box');
             const iframe = document.getElementById('flow-anim-preview-iframe');
             const barMind = document.getElementById('flow-mind-progress-bar');
@@ -3815,7 +3834,9 @@
             if (txtSistema) txtSistema.value = '';
             if (txtProg) txtProg.value = '';
             if (chkManual) chkManual.checked = false;
+            if (chkPortada) chkPortada.checked = false;
             alternarModoEdicionManualContenido(false);
+            actualizarIndicadorCasillaPortada(false);
             if (txtCode) txtCode.value = '';
             if (iframe) iframe.srcdoc = '';
             if (barMind) barMind.style.width = '0%';
@@ -4001,6 +4022,43 @@
             }
         }
 
+        // Actualiza el indicador visual de la casilla "Es diapositiva de portada" (es_portada: true / false)
+        function actualizarIndicadorCasillaPortada(esPortadaMarcada) {
+            const marcada = Boolean(esPortadaMarcada);
+            const chkPortada = document.getElementById('flow-checkbox-es-portada');
+            const badgePortada = document.getElementById('flow-badge-es-portada');
+            if (chkPortada && chkPortada.checked !== marcada) {
+                chkPortada.checked = marcada;
+            }
+            if (badgePortada) {
+                if (marcada) {
+                    badgePortada.textContent = '✨ Modo Portada: Incluirá texto animado y bienvenida en AR';
+                    badgePortada.style.background = '#dcfce7';
+                    badgePortada.style.color = 'var(--uabc-green)';
+                    badgePortada.style.borderColor = '#86efac';
+                } else {
+                    badgePortada.textContent = '🎨 Modo Contenido: Solo elementos visuales 3D (Cero Texto)';
+                    badgePortada.style.background = '#e0f2fe';
+                    badgePortada.style.color = 'var(--uabc-blue)';
+                    badgePortada.style.borderColor = '#bae6fd';
+                }
+            }
+        }
+
+        // Sugiere marcar la casilla de portada por defecto únicamente si es la primera diapositiva (índice 0)
+        function sugerirEsPortadaPorDefecto(nombrePres) {
+            const totalGlobal = Array.isArray(dbData) ? dbData.length : 0;
+            if (totalGlobal === 0) return true;
+            const presClean = String(nombrePres || '').trim().toLowerCase();
+            if (presClean && Array.isArray(dbData)) {
+                const deEstaPresentacion = dbData.filter(
+                    (d) => String((d && d.nombrePresentacion) || '').trim().toLowerCase() === presClean
+                );
+                if (deEstaPresentacion.length === 0) return true;
+            }
+            return false;
+        }
+
         function actualizarBarraCargaMindFlujo(porcentaje, subtituloHtml) {
             const bar = document.getElementById('flow-mind-progress-bar');
             const pct = document.getElementById('flow-mind-progress-pct');
@@ -4141,6 +4199,10 @@
                     if (txtProg) txtProg.value = '';
                     alternarModoEdicionManualContenido(false);
 
+                    // Sugerir casilla "Es diapositiva de portada" marcada por defecto únicamente si es la primera diapositiva (índice 0)
+                    const sugerenciaPortada = sugerirEsPortadaPorDefecto(nombrePres);
+                    actualizarIndicadorCasillaPortada(sugerenciaPortada);
+
                     flujoCreacionSM.transitionTo('review_mind', {
                         mindFile: mindFileGenerado,
                         fotoDataUrl: resultadoAnalisis.fotoDataUrl,
@@ -4158,7 +4220,9 @@
                         pasosFlujo: resultadoAnalisis.pasosFlujo,
                         metricasVisuales: resultadoAnalisis.metricasVisuales,
                         varianteIndex: indiceInicialVariante,
-                        modoInformacionManual: false
+                        modoInformacionManual: false,
+                        esPortada: sugerenciaPortada,
+                        es_portada: sugerenciaPortada
                     });
                 }, 260);
             } catch (err) {
@@ -4192,10 +4256,15 @@
                 return;
             }
 
+            const chkPortada = document.getElementById('flow-checkbox-es-portada');
+            const esPortadaSeleccionada = Boolean(chkPortada && chkPortada.checked);
+
             flujoCreacionSM.updateContext({
                 descripcionConfirmada: descripcionDefinitiva,
                 modoInformacionManual: usarManual,
-                fueEditadaPorProgramador: usarManual
+                fueEditadaPorProgramador: usarManual,
+                esPortada: esPortadaSeleccionada,
+                es_portada: esPortadaSeleccionada
             });
 
             ejecutarCargaYGeneracionAnimacion(false);
@@ -4334,6 +4403,8 @@
             formData.append('foto', ctx.archivoFoto);
             formData.append('mindFile', ctx.mindFile);
             formData.append('codigoAnimacion', ctx.codigoAnimacionGenerado);
+            formData.append('es_portada', ctx.esPortada ? 'true' : 'false');
+            formData.append('esPortada', ctx.esPortada ? 'true' : 'false');
             if (ctx.pythonCoreografiaActual) {
                 try {
                     formData.append('pythonCoreografia', JSON.stringify(ctx.pythonCoreografiaActual));

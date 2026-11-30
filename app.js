@@ -150,11 +150,24 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
+    // Determina si un registro de diapositiva está marcado como portada (es_portada: true / false)
+    function resolverEsPortadaDiapositiva(diapoObj, targetIndex) {
+        if (diapoObj && typeof diapoObj.es_portada === 'boolean') return diapoObj.es_portada;
+        if (diapoObj && typeof diapoObj.esPortada === 'boolean') return diapoObj.esPortada;
+        if (diapoObj && diapoObj.pythonCoreografia && typeof diapoObj.pythonCoreografia.es_portada === 'boolean') {
+            return diapoObj.pythonCoreografia.es_portada;
+        }
+        if (diapoObj && diapoObj.pythonCoreografia && typeof diapoObj.pythonCoreografia.esPortada === 'boolean') {
+            return diapoObj.pythonCoreografia.esPortada;
+        }
+        return Number(targetIndex) === 0;
+    }
+
     // Regla estricta Portada vs. Contenido en el visor WebAR:
-    // Únicamente targetIndex === 0 (Portada) puede instanciar componentes de texto (<a-text>, text="...").
-    // Cualquier targetIndex > 0 (diapositivas internas) elimina todo componente de texto y proyecta 100% elementos visuales animados.
-    function purgarTextoParaTargetInterno(codigoHtml, targetIndex) {
-        if (Number(targetIndex) === 0) {
+    // Únicamente cuando esPortada === true se permiten componentes de texto (<a-text>, text="...").
+    // Cuando esPortada === false, elimina todo componente de texto y proyecta 100% elementos visuales animados.
+    function purgarTextoSegunBanderaPortada(codigoHtml, esPortada) {
+        if (esPortada === true) {
             return String(codigoHtml || '');
         }
         return String(codigoHtml || '')
@@ -165,7 +178,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Aísla los IDs internos y metadatos de la animación de cada diapositiva por su targetIndex
     // e inyecta dinámicamente los fragmentos/texturas de pythonCoreografia si el código base aún no los incluye.
-    function aislarCodigoPorTargetIndex(codigoHtml, targetIndex, diapoId, pythonCoreografia = null) {
+    function aislarCodigoPorTargetIndex(codigoHtml, targetIndex, diapoId, pythonCoreografia = null, esPortada = false) {
         let codigo = String(codigoHtml || '');
         if (
             pythonCoreografia &&
@@ -183,8 +196,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     codigo.slice(cierreIdx);
             }
         }
-        // Aplicar regla estricta: Cero Texto si targetIndex > 0
-        codigo = purgarTextoParaTargetInterno(codigo, targetIndex);
+        // Aplicar regla estricta: Cero Texto cuando esPortada === false
+        codigo = purgarTextoSegunBanderaPortada(codigo, esPortada);
 
         const sufijo = `_target_${targetIndex}_${String(diapoId || targetIndex).replace(/[^a-zA-Z0-9]/g, '')}`;
         return codigo.replace(/\bid="([^"]+)"/g, (match, idVal) => {
@@ -198,23 +211,30 @@ document.addEventListener("DOMContentLoaded", () => {
         // porque MindAR utiliza el.object3D.visible internamente para emitir targetFound / targetLost.
         const primeraDiapo = lista[0];
         if (arContent && primeraDiapo && primeraDiapo.codigoAnimacion) {
+            const esPortada0 = resolverEsPortadaDiapositiva(primeraDiapo, 0);
             const firmaPy0 = primeraDiapo.pythonCoreografia ? (primeraDiapo.pythonCoreografia.firma || 'py') : '';
-            const firmaNueva0 = `${primeraDiapo.id || '0'}_${(primeraDiapo.codigoAnimacion || '').length}_${firmaPy0}`;
+            const firmaNueva0 = `${primeraDiapo.id || '0'}_${(primeraDiapo.codigoAnimacion || '').length}_${firmaPy0}_${esPortada0}`;
             if (arContent.getAttribute('data-instance-hash') !== firmaNueva0) {
                 liberarMemoriaRecursosThreeTarget(arContent);
                 arContent.setAttribute('data-target-index', '0');
                 arContent.setAttribute('data-slide-id', String(primeraDiapo.id || '0'));
                 arContent.setAttribute('data-hue-offset', '0');
+                arContent.setAttribute('data-es-portada', esPortada0 ? 'true' : 'false');
+                arContent.setAttribute('data-zero-text', esPortada0 ? 'false' : 'true');
                 arContent.setAttribute('data-instance-hash', firmaNueva0);
                 if (primeraDiapo.pythonCoreografia) {
-                    arContent.setAttribute('data-python-engine', primeraDiapo.pythonCoreografia.motor || 'PythonHybridWebAR_v1');
+                    arContent.setAttribute('data-python-engine', primeraDiapo.pythonCoreografia.motor || 'PythonHybridWebAR_v2_ZeroTextInternal');
                 }
                 arContent.innerHTML = aislarCodigoPorTargetIndex(
                     primeraDiapo.codigoAnimacion,
                     0,
                     primeraDiapo.id,
-                    primeraDiapo.pythonCoreografia
+                    primeraDiapo.pythonCoreografia,
+                    esPortada0
                 );
+                if (!esPortada0) {
+                    arContent.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
+                }
             }
             cambiarVisibilidadHijosTarget(arContent, false);
         }
@@ -222,6 +242,7 @@ document.addEventListener("DOMContentLoaded", () => {
         // 2. Diapositivas adicionales (targetIndex: 1, 2, 3, ...) con instancia y configuración 100% aislada
         for (let i = 1; i < lista.length; i++) {
             const diapoExtra = lista[i];
+            const esPortadaI = resolverEsPortadaDiapositiva(diapoExtra, i);
             let extraEntity = document.getElementById(`ar-content-${i}`);
             if (!extraEntity) {
                 extraEntity = document.createElement('a-entity');
@@ -230,13 +251,14 @@ document.addEventListener("DOMContentLoaded", () => {
                 sceneEl.appendChild(extraEntity);
             }
             const firmaPyI = diapoExtra.pythonCoreografia ? (diapoExtra.pythonCoreografia.firma || 'py') : '';
-            const firmaNuevaI = `${diapoExtra.id || i}_${(diapoExtra.codigoAnimacion || '').length}_${firmaPyI}`;
+            const firmaNuevaI = `${diapoExtra.id || i}_${(diapoExtra.codigoAnimacion || '').length}_${firmaPyI}_${esPortadaI}`;
             if (extraEntity.getAttribute('data-instance-hash') !== firmaNuevaI) {
                 liberarMemoriaRecursosThreeTarget(extraEntity);
                 extraEntity.setAttribute('data-target-index', String(i));
                 extraEntity.setAttribute('data-slide-id', String(diapoExtra.id || i));
                 extraEntity.setAttribute('data-hue-offset', String((i * 73) % 360));
-                extraEntity.setAttribute('data-zero-text', 'true');
+                extraEntity.setAttribute('data-es-portada', esPortadaI ? 'true' : 'false');
+                extraEntity.setAttribute('data-zero-text', esPortadaI ? 'false' : 'true');
                 extraEntity.setAttribute('data-instance-hash', firmaNuevaI);
                 if (diapoExtra.pythonCoreografia) {
                     extraEntity.setAttribute('data-python-engine', diapoExtra.pythonCoreografia.motor || 'PythonHybridWebAR_v2_ZeroTextInternal');
@@ -245,10 +267,12 @@ document.addEventListener("DOMContentLoaded", () => {
                     diapoExtra.codigoAnimacion,
                     i,
                     diapoExtra.id,
-                    diapoExtra.pythonCoreografia
+                    diapoExtra.pythonCoreografia,
+                    esPortadaI
                 );
-                // Verificación DOM post-inyección: eliminar cualquier nodo <a-text> residual en targetIndex > 0
-                extraEntity.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
+                if (!esPortadaI) {
+                    extraEntity.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
+                }
             }
             cambiarVisibilidadHijosTarget(extraEntity, false);
         }
@@ -650,6 +674,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 cambiarVisibilidadHijosTarget(el, false);
             }
         });
+        // Validar bandera es_portada del marcador detectado: si es false, purgar cualquier nodo de texto residual
+        if (nuevoTarget && nuevoTarget.getAttribute('data-es-portada') !== 'true') {
+            nuevoTarget.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
+        }
         targetDetectadoActual = nuevoTarget;
         actualizarVisibilidadPorEnfoqueEnCuadro();
         if (finishedMsg) finishedMsg.style.display = 'none';
