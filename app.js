@@ -150,6 +150,19 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
+    // Regla estricta Portada vs. Contenido en el visor WebAR:
+    // Únicamente targetIndex === 0 (Portada) puede instanciar componentes de texto (<a-text>, text="...").
+    // Cualquier targetIndex > 0 (diapositivas internas) elimina todo componente de texto y proyecta 100% elementos visuales animados.
+    function purgarTextoParaTargetInterno(codigoHtml, targetIndex) {
+        if (Number(targetIndex) === 0) {
+            return String(codigoHtml || '');
+        }
+        return String(codigoHtml || '')
+            .replace(/<a-text\b[\s\S]*?<\/a-text>/gi, '')
+            .replace(/<a-text\b[^>]*\/\s*>/gi, '')
+            .replace(/\s+text="[^"]*"/gi, '');
+    }
+
     // Aísla los IDs internos y metadatos de la animación de cada diapositiva por su targetIndex
     // e inyecta dinámicamente los fragmentos/texturas de pythonCoreografia si el código base aún no los incluye.
     function aislarCodigoPorTargetIndex(codigoHtml, targetIndex, diapoId, pythonCoreografia = null) {
@@ -170,6 +183,9 @@ document.addEventListener("DOMContentLoaded", () => {
                     codigo.slice(cierreIdx);
             }
         }
+        // Aplicar regla estricta: Cero Texto si targetIndex > 0
+        codigo = purgarTextoParaTargetInterno(codigo, targetIndex);
+
         const sufijo = `_target_${targetIndex}_${String(diapoId || targetIndex).replace(/[^a-zA-Z0-9]/g, '')}`;
         return codigo.replace(/\bid="([^"]+)"/g, (match, idVal) => {
             return `id="${idVal}${sufijo}" data-isolated-target="${targetIndex}"`;
@@ -220,9 +236,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 extraEntity.setAttribute('data-target-index', String(i));
                 extraEntity.setAttribute('data-slide-id', String(diapoExtra.id || i));
                 extraEntity.setAttribute('data-hue-offset', String((i * 73) % 360));
+                extraEntity.setAttribute('data-zero-text', 'true');
                 extraEntity.setAttribute('data-instance-hash', firmaNuevaI);
                 if (diapoExtra.pythonCoreografia) {
-                    extraEntity.setAttribute('data-python-engine', diapoExtra.pythonCoreografia.motor || 'PythonHybridWebAR_v1');
+                    extraEntity.setAttribute('data-python-engine', diapoExtra.pythonCoreografia.motor || 'PythonHybridWebAR_v2_ZeroTextInternal');
                 }
                 extraEntity.innerHTML = aislarCodigoPorTargetIndex(
                     diapoExtra.codigoAnimacion,
@@ -230,6 +247,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     diapoExtra.id,
                     diapoExtra.pythonCoreografia
                 );
+                // Verificación DOM post-inyección: eliminar cualquier nodo <a-text> residual en targetIndex > 0
+                extraEntity.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
             }
             cambiarVisibilidadHijosTarget(extraEntity, false);
         }
@@ -623,7 +642,15 @@ document.addEventListener("DOMContentLoaded", () => {
     // Cuando cualquier diapositiva es detectada por la cámara
     sceneEl.addEventListener("targetFound", event => {
         console.log("¡Diapositiva detectada por MindAR!");
-        targetDetectadoActual = (event && event.target) ? event.target : arContent;
+        const nuevoTarget = (event && event.target) ? event.target : arContent;
+        // Ocultar de inmediato cualquier otro marcador previo (p. ej. el texto de la portada) para evitar cruces entre diapositivas
+        const todosLosTargets = sceneEl.querySelectorAll('[mindar-image-target]');
+        todosLosTargets.forEach((el) => {
+            if (el !== nuevoTarget) {
+                cambiarVisibilidadHijosTarget(el, false);
+            }
+        });
+        targetDetectadoActual = nuevoTarget;
         actualizarVisibilidadPorEnfoqueEnCuadro();
         if (finishedMsg) finishedMsg.style.display = 'none';
     });

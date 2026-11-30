@@ -2429,29 +2429,103 @@
     </a-entity>`;
     }
 
+    // Determina si el contexto corresponde a la Portada (primera diapositiva / targetIndex === 0)
+    // o a una diapositiva interna (targetIndex > 0, donde se aplica la regla estricta de CERO TEXTO en AR).
+    function esDiapositivaPortada(context, pythonCoreo = null) {
+        if (pythonCoreo && typeof pythonCoreo.esPortada === 'boolean') {
+            return pythonCoreo.esPortada;
+        }
+        if (context && typeof context.esPortada === 'boolean') {
+            return context.esPortada;
+        }
+        if (context && typeof context.targetIndex === 'number') {
+            return context.targetIndex === 0;
+        }
+        const idStr = String((context && context.id) || '').trim();
+        const nombreDiap = normalizarMinusculas((context && context.nombreDiapositiva) || '');
+        if (idStr === '1' || /\b(portada|diapositiva\s*1|lamina\s*1|slide\s*1)\b/.test(nombreDiap)) {
+            return true;
+        }
+        return false;
+    }
+
+    // Purga estrictamente cualquier nodo de texto (<a-text>, atributos text="...", TextGeometry)
+    // para garantizar que las diapositivas posteriores a la portada proyecten 0% texto y 100% elementos visuales 3D.
+    function eliminarTodoTextoDeEscenaAFrame(htmlEscena) {
+        return String(htmlEscena || '')
+            .replace(/<a-text\b[\s\S]*?<\/a-text>/gi, '')
+            .replace(/<a-text\b[^>]*\/\s*>/gi, '')
+            .replace(/\s+text="[^"]*"/gi, '');
+    }
+
+    // Construye módulos geométricos 3D puros (sin texto) para las diapositivas internas (targetIndex > 0)
+    function construirConstelacionGeometricaSinTexto(combinacion) {
+        const disp = combinacion.disposicion;
+        const dir = combinacion.direccion;
+        const ritmo = combinacion.ritmo;
+        const pal = combinacion.paleta;
+        const colores = [pal.primario, pal.acento, pal.secundario, pal.contraste];
+        const primitivas = ['a-octahedron', 'a-dodecahedron', 'a-icosahedron', 'a-torus-knot'];
+
+        return disp.slots.map((slot, idx) => {
+            const [x, y, z] = slot.pos;
+            const [rx, ry, rz] = slot.rot;
+            const esIzquierda = x <= 0;
+            const mov = esIzquierda ? dir.cardOffsetLeft(x, y, z) : dir.cardOffsetRight(x, y, z);
+            const delay = idx * ritmo.staggerMs;
+            const dur = ritmo.durBase + idx * 180;
+            const col = colores[idx % colores.length];
+            const colSec = colores[(idx + 1) % colores.length];
+            const tagGeo = primitivas[idx % primitivas.length];
+            const extraAttr = tagGeo === 'a-torus-knot'
+                ? 'radius="0.28" radius-tubular="0.045" p="2" q="3"'
+                : 'radius="0.34"';
+
+            return `
+    <!-- Satélite Geométrico 3D Puro #${idx + 1} (${disp.id} | Cero Texto) -->
+    <a-entity position="${mov.fromPos}" rotation="${rx} ${ry} ${rz}"
+        animation="property: position; from: ${mov.fromPos}; to: ${mov.toPos}; dir: alternate; dur: ${dur}; delay: ${delay}; loop: true; easing: ${ritmo.id}">
+        <a-ring radius-inner="0.48" radius-outer="0.56" material="color: ${col}; emissive: ${col}; emissiveIntensity: 1.25; side: double"
+            animation="property: rotation; to: 0 0 ${esIzquierda ? 360 : -360}; dur: ${3600 + idx * 500}; loop: true; easing: linear"></a-ring>
+        <${tagGeo} ${extraAttr} material="color: ${colSec}; emissive: ${colSec}; emissiveIntensity: 1.2; metalness: 0.8"
+            animation="property: rotation; to: 360 360 0; dur: ${4200 + idx * 450}; loop: true; easing: linear"></${tagGeo}>
+    </a-entity>`;
+        }).join('\n');
+    }
+
     // Ensamblador maestro que construye la escena 3D completa única para la diapositiva
-    // (Si recibe coreografía/texturas procesadas por Python, combina el objeto 3D de Python y el panel holográfico Matplotlib/Pillow)
-    function ensamblarEscenaCoreografiadaUnica(datos, combinacion, pythonCoreo = null) {
+    // - Si es Portada (targetIndex === 0): incluye HUD de bienvenida y tarjetas animadas.
+    // - Si NO es Portada (targetIndex > 0): aplica la regla estricta de CERO TEXTO en AR,
+    //   proyectando exclusivamente los elementos visuales 3D animados y hologramas gráficos de Python.
+    function ensamblarEscenaCoreografiadaUnica(datos, combinacion, pythonCoreo = null, esPortada = false) {
         const pal = combinacion.paleta;
         const uid = (combinacion.seed % 90000) + 10000;
         const rootId = `${combinacion.arquetipo.id}_${uid}`;
-        const tarjetasHtml = construirTarjetasCoreografiadas(datos, combinacion);
-        const moduloInferiorHtml = construirModuloCoreograficoInferior(datos, combinacion);
-        const hudCentralHtml = construirPanelHUDCoreografiado(datos, combinacion);
-        const escenarioArquetipoHtml = construirEscenarioPorArquetipo(datos, combinacion);
-        const elementoVisualTematicoHtml = (pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml)
+
+        const escenarioRaw = construirEscenarioPorArquetipo(datos, combinacion);
+        const elementoVisualRaw = (pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml)
             ? pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml
             : construirElementoVisualTematico3D(datos, combinacion);
-        const panelHolograficoPythonHtml = (pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.panelHolograficoPythonHtml)
+        const panelPythonRaw = (pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.panelHolograficoPythonHtml)
             ? pythonCoreo.fragmentosAFrame.panelHolograficoPythonHtml
             : '';
+
+        const escenarioArquetipoHtml = esPortada ? escenarioRaw : eliminarTodoTextoDeEscenaAFrame(escenarioRaw);
+        const elementoVisualTematicoHtml = esPortada ? elementoVisualRaw : eliminarTodoTextoDeEscenaAFrame(elementoVisualRaw);
+        const panelHolograficoPythonHtml = esPortada ? panelPythonRaw : eliminarTodoTextoDeEscenaAFrame(panelPythonRaw);
+
+        const bloquesComplementariosHtml = esPortada
+            ? `${construirTarjetasCoreografiadas(datos, combinacion)}\n${construirModuloCoreograficoInferior(datos, combinacion)}\n${construirPanelHUDCoreografiado(datos, combinacion)}`
+            : construirConstelacionGeometricaSinTexto(combinacion);
+
         const elemId = combinacion.elementoVisual ? combinacion.elementoVisual.id : 'elem_ciencia_atomo_orbital';
         const zonaId = combinacion.zonaElemento ? combinacion.zonaElemento.id : 'zona_corona_superior';
         const attrPythonAsset = (pythonCoreo && pythonCoreo.recursoVisualPython && pythonCoreo.recursoVisualPython.archivoRelativo)
             ? ` data-python-asset="${pythonCoreo.recursoVisualPython.archivoRelativo}"`
             : '';
+        const attrZeroText = esPortada ? ' data-slide-role="portada"' : ' data-slide-role="contenido-visual-puro" data-zero-text="true"';
 
-        return `<a-entity id="${rootId}" data-anim-signature="${combinacion.firma}" data-choreography="${combinacion.modoCoreografia}" data-visual-element="${elemId}" data-visual-zone="${zonaId}"${attrPythonAsset} position="0 0 0" scale="0.12 0.12 0.12">
+        const escenaCompleta = `<a-entity id="${rootId}" data-anim-signature="${combinacion.firma}" data-choreography="${combinacion.modoCoreografia}" data-visual-element="${elemId}" data-visual-zone="${zonaId}"${attrPythonAsset}${attrZeroText} position="0 0 0" scale="0.12 0.12 0.12">
 
     <!-- 1. ILUMINACIÓN PERSONALIZADA (${pal.nombre}) -->
     <a-light type="ambient" color="#e2e8f0" intensity="0.92"></a-light>
@@ -2487,13 +2561,11 @@
 
     ${panelHolograficoPythonHtml}
 
-    ${tarjetasHtml}
-
-    ${moduloInferiorHtml}
-
-    ${hudCentralHtml}
+    ${bloquesComplementariosHtml}
 
 </a-entity>`;
+
+        return esPortada ? escenaCompleta : eliminarTodoTextoDeEscenaAFrame(escenaCompleta);
     }
 
     function aplicarOverridesDePythonEnCombinacion(combinacionBase, pythonCoreo) {
@@ -2583,23 +2655,27 @@
 
         static generarAnimacion3D(context, descripcionConfirmada, varianteIndex = 0, pythonCoreoOpcional = null) {
             const offset = typeof varianteIndex === 'number' && varianteIndex >= 0 ? varianteIndex : 0;
+            const esPortada = esDiapositivaPortada(context, pythonCoreoOpcional);
             const combinacionLocal = seleccionarCombinacionAntiRepeticion(context, descripcionConfirmada, offset);
             const combinacion = aplicarOverridesDePythonEnCombinacion(combinacionLocal, pythonCoreoOpcional);
             const datos = extraerDatosParaEscena3D(context, descripcionConfirmada, combinacion);
-            const codigo = ensamblarEscenaCoreografiadaUnica(datos, combinacion, pythonCoreoOpcional);
+            const codigo = ensamblarEscenaCoreografiadaUnica(datos, combinacion, pythonCoreoOpcional, esPortada);
 
             registrarAnimacionEnHistorial(context, combinacion);
 
             const elemNombre = combinacion.elementoVisual ? combinacion.elementoVisual.nombre : 'Holograma Conceptual 3D';
             const zonaNombre = combinacion.zonaElemento ? combinacion.zonaElemento.etiqueta : 'Corona Superior';
+            const etiquetaModoTexto = esPortada ? 'Portada con Texto Animado' : 'Diapositiva Interna • 100% Elementos Visuales (Cero Texto)';
             const etiquetaPython = (pythonCoreoOpcional && pythonCoreoOpcional.recursoVisualPython && pythonCoreoOpcional.recursoVisualPython.archivoRelativo)
                 ? ` • Gráfica Python: ${pythonCoreoOpcional.recursoVisualPython.generadoCon}`
                 : '';
             const nombreCompuesto = `${combinacion.arquetipo.nombre} — [${combinacion.etiquetaCoreografia}]`;
-            const descripcionCompuesta = `${combinacion.arquetipo.descripcion} Elemento AR: ${elemNombre} (${zonaNombre})${etiquetaPython} • Disposición: ${combinacion.disposicion.etiqueta} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
+            const descripcionCompuesta = `${etiquetaModoTexto} • Elemento AR: ${elemNombre} (${zonaNombre})${etiquetaPython} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
 
             return {
                 codigoAnimacion: codigo,
+                esPortada,
+                mostrarTextoEnAR: esPortada,
                 varianteIndex: offset,
                 arquetipoIndice: combinacion.arquetipo.indice,
                 nombreVariante: nombreCompuesto,
@@ -2618,6 +2694,8 @@
         // el contenido de la diapositiva, generar la textura Matplotlib/Pillow y combinarla con la escena 3D WebAR.
         static async generarAnimacionHibridaPython3D(context, descripcionConfirmada, varianteIndex = 0) {
             const offset = typeof varianteIndex === 'number' && varianteIndex >= 0 ? varianteIndex : 0;
+            const esPortada = esDiapositivaPortada(context, null);
+            const targetIdx = esPortada ? 0 : Math.max(1, (context && typeof context.targetIndex === 'number') ? context.targetIndex : 1);
             let pythonCoreo = null;
 
             if (typeof fetch === 'function') {
@@ -2632,7 +2710,8 @@
                             descripcionConfirmada: descripcionConfirmada || (context && context.analisisSistema) || '',
                             conceptosClave: (context && context.conceptosClave) || [],
                             cifrasDetectadas: (context && context.cifrasDetectadas) || [],
-                            targetIndex: (context && typeof context.targetIndex === 'number') ? context.targetIndex : 0,
+                            targetIndex: targetIdx,
+                            esPortada,
                             varianteIndex: offset
                         })
                     });

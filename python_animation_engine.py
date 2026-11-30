@@ -6,25 +6,16 @@ python_animation_engine.py
 Motor Contextual Híbrido de Animaciones 3D/AR y Generación Procedural en Python
 para el Sistema de Realidad Virtual (WebAR / MindAR / Three.js / A-Frame) - UABC.
 
-Funciones principales:
-1. Recibe el análisis de texto de cada diapositiva (título, cuerpo, palabras clave,
-   cifras, orden de lámina y targetIndex del archivo .mind).
-2. Clasifica semánticamente el contenido en una de las 5 categorías temáticas:
-   - 'finanzas_metricas'   : Finanzas, métricas o porcentajes
-   - 'tecnologia_redes_ia' : Tecnología, redes, nube o IA
-   - 'procesos_operacion'  : Procesos, industria o logística
-   - 'seguridad_normas'    : Seguridad, normas o auditoría
-   - 'ciencia_educacion'   : Conceptos teóricos, educación, ciencia o salud
-3. Mantiene un historial persistente de presentación (Modelos_AR/python_presentation_history.json)
-   sincronizado con diapositivas.json para garantizar que dos diapositivas consecutivas
-   NUNCA repitan el mismo elemento 3D, paleta de colores, dirección de entrada ni
-   patrón de movimiento.
-4. Genera recursos visuales dinámicos reales en Python (PNG holográfico de alta
-   resolución renderizado con Matplotlib / Pillow guardado en Modelos_AR/python_assets/
-   + DataURI embebido) con gráficas, diagramas de red, engranajes, escudos de auditoría
-   o estructuras orbitales según el tema y las cifras de la lámina.
-5. Devuelve una estructura JSON completa de coreografía 3D/AR + código A-Frame listo
-   para ser instanciado y aislado por targetIndex en el visor WebAR (camara.html / app.js).
+REGLA VISUAL ESTRICTA (PORTADA vs. DIAPOSITIVAS INTERNAS):
+- Portada (targetIndex == 0 / primera diapositiva):
+  Permite elementos de texto animados (título principal y subtítulo de bienvenida)
+  acompañados de su animación de entrada limpia.
+- Demás diapositivas (targetIndex > 0 / diapositivas internas):
+  CERO TEXTO en la escena AR. Fuerza los campos de texto de la animación a vacío/nulo,
+  omite por completo cualquier nodo <a-text>, título, etiqueta, letrero o número
+  escrito tanto en la geometría 3D como en las texturas Matplotlib/Pillow. El texto
+  extraído de la diapositiva se utiliza exclusivamente como entrada de análisis
+  semántico en Python para decidir qué objeto 3D y visualización pura proyectar.
 ==============================================================================
 """
 
@@ -33,15 +24,13 @@ import re
 import sys
 import io
 import json
-import math
 import time
 import base64
 import hashlib
 import unicodedata
 
-# Intentar importar Pillow y Matplotlib para generación de texturas holográficas en Python
 try:
-    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    from PIL import Image, ImageDraw
     HAS_PILLOW = True
 except Exception:
     HAS_PILLOW = False
@@ -81,6 +70,27 @@ def normalizar_minusculas(texto: str) -> str:
 def hash_deterministico(texto: str) -> int:
     digest = hashlib.sha256(str(texto or "diapositiva_uabc").encode("utf-8")).hexdigest()
     return int(digest[:8], 16)
+
+
+def determinar_es_portada(payload: dict) -> bool:
+    """
+    Determina si la diapositiva corresponde a la portada (targetIndex == 0 / primera diapositiva).
+    Todas las demás diapositivas (targetIndex > 0) se tratan como diapositivas internas (CERO TEXTO).
+    """
+    if "esPortada" in payload and payload["esPortada"] is not None:
+        return bool(payload["esPortada"])
+
+    if "targetIndex" in payload and payload["targetIndex"] is not None:
+        try:
+            return int(payload["targetIndex"]) == 0
+        except Exception:
+            pass
+
+    nombre_diap = normalizar_minusculas(payload.get("nombreDiapositiva") or "")
+    id_diap = str(payload.get("id") or "").strip()
+    if id_diap == "1" or re.search(r"\b(portada|diapositiva\s*1|lamina\s*1|slide\s*1)\b", nombre_diap):
+        return True
+    return False
 
 
 # ==============================================================================
@@ -316,13 +326,13 @@ ELEMENTOS_3D_TEMATICOS = [
     {
         "id": "elem_finanzas_barras_flecha",
         "categoriaId": "finanzas_metricas",
-        "nombre": "Gráfica de Barras 3D Ascendente y Flecha de Crecimiento Python",
+        "nombre": "Gráfica de Barras 3D Ascendente y Flecha Tridimensional",
         "subtipo": "barras_flecha"
     },
     {
         "id": "elem_finanzas_anillos_kpi",
         "categoriaId": "finanzas_metricas",
-        "nombre": "Anillos Dinámicos de Porcentaje 3D y Prisma KPI Python",
+        "nombre": "Anillos Dinámicos de Progreso 3D y Prisma de Crecimiento",
         "subtipo": "anillos_porcentaje"
     },
     {
@@ -334,19 +344,19 @@ ELEMENTOS_3D_TEMATICOS = [
     {
         "id": "elem_tech_esfera_particulas",
         "categoriaId": "tecnologia_redes_ia",
-        "nombre": "Esfera Orbital Cibernética y Flujo de Partículas de Datos",
+        "nombre": "Esfera Orbital Cibernética y Flujo de Partículas Dinámicas",
         "subtipo": "esfera_flujo_datos"
     },
     {
         "id": "elem_procesos_engranajes",
         "categoriaId": "procesos_operacion",
-        "nombre": "Engranajes 3D Animados en Sincronía Industrial",
+        "nombre": "Engranajes 3D Sincronizados Girando en Movimiento",
         "subtipo": "engranajes_sincronizados"
     },
     {
         "id": "elem_procesos_ensamblaje",
         "categoriaId": "procesos_operacion",
-        "nombre": "Bloques Modulares Ensamblándose con Conectores Paso a Paso",
+        "nombre": "Bloques Geométricos 3D Ensamblándose y Conectores Secuenciales",
         "subtipo": "bloques_ensamblaje"
     },
     {
@@ -358,19 +368,19 @@ ELEMENTOS_3D_TEMATICOS = [
     {
         "id": "elem_seguridad_boveda_sello",
         "categoriaId": "seguridad_normas",
-        "nombre": "Domo de Auditoría y Anillo Validador de Normatividad",
+        "nombre": "Domo de Protección y Anillos Concéntricos de Seguridad",
         "subtipo": "validador_auditoria"
     },
     {
         "id": "elem_ciencia_atomo_orbital",
         "categoriaId": "ciencia_educacion",
-        "nombre": "Estructura Molecular/Orbital 3D con Electrones en Movimiento",
+        "nombre": "Estructura Molecular/Atómica 3D en Rotación con Electrones",
         "subtipo": "atomo_molecular"
     },
     {
         "id": "elem_ciencia_capas_z",
         "categoriaId": "ciencia_educacion",
-        "nombre": "Tarjetas Desplegables en Profundidad Z y Emblema Conceptual",
+        "nombre": "Ondas Armónicas y Capas Geométricas Desplegables en Eje Z",
         "subtipo": "capas_profundidad_z"
     }
 ]
@@ -379,38 +389,38 @@ ZONAS_ELEMENTO_VISUAL = [
     {
         "id": "zona_corona_superior",
         "etiqueta": "Corona Superior en Relieve 3D sobre el Marcador",
-        "pos": [0.0, 3.38, 1.08],
+        "pos": [0.0, 2.85, 1.05],
         "rot": [6, 0, 0],
-        "escala": [1.05, 1.05, 1.05],
-        "panelPythonPos": [2.52, 2.72, 1.05],
-        "panelPythonRot": [4, -18, 0]
+        "escala": [1.18, 1.18, 1.18],
+        "panelPythonPos": [0.0, 0.62, 0.92],
+        "panelPythonRot": [0, 0, 0]
     },
     {
         "id": "zona_flanco_izquierdo_alto",
-        "etiqueta": "Flanco Superior Izquierdo Flotante en Paralelo",
-        "pos": [-2.42, 2.75, 1.12],
+        "etiqueta": "Flanco Izquierdo Flotante en Paralelo",
+        "pos": [-2.25, 1.65, 1.08],
         "rot": [6, 18, 0],
-        "escala": [0.96, 0.96, 0.96],
-        "panelPythonPos": [2.42, 2.75, 1.12],
+        "escala": [1.15, 1.15, 1.15],
+        "panelPythonPos": [2.25, 1.65, 1.08],
         "panelPythonRot": [6, -18, 0]
     },
     {
         "id": "zona_flanco_derecho_alto",
-        "etiqueta": "Flanco Superior Derecho Flotante en Paralelo",
-        "pos": [2.42, 2.75, 1.12],
+        "etiqueta": "Flanco Derecho Flotante en Paralelo",
+        "pos": [2.25, 1.65, 1.08],
         "rot": [6, -18, 0],
-        "escala": [0.96, 0.96, 0.96],
-        "panelPythonPos": [-2.42, 2.75, 1.12],
+        "escala": [1.15, 1.15, 1.15],
+        "panelPythonPos": [-2.25, 1.65, 1.08],
         "panelPythonRot": [6, 18, 0]
     },
     {
         "id": "zona_relieve_frontal_bajo",
-        "etiqueta": "Podio Frontal en Relieve Z Delante de la Plataforma",
-        "pos": [0.0, -1.55, 1.52],
-        "rot": [-10, 0, 0],
-        "escala": [0.94, 0.94, 0.94],
-        "panelPythonPos": [-2.48, 2.72, 1.06],
-        "panelPythonRot": [4, 18, 0]
+        "etiqueta": "Nucleo Central en Relieve Z sobre la Plataforma",
+        "pos": [0.0, 0.65, 1.15],
+        "rot": [4, 0, 0],
+        "escala": [1.22, 1.22, 1.22],
+        "panelPythonPos": [0.0, 2.68, 0.96],
+        "panelPythonRot": [6, 0, 0]
     }
 ]
 
@@ -425,13 +435,11 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
     texto_total = f"{nombre_pres} {nombre_diap} {descripcion}"
     clean = normalizar_minusculas(texto_total)
 
-    # Extraer cifras y porcentajes reales
     texto_sin_res = re.sub(r"\b\d+\s*[x×]\s*\d+\s*px\b", "", texto_total, flags=re.I)
     texto_sin_res = re.sub(r"\(\d+%\)", "", texto_sin_res)
     hallazgos = re.findall(r"\b\d+(?:[.,]\d+)?%?", texto_sin_res)
     cifras = [c for c in hallazgos if c not in ("1", "2", "3", "4", "5")][:4]
 
-    # Extraer palabras clave principales si no vienen en el payload
     conceptos_entrada = payload.get("conceptosClave")
     if isinstance(conceptos_entrada, list) and len(conceptos_entrada) >= 2:
         conceptos = [normalizar_ascii(c)[:18] for c in conceptos_entrada if str(c).strip()][:6]
@@ -468,9 +476,9 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
     reglas_categorias = [
         {
             "id": "finanzas_metricas",
-            "etiqueta": "Finanzas, Métricas y Porcentajes",
+            "etiqueta": "Finanzas, Métricas y Crecimiento",
             "modoCoreografia": "metricas_datos",
-            "etiquetaCoreografia": "Métricas, Cifras e Indicadores Progresivos",
+            "etiquetaCoreografia": "Métricas, Barras 3D Ascendentes y Anillos de Progreso",
             "keywords": [
                 "finanzas", "financiero", "ventas", "metrica", "metricas", "crecimiento",
                 "contabilidad", "contaduria", "costo", "costos", "presupuesto", "balance",
@@ -483,7 +491,7 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
             "id": "tecnologia_redes_ia",
             "etiqueta": "Tecnología, Redes, Nube e Inteligencia Artificial",
             "modoCoreografia": "procesos_secuencias",
-            "etiquetaCoreografia": "Red de Nodos Interconectados y Pulsos de Datos",
+            "etiquetaCoreografia": "Red de Nodos Interconectados y Pulsos de Energía",
             "keywords": [
                 "tecnologia", "redes", "nube", "cloud", "software", "inteligencia",
                 "artificial", "sistema", "sistemas", "programacion", "codigo",
@@ -494,9 +502,9 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
         },
         {
             "id": "procesos_operacion",
-            "etiqueta": "Procesos, Industria, Operación y Logística",
+            "etiqueta": "Procesos, Operación, Logística e Industria",
             "modoCoreografia": "procesos_secuencias",
-            "etiquetaCoreografia": "Secuencia Escalonada (Stagger) y Engranajes de Flujo",
+            "etiquetaCoreografia": "Engranajes Sincronizados y Conectores Secuenciales",
             "keywords": [
                 "proceso", "procesos", "operacion", "operaciones", "logistica",
                 "industria", "industrial", "produccion", "cadena", "suministro",
@@ -509,7 +517,7 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
             "id": "seguridad_normas",
             "etiqueta": "Seguridad, Normas, Auditoría y Protección",
             "modoCoreografia": "comparativas_listas",
-            "etiquetaCoreografia": "Escaneo de Validación y Contraste Normativo",
+            "etiquetaCoreografia": "Escudo Holográfico 3D con Haz de Escaneo Vertical",
             "keywords": [
                 "seguridad", "norma", "normas", "normatividad", "auditoria", "proteccion",
                 "control", "calidad", "riesgo", "riesgos", "cumplimiento", "legal",
@@ -520,9 +528,9 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
         },
         {
             "id": "ciencia_educacion",
-            "etiqueta": "Conceptos Teóricos, Ciencia, Educación y Salud",
+            "etiqueta": "Ciencia, Educación, Salud y Conceptos Teóricos",
             "modoCoreografia": "conceptos_definiciones",
-            "etiquetaCoreografia": "Revelado Multicapa en Eje Z y Estructura Orbital",
+            "etiquetaCoreografia": "Estructura Orbital Molecular y Ondas Armónicas 3D",
             "keywords": [
                 "ciencia", "cientifico", "cientifica", "educacion", "salud", "teoria",
                 "teorico", "metodologia", "investigacion", "hipotesis", "experimento",
@@ -546,7 +554,6 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
     ranking.sort(key=lambda x: x["score"], reverse=True)
     ganador = ranking[0]
 
-    # Extraer valores numéricos normalizados (0-100) para graficación en Python
     seed = hash_deterministico(texto_total)
     valores_numericos = []
     for idx in range(4):
@@ -593,7 +600,6 @@ def cargar_historial_python() -> list:
         except Exception:
             pass
 
-    # Sincronizar también con diapositivas.json en disco para conocer las diapositivas activas
     if os.path.exists(DIAPOSITIVAS_JSON_PATH):
         try:
             with open(DIAPOSITIVAS_JSON_PATH, "r", encoding="utf-8") as f:
@@ -790,30 +796,31 @@ def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_
         "paleta": paleta_elegida,
         "direccion": direccion_elegida,
         "disposicion": disposicion_elegida,
-        "patron": patron_elegido,
+        "patron": patron_elegida_val(patron_elegido),
         "zona": zona_elegida,
         "firma": firma
     }
 
 
+def patron_elegida_val(p):
+    return p
+
+
 # ==============================================================================
-# 3. GENERADOR DE TEXTURAS Y GRÁFICAS HOLOGRÁFICAS CON PYTHON (MATPLOTLIB / PILLOW)
+# 3. GENERADOR DE TEXTURAS Y GRÁFICAS HOLOGRÁFICAS CON PYTHON (100% CERO TEXTO)
 # ==============================================================================
-def generar_textura_holografica_python(payload: dict, semantica: dict, combinacion: dict) -> dict:
+def generar_textura_holografica_python(payload: dict, semantica: dict, combinacion: dict, es_portada: bool) -> dict:
     """
-    Genera una imagen PNG transparente de alta resolución usando Matplotlib / Pillow
-    personalizada con el tema, las palabras clave y las cifras de la diapositiva.
-    Guarda el archivo en Modelos_AR/python_assets/ y devuelve tanto la ruta relativa
-    como el DataURI para proyección inmediata en WebAR.
+    Genera una visualización gráfica PNG de alta resolución usando Matplotlib / Pillow
+    SIN NINGÚN TEXTO, LETRA NI NÚMERO (100% formas, barras, nodos, radar u ondas puras)
+    para que en las diapositivas internas jamás aparezca texto pintado en la textura.
     """
     nombre_pres = normalizar_ascii(payload.get("nombrePresentacion") or "Presentacion")
     nombre_diap = normalizar_ascii(payload.get("nombreDiapositiva") or "Diapositiva")
     slug = re.sub(r"[^a-zA-Z0-9_-]+", "_", f"{nombre_pres}_{nombre_diap}").strip("_")
     pal = combinacion["paleta"]
     cat_id = semantica["categoriaId"]
-    conceptos = semantica["conceptosClave"]
     valores = semantica["valoresNumericos"]
-    cifras_txt = semantica["cifrasDetectadas"]
 
     filename = f"py_holo_{slug}_{combinacion['paleta']['id']}.png"
     abs_path = os.path.join(PYTHON_ASSETS_DIR, filename)
@@ -823,92 +830,80 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
 
     if HAS_MATPLOTLIB:
         try:
-            fig = plt.figure(figsize=(5.2, 3.1), dpi=130)
+            fig = plt.figure(figsize=(5.0, 3.0), dpi=130)
             fig.patch.set_facecolor(pal["hudBg"])
-            fig.patch.set_alpha(0.92)
+            fig.patch.set_alpha(0.90)
             ax = fig.add_subplot(111)
             ax.set_facecolor(pal["hudBg"])
 
             colores = [pal["primario"], pal["acento"], pal["secundario"], pal["contraste"]]
 
             if cat_id == "finanzas_metricas":
-                # Gráfica de barras + curva de tendencia ascendente generada con Matplotlib
-                x = np.arange(len(conceptos))
-                bars = ax.bar(x, valores, color=colores, width=0.52, edgecolor="#ffffff", linewidth=1.2, alpha=0.92)
-                ax.plot(x, [v + 6 for v in valores], color="#ffffff", marker="o", linewidth=2.2, linestyle="--")
-                ax.set_xticks(x)
-                ax.set_xticklabels([c[:10].upper() for c in conceptos], color="#ffffff", fontsize=8.5, fontweight="bold")
+                # Gráfica visual pura de barras ascendentes + curva luminosa (CERO TEXTO / CERO NÚMEROS)
+                x = np.arange(len(valores))
+                ax.bar(x, valores, color=colores, width=0.52, edgecolor="#ffffff", linewidth=1.5, alpha=0.92)
+                ax.plot(x, [v + 8 for v in valores], color="#ffffff", marker="o", markersize=8, linewidth=2.6, linestyle="-")
+                ax.scatter(x, [v + 8 for v in valores], s=140, c=colores, edgecolors="#ffffff", linewidths=1.8, zorder=5)
                 ax.set_ylim(0, 118)
-                for bar, txt in zip(bars, cifras_txt):
-                    ax.text(
-                        bar.get_x() + bar.get_width() / 2.0,
-                        bar.get_height() + 3,
-                        txt,
-                        ha="center", va="bottom", color="#ffffff", fontsize=8.5, fontweight="bold"
-                    )
-                ax.set_title(f"PYTHON ANALYTICS • {nombre_diap[:24].upper()}", color=pal["primario"], fontsize=9.5, fontweight="bold", pad=10)
+                ax.set_xticks([])
+                ax.set_yticks([])
 
             elif cat_id == "tecnologia_redes_ia":
-                # Topología de Red Neuronal / Nodos de IA en Matplotlib
-                angulos = np.linspace(0, 2 * np.pi, 6, endpoint=False)
-                nx = np.cos(angulos) * 0.75
-                ny = np.sin(angulos) * 0.65
+                # Topología de Red Neuronal / Nodos de IA (CERO TEXTO)
+                angulos = np.linspace(0, 2 * np.pi, 7, endpoint=False)
+                nx = np.cos(angulos) * 0.82
+                ny = np.sin(angulos) * 0.72
                 for i in range(len(nx)):
                     for j in range(i + 1, len(nx)):
-                        ax.plot([nx[i], nx[j]], [ny[i], ny[j]], color=pal["primario"], alpha=0.38, linewidth=1.3)
-                    ax.plot([0, nx[i]], [0, ny[i]], color=pal["acento"], alpha=0.75, linewidth=1.8)
-                ax.scatter(nx, ny, s=260, c=[colores[i % 4] for i in range(len(nx))], edgecolors="#ffffff", linewidths=1.5, zorder=4)
-                ax.scatter([0], [0], s=420, c=pal["primario"], edgecolors="#ffffff", linewidths=2.0, zorder=5)
-                for i, c in enumerate(conceptos[:4]):
-                    ax.text(nx[i] * 1.18, ny[i] * 1.18, c[:11].upper(), color="#ffffff", fontsize=8, fontweight="bold", ha="center", va="center")
-                ax.set_xlim(-1.25, 1.25)
-                ax.set_ylim(-1.1, 1.1)
+                        ax.plot([nx[i], nx[j]], [ny[i], ny[j]], color=pal["primario"], alpha=0.38, linewidth=1.4)
+                    ax.plot([0, nx[i]], [0, ny[i]], color=pal["acento"], alpha=0.82, linewidth=2.0)
+                ax.scatter(nx, ny, s=310, c=[colores[i % 4] for i in range(len(nx))], edgecolors="#ffffff", linewidths=1.8, zorder=4)
+                ax.scatter([0], [0], s=520, c=pal["primario"], edgecolors="#ffffff", linewidths=2.4, zorder=5)
+                ax.set_xlim(-1.15, 1.15)
+                ax.set_ylim(-1.05, 1.05)
                 ax.axis("off")
-                ax.set_title(f"PYTHON AI NETWORK • {conceptos[0][:18].upper()}", color=pal["primario"], fontsize=9.5, fontweight="bold")
 
             elif cat_id == "procesos_operacion":
-                # Diagrama de flujo secuencial / barras horizontales de progreso de etapas
-                y = np.arange(len(conceptos))
-                bars = ax.barh(y, valores, color=colores, height=0.52, edgecolor="#ffffff", linewidth=1.1)
-                ax.set_yticks(y)
-                ax.set_yticklabels([f"F{i+1}: {c[:9].upper()}" for i, c in enumerate(conceptos)], color="#ffffff", fontsize=8, fontweight="bold")
-                ax.set_xlim(0, 118)
-                for bar, txt in zip(bars, cifras_txt):
-                    ax.text(bar.get_width() + 3, bar.get_y() + bar.get_height() / 2.0, txt, va="center", color=pal["acento"], fontsize=8.5, fontweight="bold")
-                ax.set_title(f"PYTHON PROCESS FLOW • {nombre_diap[:22].upper()}", color=pal["acento"], fontsize=9.5, fontweight="bold")
+                # Diagrama geométrico de bloques de proceso escalonados y curva de flujo (CERO TEXTO)
+                y = np.arange(len(valores))
+                ax.barh(y, valores, color=colores, height=0.52, edgecolor="#ffffff", linewidth=1.4, alpha=0.92)
+                ax.plot(valores, y, color="#ffffff", marker="D", markersize=7, linewidth=2.2)
+                ax.set_xlim(0, 115)
+                ax.set_xticks([])
+                ax.set_yticks([])
 
             elif cat_id == "seguridad_normas":
-                # Radar / Escáner polar de cumplimiento y auditoría
+                # Radar / Escáner polar geométrico de anillos concéntricos sin etiquetas (CERO TEXTO)
                 fig.clf()
                 ax = fig.add_subplot(111, polar=True)
                 ax.set_facecolor(pal["hudBg"])
-                ang = np.linspace(0, 2 * np.pi, len(conceptos), endpoint=False).tolist()
+                ang = np.linspace(0, 2 * np.pi, len(valores), endpoint=False).tolist()
                 vals_cerrados = valores + [valores[0]]
                 ang_cerrados = ang + [ang[0]]
-                ax.plot(ang_cerrados, vals_cerrados, color=pal["primario"], linewidth=2.3)
-                ax.fill(ang_cerrados, vals_cerrados, color=pal["secundario"], alpha=0.35)
-                ax.set_xticks(ang)
-                ax.set_xticklabels([c[:10].upper() for c in conceptos], color="#ffffff", fontsize=8, fontweight="bold")
-                ax.set_ylim(0, 105)
+                ax.plot(ang_cerrados, vals_cerrados, color=pal["primario"], linewidth=2.6, marker="o", markersize=7)
+                ax.fill(ang_cerrados, vals_cerrados, color=pal["secundario"], alpha=0.38)
+                ax.set_xticks([])
+                ax.set_yticks([25, 50, 75, 100])
                 ax.set_yticklabels([])
-                ax.grid(color=pal["acento"], alpha=0.4)
-                ax.set_title(f"PYTHON AUDIT SHIELD • {conceptos[0][:16].upper()}", color=pal["primario"], fontsize=9.5, fontweight="bold", pad=12)
+                ax.grid(color=pal["acento"], alpha=0.45, linewidth=1.2)
 
             else:
-                # Ciencia / Educación / Teoría: Ondas armónicas y modelo orbital
-                t_arr = np.linspace(0, 4 * np.pi, 160)
+                # Ciencia / Educación / Teoría: Ondas armónicas interferentes puras (CERO TEXTO)
+                t_arr = np.linspace(0, 4 * np.pi, 180)
                 y1 = np.sin(t_arr) * (valores[0] / 100.0)
-                y2 = np.cos(t_arr * 0.8) * (valores[1] / 100.0)
-                ax.plot(t_arr, y1, color=pal["primario"], linewidth=2.4, label=conceptos[0][:12].upper())
-                ax.plot(t_arr, y2, color=pal["acento"], linewidth=2.0, linestyle="--", label=conceptos[1][:12].upper())
-                ax.fill_between(t_arr, y1, y2, color=pal["secundario"], alpha=0.20)
-                ax.legend(loc="upper right", facecolor=pal["badgeBg"], edgecolor=pal["primario"], labelcolor="#ffffff", fontsize=7.5)
-                ax.set_title(f"PYTHON SCIENTIFIC MODEL • {conceptos[0][:18].upper()}", color=pal["primario"], fontsize=9.5, fontweight="bold")
+                y2 = np.cos(t_arr * 0.85) * (valores[1] / 100.0)
+                y3 = np.sin(t_arr * 0.5 + 1.2) * (valores[2] / 110.0)
+                ax.plot(t_arr, y1, color=pal["primario"], linewidth=2.8)
+                ax.plot(t_arr, y2, color=pal["acento"], linewidth=2.2, linestyle="--")
+                ax.plot(t_arr, y3, color=pal["contraste"], linewidth=2.0)
+                ax.fill_between(t_arr, y1, y2, color=pal["secundario"], alpha=0.24)
+                ax.set_xticks([])
+                ax.set_yticks([])
 
             for spine in ax.spines.values():
                 spine.set_color(pal["primario"])
-                spine.set_linewidth(1.4)
-            ax.tick_params(colors="#cbd5e1", labelsize=7.5)
+                spine.set_linewidth(1.6)
+            ax.tick_params(bottom=False, left=False, labelbottom=False, labelleft=False)
 
             plt.tight_layout()
             buf = io.BytesIO()
@@ -922,13 +917,11 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
         try:
             img = Image.new("RGBA", (640, 380), (6, 21, 57, 235))
             draw = ImageDraw.Draw(img)
-            draw.rectangle([4, 4, 635, 375], outline=pal["primario"], width=4)
-            draw.text((28, 22), f"PYTHON AR ENGINE - {nombre_diap[:28].upper()}", fill=pal["primario"])
-            for idx, c in enumerate(conceptos[:4]):
+            draw.rectangle([6, 6, 633, 373], outline=pal["primario"], width=4)
+            for idx in range(4):
                 val = int(valores[idx])
-                y_top = 80 + idx * 68
-                draw.rectangle([32, y_top, 32 + int(val * 4.2), y_top + 36], fill=pal["secundario"], outline=pal["acento"], width=2)
-                draw.text((40, y_top + 10), f"{c.upper()} ({cifras_txt[idx]})", fill="#ffffff")
+                y_top = 45 + idx * 80
+                draw.rectangle([36, y_top, 36 + int(val * 5.2), y_top + 48], fill=pal["secundario"], outline=pal["acento"], width=3)
             buf = io.BytesIO()
             img.save(buf, format="PNG")
             png_bytes = buf.getvalue()
@@ -953,30 +946,13 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
 
 
 # ==============================================================================
-# 4. ENSAMBLADOR DE ESCENA 3D A-FRAME + PANEL HOLOGRÁFICO PYTHON
+# 4. ENSAMBLADOR DE ELEMENTOS 3D PUROS (SIN TEXTO EN DIAPOSITIVAS INTERNAS)
 # ==============================================================================
-def envolver_lineas(texto: str, max_chars: int, max_lineas: int) -> list:
-    limpio = re.sub(r'["\'<>]', "", normalizar_ascii(texto)).strip()
-    if not limpio:
-        return ["Presentacion Interactiva", "Motor Hibrido Python + WebAR", "FCA - UABC"]
-    palabras = limpio.split()
-    lineas, actual = [], ""
-    for p in palabras:
-        cand = f"{actual} {p}".strip() if actual else p
-        if len(cand) <= max_chars:
-            actual = cand
-        else:
-            if actual:
-                lineas.append(actual)
-            actual = p[:max_chars]
-            if len(lineas) >= max_lineas - 1:
-                break
-    if actual and len(lineas) < max_lineas:
-        lineas.append(actual)
-    return lineas[:max_lineas]
-
-
-def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict) -> str:
+def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool) -> str:
+    """
+    Construye el objeto 3D procedural temático referente al contenido de la lámina.
+    Si es_portada es False (targetIndex > 0), NO incluye absolutamente ningún <a-text>.
+    """
     pal = combinacion["paleta"]
     patron = combinacion["patron"]
     elem = combinacion["elementoVisual"]
@@ -984,129 +960,128 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict) -> s
     zx, zy, zz = zona["pos"]
     rx, ry, rz = zona["rot"]
     sx, sy, sz = zona["escala"]
-    conceptos = semantica["conceptosClave"]
-    cifras = semantica["cifrasDetectadas"]
-    c1 = normalizar_ascii(conceptos[0] if conceptos else "CONCEPTO").upper()[:14]
-    c2 = normalizar_ascii(conceptos[1] if len(conceptos) > 1 else "ANALISIS").upper()[:14]
-    cifra0 = normalizar_ascii(cifras[0] if cifras else "+95%")[:8]
     uid_elem = f"py_elem_{elem['id']}_{(semantica['seed'] % 9000) + 1000}"
 
     sub = elem["subtipo"]
     if sub == "barras_flecha":
         geom = f"""
-        <a-box width="1.95" height="0.06" depth="0.45" position="0 -0.42 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.6"></a-box>
-        <a-box width="0.24" height="0.44" depth="0.22" position="-0.62 -0.18 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"
-            animation="property: scale; from: 1 0.25 1; to: 1 1.15 1; dir: alternate; dur: {patron['durBase']}; delay: 0; loop: true; easing: {patron['id']}"></a-box>
-        <a-box width="0.24" height="0.64" depth="0.22" position="-0.21 -0.08 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
-            animation="property: scale; from: 1 0.3 1; to: 1 1.2 1; dir: alternate; dur: {patron['durBase']}; delay: 240; loop: true; easing: {patron['id']}"></a-box>
-        <a-box width="0.24" height="0.86" depth="0.22" position="0.21 0.03 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"
-            animation="property: scale; from: 1 0.35 1; to: 1 1.25 1; dir: alternate; dur: {patron['durBase']}; delay: 480; loop: true; easing: {patron['id']}"></a-box>
-        <a-box width="0.24" height="1.08" depth="0.22" position="0.62 0.14 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.25"
-            animation="property: scale; from: 1 0.4 1; to: 1 1.3 1; dir: alternate; dur: {patron['durBase']}; delay: 720; loop: true; easing: {patron['id']}"></a-box>
-        <a-entity position="0 0.32 0.18" rotation="0 0 28"
-            animation="property: position; from: -0.15 0.22 0.18; to: 0.18 0.46 0.24; dir: alternate; dur: 1550; loop: true; easing: easeInOutSine">
-            <a-cylinder radius="0.038" height="1.45" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-cylinder>
-            <a-cone radius-bottom="0.12" radius-top="0" height="0.26" position="0.76 0 0" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-cone>
-        </a-entity>
-        <a-text value="{cifra0} | {c1}" align="center" color="#ffffff" width="2.4" position="0 -0.62 0.08"></a-text>"""
+        <a-box width="2.05" height="0.07" depth="0.5" position="0 -0.42 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.7"></a-box>
+        <a-box width="0.26" height="0.46" depth="0.24" position="-0.64 -0.18 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"
+            animation="property: scale; from: 1 0.25 1; to: 1 1.18 1; dir: alternate; dur: {patron['durBase']}; delay: 0; loop: true; easing: {patron['id']}"></a-box>
+        <a-box width="0.26" height="0.68" depth="0.24" position="-0.21 -0.08 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
+            animation="property: scale; from: 1 0.3 1; to: 1 1.24 1; dir: alternate; dur: {patron['durBase']}; delay: 240; loop: true; easing: {patron['id']}"></a-box>
+        <a-box width="0.26" height="0.88" depth="0.24" position="0.21 0.03 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"
+            animation="property: scale; from: 1 0.35 1; to: 1 1.28 1; dir: alternate; dur: {patron['durBase']}; delay: 480; loop: true; easing: {patron['id']}"></a-box>
+        <a-box width="0.26" height="1.12" depth="0.24" position="0.64 0.14 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.25"
+            animation="property: scale; from: 1 0.4 1; to: 1 1.34 1; dir: alternate; dur: {patron['durBase']}; delay: 720; loop: true; easing: {patron['id']}"></a-box>
+        <a-entity position="0 0.36 0.2" rotation="0 0 28"
+            animation="property: position; from: -0.16 0.22 0.2; to: 0.2 0.5 0.26; dir: alternate; dur: 1550; loop: true; easing: easeInOutSine">
+            <a-cylinder radius="0.042" height="1.52" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-cylinder>
+            <a-cone radius-bottom="0.13" radius-top="0" height="0.28" position="0.8 0 0" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-cone>
+        </a-entity>"""
     elif sub == "anillos_porcentaje":
         geom = f"""
-        <a-torus radius="0.58" radius-tubular="0.042" arc="290" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35"
-            animation="property: rotation; to: 0 0 360; dur: 5400; loop: true; easing: linear"></a-torus>
-        <a-torus radius="0.42" radius-tubular="0.034" arc="230" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.25"
-            animation="property: rotation; to: 0 0 -360; dur: 4100; loop: true; easing: linear"></a-torus>
-        <a-octahedron radius="0.2" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3"
-            animation="property: scale; from: 0.85 0.85 0.85; to: 1.22 1.22 1.22; dir: alternate; dur: 1300; loop: true"></a-octahedron>
-        <a-text value="{cifra0}" align="center" color="#ffffff" width="3.1" position="0 0 0.24"></a-text>
-        <a-text value="KPI: {c1}" align="center" color="{pal['acento']}" width="2.35" position="0 -0.74 0.08"></a-text>"""
+        <a-torus radius="0.64" radius-tubular="0.046" arc="295" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35"
+            animation="property: rotation; to: 0 0 360; dur: 5200; loop: true; easing: linear"></a-torus>
+        <a-torus radius="0.46" radius-tubular="0.038" arc="235" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.25"
+            animation="property: rotation; to: 0 0 -360; dur: 3900; loop: true; easing: linear"></a-torus>
+        <a-torus radius="0.3" radius-tubular="0.028" arc="180" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.2"
+            animation="property: rotation; to: 360 0 0; dur: 4500; loop: true; easing: linear"></a-torus>
+        <a-octahedron radius="0.2" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"
+            animation="property: scale; from: 0.82 0.82 0.82; to: 1.26 1.26 1.26; dir: alternate; dur: 1300; loop: true"></a-octahedron>"""
     elif sub == "nodos_energia":
         geom = f"""
-        <a-icosahedron radius="0.28" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"
+        <a-icosahedron radius="0.3" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"
             animation="property: rotation; to: 360 360 0; dur: 5200; loop: true; easing: linear"></a-icosahedron>
-        <a-cylinder radius="0.018" height="1.35" rotation="0 0 60" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-cylinder>
-        <a-cylinder radius="0.018" height="1.35" rotation="0 0 -60" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-cylinder>
-        <a-sphere radius="0.12" position="-0.58 0.34 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
-        <a-sphere radius="0.12" position="0.58 0.34 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
-        <a-sphere radius="0.12" position="-0.58 -0.34 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
-        <a-sphere radius="0.12" position="0.58 -0.34 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
-        <a-sphere radius="0.075" position="0 0 0.08" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.8"
-            animation="property: position; from: -0.58 -0.34 0.08; to: 0.58 0.34 0.08; dir: alternate; dur: 950; loop: true; easing: easeInOutSine"></a-sphere>
-        <a-text value="RED IA | {c1}" align="center" color="{pal['primario']}" width="2.4" position="0 -0.68 0.08"></a-text>"""
+        <a-cylinder radius="0.02" height="1.42" rotation="0 0 60" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-cylinder>
+        <a-cylinder radius="0.02" height="1.42" rotation="0 0 -60" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-cylinder>
+        <a-cylinder radius="0.02" height="1.42" rotation="0 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-cylinder>
+        <a-sphere radius="0.13" position="-0.62 0.36 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.13" position="0.62 0.36 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.13" position="-0.62 -0.36 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.13" position="0.62 -0.36 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.08" position="0 0 0.08" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.8"
+            animation="property: position; from: -0.62 -0.36 0.08; to: 0.62 0.36 0.08; dir: alternate; dur: 950; loop: true; easing: easeInOutSine"></a-sphere>
+        <a-sphere radius="0.08" position="0 0 0.08" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.8"
+            animation="property: position; from: -0.62 0.36 0.08; to: 0.62 -0.36 0.08; dir: alternate; dur: 1100; delay: 280; loop: true; easing: easeInOutSine"></a-sphere>"""
     elif sub == "esfera_flujo_datos":
         geom = f"""
-        <a-sphere radius="0.5" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1; wireframe: true"
-            animation="property: rotation; to: 0 360 360; dur: 7500; loop: true; easing: linear"></a-sphere>
-        <a-torus radius="0.66" radius-tubular="0.018" rotation="55 25 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"
+        <a-sphere radius="0.54" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; wireframe: true"
+            animation="property: rotation; to: 0 360 360; dur: 7200; loop: true; easing: linear"></a-sphere>
+        <a-torus radius="0.7" radius-tubular="0.02" rotation="55 25 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"
             animation="property: rotation; to: 415 385 0; dur: 4600; loop: true; easing: linear"></a-torus>
-        <a-entity animation="property: rotation; to: 0 -360 0; dur: 3200; loop: true; easing: linear">
-            <a-box width="0.11" height="0.11" depth="0.11" position="0.68 0.12 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.5"></a-box>
-            <a-box width="0.11" height="0.11" depth="0.11" position="-0.68 -0.12 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.5"></a-box>
-        </a-entity>
-        <a-text value="CLOUD | {c1}" align="center" color="#ffffff" width="2.4" position="0 -0.76 0.08"></a-text>"""
+        <a-entity animation="property: rotation; to: 0 -360 0; dur: 3100; loop: true; easing: linear">
+            <a-box width="0.12" height="0.12" depth="0.12" position="0.72 0.14 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.5"></a-box>
+            <a-box width="0.12" height="0.12" depth="0.12" position="-0.72 -0.14 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.5"></a-box>
+            <a-box width="0.12" height="0.12" depth="0.12" position="0 0.16 0.72" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-box>
+        </a-entity>"""
     elif sub == "engranajes_sincronizados":
         geom = f"""
-        <a-entity position="-0.38 0.05 0" animation="property: rotation; to: 0 0 -360; dur: 5200; loop: true; easing: linear">
-            <a-torus radius="0.34" radius-tubular="0.065" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-torus>
-            <a-box width="0.86" height="0.11" depth="0.09" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.11" height="0.86" depth="0.09" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+        <a-entity position="-0.4 0.05 0" animation="property: rotation; to: 0 0 -360; dur: 5000; loop: true; easing: linear">
+            <a-torus radius="0.36" radius-tubular="0.07" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-torus>
+            <a-box width="0.9" height="0.12" depth="0.1" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.12" height="0.9" depth="0.1" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.9" height="0.12" depth="0.1" rotation="0 0 45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.9" height="0.12" depth="0.1" rotation="0 0 -45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
         </a-entity>
-        <a-entity position="0.39 -0.08 0" animation="property: rotation; to: 0 0 360; dur: 5200; loop: true; easing: linear">
-            <a-torus radius="0.28" radius-tubular="0.055" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.25"></a-torus>
-            <a-box width="0.72" height="0.095" depth="0.08" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.095" height="0.72" depth="0.08" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-        </a-entity>
-        <a-text value="PROCESO | {c1}" align="center" color="#ffffff" width="2.4" position="0 -0.68 0.08"></a-text>"""
+        <a-entity position="0.41 -0.08 0" animation="property: rotation; to: 0 0 360; dur: 5000; loop: true; easing: linear">
+            <a-torus radius="0.3" radius-tubular="0.06" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.25"></a-torus>
+            <a-box width="0.76" height="0.1" depth="0.09" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.1" height="0.76" depth="0.09" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.76" height="0.1" depth="0.09" rotation="0 0 45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.76" height="0.1" depth="0.09" rotation="0 0 -45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+        </a-entity>"""
     elif sub == "bloques_ensamblaje":
         geom = f"""
-        <a-box width="0.38" height="0.32" depth="0.28" position="-0.56 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15"
-            animation="property: position; from: -0.82 0 0; to: -0.44 0 0; dir: alternate; dur: 1350; loop: true; easing: easeInOutCubic"></a-box>
-        <a-box width="0.38" height="0.32" depth="0.28" position="0 0.08 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
-            animation="property: position; from: 0 0.36 0; to: 0 0 0; dir: alternate; dur: 1350; delay: 220; loop: true; easing: easeInOutCubic"></a-box>
-        <a-box width="0.38" height="0.32" depth="0.28" position="0.56 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.15"
-            animation="property: position; from: 0.82 0 0; to: 0.44 0 0; dir: alternate; dur: 1350; delay: 440; loop: true; easing: easeInOutCubic"></a-box>
-        <a-text value="OPERACION | {c1}" align="center" color="{pal['acento']}" width="2.4" position="0 -0.58 0.08"></a-text>"""
+        <a-box width="0.4" height="0.34" depth="0.3" position="-0.58 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15"
+            animation="property: position; from: -0.86 0 0; to: -0.44 0 0; dir: alternate; dur: 1350; loop: true; easing: easeInOutCubic"></a-box>
+        <a-box width="0.4" height="0.34" depth="0.3" position="0 0.1 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
+            animation="property: position; from: 0 0.4 0; to: 0 0 0; dir: alternate; dur: 1350; delay: 220; loop: true; easing: easeInOutCubic"></a-box>
+        <a-box width="0.4" height="0.34" depth="0.3" position="0.58 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.15"
+            animation="property: position; from: 0.86 0 0; to: 0.44 0 0; dir: alternate; dur: 1350; delay: 440; loop: true; easing: easeInOutCubic"></a-box>
+        <a-cylinder radius="0.03" height="1.75" rotation="0 0 90" position="0 -0.28 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.3"></a-cylinder>"""
     elif sub == "escudo_haz_vertical":
         geom = f"""
-        <a-cylinder radius="0.52" height="0.08" segments-radial="6" rotation="90 0 0"
+        <a-cylinder radius="0.56" height="0.09" segments-radial="6" rotation="90 0 0"
             material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.85; opacity: 0.88; transparent: true"></a-cylinder>
-        <a-torus radius="0.54" radius-tubular="0.032" segments-tubular="6"
+        <a-torus radius="0.58" radius-tubular="0.036" segments-tubular="6"
             material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-torus>
-        <a-box width="1.18" height="0.045" depth="0.16" position="0 0.42 0.09"
+        <a-octahedron radius="0.24" position="0 0 0.08" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3"
+            animation="property: rotation; to: 0 360 0; dur: 4400; loop: true; easing: linear"></a-octahedron>
+        <a-box width="1.24" height="0.05" depth="0.18" position="0 0.44 0.1"
             material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.8; opacity: 0.92; transparent: true"
-            animation="property: position; from: 0 -0.44 0.09; to: 0 0.44 0.09; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine"></a-box>
-        <a-text value="VALIDADO | {c1}" align="center" color="#ffffff" width="2.4" position="0 -0.74 0.08"></a-text>"""
+            animation="property: position; from: 0 -0.46 0.1; to: 0 0.46 0.1; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine"></a-box>"""
     elif sub == "validador_auditoria":
         geom = f"""
-        <a-dodecahedron radius="0.46" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; wireframe: true"
+        <a-dodecahedron radius="0.5" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; wireframe: true"
             animation="property: rotation; to: 360 -360 0; dur: 7000; loop: true; easing: linear"></a-dodecahedron>
-        <a-ring radius-inner="0.54" radius-outer="0.64" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.35; side: double"
-            animation="property: scale; from: 0.9 0.9 0.9; to: 1.12 1.12 1.12; dir: alternate; dur: 1500; loop: true"></a-ring>
-        <a-text value="AUDITORIA | {c1}" align="center" color="{pal['secundario']}" width="2.4" position="0 -0.78 0.08"></a-text>"""
+        <a-ring radius-inner="0.58" radius-outer="0.68" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.35; side: double"
+            animation="property: scale; from: 0.9 0.9 0.9; to: 1.14 1.14 1.14; dir: alternate; dur: 1500; loop: true"></a-ring>
+        <a-box width="0.2" height="0.065" depth="0.065" position="-0.09 -0.04 0.12" rotation="0 0 -38" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-box>
+        <a-box width="0.36" height="0.065" depth="0.065" position="0.11 0.04 0.12" rotation="0 0 46" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-box>"""
     elif sub == "capas_profundidad_z":
         geom = f"""
-        <a-plane width="1.15" height="0.62" position="0 0 -0.22"
-            material="color: {pal['badgeBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.7; opacity: 0.75; transparent: true; side: double"
-            animation="property: position; from: 0 0 -0.34; to: 0 0.08 -0.14; dir: alternate; dur: 1900; delay: 0; loop: true; easing: easeInOutCubic">
-            <a-text value="{c2}" align="center" color="{pal['secundario']}" width="2.2" position="0 0.16 0.02"></a-text>
-        </a-plane>
-        <a-plane width="1.15" height="0.62" position="0 0 0.22"
-            material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.95; opacity: 0.9; transparent: true; side: double"
-            animation="property: position; from: 0 -0.06 0.16; to: 0 -0.1 0.38; dir: alternate; dur: 1900; delay: 420; loop: true; easing: easeInOutCubic">
-            <a-text value="{c1}" align="center" color="#ffffff" width="2.3" position="0 -0.12 0.02"></a-text>
-        </a-plane>"""
+        <a-ring radius-inner="0.38" radius-outer="0.58" position="0 0 -0.24"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1; opacity: 0.8; transparent: true; side: double"
+            animation="property: position; from: 0 0 -0.36; to: 0 0.08 -0.14; dir: alternate; dur: 1900; delay: 0; loop: true; easing: easeInOutCubic"></a-ring>
+        <a-ring radius-inner="0.28" radius-outer="0.46" position="0 0 0.0"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2; opacity: 0.85; transparent: true; side: double"
+            animation="property: position; from: 0 0 -0.06; to: 0 0 0.14; dir: alternate; dur: 1900; delay: 240; loop: true; easing: easeInOutCubic"></a-ring>
+        <a-octahedron radius="0.22" position="0 0 0.24"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"
+            animation="property: rotation; to: 360 360 0; dur: 4800; loop: true; easing: linear"></a-octahedron>"""
     else:
         geom = f"""
-        <a-sphere radius="0.21" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.45"
-            animation="property: scale; from: 0.9 0.9 0.9; to: 1.18 1.18 1.18; dir: alternate; dur: 1350; loop: true"></a-sphere>
+        <a-sphere radius="0.23" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.45"
+            animation="property: scale; from: 0.9 0.9 0.9; to: 1.2 1.2 1.2; dir: alternate; dur: 1350; loop: true"></a-sphere>
         <a-entity rotation="35 20 0" animation="property: rotation; to: 35 380 360; dur: 4200; loop: true; easing: linear">
-            <a-torus radius="0.58" radius-tubular="0.016" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.25"></a-torus>
-            <a-sphere radius="0.075" position="0.58 0 0" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.7"></a-sphere>
+            <a-torus radius="0.62" radius-tubular="0.018" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.25"></a-torus>
+            <a-sphere radius="0.08" position="0.62 0 0" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.7"></a-sphere>
         </a-entity>
         <a-entity rotation="-35 -20 60" animation="property: rotation; to: -35 -380 420; dur: 4800; loop: true; easing: linear">
-            <a-torus radius="0.58" radius-tubular="0.016" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.25"></a-torus>
-            <a-sphere radius="0.075" position="-0.58 0 0" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.7"></a-sphere>
-        </a-entity>
-        <a-text value="CIENCIA | {c1}" align="center" color="#ffffff" width="2.4" position="0 -0.78 0.08"></a-text>"""
+            <a-torus radius="0.62" radius-tubular="0.018" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.25"></a-torus>
+            <a-sphere radius="0.08" position="-0.62 0 0" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.7"></a-sphere>
+        </a-entity>"""
 
     return f"""
     <!-- ELEMENTO 3D TEMÁTICO GENERADO POR PYTHON ({elem['nombre']}) -->
@@ -1123,7 +1098,11 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict) -> s
     </a-entity>"""
 
 
-def construir_panel_holografico_python_html(recurso_python: dict, combinacion: dict, semantica: dict) -> str:
+def construir_panel_holografico_python_html(recurso_python: dict, combinacion: dict, semantica: dict, es_portada: bool) -> str:
+    """
+    Construye el panel holográfico con la visualización Matplotlib/Pillow generada por Python.
+    En diapositivas internas (es_portada == False) NO contiene ninguna etiqueta <a-text>.
+    """
     src_img = recurso_python.get("archivoRelativo") or recurso_python.get("dataUri") or ""
     if not src_img:
         return ""
@@ -1131,44 +1110,58 @@ def construir_panel_holografico_python_html(recurso_python: dict, combinacion: d
     zona = combinacion["zona"]
     px, py, pz = zona["panelPythonPos"]
     prx, pry, prz = zona["panelPythonRot"]
-    c1 = normalizar_ascii(semantica["conceptosClave"][0]).upper()[:16]
 
     return f"""
-    <!-- HOLOGRAMA DE VISUALIZACIÓN CIENTÍFICA / DATOS RENDERIZADO POR PYTHON (Matplotlib/Pillow) -->
+    <!-- HOLOGRAMA VISUAL CIENTÍFICO PURO RENDERIZADO POR PYTHON (Cero Texto) -->
     <a-entity id="python_holo_chart_{semantica['seed'] % 9999}" class="ar-python-hologram-panel"
         position="{px} {py} {pz}" rotation="{prx} {pry} {prz}"
         animation="property: position; from: {px} {round(py - 0.08, 2)} {pz}; to: {px} {round(py + 0.12, 2)} {round(pz + 0.06, 2)}; dir: alternate; dur: 2450; loop: true; easing: easeInOutSine">
-        <a-plane width="2.14" height="1.32" position="0 0 -0.02"
+        <a-plane width="2.24" height="1.38" position="0 0 -0.02"
             material="color: {pal['hudBg']}; opacity: 0.9; transparent: true; side: double"></a-plane>
-        <a-box width="2.18" height="0.035" depth="0.03" position="0 0.66 0"
+        <a-box width="2.28" height="0.038" depth="0.03" position="0 0.69 0"
             material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35"></a-box>
-        <a-box width="2.18" height="0.035" depth="0.03" position="0 -0.66 0"
+        <a-box width="2.28" height="0.038" depth="0.03" position="0 -0.69 0"
             material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-box>
-        <a-image src="{src_img}" width="2.04" height="1.18" position="0 0 0.015"></a-image>
-        <a-text value="PYTHON AR ENGINE | {c1}" align="center" color="{pal['primario']}" width="2.25" position="0 0.75 0.02"></a-text>
+        <a-image src="{src_img}" width="2.14" height="1.24" position="0 0 0.015"></a-image>
     </a-entity>"""
 
 
 def procesar_diapositiva_en_python(payload: dict) -> dict:
     """
     Punto de entrada principal del motor Python:
-    1. Clasifica semánticamente el texto de la diapositiva.
-    2. Consulta el historial anti-repetición de la presentación.
-    3. Genera la textura/gráfica holográfica con Matplotlib/Pillow en Modelos_AR/python_assets/.
-    4. Construye la estructura JSON de coreografía 3D/AR y los nodos A-Frame combinados.
+    - Si es_portada (targetIndex == 0): habilita textoAnimado (título principal y subtítulo de bienvenida).
+    - Si NO es portada (targetIndex > 0): fuerza textoAnimado = None, mostrarTextoEnAR = False y genera
+      exclusivamente objetos 3D y gráficos procedurales sin una sola letra ni etiqueta de texto.
     """
     offset = int(payload.get("varianteIndex") or 0)
-    target_index = int(payload.get("targetIndex") or 0)
+    es_portada = determinar_es_portada(payload)
+    target_index = 0 if es_portada else max(1, int(payload.get("targetIndex") or 1))
+
     semantica = clasificar_semantica_diapositiva(payload)
     combinacion = seleccionar_combinacion_unica_python(payload, semantica, offset)
-    recurso_python = generar_textura_holografica_python(payload, semantica, combinacion)
+    recurso_python = generar_textura_holografica_python(payload, semantica, combinacion, es_portada)
 
-    elemento_3d_html = construir_elemento_3d_tematico_html(semantica, combinacion)
-    panel_python_html = construir_panel_holografico_python_html(recurso_python, combinacion, semantica)
+    elemento_3d_html = construir_elemento_3d_tematico_html(semantica, combinacion, es_portada)
+    panel_python_html = construir_panel_holografico_python_html(recurso_python, combinacion, semantica, es_portada)
+
+    if es_portada:
+        nombre_pres = normalizar_ascii(payload.get("nombrePresentacion") or "Presentacion Interactiva")
+        nombre_diap = normalizar_ascii(payload.get("nombreDiapositiva") or "Portada")
+        texto_animado = {
+            "tituloPrincipal": f"Bienvenidos a {nombre_pres}",
+            "subtituloBienvenida": "  |  ".join(semantica["conceptosClave"][:4]),
+            "insigniaPortada": f"{nombre_diap.upper()} - {nombre_pres.upper()}"[:36]
+        }
+    else:
+        # REGLA ESTRICTA DE CERO TEXTO EN DIAPOSITIVAS INTERNAS (targetIndex > 0)
+        texto_animado = None
 
     coreografia_json = {
-        "motor": "PythonHybridWebAR_v1",
+        "motor": "PythonHybridWebAR_v2_ZeroTextInternal",
         "targetIndex": target_index,
+        "esPortada": es_portada,
+        "mostrarTextoEnAR": es_portada,
+        "textoAnimado": texto_animado,
         "categoriaTematica": semantica["categoriaId"],
         "etiquetaTema": semantica["etiquetaTema"],
         "modoCoreografia": semantica["modoCoreografia"],
