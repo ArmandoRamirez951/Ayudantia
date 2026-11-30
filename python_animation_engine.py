@@ -2075,16 +2075,41 @@ def construir_geometria_elemento_secundario(sec_id: str, slot: dict, idx: int, p
         data-secondary-id="{sec_id}"
         position="{x} {y} {z}"
         rotation="{rx} {ry} {rz}"
+        scale="1.12 1.12 1.12"
         animation="property: position; from: {x} {round(y - 0.12, 2)} {z}; to: {x} {round(y + 0.16, 2)} {round(z + 0.08, 2)}; dir: alternate; dur: {dur}; delay: {delay}; loop: true; easing: {easing}">
         {geom}
     </a-entity>"""
+
+
+def calibrar_materiales_pbr_realistas(html_str: str) -> str:
+    """
+    Convierte materiales sobre-saturados (emissiveIntensity > 0.65) en materiales PBR
+    físicamente realistas (metalness: 0.74; roughness: 0.22; emissiveIntensity: 0.28)
+    para que la iluminación direccional y puntual de Three.js proyecte volumen 3D real,
+    sombras, curvatura y reflejos especulares en lugar de colores planos 2D.
+    """
+    if not html_str:
+        return ""
+
+    def ajustar_mat(match: re.Match) -> str:
+        contenido = match.group(1)
+        contenido = re.sub(
+            r"emissiveIntensity\s*:\s*([0-9.]+)",
+            lambda m: f"emissiveIntensity: {min(0.36, round(float(m.group(1)) * 0.24, 2))}",
+            contenido
+        )
+        if "metalness" not in contenido and "wireframe: true" not in contenido:
+            contenido = contenido.rstrip("; ") + "; metalness: 0.74; roughness: 0.22"
+        return f'material="{contenido}"'
+
+    return re.sub(r'material="([^"]+)"', ajustar_mat, html_str)
 
 
 def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool, java_data: dict = None) -> str:
     """
     Ensambla la Micro-Escena 3D Compuesta Completa calibrada por Java + Python:
     1 Objeto Protagonista (Hero Object) + 3 Elementos Secundarios complementarios
-    + Rig de Telemetría Vernier y Nodos Conectores calculados por Java.
+    + Ensamblaje Mecánico/Científico Trigonométrico y Telemetría Vernier de Java 21.
     """
     pal = combinacion["paleta"]
     patron = combinacion["patron"]
@@ -2108,8 +2133,8 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_p
         slot = sec_slots[idx % len(sec_slots)]
         secundarios_html.append(construir_geometria_elemento_secundario(sec_id, slot, idx, pal, patron))
 
-    return f"""
-    <!-- MICRO-ESCENA 3D COMPUESTA (JAVA + PYTHON): HERO OBJECT ({hero['nombre']}) + {len(secundarios_html)} ELEMENTOS SECUNDARIOS -->
+    escena_bruta = f"""
+    <!-- MICRO-ESCENA 3D COMPUESTA (JAVA 21 + PYTHON 3.11): HERO OBJECT ({hero['nombre']}) + {len(secundarios_html)} ELEMENTOS SECUNDARIOS -->
     <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-composite-scene"
         data-python-generated="true"
         data-java-calibrated="{str(bool(j_ok)).lower()}"
@@ -2117,11 +2142,14 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_p
         data-visual-category="{hero['categoriaId']}"
         data-visual-zone="{disp['id']}"
         position="{hx} {hy} {hz}"
+        scale="1.26 1.26 1.26"
         animation="property: position; from: {round(hx + fx, 3)} {round(hy + fy, 3)} {round(hz + fz, 3)}; to: {round(hx + tx, 3)} {round(hy + ty, 3)} {round(hz + tz, 3)}; dir: alternate; dur: {patron['durBase']}; loop: true; easing: {patron['id']}">
         {hero_geom}
     </a-entity>
     {"".join(secundarios_html)}
     {java_rig_html}"""
+
+    return calibrar_materiales_pbr_realistas(escena_bruta)
 
 
 def construir_panel_holografico_python_html(recurso_python: dict, combinacion: dict, semantica: dict, es_portada: bool) -> str:

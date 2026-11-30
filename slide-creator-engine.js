@@ -2578,52 +2578,85 @@
             .replace(/\s+text="[^"]*"/gi, '');
     }
 
-    // Construye módulos geométricos 3D puros (sin texto) para las diapositivas internas (targetIndex > 0)
+    // Calibra los materiales A-Frame hacia sombreado físico PBR realista (metalness + roughness + emisión controlada)
+    // para que las luces direccionales y puntuales proyecten volumen 3D real, sombras y reflejos especulares.
+    function calibrarMaterialesPBRRealistasJS(htmlEscena) {
+        return String(htmlEscena || '').replace(/material="([^"]+)"/gi, (full, inner) => {
+            let ajustado = inner.replace(/emissiveIntensity\s*:\s*([0-9.]+)/gi, (m, valStr) => {
+                const v = parseFloat(valStr);
+                if (isNaN(v)) return m;
+                const nuevo = Math.min(0.38, Math.round(v * 0.25 * 100) / 100);
+                return `emissiveIntensity: ${nuevo}`;
+            });
+            if (!/metalness\s*:/i.test(ajustado) && !/wireframe\s*:\s*true/i.test(ajustado)) {
+                ajustado = ajustado.replace(/;\s*$/, '') + '; metalness: 0.74; roughness: 0.22';
+            }
+            return `material="${ajustado}"`;
+        });
+    }
+
+    // Construye un ensamblaje 3D articulado de alta densidad (sin texto) cuando se opera en modo local sin servidor Python
     function construirConstelacionGeometricaSinTexto(combinacion) {
-        const disp = combinacion.disposicion;
-        const dir = combinacion.direccion;
-        const ritmo = combinacion.ritmo;
         const pal = combinacion.paleta;
+        const ritmo = combinacion.ritmo;
         const colores = [pal.primario, pal.acento, pal.secundario, pal.contraste];
-        const primitivas = ['a-octahedron', 'a-dodecahedron', 'a-icosahedron', 'a-torus-knot'];
 
-        return disp.slots.map((slot, idx) => {
-            const [x, y, z] = slot.pos;
-            const [rx, ry, rz] = slot.rot;
-            const esIzquierda = x <= 0;
-            const mov = esIzquierda ? dir.cardOffsetLeft(x, y, z) : dir.cardOffsetRight(x, y, z);
-            const delay = idx * ritmo.staggerMs;
-            const dur = ritmo.durBase + idx * 180;
-            const col = colores[idx % colores.length];
-            const colSec = colores[(idx + 1) % colores.length];
-            const tagGeo = primitivas[idx % primitivas.length];
-            const extraAttr = tagGeo === 'a-torus-knot'
-                ? 'radius="0.28" radius-tubular="0.045" p="2" q="3"'
-                : 'radius="0.34"';
+        // 1. Doble Hélice Molecular Paramétrica de 10 Pares de Bases (Izquierda)
+        let heliceHtml = `<a-entity position="-1.55 -0.25 0.92" animation="property: rotation; to: 0 360 0; dur: 8800; loop: true; easing: linear">`;
+        for (let r = 0; r < 10; r++) {
+            const theta = r * (Math.PI / 4.2);
+            const ry = (-0.75 + r * 0.16).toFixed(3);
+            const x1 = (0.34 * Math.cos(theta)).toFixed(3);
+            const z1 = (0.34 * Math.sin(theta)).toFixed(3);
+            const x2 = (-0.34 * Math.cos(theta)).toFixed(3);
+            const z2 = (-0.34 * Math.sin(theta)).toFixed(3);
+            const rotY = (-theta * 180 / Math.PI).toFixed(2);
+            const cA = colores[r % colores.length];
+            const cB = colores[(r + 1) % colores.length];
+            heliceHtml += `
+            <a-sphere radius="0.068" position="${x1} ${ry} ${z1}" material="color: ${cA}; metalness: 0.72; roughness: 0.2; emissive: ${cA}; emissiveIntensity: 0.3"></a-sphere>
+            <a-sphere radius="0.068" position="${x2} ${ry} ${z2}" material="color: ${cB}; metalness: 0.72; roughness: 0.2; emissive: ${cB}; emissiveIntensity: 0.3"></a-sphere>
+            <a-cylinder radius="0.018" height="0.66" position="0 ${ry} 0" rotation="0 ${rotY} 90" material="color: #cbd5e1; metalness: 0.85; roughness: 0.2"></a-cylinder>`;
+        }
+        heliceHtml += `</a-entity>`;
 
-            return `
-    <!-- Satélite Geométrico 3D Puro #${idx + 1} (${disp.id} | Cero Texto) -->
-    <a-entity position="${mov.fromPos}" rotation="${rx} ${ry} ${rz}"
-        animation="property: position; from: ${mov.fromPos}; to: ${mov.toPos}; dir: alternate; dur: ${dur}; delay: ${delay}; loop: true; easing: ${ritmo.id}">
-        <a-ring radius-inner="0.48" radius-outer="0.56" material="color: ${col}; emissive: ${col}; emissiveIntensity: 1.25; side: double"
-            animation="property: rotation; to: 0 0 ${esIzquierda ? 360 : -360}; dur: ${3600 + idx * 500}; loop: true; easing: linear"></a-ring>
-        <${tagGeo} ${extraAttr} material="color: ${colSec}; emissive: ${colSec}; emissiveIntensity: 1.2; metalness: 0.8"
-            animation="property: rotation; to: 360 360 0; dur: ${4200 + idx * 450}; loop: true; easing: linear"></${tagGeo}>
-    </a-entity>`;
-        }).join('\n');
+        // 2. Balanza Analítica de Precisión y Astrolabio de 3 Ejes (Derecha)
+        const balanzaHtml = `
+        <a-entity position="1.55 -0.82 0.95" rotation="0 -18 0">
+            <a-cylinder radius="0.38" height="0.10" position="0 -0.55 0" material="color: #1e293b; metalness: 0.85; roughness: 0.2"></a-cylinder>
+            <a-cylinder radius="0.055" height="1.15" position="0 0.02 0" material="color: #94a3b8; metalness: 0.9; roughness: 0.15"></a-cylinder>
+            <a-sphere radius="0.09" position="0 0.62 0" material="color: ${pal.acento}; metalness: 0.85; roughness: 0.18"></a-sphere>
+            <a-entity position="0 0.62 0" animation="property: rotation; from: 0 0 -11; to: 0 0 11; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: easeInOutSine">
+                <a-cylinder radius="0.028" height="1.32" rotation="0 0 90" material="color: ${pal.acento}; metalness: 0.85; roughness: 0.2"></a-cylinder>
+                <a-cylinder radius="0.012" height="0.48" position="-0.62 -0.24 0" material="color: #e2e8f0; metalness: 0.8"></a-cylinder>
+                <a-cylinder radius="0.22" height="0.04" position="-0.62 -0.48 0" material="color: ${pal.primario}; metalness: 0.75; roughness: 0.2"></a-cylinder>
+                <a-dodecahedron radius="0.12" position="-0.62 -0.36 0" material="color: ${pal.primario}; metalness: 0.65; roughness: 0.2; emissive: ${pal.primario}; emissiveIntensity: 0.32"></a-dodecahedron>
+                <a-cylinder radius="0.012" height="0.48" position="0.62 -0.24 0" material="color: #e2e8f0; metalness: 0.8"></a-cylinder>
+                <a-cylinder radius="0.22" height="0.04" position="0.62 -0.48 0" material="color: ${pal.secundario}; metalness: 0.75; roughness: 0.2"></a-cylinder>
+                <a-octahedron radius="0.13" position="0.62 -0.35 0" material="color: ${pal.secundario}; metalness: 0.65; roughness: 0.2; emissive: ${pal.secundario}; emissiveIntensity: 0.32"></a-octahedron>
+            </a-entity>
+        </a-entity>`;
+
+        return `${heliceHtml}\n${balanzaHtml}`;
     }
 
     // Ensamblador maestro que construye la escena 3D completa única para la diapositiva
     // - Si es Portada (targetIndex === 0): incluye HUD de bienvenida y tarjetas animadas.
     // - Si NO es Portada (targetIndex > 0): aplica la regla estricta de CERO TEXTO en AR,
-    //   proyectando exclusivamente los elementos visuales 3D animados y hologramas gráficos de Python.
+    //   proyectando exclusivamente la micro-escena 3D articulada (Java 21 + Python 3.11) y hologramas gráficos.
     function ensamblarEscenaCoreografiadaUnica(datos, combinacion, pythonCoreo = null, esPortada = false) {
         const pal = combinacion.paleta;
         const uid = (combinacion.seed % 90000) + 10000;
         const rootId = `${combinacion.arquetipo.id}_${uid}`;
 
-        const escenarioRaw = construirEscenarioPorArquetipo(datos, combinacion);
-        const elementoVisualRaw = (pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml)
+        const tieneEscenaCompuestaPython = Boolean(
+            pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml
+        );
+
+        const escenarioRaw = (!esPortada && tieneEscenaCompuestaPython)
+            ? ''
+            : construirEscenarioPorArquetipo(datos, combinacion);
+        const elementoVisualRaw = tieneEscenaCompuestaPython
             ? pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml
             : construirElementoVisualTematico3D(datos, combinacion);
         const panelPythonRaw = (pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.panelHolograficoPythonHtml)
@@ -2636,7 +2669,7 @@
 
         const bloquesComplementariosHtml = esPortada
             ? `${construirTarjetasCoreografiadas(datos, combinacion)}\n${construirModuloCoreograficoInferior(datos, combinacion)}\n${construirPanelHUDCoreografiado(datos, combinacion)}`
-            : construirConstelacionGeometricaSinTexto(combinacion);
+            : (tieneEscenaCompuestaPython ? '' : construirConstelacionGeometricaSinTexto(combinacion));
 
         const elemId = combinacion.elementoVisual ? combinacion.elementoVisual.id : 'elem_ciencia_atomo_orbital';
         const zonaId = combinacion.zonaElemento ? combinacion.zonaElemento.id : 'zona_corona_superior';
@@ -2647,32 +2680,36 @@
 
         const escenaCompleta = `<a-entity id="${rootId}" data-anim-signature="${combinacion.firma}" data-choreography="${combinacion.modoCoreografia}" data-visual-element="${elemId}" data-visual-zone="${zonaId}"${attrPythonAsset}${attrZeroText} position="0 0 0" scale="0.12 0.12 0.12">
 
-    <!-- 1. ILUMINACIÓN PERSONALIZADA (${pal.nombre}) -->
-    <a-light type="ambient" color="#e2e8f0" intensity="0.92"></a-light>
-    <a-light type="hemisphere" color="${pal.primario}" groundColor="${pal.hudBg}" intensity="0.95"></a-light>
-    <a-light type="directional" color="#ffffff" intensity="1.25" position="2 6 5"></a-light>
+    <!-- 1. RIG DE ILUMINACIÓN PBR DE ESTUDIO A 4 PUNTOS (${pal.nombre}) -->
+    <a-light type="ambient" color="#cbd5e1" intensity="0.65"></a-light>
+    <a-light type="hemisphere" color="${pal.primario}" groundColor="#091326" intensity="0.78"></a-light>
+    <a-light type="directional" color="#ffffff" intensity="1.45" position="3.5 7.5 6.0"></a-light>
+    <a-light type="point" color="${pal.acento}" intensity="0.95" distance="14" position="-3.5 3.2 3.5"></a-light>
 
     <!-- 2. PLATAFORMA HOLOGRÁFICA DE ANCLAJE AL TARGET .MIND -->
     <a-entity position="0 -2.0 0">
-        <a-circle radius="4.25" rotation="-90 0 0" position="0 -0.02 0"
-            material="color: ${pal.badgeBg}; opacity: 0.26; transparent: true; roughness: 0.15; metalness: 0.9; side: double">
+        <a-cylinder radius="4.15" height="0.12" position="0 -0.06 0"
+            material="color: #0f172a; metalness: 0.88; roughness: 0.18">
+        </a-cylinder>
+        <a-circle radius="4.25" rotation="-90 0 0" position="0 0.01 0"
+            material="color: ${pal.badgeBg}; opacity: 0.45; transparent: true; roughness: 0.15; metalness: 0.9; side: double">
         </a-circle>
         <a-cone radius-bottom="3.55" radius-top="4.25" height="2.45" open-ended="true" position="0 1.2 0"
-            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.6; opacity: 0.08; transparent: true; side: double"
-            animation="property: material.opacity; from: 0.04; to: 0.12; dir: alternate; dur: ${combinacion.ritmo.durBase}; loop: true; easing: ${combinacion.ritmo.id}">
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.22; opacity: 0.06; transparent: true; side: double"
+            animation="property: material.opacity; from: 0.03; to: 0.09; dir: alternate; dur: ${combinacion.ritmo.durBase}; loop: true; easing: ${combinacion.ritmo.id}">
         </a-cone>
-        <a-ring radius-inner="3.62" radius-outer="3.82" rotation="-90 0 0"
-            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1; opacity: 0.86; transparent: true; side: double"
-            animation="property: rotation; to: -90 360 0; dur: 22000; loop: true; easing: linear">
-        </a-ring>
-        <a-ring radius-inner="2.55" radius-outer="2.72" rotation="-90 0 0"
-            material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.0; opacity: 0.82; transparent: true; side: double"
-            animation="property: rotation; to: -90 -360 0; dur: 16000; loop: true; easing: linear">
-        </a-ring>
-        <a-ring radius-inner="1.48" radius-outer="1.64" rotation="-90 0 0"
-            material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.05; opacity: 0.78; transparent: true; side: double"
-            animation="property: scale; to: 1.14 1.14 1.14; dir: alternate; dur: 1650; loop: true; easing: ${combinacion.ritmo.id}">
-        </a-ring>
+        <a-torus radius="3.72" radius-tubular="0.045" rotation="90 0 0" position="0 0.03 0"
+            material="color: ${pal.primario}; metalness: 0.85; roughness: 0.18; emissive: ${pal.primario}; emissiveIntensity: 0.32"
+            animation="property: rotation; to: 90 360 0; dur: 22000; loop: true; easing: linear">
+        </a-torus>
+        <a-torus radius="2.64" radius-tubular="0.036" rotation="90 0 0" position="0 0.03 0"
+            material="color: ${pal.acento}; metalness: 0.85; roughness: 0.18; emissive: ${pal.acento}; emissiveIntensity: 0.28"
+            animation="property: rotation; to: 90 -360 0; dur: 16000; loop: true; easing: linear">
+        </a-torus>
+        <a-torus radius="1.56" radius-tubular="0.032" rotation="90 0 0" position="0 0.03 0"
+            material="color: ${pal.secundario}; metalness: 0.85; roughness: 0.18; emissive: ${pal.secundario}; emissiveIntensity: 0.30"
+            animation="property: scale; to: 1.08 1.08 1.08; dir: alternate; dur: 1650; loop: true; easing: ${combinacion.ritmo.id}">
+        </a-torus>
     </a-entity>
 
     ${escenarioArquetipoHtml}
@@ -2685,7 +2722,8 @@
 
 </a-entity>`;
 
-        return esPortada ? escenaCompleta : eliminarTodoTextoDeEscenaAFrame(escenaCompleta);
+        const escenaPBR = calibrarMaterialesPBRRealistasJS(escenaCompleta);
+        return esPortada ? escenaPBR : eliminarTodoTextoDeEscenaAFrame(escenaPBR);
     }
 
     function aplicarOverridesDePythonEnCombinacion(combinacionBase, pythonCoreo) {

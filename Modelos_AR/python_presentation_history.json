@@ -13,7 +13,7 @@
     "elementoVisualId": "hero_planetario_conocimiento",
     "secundariosClave": "sec_nodos_conectores_orbitales+sec_plataformas_escalonadas+sec_anillos_atomicos",
     "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|easeInOutQuad|pal_cian_esmeralda|hero_planetario_conocimiento|sec_nodos_conectores_orbitales+sec_plataformas_escalonadas+sec_anillos_atomicos",
-    "timestamp": 1796068096
+    "timestamp": 1796069945
   },
   {
     "idDiapositiva": "1",
@@ -29,7 +29,7 @@
     "elementoVisualId": "hero_arquitectura_estrategica",
     "secundariosClave": "sec_ondas_armonicas+sec_plataformas_escalonadas+sec_nodos_conectores_orbitales",
     "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|diamante_orbital|easeOutBack|pal_coral_cobalto|hero_arquitectura_estrategica|sec_ondas_armonicas+sec_plataformas_escalonadas+sec_nodos_conectores_orbitales",
-    "timestamp": 1796068091
+    "timestamp": 1796069939
   },
   {
     "idDiapositiva": "1795739676516",
@@ -45,6 +45,6 @@
     "elementoVisualId": "hero_acelerador_atomico_lab",
     "secundariosClave": "sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
     "firma": "arq_0_lab|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|linear|pal_oro_azul_uabc|hero_acelerador_atomico_lab|sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
-    "timestamp": 1796068094
+    "timestamp": 1796069942
   }
 ]
