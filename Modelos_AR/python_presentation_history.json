@@ -1,19 +1,5 @@
 [
   {
-    "idDiapositiva": "1795739676516",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 2",
-    "arquetipoId": "arq_0_lab",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "elem_ciencia_atomo_orbital",
-    "secundariosClave": "zona_corona_superior",
-    "firma": "arq_0_lab|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_cian_esmeralda|elem_ciencia_atomo_orbital|zona_corona_superior"
-  },
-  {
     "idDiapositiva": "sim_0",
     "nombrePresentacion": "Simulacion_Regla_Portada_vs_Internas",
     "nombreDiapositiva": "diapositiva 1",
@@ -142,22 +128,6 @@
     "timestamp": 1796043568
   },
   {
-    "idDiapositiva": "1796063362593",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 3",
-    "targetIndex": 2,
-    "arquetipoId": "arq_7_multicapa_z",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_microscopio_articulado",
-    "secundariosClave": "sec_molecula_enlazada+sec_anillos_atomicos+sec_matraces_burbujas",
-    "firma": "arq_7_multicapa_z|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutSine|pal_esmeralda_solar|hero_microscopio_articulado|sec_molecula_enlazada+sec_anillos_atomicos+sec_matraces_burbujas",
-    "timestamp": 1796064921
-  },
-  {
     "idDiapositiva": "comp_slide_0",
     "nombrePresentacion": "Presentacion_MicroEscenas_Compuestas_UABC",
     "nombreDiapositiva": "Portada Unidad I",
@@ -284,5 +254,37 @@
     "secundariosClave": "sec_ondas_armonicas+sec_plataformas_escalonadas+sec_nodos_conectores_orbitales",
     "firma": "arq_1_cyber|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_coral_cobalto|hero_arquitectura_estrategica|sec_ondas_armonicas+sec_plataformas_escalonadas+sec_nodos_conectores_orbitales",
     "timestamp": 1796064916
+  },
+  {
+    "idDiapositiva": "1796063362593",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 3",
+    "targetIndex": 2,
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_microscopio_articulado",
+    "secundariosClave": "sec_molecula_enlazada+sec_anillos_atomicos+sec_matraces_burbujas",
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutSine|pal_esmeralda_solar|hero_microscopio_articulado|sec_molecula_enlazada+sec_anillos_atomicos+sec_matraces_burbujas",
+    "timestamp": 1796065027
+  },
+  {
+    "idDiapositiva": "1795739676516",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 2",
+    "targetIndex": 1,
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_acelerador_atomico_lab",
+    "secundariosClave": "sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
+    "firma": "arq_0_lab|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|linear|pal_cian_esmeralda|hero_acelerador_atomico_lab|sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
+    "timestamp": 1796065025
   }
 ]

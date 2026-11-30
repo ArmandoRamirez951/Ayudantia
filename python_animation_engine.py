@@ -673,16 +673,9 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
 # 2. HISTORIAL PERSISTENTE DE PRESENTACIÓN EN PYTHON (ANTI-REPETICIÓN GLOBAL)
 # ==============================================================================
 def cargar_historial_python() -> list:
-    historial = []
-    if os.path.exists(HISTORY_FILE_PATH):
-        try:
-            with open(HISTORY_FILE_PATH, "r", encoding="utf-8") as f:
-                data = json.load(f)
-                if isinstance(data, list):
-                    historial.extend(data)
-        except Exception:
-            pass
+    historial_por_id = {}
 
+    # 1. Cargar primero el catálogo existente en diapositivas.json
     if os.path.exists(DIAPOSITIVAS_JSON_PATH):
         try:
             with open(DIAPOSITIVAS_JSON_PATH, "r", encoding="utf-8") as f:
@@ -695,7 +688,7 @@ def cargar_historial_python() -> list:
                     m_sig = re.search(r'data-anim-signature="([^"]+)"', codigo)
                     if m_sig:
                         partes = m_sig.group(1).split("|")
-                        reg = {
+                        historial_por_id[id_diapo] = {
                             "idDiapositiva": id_diapo,
                             "nombrePresentacion": pres,
                             "nombreDiapositiva": diap,
@@ -707,16 +700,28 @@ def cargar_historial_python() -> list:
                             "paletaId": partes[5] if len(partes) > 5 else "pal_cian_esmeralda",
                             "elementoVisualId": partes[6] if len(partes) > 6 else "hero_microscopio_articulado",
                             "secundariosClave": partes[7] if len(partes) > 7 else "sec_matraces_burbujas+sec_molecula_enlazada",
-                            "firma": m_sig.group(1)
+                            "firma": m_sig.group(1),
+                            "timestamp": 1
                         }
-                        idx_exist = next((i for i, h in enumerate(historial) if h.get("idDiapositiva") == id_diapo), -1)
-                        if idx_exist >= 0:
-                            historial[idx_exist] = reg
-                        else:
-                            historial.append(reg)
         except Exception:
             pass
 
+    # 2. Superponer el historial en tiempo real (HISTORY_FILE_PATH tiene prioridad cronológica)
+    if os.path.exists(HISTORY_FILE_PATH):
+        try:
+            with open(HISTORY_FILE_PATH, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, list):
+                    for idx_order, item in enumerate(data):
+                        if isinstance(item, dict) and item.get("idDiapositiva"):
+                            item_copy = dict(item)
+                            item_copy["timestamp"] = item.get("timestamp", 1000 + idx_order)
+                            historial_por_id[item["idDiapositiva"]] = item_copy
+        except Exception:
+            pass
+
+    historial = list(historial_por_id.values())
+    historial.sort(key=lambda x: x.get("timestamp", 0))
     return historial
 
 
