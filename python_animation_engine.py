@@ -55,8 +55,10 @@ import sys
 import io
 import json
 import time
+import shutil
 import base64
 import hashlib
+import subprocess
 import unicodedata
 
 try:
@@ -80,8 +82,95 @@ MODELOS_AR_DIR = os.path.join(BASE_DIR, "Modelos_AR")
 PYTHON_ASSETS_DIR = os.path.join(MODELOS_AR_DIR, "python_assets")
 HISTORY_FILE_PATH = os.path.join(MODELOS_AR_DIR, "python_presentation_history.json")
 DIAPOSITIVAS_JSON_PATH = os.path.join(BASE_DIR, "diapositivas.json")
+JAVA_CLASS_NAME = "JavaAnimationPrecisionEngine"
+JAVA_SOURCE_PATH = os.path.join(BASE_DIR, f"{JAVA_CLASS_NAME}.java")
+JAVA_CLASS_PATH = os.path.join(BASE_DIR, f"{JAVA_CLASS_NAME}.class")
 
 os.makedirs(PYTHON_ASSETS_DIR, exist_ok=True)
+
+
+def localizar_ejecutable_java(nombre_bin: str = "java") -> str:
+    """
+    Localiza el ejecutable java / javac en el PATH del sistema o en las instalaciones
+    locales de OpenJDK 21 (JetBrains Runtime / Antigravity JRE).
+    """
+    en_path = shutil.which(nombre_bin)
+    if en_path:
+        return en_path
+
+    ext = ".exe" if os.name == "nt" else ""
+    candidatos = [
+        rf"C:\Program Files\JetBrains\PyCharm 2025.3.2.1\jbr\bin\{nombre_bin}{ext}",
+        os.path.expanduser(rf"~\.antigravity\extensions\redhat.java-1.55.0-win32-x64\jre\21.0.11-win32-x86_64\bin\{nombre_bin}{ext}"),
+        os.path.expanduser(rf"~\.antigravity\extensions\redhat.java-1.54.0-win32-x64\jre\21.0.10-win32-x86_64\bin\{nombre_bin}{ext}")
+    ]
+    for c in candidatos:
+        if os.path.exists(c):
+            return c
+    return ""
+
+
+def invocar_motor_precision_java(semantica: dict, combinacion: dict, target_index: int) -> dict:
+    """
+    Ejecuta JavaAnimationPrecisionEngine (OpenJDK 21) desde Python para calcular
+    con precisión de 64 bits:
+    - Resolución de colisiones espaciales (Bounding Sphere Solver)
+    - Relaciones exactas de transmisión de engranajes (omega_2 = -omega_1 * R1/R2)
+    - Períodos orbitales de la 3ra Ley de Kepler
+    - Alturas hidrostáticas y ángulo atan2(dY, dX) de la línea de tendencia financiera
+    - Corona de telemetría Vernier de 12 marcadores y vectores de enlace energético
+    """
+    java_bin = localizar_ejecutable_java("java")
+    if not java_bin:
+        return {"ok": False}
+
+    if not os.path.exists(JAVA_CLASS_PATH) and os.path.exists(JAVA_SOURCE_PATH):
+        javac_bin = localizar_ejecutable_java("javac")
+        if javac_bin:
+            try:
+                subprocess.run(
+                    [javac_bin, "-encoding", "UTF-8", JAVA_SOURCE_PATH],
+                    cwd=BASE_DIR,
+                    timeout=6,
+                    check=False
+                )
+            except Exception:
+                pass
+
+    if not os.path.exists(JAVA_CLASS_PATH):
+        return {"ok": False}
+
+    pal = combinacion["paleta"]
+    req_java = {
+        "categoriaId": semantica["categoriaId"],
+        "heroId": combinacion["heroObject"]["id"],
+        "layoutId": combinacion["disposicion"]["id"],
+        "primario": pal["primario"],
+        "secundario": pal["secundario"],
+        "acento": pal["acento"],
+        "contraste": pal["contraste"],
+        "seed": int(semantica["seed"]),
+        "targetIndex": int(target_index),
+        "valoresNumericos": semantica["valoresNumericos"]
+    }
+
+    try:
+        proc = subprocess.run(
+            [java_bin, "-cp", BASE_DIR, JAVA_CLASS_NAME],
+            input=json.dumps(req_java),
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            cwd=BASE_DIR,
+            timeout=4
+        )
+        if proc.returncode == 0 and proc.stdout.strip():
+            parsed = json.loads(proc.stdout.strip())
+            if isinstance(parsed, dict) and parsed.get("ok"):
+                return parsed
+    except Exception:
+        pass
+    return {"ok": False}
 
 
 def normalizar_ascii(texto: str) -> str:
@@ -1037,12 +1126,30 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
 # ==============================================================================
 # 4. BIBLIOTECA PROCEDURAL DE MICRO-ESCENAS COMPUESTAS (HERO + 2-3 SECUNDARIOS)
 # ==============================================================================
-def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valores: list) -> str:
+def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valores: list, java_cinematica: dict = None) -> str:
     """
-    Construye el Objeto Protagonista (Hero Object) altamente detallado y articulado.
+    Construye el Objeto Protagonista (Hero Object) altamente detallado y articulado,
+    utilizando los parámetros cinemáticos exactos calculados por Java (OpenJDK 21).
     """
     dur = patron["durBase"]
     easing = patron["id"]
+    j_cin = java_cinematica if isinstance(java_cinematica, dict) else {}
+    gear_durs = j_cin.get("gearDurationsMs") or [5200, 4018, 2954]
+    kepler_durs = j_cin.get("keplerOrbitDurationsMs") or [3600, 4615, 5710]
+    bar_heights = j_cin.get("barHeights") or [
+        round(0.42 + (valores[0] / 100.0) * 0.55, 3),
+        round(0.55 + (valores[1] / 100.0) * 0.62, 3),
+        round(0.68 + (valores[2] / 100.0) * 0.68, 3),
+        round(0.82 + (valores[3] / 100.0) * 0.75, 3)
+    ]
+    bar_centers = j_cin.get("barCenterY") or [
+        round(-0.52 + bar_heights[0] / 2.0, 3),
+        round(-0.52 + bar_heights[1] / 2.0, 3),
+        round(-0.52 + bar_heights[2] / 2.0, 3),
+        round(-0.52 + bar_heights[3] / 2.0, 3)
+    ]
+    trend_angle = j_cin.get("trendAngleDeg", 24.5)
+    trend_len = j_cin.get("trendLength", 1.75)
 
     # 1. CIENCIA / MÉTODO CIENTÍFICO: Microscopio Articulado con lente, revólver y platina móvil
     if hero_id in ("hero_microscopio_articulado", "hero_acelerador_atomico_lab"):
@@ -1109,13 +1216,14 @@ def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valor
             material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5; opacity: 0.25; transparent: true"
             animation="property: scale; from: 0.8 1 0.8; to: 1.35 1 1.35; dir: alternate; dur: 950; loop: true"></a-cylinder>"""
 
-    # 3. INGENIERÍA / MANUFACTURA / PROCESOS: Tren de 3 Engranajes Dentados Sincronizados
+    # 3. INGENIERÍA / MANUFACTURA / PROCESOS: Tren de 3 Engranajes Dentados Sincronizados con relación angular exacta de Java
     if hero_id in ("hero_tren_engranajes_industriales", "hero_celda_manufactura_robotica"):
+        g1, g2, g3 = gear_durs[0], gear_durs[1], gear_durs[2]
         return f"""
-        <!-- HERO OBJECT: SISTEMA DE 3 ENGRANAJES DENTADOS INTERCONECTADOS EN SINCRONÍA -->
+        <!-- HERO OBJECT: SISTEMA DE 3 ENGRANAJES DENTADOS CON RELACIÓN ANGULAR EXACTA JAVA ({g1}ms / {g2}ms / {g3}ms) -->
         <a-box width="1.85" height="0.1" depth="0.45" position="0 -0.68 -0.1" material="color: {pal['hudBg']}; metalness: 0.9"></a-box>
-        <!-- Engranaje Principal Central (Giro Horario) -->
-        <a-entity position="-0.42 0.08 0" animation="property: rotation; to: 0 0 -360; dur: 5200; loop: true; easing: linear">
+        <!-- Engranaje Principal Central R1=0.44 (Giro Horario) -->
+        <a-entity position="-0.42 0.08 0" animation="property: rotation; to: 0 0 -360; dur: {g1}; loop: true; easing: linear">
             <a-torus radius="0.44" radius-tubular="0.08" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; metalness: 0.85"></a-torus>
             <a-box width="1.12" height="0.14" depth="0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
             <a-box width="0.14" height="1.12" depth="0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
@@ -1123,8 +1231,8 @@ def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valor
             <a-box width="1.12" height="0.14" depth="0.12" rotation="0 0 -45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
             <a-cylinder radius="0.18" height="0.18" rotation="90 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-cylinder>
         </a-entity>
-        <!-- Engranaje Secundario Derecho (Giro Antihorario) -->
-        <a-entity position="0.48 -0.12 0" animation="property: rotation; to: 0 0 360; dur: 5200; loop: true; easing: linear">
+        <!-- Engranaje Secundario Derecho R2=0.34 (Giro Antihorario Exacto Java) -->
+        <a-entity position="0.36 -0.08 0" animation="property: rotation; to: 0 0 360; dur: {g2}; loop: true; easing: linear">
             <a-torus radius="0.34" radius-tubular="0.068" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2; metalness: 0.85"></a-torus>
             <a-box width="0.88" height="0.12" depth="0.11" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
             <a-box width="0.12" height="0.88" depth="0.11" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
@@ -1132,8 +1240,8 @@ def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valor
             <a-box width="0.88" height="0.12" depth="0.11" rotation="0 0 -45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
             <a-cylinder radius="0.13" height="0.16" rotation="90 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.2"></a-cylinder>
         </a-entity>
-        <!-- Tercer Engranaje Superior de Transmisión (Giro Horario Rápido) -->
-        <a-entity position="0.22 0.64 0" animation="property: rotation; to: 0 0 -360; dur: 3600; loop: true; easing: linear">
+        <!-- Tercer Engranaje Superior de Transmisión R3=0.25 (Giro Horario Exacto Java) -->
+        <a-entity position="0.22 0.52 0" animation="property: rotation; to: 0 0 -360; dur: {g3}; loop: true; easing: linear">
             <a-torus radius="0.25" radius-tubular="0.052" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.25"></a-torus>
             <a-box width="0.66" height="0.09" depth="0.1" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
             <a-box width="0.09" height="0.66" depth="0.1" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
@@ -1141,33 +1249,31 @@ def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valor
             <a-box width="0.66" height="0.09" depth="0.1" rotation="0 0 -45" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
         </a-entity>"""
 
-    # 4. FINANZAS / VENTAS / MÉTRICAS: Gráfica de Barras 3D Escalonadas + Línea de Tendencia Luminosa
+    # 4. FINANZAS / VENTAS / MÉTRICAS: Gráfica de Barras 3D Escalonadas + Línea de Tendencia con pendiente atan2 exacta de Java
     if hero_id in ("hero_grafica_barras_tendencia", "hero_torre_financiera_kpi"):
-        h1 = round(0.42 + (valores[0] / 100.0) * 0.55, 2)
-        h2 = round(0.55 + (valores[1] / 100.0) * 0.62, 2)
-        h3 = round(0.68 + (valores[2] / 100.0) * 0.68, 2)
-        h4 = round(0.82 + (valores[3] / 100.0) * 0.75, 2)
+        h1, h2, h3, h4 = bar_heights[0], bar_heights[1], bar_heights[2], bar_heights[3]
+        cy1, cy2, cy3, cy4 = bar_centers[0], bar_centers[1], bar_centers[2], bar_centers[3]
         return f"""
-        <!-- HERO OBJECT: GRÁFICA DE BARRAS 3D ESCALONADAS Y LÍNEA DE TENDENCIA LUMINOSA -->
+        <!-- HERO OBJECT: GRÁFICA DE BARRAS 3D CALIBRADA POR JAVA Y RECTA DE TENDENCIA ATAN2 ({trend_angle}°) -->
         <a-box width="2.25" height="0.1" depth="0.68" position="0 -0.58 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.65; metalness: 0.85"></a-box>
-        <!-- 4 Torres 3D creciendo a distintos ritmos (Stagger) -->
-        <a-box width="0.3" height="{h1}" depth="0.28" position="-0.72 {round(-0.52 + h1/2, 2)} 0"
+        <!-- 4 Torres 3D con centro de masa exacto calculado por Java -->
+        <a-box width="0.3" height="{h1}" depth="0.28" position="-0.72 {cy1} 0"
             material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"
             animation="property: scale; from: 1 0.25 1; to: 1 1.18 1; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-box>
-        <a-box width="0.3" height="{h2}" depth="0.28" position="-0.24 {round(-0.52 + h2/2, 2)} 0"
+        <a-box width="0.3" height="{h2}" depth="0.28" position="-0.24 {cy2} 0"
             material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
             animation="property: scale; from: 1 0.3 1; to: 1 1.24 1; dir: alternate; dur: {dur}; delay: 260; loop: true; easing: {easing}"></a-box>
-        <a-box width="0.3" height="{h3}" depth="0.28" position="0.24 {round(-0.52 + h3/2, 2)} 0"
+        <a-box width="0.3" height="{h3}" depth="0.28" position="0.24 {cy3} 0"
             material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"
             animation="property: scale; from: 1 0.35 1; to: 1 1.28 1; dir: alternate; dur: {dur}; delay: 520; loop: true; easing: {easing}"></a-box>
-        <a-box width="0.3" height="{h4}" depth="0.28" position="0.72 {round(-0.52 + h4/2, 2)} 0"
+        <a-box width="0.3" height="{h4}" depth="0.28" position="0.72 {cy4} 0"
             material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.25"
             animation="property: scale; from: 1 0.4 1; to: 1 1.35 1; dir: alternate; dur: {dur}; delay: 780; loop: true; easing: {easing}"></a-box>
-        <!-- Línea de Tendencia Luminosa 3D con Nodos y Flecha de Impulso -->
-        <a-entity position="0 0.38 0.24" rotation="0 0 26"
-            animation="property: position; from: -0.12 0.28 0.24; to: 0.16 0.52 0.3; dir: alternate; dur: 1650; loop: true; easing: easeInOutSine">
-            <a-cylinder radius="0.045" height="1.75" rotation="0 0 -90" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.6"></a-cylinder>
-            <a-cone radius-bottom="0.15" radius-top="0" height="0.32" position="0.92 0 0" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.7"></a-cone>
+        <!-- Línea de Tendencia Luminosa 3D con pendiente atan2 exacta de Java -->
+        <a-entity position="0 0.42 0.24" rotation="0 0 {trend_angle}"
+            animation="property: position; from: -0.1 0.34 0.24; to: 0.14 0.52 0.3; dir: alternate; dur: 1650; loop: true; easing: easeInOutSine">
+            <a-cylinder radius="0.045" height="{trend_len}" rotation="0 0 -90" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.6"></a-cylinder>
+            <a-cone radius-bottom="0.15" radius-top="0" height="0.32" position="{round(trend_len * 0.52, 2)} 0 0" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.7"></a-cone>
             <a-sphere radius="0.085" position="-0.65 0 0.04" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.8"></a-sphere>
             <a-sphere radius="0.085" position="-0.15 0 0.04" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.8"></a-sphere>
             <a-sphere radius="0.085" position="0.35 0 0.04" material="color: #ffffff; emissive: {pal['contraste']}; emissiveIntensity: 1.8"></a-sphere>
@@ -1472,40 +1578,48 @@ def construir_geometria_elemento_secundario(sec_id: str, slot: dict, idx: int, p
     </a-entity>"""
 
 
-def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool) -> str:
+def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool, java_data: dict = None) -> str:
     """
-    Ensambla la Micro-Escena 3D Compuesta Completa:
+    Ensambla la Micro-Escena 3D Compuesta Completa calibrada por Java + Python:
     1 Objeto Protagonista (Hero Object) + 3 Elementos Secundarios complementarios
-    con movimientos independientes pero coordinados.
+    + Rig de Telemetría Vernier y Nodos Conectores calculados por Java.
     """
     pal = combinacion["paleta"]
     patron = combinacion["patron"]
     hero = combinacion["heroObject"]
     disp = combinacion["disposicion"]
-    hx, hy, hz = disp["heroPos"]
+    j_ok = isinstance(java_data, dict) and java_data.get("ok")
+
+    hx, hy, hz = java_data["heroPos"] if j_ok and "heroPos" in java_data else disp["heroPos"]
+    sec_slots = java_data["secSlots"] if j_ok and "secSlots" in java_data else disp["secSlots"]
+    java_cinematica = java_data.get("cinematicaExacta") if j_ok else None
+    java_rig_html = java_data.get("rigTelemetriaJavaHtml", "") if j_ok else ""
+
     fx, fy, fz = combinacion["direccion"]["fromOffset"]
     tx, ty, tz = combinacion["direccion"]["toOffset"]
     uid_hero = f"py_hero_{hero['id']}_{(semantica['seed'] % 9000) + 1000}"
 
-    hero_geom = construir_geometria_hero_object(hero["id"], pal, patron, semantica["valoresNumericos"])
+    hero_geom = construir_geometria_hero_object(hero["id"], pal, patron, semantica["valoresNumericos"], java_cinematica)
 
     secundarios_html = []
     for idx, sec_id in enumerate(combinacion["secundariosIds"][:3]):
-        slot = disp["secSlots"][idx % len(disp["secSlots"])]
+        slot = sec_slots[idx % len(sec_slots)]
         secundarios_html.append(construir_geometria_elemento_secundario(sec_id, slot, idx, pal, patron))
 
     return f"""
-    <!-- MICRO-ESCENA 3D COMPUESTA PYTHON: HERO OBJECT ({hero['nombre']}) + {len(secundarios_html)} ELEMENTOS SECUNDARIOS -->
+    <!-- MICRO-ESCENA 3D COMPUESTA (JAVA + PYTHON): HERO OBJECT ({hero['nombre']}) + {len(secundarios_html)} ELEMENTOS SECUNDARIOS -->
     <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-composite-scene"
         data-python-generated="true"
+        data-java-calibrated="{str(bool(j_ok)).lower()}"
         data-visual-element="{hero['id']}"
         data-visual-category="{hero['categoriaId']}"
         data-visual-zone="{disp['id']}"
         position="{hx} {hy} {hz}"
-        animation="property: position; from: {round(hx + fx, 2)} {round(hy + fy, 2)} {round(hz + fz, 2)}; to: {round(hx + tx, 2)} {round(hy + ty, 2)} {round(hz + tz, 2)}; dir: alternate; dur: {patron['durBase']}; loop: true; easing: {patron['id']}">
+        animation="property: position; from: {round(hx + fx, 3)} {round(hy + fy, 3)} {round(hz + fz, 3)}; to: {round(hx + tx, 3)} {round(hy + ty, 3)} {round(hz + tz, 3)}; dir: alternate; dur: {patron['durBase']}; loop: true; easing: {patron['id']}">
         {hero_geom}
     </a-entity>
-    {"".join(secundarios_html)}"""
+    {"".join(secundarios_html)}
+    {java_rig_html}"""
 
 
 def construir_panel_holografico_python_html(recurso_python: dict, combinacion: dict, semantica: dict, es_portada: bool) -> str:
@@ -1539,9 +1653,16 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
 
     semantica = clasificar_semantica_diapositiva(payload)
     combinacion = seleccionar_combinacion_unica_python(payload, semantica, offset)
+    java_precision = invocar_motor_precision_java(semantica, combinacion, target_index)
+    if java_precision.get("ok"):
+        if "panelPythonPos" in java_precision:
+            combinacion["zona"]["panelPythonPos"] = java_precision["panelPythonPos"]
+        if "panelPythonRot" in java_precision:
+            combinacion["zona"]["panelPythonRot"] = java_precision["panelPythonRot"]
+
     recurso_python = generar_textura_holografica_python(payload, semantica, combinacion, es_portada)
 
-    elemento_3d_html = construir_elemento_3d_tematico_html(semantica, combinacion, es_portada)
+    elemento_3d_html = construir_elemento_3d_tematico_html(semantica, combinacion, es_portada, java_precision)
     panel_python_html = construir_panel_holografico_python_html(recurso_python, combinacion, semantica, es_portada)
 
     if es_portada:
@@ -1582,7 +1703,9 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     }
 
     coreografia_json = {
-        "motor": "PythonHybridWebAR_v3_CompositeMicroScenes",
+        "motor": "Java21_Python311_HybridWebAR_v4",
+        "motorJavaActivo": bool(java_precision.get("ok")),
+        "cinematicaJava": java_precision.get("cinematicaExacta") if java_precision.get("ok") else None,
         "targetIndex": target_index,
         "es_portada": es_portada,
         "esPortada": es_portada,

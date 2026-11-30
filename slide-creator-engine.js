@@ -2707,11 +2707,13 @@
             const elemNombre = combinacion.elementoVisual ? combinacion.elementoVisual.nombre : 'Holograma Conceptual 3D';
             const zonaNombre = combinacion.zonaElemento ? combinacion.zonaElemento.etiqueta : 'Corona Superior';
             const etiquetaModoTexto = esPortada ? 'Portada con Texto Animado' : 'Diapositiva Interna • 100% Elementos Visuales (Cero Texto)';
-            const etiquetaPython = (pythonCoreoOpcional && pythonCoreoOpcional.recursoVisualPython && pythonCoreoOpcional.recursoVisualPython.archivoRelativo)
-                ? ` • Gráfica Python: ${pythonCoreoOpcional.recursoVisualPython.generadoCon}`
-                : '';
+            const etiquetaMotor = (pythonCoreoOpcional && pythonCoreoOpcional.motorJavaActivo)
+                ? ' • Calibración Exacta: Java 21 + Python 3.11'
+                : ((pythonCoreoOpcional && pythonCoreoOpcional.recursoVisualPython)
+                    ? ` • Motor Python: ${pythonCoreoOpcional.recursoVisualPython.generadoCon}`
+                    : '');
             const nombreCompuesto = `${combinacion.arquetipo.nombre} — [${combinacion.etiquetaCoreografia}]`;
-            const descripcionCompuesta = `${etiquetaModoTexto} • Elemento AR: ${elemNombre} (${zonaNombre})${etiquetaPython} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
+            const descripcionCompuesta = `${etiquetaModoTexto} • Micro-Escena: ${elemNombre} (${zonaNombre})${etiquetaMotor} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
 
             return {
                 codigoAnimacion: codigo,
