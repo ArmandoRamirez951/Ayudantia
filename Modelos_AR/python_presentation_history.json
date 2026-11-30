@@ -256,6 +256,22 @@
     "timestamp": 1796064916
   },
   {
+    "idDiapositiva": "1795739676516",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 2",
+    "targetIndex": 1,
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_acelerador_atomico_lab",
+    "secundariosClave": "sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
+    "firma": "arq_0_lab|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|linear|pal_cian_esmeralda|hero_acelerador_atomico_lab|sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
+    "timestamp": 1796065025
+  },
+  {
     "idDiapositiva": "1796063362593",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 3",
@@ -272,19 +288,19 @@
     "timestamp": 1796065027
   },
   {
-    "idDiapositiva": "1795739676516",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 2",
-    "targetIndex": 1,
-    "arquetipoId": "arq_0_lab",
+    "idDiapositiva": "Presentacion__Diapositiva",
+    "nombrePresentacion": "Presentacion",
+    "nombreDiapositiva": "Diapositiva",
+    "targetIndex": 0,
+    "arquetipoId": "arq_6_comparativo",
     "modoCoreografia": "conceptos_definiciones",
     "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_acelerador_atomico_lab",
-    "secundariosClave": "sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
-    "firma": "arq_0_lab|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|linear|pal_cian_esmeralda|hero_acelerador_atomico_lab|sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
-    "timestamp": 1796065025
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
+    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutQuad|pal_coral_cobalto|hero_arquitectura_estrategica|sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
+    "timestamp": 1796066201
   }
 ]
