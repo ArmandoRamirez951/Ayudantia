@@ -7,11 +7,12 @@
  *      select_animation, implementing, completed)
  *  2. SlideAnalyzerEngine       : Analizador profundo de diapositivas (OCR
  *     local con preprocesamiento de alto contraste + inspección multi-zona
- *     por Canvas 2D + extracción de tema principal, subtemas, datos clave,
- *     elementos visuales y propósito pedagógico)
- *  3. SlideAnimationGenerator   : Motor generador de escenas 3D A-Frame de
- *     alta riqueza visual con tarjetas holográficas de subtemas, indicadores
- *     de datos clave, etiquetas dinámicas y diagramas vinculados a la lámina.
+ *     por Canvas 2D + clasificación semántica de coreografía visual)
+ *  3. SlideAnimationGenerator   : Motor generador de escenas 3D A-Frame
+ *     impulsado por el análisis de texto + Sistema Anti-Repetición
+ *     (animacionesUsadas) que garantiza que cada diapositiva tenga una
+ *     composición, coreografía, dirección de entrada, disposición espacial,
+ *     ritmo (easing/stagger) y paleta únicos.
  * ============================================================================
  */
 (function (global) {
@@ -58,12 +59,15 @@
             temaDetectado: '',
             subtemasDetectados: [],
             datosClaveDetectados: [],
+            cifrasDetectadas: [],
+            modoCoreografiaDetectado: '',
             conceptosClave: [],
             pasosFlujo: [],
             metricasVisuales: null,
             codigoAnimacionGenerado: '',
             varianteIndex: 0,
             nombreVarianteActual: '',
+            firmaAnimacionActual: '',
             registroGuardado: null,
             errorActual: null
         };
@@ -290,7 +294,17 @@
         return normalizarASCII(str).toLowerCase();
     }
 
-    // Clasifica un color RGB en un nombre descriptivo en español
+    // Hash determinístico FNV-1a de 32 bits para sembrar variaciones únicas por texto de diapositiva
+    function hashTextoDeterministico(str) {
+        const s = String(str || 'diapositiva_uabc');
+        let h = 0x811c9dc5;
+        for (let i = 0; i < s.length; i++) {
+            h ^= s.charCodeAt(i);
+            h = Math.imul(h, 0x01000193);
+        }
+        return h >>> 0;
+    }
+
     function clasificarNombreColorRGB(r, g, b) {
         const max = Math.max(r, g, b);
         const min = Math.min(r, g, b);
@@ -319,7 +333,6 @@
         return 'Azul Corporativo';
     }
 
-    // Analiza profundamente la imagen de la diapositiva por zonas espaciales, paleta cromática, contraste y densidad
     function analizarEstructuraVisualProfundaCanvas(imgObj) {
         const w = 360;
         const h = 202;
@@ -335,8 +348,6 @@
         let colorfulPixels = 0;
         const conteoColores = {};
 
-        // Dividir la diapositiva en zonas:
-        // Header (arriba 25%), Izquierda (medio-izq), Centro (medio-centro), Derecha (medio-der), Footer (abajo 18%)
         let edgesHeader = 0;
         let edgesLeft = 0;
         let edgesCenter = 0;
@@ -365,14 +376,12 @@
                 colorfulPixels++;
             }
 
-            // Muestreo de paleta cada 9 píxeles
             if (i % 9 === 0) {
                 const nombreColor = clasificarNombreColorRGB(r, g, b);
                 conteoColores[nombreColor] = (conteoColores[nombreColor] || 0) + 1;
             }
         }
 
-        // Análisis de gradientes y bordes por zonas de la lámina
         for (let y = 2; y < h - 2; y++) {
             for (let x = 2; x < w - 2; x++) {
                 const idx = y * w + x;
@@ -404,7 +413,6 @@
         const ratioColor = Math.round((colorfulPixels / totalPix) * 100);
         const totalEdges = edgesHeader + edgesLeft + edgesCenter + edgesRight + edgesFooter;
 
-        // Paleta dominante ordenada
         const paletaOrdenada = Object.entries(conteoColores)
             .sort((a, b) => b[1] - a[1])
             .slice(0, 4)
@@ -421,17 +429,20 @@
             ? 'Alto (óptimo para detección inmediata por cámara AR)'
             : (stdContrast > 38 ? 'Medio-Alto (adecuado para seguimiento estable en cámara AR)' : 'Moderado');
 
-        // Detectar distribución espacial exacta
         const elementosDetectados = [];
+        let layoutDetectado = 'central';
         if (edgesHeader > 320) {
             elementosDetectados.push('Franja superior con título principal y encabezado jerárquico resaltado');
         }
         if (edgesLeft > 380 && edgesRight > 380 && edgesCenter > 300) {
             elementosDetectados.push('Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha');
+            layoutDetectado = 'matriz_triple';
         } else if (edgesLeft > 420 && edgesRight > 420) {
             elementosDetectados.push('Diseño comparativo en 2 columnas principales (bloques informativos izquierdo y derecho)');
+            layoutDetectado = 'columnas_comparativas';
         } else if (edgesCenter > 450) {
             elementosDetectados.push('Composición central focalizada con listado de conceptos o esquema nuclear');
+            layoutDetectado = 'nuclear_central';
         } else {
             elementosDetectados.push('Estructura expositiva con bloques de síntesis textual');
         }
@@ -452,6 +463,7 @@
             stdContrast: Math.round(stdContrast),
             ratioColor,
             totalEdges,
+            layoutDetectado,
             paletaDominante: paletaOrdenada,
             elementosDetectados,
             zonas: {
@@ -464,7 +476,6 @@
         };
     }
 
-    // Preprocesa la imagen de la diapositiva mejorando contraste para que el OCR lea con máxima nitidez
     function crearDataUrlPreprocesadaParaOCR(imgObj) {
         try {
             const rawW = imgObj.naturalWidth || imgObj.width || 960;
@@ -481,14 +492,13 @@
             const imgData = ctx.getImageData(0, 0, targetW, targetH);
             const d = imgData.data;
 
-            // Calcular luminancia media para determinar si es fondo oscuro o claro
             let sumL = 0;
             const nPix = targetW * targetH;
             for (let i = 0; i < nPix; i++) {
                 sumL += 0.299 * d[i * 4] + 0.587 * d[i * 4 + 1] + 0.114 * d[i * 4 + 2];
             }
             const avgL = sumL / nPix;
-            const invertir = avgL < 115; // Si el fondo es oscuro con letras claras, invertir a fondo blanco con letras negras para Tesseract
+            const invertir = avgL < 115;
 
             for (let i = 0; i < nPix; i++) {
                 const off = i * 4;
@@ -496,7 +506,6 @@
                 if (invertir) {
                     l = 255 - l;
                 }
-                // Estiramiento suave de contraste
                 const contrast = 1.35;
                 let c = (l - 128) * contrast + 128;
                 c = Math.max(0, Math.min(255, Math.round(c)));
@@ -511,7 +520,6 @@
         }
     }
 
-    // Carga dinámica de Tesseract.js si no está aún en window y ejecuta OCR local con timeout seguro
     async function asegurarTesseractYEjecutarOCR(imgObj, fallbackDataUrl) {
         if (typeof document !== 'undefined' && (!global.Tesseract || typeof global.Tesseract.recognize !== 'function')) {
             try {
@@ -549,9 +557,7 @@
                     .replace(/[^\x20-\x7E\xA1-\xFF\n]/g, ' ')
                     .trim();
             }
-        } catch (e) {
-            // Continuar con análisis visual y semántico
-        }
+        } catch (e) {}
         return '';
     }
 
@@ -597,6 +603,60 @@
         return mejorDominio;
     }
 
+    // =========================================================================
+    // CLASIFICADOR SEMÁNTICO DE COREOGRAFÍA VISUAL SEGÚN EL ANÁLISIS DE TEXTO
+    // Categorías:
+    //  - 'metricas_datos'         : Datos, cifras, porcentajes, indicadores, KPIs
+    //  - 'procesos_secuencias'    : Procesos, pasos, etapas, flujos secuenciales
+    //  - 'conceptos_definiciones' : Conceptos clave, definiciones, teorías, fundamentos
+    //  - 'comparativas_listas'    : Comparativas, clasificaciones, tipos, listas duales
+    // =========================================================================
+    function analizarCoreografiaPorTexto(textoCompleto, metricasVisuales) {
+        const clean = normalizarMinusculas(textoCompleto);
+
+        // Extraer cifras, porcentajes o valores numéricos presentes en el texto de la diapositiva
+        const matchesCifras = String(textoCompleto || '')
+            .replace(/\b\d+\s*[x×]\s*\d+\s*px\b/gi, '') // ignorar resolución de imagen
+            .replace(/\(\d+%\)/g, '') // ignorar porcentajes de paleta del reporte
+            .match(/\b\d+(?:[.,]\d+)?%?/g) || [];
+        const cifrasReales = matchesCifras.filter((n) => !['1', '2', '3', '4', '5'].includes(n)).slice(0, 4);
+
+        let scoreMetricas = cifrasReales.length * 4;
+        let scoreProcesos = 0;
+        let scoreConceptos = 0;
+        let scoreComparativas = 0;
+
+        const kwMetricas = ['porcentaje', 'cifra', 'tasa', 'indicador', 'kpi', 'estadistica', 'grafica', 'medicion', 'crecimiento', 'resultado', 'costo', 'presupuesto', 'balance', 'probabilidad', 'frecuencia', 'muestra', 'total', 'promedio'];
+        const kwProcesos = ['proceso', 'paso', 'pasos', 'etapa', 'etapas', 'fase', 'fases', 'secuencia', 'flujo', 'ciclo', 'procedimiento', 'metodo', 'metodologia', 'implementacion', 'desarrollo', 'seguimiento', 'ruta', 'primero', 'segundo'];
+        const kwConceptos = ['concepto', 'definicion', 'fundamento', 'teoria', 'principio', 'significado', 'que es', 'introduccion', 'estudio', 'ciencia', 'modelo', 'arquitectura', 'naturaleza', 'objetivo', 'importancia'];
+        const kwComparativas = ['comparacion', 'comparativa', 'diferencia', 'vs', 'tipos', 'clasificacion', 'cualitativa', 'cuantitativa', 'ventajas', 'desventajas', 'caracteristicas', 'elementos', 'categorias', 'lista', 'columnas', 'enfoques'];
+
+        kwMetricas.forEach((k) => { if (clean.includes(k)) scoreMetricas += 3; });
+        kwProcesos.forEach((k) => { if (clean.includes(k)) scoreProcesos += 3; });
+        kwConceptos.forEach((k) => { if (clean.includes(k)) scoreConceptos += 3; });
+        kwComparativas.forEach((k) => { if (clean.includes(k)) scoreComparativas += 3; });
+
+        if (metricasVisuales && metricasVisuales.layoutDetectado === 'columnas_comparativas') {
+            scoreComparativas += 4;
+        } else if (metricasVisuales && metricasVisuales.layoutDetectado === 'matriz_triple') {
+            scoreProcesos += 3;
+        }
+
+        const ranking = [
+            { modo: 'metricas_datos', score: scoreMetricas, etiqueta: 'Métricas, Cifras e Indicadores Progresivos' },
+            { modo: 'procesos_secuencias', score: scoreProcesos, etiqueta: 'Secuencia Escalonada (Stagger) y Flujo Direccional' },
+            { modo: 'comparativas_listas', score: scoreComparativas, etiqueta: 'Comparativa Dual con Entrada desde Ejes Opuestos' },
+            { modo: 'conceptos_definiciones', score: scoreConceptos, etiqueta: 'Revelado Multicapa en Eje Z y Despliegue Conceptual' }
+        ].sort((a, b) => b.score - a.score);
+
+        return {
+            modoPrincipal: ranking[0].modo,
+            etiquetaCoreografia: ranking[0].etiqueta,
+            rankingModos: ranking.map((r) => r.modo),
+            cifrasDetectadas: cifrasReales
+        };
+    }
+
     function extraerConceptosClaveDeTexto(nombrePres, nombreDiap, textoExtra, dominio) {
         const stopwords = new Set([
             'para', 'como', 'este', 'esta', 'estos', 'estas', 'sobre', 'entre',
@@ -604,10 +664,10 @@
             'diapositiva', 'presentacion', 'clase', 'introduccion', 'parte',
             'con', 'del', 'las', 'los', 'una', 'uno', 'unos', 'unas', 'por',
             'que', 'lamina', 'captura', 'actualizada', 'archivo', 'datos',
-            'informacion', 'contenido', 'sistema', 'analisis'
+            'informacion', 'contenido', 'sistema', 'analisis', 'titulo',
+            'central', 'clasificacion', 'disciplinar', 'subtemas', 'estructura'
         ]);
 
-        // Priorizar palabras significativas del texto OCR y de los títulos (ignorando nombres genéricos como "diapositiva 1")
         const fuenteLimpia = `${textoExtra || ''} ${nombreDiap} ${nombrePres}`
             .replace(/\bdiapositiva\s*\d*\b/gi, ' ')
             .replace(/\bunidad\s*[ivxlcdm0-9]+\b/gi, ' ');
@@ -638,7 +698,6 @@
         return unicas.slice(0, 6);
     }
 
-    // Procesa las líneas leídas por OCR de la imagen para separar título detectado, subtemas y puntos clave
     function estructurarLineasOCR(textoOCR, nombrePresentacion, nombreDiapositiva, dominio, conceptosClave) {
         const lineasCrudas = String(textoOCR || '')
             .split(/\r?\n/)
@@ -652,7 +711,6 @@
             ? lineasCrudas[0]
             : `${nombreDiapositiva} (${nombrePresentacion})`;
 
-        // Extraer subtemas reales de la imagen o enriquecer con los subtemas del dominio
         const subtemasExtraidos = [];
         for (let i = 0; i < lineasCrudas.length && subtemasExtraidos.length < 4; i++) {
             const lin = lineasCrudas[i];
@@ -666,7 +724,6 @@
             subtemasExtraidos.push(fallbackSub);
         }
 
-        // Extraer datos clave / hallazgos específicos
         const datosClave = [];
         if (lineasCrudas.length > 1) {
             lineasCrudas.slice(1, 5).forEach((l, idx) => {
@@ -715,6 +772,11 @@
                             conceptosClave
                         );
 
+                        const coreografiaInfo = analizarCoreografiaPorTexto(
+                            `${nombreDiapositiva} ${textoOCR} ${estructurado.subtemas.join(' ')}`,
+                            metricas
+                        );
+
                         const bloqueTextoExtraido = estructurado.lineasDetectadasOCR.length > 0
                             ? `   • Texto leído directamente de la imagen (${estructurado.lineasDetectadasOCR.length} línea(s)):\n` +
                               estructurado.lineasDetectadasOCR.slice(0, 6).map((l) => `     - "${l}"`).join('\n')
@@ -725,6 +787,7 @@
                             `   • Título / Tema central: "${estructurado.tituloDetectadoEnImagen}"`,
                             `   • Presentación / Unidad: "${nombrePresentacion}" (Diapositiva: "${nombreDiapositiva}")`,
                             `   • Clasificación disciplinar: ${dominio.nombre}`,
+                            `   • Coreografía visual recomendada: ${coreografiaInfo.etiquetaCoreografia}`,
                             ``,
                             `📑 2. SUBTEMAS Y ESTRUCTURA DE CONTENIDO`,
                             ...estructurado.subtemas.map((sub, i) => `   ${i + 1}. ${sub}`),
@@ -752,6 +815,8 @@
                             tituloDetectadoEnImagen: estructurado.tituloDetectadoEnImagen,
                             subtemasDetectados: estructurado.subtemas,
                             datosClaveDetectados: estructurado.datosClave,
+                            cifrasDetectadas: coreografiaInfo.cifrasDetectadas,
+                            modoCoreografiaDetectado: coreografiaInfo.modoPrincipal,
                             dominioId: dominio.id,
                             conceptosClave,
                             pasosFlujo: dominio.pasosDefault.slice(0, 4),
@@ -761,10 +826,12 @@
                     img.onerror = function () {
                         const dominio = detectarDominioTematico(`${nombrePresentacion} ${nombreDiapositiva}`);
                         const conceptosClave = dominio.conceptosDefault.slice(0, 4);
+                        const coreografiaInfo = analizarCoreografiaPorTexto(`${nombrePresentacion} ${nombreDiapositiva}`, null);
                         const analisisSistema = [
                             `📌 1. TEMA PRINCIPAL Y CONTEXTO ACADÉMICO`,
                             `   • Tema central: "${nombreDiapositiva}" dentro de "${nombrePresentacion}"`,
                             `   • Área disciplinar: ${dominio.nombre}`,
+                            `   • Coreografía visual recomendada: ${coreografiaInfo.etiquetaCoreografia}`,
                             ``,
                             `📑 2. SUBTEMAS Y ESTRUCTURA DE CONTENIDO`,
                             ...dominio.subtemasDefault.map((sub, i) => `   ${i + 1}. ${sub}`),
@@ -785,6 +852,8 @@
                             tituloDetectadoEnImagen: nombreDiapositiva,
                             subtemasDetectados: dominio.subtemasDefault,
                             datosClaveDetectados: dominio.datosClaveDefault,
+                            cifrasDetectadas: coreografiaInfo.cifrasDetectadas,
+                            modoCoreografiaDetectado: coreografiaInfo.modoPrincipal,
                             dominioId: dominio.id,
                             conceptosClave,
                             pasosFlujo: dominio.pasosDefault.slice(0, 4),
@@ -799,8 +868,470 @@
     }
 
     // =========================================================================
-    // 3. MOTOR GENERADOR DE ANIMACIONES 3D A-FRAME DETALLADAS Y VINCULADAS
+    // 3. SISTEMA ANTI-REPETICIÓN (animacionesUsadas) Y GENERADOR COREOGRÁFICO 3D
     // =========================================================================
+    const STORAGE_KEY_HISTORIAL = 'ayudantia_ar_animaciones_usadas_v2';
+    const animacionesUsadas = [];
+
+    function cargarHistorialPersistido() {
+        try {
+            if (typeof localStorage !== 'undefined') {
+                const raw = localStorage.getItem(STORAGE_KEY_HISTORIAL);
+                if (raw) {
+                    const arr = JSON.parse(raw);
+                    if (Array.isArray(arr)) {
+                        arr.forEach((item) => {
+                            if (item && item.firma && !animacionesUsadas.some((x) => x.idDiapositiva === item.idDiapositiva && x.firma === item.firma)) {
+                                animacionesUsadas.push(item);
+                            }
+                        });
+                    }
+                }
+            }
+        } catch (e) {}
+    }
+
+    function guardarHistorialPersistido() {
+        try {
+            if (typeof localStorage !== 'undefined') {
+                localStorage.setItem(STORAGE_KEY_HISTORIAL, JSON.stringify(animacionesUsadas.slice(-60)));
+            }
+        } catch (e) {}
+    }
+
+    cargarHistorialPersistido();
+
+    // Extrae la huella / firma visual de un código A-Frame existente en diapositivas.json
+    function extraerHuellaDeCodigoExistente(itemDiapo) {
+        const codigo = String((itemDiapo && itemDiapo.codigoAnimacion) || '');
+        const pres = String((itemDiapo && itemDiapo.nombrePresentacion) || '').trim();
+        const diap = String((itemDiapo && itemDiapo.nombreDiapositiva) || '').trim();
+        const id = String((itemDiapo && itemDiapo.id) || diap);
+
+        const matchSig = codigo.match(/data-anim-signature="([^"]+)"/);
+        if (matchSig && matchSig[1]) {
+            const partes = matchSig[1].split('|');
+            return {
+                idDiapositiva: id,
+                nombrePresentacion: pres,
+                nombreDiapositiva: diap,
+                arquetipoId: partes[0] || 'arq_0',
+                modoCoreografia: partes[1] || 'conceptos_definiciones',
+                direccionEntrada: partes[2] || 'eje_z_profundidad',
+                disposicionEspacial: partes[3] || 'arco_panoramico',
+                ritmoEasing: partes[4] || 'easeInOutSine',
+                paletaId: partes[5] || 'pal_cian_oro',
+                firma: matchSig[1]
+            };
+        }
+
+        // Inferir huella de diapositivas legadas sin atributo data-anim-signature
+        let arquetipoId = 'arq_0_lab';
+        if (codigo.includes('escena_comando_cyber')) arquetipoId = 'arq_1_cyber';
+        else if (codigo.includes('escena_ejecutiva_uabc')) arquetipoId = 'arq_2_ejecutivo';
+        else if (codigo.includes('escena_aula_virtual')) arquetipoId = 'arq_3_aula';
+
+        const firmaLegada = `${arquetipoId}|conceptos_definiciones|vertical_alternado|lateral_simetrico|easeInOutSine|pal_0`;
+        return {
+            idDiapositiva: id,
+            nombrePresentacion: pres,
+            nombreDiapositiva: diap,
+            arquetipoId,
+            modoCoreografia: 'conceptos_definiciones',
+            direccionEntrada: 'vertical_alternado',
+            disposicionEspacial: 'lateral_simetrico',
+            ritmoEasing: 'easeInOutSine',
+            paletaId: 'pal_0',
+            firma: firmaLegada
+        };
+    }
+
+    // Catálogo de 8 Arquetipos Escénicos 3D distintos
+    const ARQUETIPOS_ESCENA = [
+        {
+            id: 'arq_0_lab',
+            indice: 0,
+            nombre: 'Variante 1 • Laboratorio Científico Holográfico, Investigador 3D y Torres de Evidencia',
+            descripcion: 'Escenario de laboratorio con investigador 3D animado, microscopio láser, doble hélice de ADN y visualización adaptada a la coreografía del texto.',
+            afinidades: ['conceptos_definiciones', 'metricas_datos']
+        },
+        {
+            id: 'arq_1_cyber',
+            indice: 1,
+            nombre: 'Variante 2 • Centro de Comando Cibernético, Giroscopio Cuántico y Nodos Satelitales',
+            descripcion: 'Plataforma radial cibernética con núcleo icosaédrico de triple giroscopio, servidor de telemetría LED, radar de onda y satélites orbitales 360°.',
+            afinidades: ['procesos_secuencias', 'conceptos_definiciones']
+        },
+        {
+            id: 'arq_2_ejecutivo',
+            indice: 2,
+            nombre: 'Variante 3 • Escenario Ejecutivo Analítico, Red Global 3D y Balanza Estratégica',
+            descripcion: 'Podio institucional con globo terráqueo 3D interconectado, medidores de crecimiento KPI, balanza de precisión estratégica y paneles ejecutivos.',
+            afinidades: ['metricas_datos', 'comparativas_listas']
+        },
+        {
+            id: 'arq_3_aula',
+            indice: 3,
+            nombre: 'Variante 4 • Aula Virtual Interactiva, Libro Proyector 3D y Cristales de Conocimiento',
+            descripcion: 'Anfiteatro académico con libro 3D gigante que proyecta un haz holográfico, corona estelar y carrusel de cristales geométricos.',
+            afinidades: ['conceptos_definiciones', 'comparativas_listas']
+        },
+        {
+            id: 'arq_4_observatorio',
+            indice: 4,
+            nombre: 'Variante 5 • Observatorio Cuántico de Métricas, Anillos de Progreso y Contadores 3D',
+            descripcion: 'Estación de telemetría cuantitativa con velocímetros circulares 3D, columnas de crecimiento progresivo, contadores numéricos flotantes y cúpula de datos.',
+            afinidades: ['metricas_datos', 'procesos_secuencias']
+        },
+        {
+            id: 'arq_5_espiral',
+            indice: 5,
+            nombre: 'Variante 6 • Circuito Secuencial en Espiral 3D, Puente de Procesos y Flujo Direccional',
+            descripcion: 'Arquitectura de flujo paso a paso con aparición escalonada (stagger), arcos conectores luminosos, turbinas de avance y nodos progresivos.',
+            afinidades: ['procesos_secuencias', 'metricas_datos']
+        },
+        {
+            id: 'arq_6_comparativo',
+            indice: 6,
+            nombre: 'Variante 7 • Matriz Comparativa Dual en Ejes Opuestos y Hemisferios de Contraste',
+            descripcion: 'Escenario dividido en dos alas contrapuestas con entrada alternada desde ejes opuestos, torres gemelas de contraste y puente de síntesis central.',
+            afinidades: ['comparativas_listas', 'conceptos_definiciones']
+        },
+        {
+            id: 'arq_7_multicapa_z',
+            indice: 7,
+            nombre: 'Variante 8 • Anfiteatro Holográfico Multicapa en Eje Z y Constelación Conceptual',
+            descripcion: 'Composición de profundidad escalonada en el eje Z con portales holográficos concéntricos, tarjetas desplegándose desde el marcador y red neuronal 3D.',
+            afinidades: ['conceptos_definiciones', 'procesos_secuencias']
+        }
+    ];
+
+    // 5 Direcciones de Entrada y Coreografía de Movimiento
+    const DIRECCIONES_MOVIMIENTO = [
+        {
+            id: 'eje_z_profundidad',
+            etiqueta: 'Revelado Multicapa en Eje Z (Profundidad Progresiva)',
+            cardOffsetLeft: (x, y, z) => ({ fromPos: `${x} ${y} ${(z - 0.55).toFixed(2)}`, toPos: `${x} ${y} ${(z + 0.12).toFixed(2)}` }),
+            cardOffsetRight: (x, y, z) => ({ fromPos: `${x} ${y} ${(z - 0.55).toFixed(2)}`, toPos: `${x} ${y} ${(z + 0.12).toFixed(2)}` }),
+            hudAnim: 'property: position; from: 0 0.54 0.62; to: 0 0.62 1.02; dir: alternate; dur: 2700; loop: true; easing: easeInOutCubic'
+        },
+        {
+            id: 'cascada_lateral_stagger',
+            etiqueta: 'Flujo Direccional Escalonado (Stagger Izquierda → Derecha)',
+            cardOffsetLeft: (x, y, z) => ({ fromPos: `${(x - 0.35).toFixed(2)} ${y} ${z}`, toPos: `${(x + 0.12).toFixed(2)} ${(y + 0.1).toFixed(2)} ${z}` }),
+            cardOffsetRight: (x, y, z) => ({ fromPos: `${(x - 0.25).toFixed(2)} ${y} ${z}`, toPos: `${(x + 0.15).toFixed(2)} ${(y + 0.1).toFixed(2)} ${z}` }),
+            hudAnim: 'property: position; from: -0.14 0.58 0.92; to: 0.14 0.64 0.92; dir: alternate; dur: 2900; loop: true; easing: easeInOutSine'
+        },
+        {
+            id: 'ejes_opuestos_alternados',
+            etiqueta: 'Entrada Alternada desde Ejes Opuestos con Contraste',
+            cardOffsetLeft: (x, y, z) => ({ fromPos: `${(x - 0.32).toFixed(2)} ${(y + 0.16).toFixed(2)} ${z}`, toPos: `${(x + 0.1).toFixed(2)} ${(y - 0.08).toFixed(2)} ${z}` }),
+            cardOffsetRight: (x, y, z) => ({ fromPos: `${(x + 0.32).toFixed(2)} ${(y - 0.16).toFixed(2)} ${z}`, toPos: `${(x - 0.1).toFixed(2)} ${(y + 0.08).toFixed(2)} ${z}` }),
+            hudAnim: 'property: rotation; from: -3 -5 0; to: 3 5 0; dir: alternate; dur: 3100; loop: true; easing: easeInOutQuad'
+        },
+        {
+            id: 'ascenso_vertical_progresivo',
+            etiqueta: 'Elevación Progresiva de Indicadores y Énfasis Numérico',
+            cardOffsetLeft: (x, y, z) => ({ fromPos: `${x} ${(y - 0.24).toFixed(2)} ${z}`, toPos: `${x} ${(y + 0.18).toFixed(2)} ${z}` }),
+            cardOffsetRight: (x, y, z) => ({ fromPos: `${x} ${(y - 0.24).toFixed(2)} ${z}`, toPos: `${x} ${(y + 0.18).toFixed(2)} ${z}` }),
+            hudAnim: 'property: position; from: 0 0.44 0.92; to: 0 0.74 0.96; dir: alternate; dur: 2300; loop: true; easing: easeInOutSine'
+        },
+        {
+            id: 'orbita_radial_expansiva',
+            etiqueta: 'Despliegue Radial Expansivo alrededor del Marcador',
+            cardOffsetLeft: (x, y, z) => ({ fromPos: `${(x * 0.85).toFixed(2)} ${y} ${(z - 0.2).toFixed(2)}`, toPos: `${(x * 1.05).toFixed(2)} ${(y + 0.12).toFixed(2)} ${(z + 0.14).toFixed(2)}` }),
+            cardOffsetRight: (x, y, z) => ({ fromPos: `${(x * 0.85).toFixed(2)} ${y} ${(z - 0.2).toFixed(2)}`, toPos: `${(x * 1.05).toFixed(2)} ${(y + 0.12).toFixed(2)} ${(z + 0.14).toFixed(2)}` }),
+            hudAnim: 'property: scale; from: 0.95 0.95 0.95; to: 1.06 1.06 1.06; dir: alternate; dur: 2500; loop: true; easing: easeInOutCubic'
+        }
+    ];
+
+    // 5 Disposiciones Espaciales de Tarjetas y Bloques 3D (Coordenadas 3D completamente distintas)
+    const DISPOSICIONES_ESPACIALES = [
+        {
+            id: 'arco_panoramico',
+            etiqueta: 'Arco Panorámico Envolvente',
+            slots: [
+                { pos: [-3.48, 0.78, 0.62], rot: [0, 24, 0] },
+                { pos: [3.48, 0.78, 0.62], rot: [0, -24, 0] },
+                { pos: [-1.62, -1.36, 0.94], rot: [-12, 10, 0] },
+                { pos: [1.62, -1.36, 0.94], rot: [-12, -10, 0] }
+            ],
+            flowY: -0.52,
+            hudPos: [0, 0.58, 0.92]
+        },
+        {
+            id: 'columnas_opuestas_duales',
+            etiqueta: 'Torres Gemelas Comparativas en Ejes Opuestos',
+            slots: [
+                { pos: [-3.55, 1.38, 0.72], rot: [4, 28, 0] },
+                { pos: [3.55, 1.38, 0.72], rot: [4, -28, 0] },
+                { pos: [-3.55, -0.32, 0.82], rot: [-6, 28, 0] },
+                { pos: [3.55, -0.32, 0.82], rot: [-6, -28, 0] }
+            ],
+            flowY: -1.28,
+            hudPos: [0, 0.42, 0.95]
+        },
+        {
+            id: 'escalera_diagonal_3d',
+            etiqueta: 'Escalera Secuencial Ascendente 3D',
+            slots: [
+                { pos: [-3.52, -0.45, 0.55], rot: [0, 22, 2] },
+                { pos: [-2.85, 1.42, 0.75], rot: [4, 18, 0] },
+                { pos: [2.85, 1.42, 0.75], rot: [4, -18, 0] },
+                { pos: [3.52, -0.45, 0.95], rot: [0, -22, -2] }
+            ],
+            flowY: -0.58,
+            hudPos: [0, 0.52, 0.88]
+        },
+        {
+            id: 'constelacion_multicapa_z',
+            etiqueta: 'Profundidad Escalonada en Capas Z',
+            slots: [
+                { pos: [-3.35, 1.15, 0.38], rot: [6, 20, 0] },
+                { pos: [3.35, 1.15, 1.08], rot: [6, -20, 0] },
+                { pos: [-1.75, -1.32, 1.18], rot: [-14, 12, 0] },
+                { pos: [1.75, -1.32, 0.52], rot: [-14, -12, 0] }
+            ],
+            flowY: -0.48,
+            hudPos: [0, 0.62, 0.94]
+        },
+        {
+            id: 'diamante_orbital',
+            etiqueta: 'Disposición en Diamante Radial',
+            slots: [
+                { pos: [-3.6, 0.35, 0.78], rot: [0, 26, 0] },
+                { pos: [3.6, 0.35, 0.78], rot: [0, -26, 0] },
+                { pos: [0, 2.28, 0.82], rot: [14, 0, 0] },
+                { pos: [0, -1.48, 0.96], rot: [-16, 0, 0] }
+            ],
+            flowY: -0.55,
+            hudPos: [0, 0.48, 0.9]
+        }
+    ];
+
+    // 5 Ritmos de Easing y Stagger
+    const RITMOS_EASING = [
+        { id: 'easeInOutSine', staggerMs: 260, durBase: 2100 },
+        { id: 'easeInOutCubic', staggerMs: 420, durBase: 2500 },
+        { id: 'easeInOutQuad', staggerMs: 340, durBase: 1850 },
+        { id: 'easeOutBack', staggerMs: 520, durBase: 2800 },
+        { id: 'linear', staggerMs: 300, durBase: 2300 }
+    ];
+
+    // 6 Paletas Cromáticas de Alto Contraste para diferenciar visualmente cada diapositiva
+    const PALETAS_CROMATICAS = [
+        {
+            id: 'pal_cian_esmeralda',
+            nombre: 'Cian Cuántico & Esmeralda',
+            primario: '#00f0ff',
+            secundario: '#10b981',
+            acento: '#fbbf24',
+            contraste: '#ec4899',
+            hudBg: '#030712',
+            badgeBg: '#092468'
+        },
+        {
+            id: 'pal_oro_azul_uabc',
+            nombre: 'Oro Institucional & Azul UABC',
+            primario: '#f5b316',
+            secundario: '#38bdf8',
+            acento: '#22c55e',
+            contraste: '#a855f7',
+            hudBg: '#061539',
+            badgeBg: '#00843d'
+        },
+        {
+            id: 'pal_purpura_neon',
+            nombre: 'Púrpura Cibernético & Cian',
+            primario: '#a855f7',
+            secundario: '#00f0ff',
+            acento: '#f43f5e',
+            contraste: '#fbbf24',
+            hudBg: '#090418',
+            badgeBg: '#3b0764'
+        },
+        {
+            id: 'pal_esmeralda_solar',
+            nombre: 'Esmeralda Biomédico & Ámbar Solar',
+            primario: '#10b981',
+            secundario: '#fbbf24',
+            acento: '#38bdf8',
+            contraste: '#f43f5e',
+            hudBg: '#021510',
+            badgeBg: '#065f46'
+        },
+        {
+            id: 'pal_coral_cobalto',
+            nombre: 'Coral Energético & Cobalto',
+            primario: '#f43f5e',
+            secundario: '#38bdf8',
+            acento: '#fbbf24',
+            contraste: '#10b981',
+            hudBg: '#160612',
+            badgeBg: '#881337'
+        },
+        {
+            id: 'pal_indigo_aurora',
+            nombre: 'Índigo Aurora & Turquesa',
+            primario: '#6366f1',
+            secundario: '#2dd4bf',
+            acento: '#fde047',
+            contraste: '#ec4899',
+            hudBg: '#050b24',
+            badgeBg: '#1e1b4b'
+        }
+    ];
+
+    // Selecciona una combinación 100% inédita consultando animacionesUsadas y el análisis semántico de la diapositiva
+    function seleccionarCombinacionAntiRepeticion(context, descripcionConfirmada, offsetentoVariante = 0) {
+        const nombrePres = String((context && context.nombrePresentacion) || 'Presentacion').trim();
+        const nombreDiap = String((context && context.nombreDiapositiva) || 'Diapositiva').trim();
+        const idActual = String((context && context.id) || `${nombrePres}__${nombreDiap}`);
+        const textoSemilla = `${nombrePres}|${nombreDiap}|${descripcionConfirmada || ''}`;
+        const seed = hashTextoDeterministico(textoSemilla);
+
+        // 1. Determinar coreografía semántica a partir del texto confirmado
+        const analisisCoreo = analizarCoreografiaPorTexto(
+            `${nombreDiap} ${descripcionConfirmada || ''}`,
+            context && context.metricasVisuales
+        );
+        const modoCoreografia = (offsetentoVariante === 0 && context && context.modoCoreografiaDetectado)
+            ? context.modoCoreografiaDetectado
+            : analisisCoreo.rankingModos[offsetentoVariante % analisisCoreo.rankingModos.length];
+
+        // 2. Consultar historial de animaciones ya usadas en esta presentación y la última diapositiva global
+        const historialPresentacion = animacionesUsadas.filter(
+            (h) => h.idDiapositiva !== idActual &&
+                   normalizarMinusculas(h.nombrePresentacion) === normalizarMinusculas(nombrePres)
+        );
+        const historialGlobal = animacionesUsadas.filter((h) => h.idDiapositiva !== idActual);
+        const ultimaDiapo = historialPresentacion.length > 0
+            ? historialPresentacion[historialPresentacion.length - 1]
+            : (historialGlobal.length > 0 ? historialGlobal[historialGlobal.length - 1] : null);
+
+        const arquetiposUsadosPres = new Set(historialPresentacion.map((h) => h.arquetipoId));
+        const direccionesUsadasPres = new Set(historialPresentacion.map((h) => h.direccionEntrada));
+        const disposicionesUsadasPres = new Set(historialPresentacion.map((h) => h.disposicionEspacial));
+        const paletasUsadasPres = new Set(historialPresentacion.map((h) => h.paletaId));
+        const firmasUsadasGlobal = new Set(historialGlobal.map((h) => h.firma));
+
+        // 3. Ordenar los 8 arquetipos priorizando:
+        //    a) Afinidad con modoCoreografia
+        //    b) No haber sido usado en la diapositiva inmediatamente anterior (regla estricta)
+        //    c) No haber sido usado aún en la presentación actual
+        const candidatosArquetipo = ARQUETIPOS_ESCENA.map((arq, idx) => {
+            let score = 0;
+            if (arq.afinidades.includes(modoCoreografia)) score += 25;
+            if (!arquetiposUsadosPres.has(arq.id)) score += 40;
+            if (ultimaDiapo && ultimaDiapo.arquetipoId === arq.id) score -= 200; // Bloqueo estricto contra consecutivo idéntico
+            // Desempate determinístico basado en el contenido único de la diapositiva
+            score += ((seed + idx * 17) % 19);
+            return { arq, score };
+        }).sort((a, b) => b.score - a.score);
+
+        const arqElegido = candidatosArquetipo[offsetentoVariante % candidatosArquetipo.length].arq;
+
+        // 4. Seleccionar Dirección de Movimiento coherente con la coreografía y distinta a la diapositiva anterior
+        const mapaDireccionPreferida = {
+            metricas_datos: 'ascenso_vertical_progresivo',
+            procesos_secuencias: 'cascada_lateral_stagger',
+            conceptos_definiciones: 'eje_z_profundidad',
+            comparativas_listas: 'ejes_opuestos_alternados'
+        };
+        const dirPreferidaId = mapaDireccionPreferida[modoCoreografia] || 'orbita_radial_expansiva';
+
+        const candidatosDir = DIRECCIONES_MOVIMIENTO.map((d, idx) => {
+            let score = 0;
+            if (d.id === dirPreferidaId) score += 30;
+            if (!direccionesUsadasPres.has(d.id)) score += 35;
+            if (ultimaDiapo && ultimaDiapo.direccionEntrada === d.id) score -= 180;
+            score += ((seed >> 3) + idx * 13) % 17;
+            return { d, score };
+        }).sort((a, b) => b.score - a.score);
+
+        const direccionElegida = candidatosDir[offsetentoVariante % candidatosDir.length].d;
+
+        // 5. Seleccionar Disposición Espacial distinta a la diapositiva anterior
+        const candidatosDisp = DISPOSICIONES_ESPACIALES.map((disp, idx) => {
+            let score = 0;
+            if (modoCoreografia === 'comparativas_listas' && disp.id === 'columnas_opuestas_duales') score += 30;
+            if (modoCoreografia === 'procesos_secuencias' && disp.id === 'escalera_diagonal_3d') score += 30;
+            if (modoCoreografia === 'conceptos_definiciones' && disp.id === 'constelacion_multicapa_z') score += 30;
+            if (!disposicionesUsadasPres.has(disp.id)) score += 35;
+            if (ultimaDiapo && ultimaDiapo.disposicionEspacial === disp.id) score -= 180;
+            score += ((seed >> 6) + idx * 11) % 15;
+            return { disp, score };
+        }).sort((a, b) => b.score - a.score);
+
+        const disposicionElegida = candidatosDisp[offsetentoVariante % candidatosDisp.length].disp;
+
+        // 6. Seleccionar Ritmo (Easing/Stagger) y Paleta Cromática distintos a la diapositiva anterior
+        const candidatosRitmo = RITMOS_EASING.filter(
+            (r) => !ultimaDiapo || ultimaDiapo.ritmoEasing !== r.id
+        );
+        const ritmoElegido = candidatosRitmo[((seed >> 9) + offsetentoVariante) % candidatosRitmo.length] || RITMOS_EASING[0];
+
+        const candidatosPaleta = PALETAS_CROMATICAS.map((pal, idx) => {
+            let score = 0;
+            if (!paletasUsadasPres.has(pal.id)) score += 40;
+            if (ultimaDiapo && ultimaDiapo.paletaId === pal.id) score -= 180;
+            score += ((seed >> 12) + idx * 7) % 13;
+            return { pal, score };
+        }).sort((a, b) => b.score - a.score);
+
+        const paletaElegida = candidatosPaleta[offsetentoVariante % candidatosPaleta.length].pal;
+
+        let firma = `${arqElegido.id}|${modoCoreografia}|${direccionElegida.id}|${disposicionElegida.id}|${ritmoElegido.id}|${paletaElegida.id}`;
+        if (firmasUsadasGlobal.has(firma)) {
+            const altDisp = candidatosDisp[(offsetentoVariante + 1) % candidatosDisp.length].disp;
+            const altPal = candidatosPaleta[(offsetentoVariante + 1) % candidatosPaleta.length].pal;
+            firma = `${arqElegido.id}|${modoCoreografia}|${direccionElegida.id}|${altDisp.id}|${ritmoElegido.id}|${altPal.id}`;
+        }
+
+        return {
+            arquetipo: arqElegido,
+            modoCoreografia,
+            etiquetaCoreografia: analisisCoreo.etiquetaCoreografia,
+            cifrasDetectadas: analisisCoreo.cifrasDetectadas,
+            direccion: direccionElegida,
+            disposicion: disposicionElegida,
+            ritmo: ritmoElegido,
+            paleta: paletaElegida,
+            seed,
+            firma
+        };
+    }
+
+    function registrarAnimacionEnHistorial(context, combinacion) {
+        if (!combinacion || !combinacion.firma) return;
+        const nombrePres = String((context && context.nombrePresentacion) || 'Presentacion').trim();
+        const nombreDiap = String((context && context.nombreDiapositiva) || 'Diapositiva').trim();
+        const idActual = String((context && context.id) || `${nombrePres}__${nombreDiap}`);
+
+        // Actualizar si ya existía registro para esta misma diapositiva
+        const idxExistente = animacionesUsadas.findIndex((x) => x.idDiapositiva === idActual);
+        const nuevoRegistro = {
+            idDiapositiva: idActual,
+            nombrePresentacion: nombrePres,
+            nombreDiapositiva: nombreDiap,
+            arquetipoId: combinacion.arquetipo.id,
+            modoCoreografia: combinacion.modoCoreografia,
+            direccionEntrada: combinacion.direccion.id,
+            disposicionEspacial: combinacion.disposicion.id,
+            ritmoEasing: combinacion.ritmo.id,
+            paletaId: combinacion.paleta.id,
+            firma: combinacion.firma,
+            timestamp: Date.now()
+        };
+
+        if (idxExistente !== -1) {
+            animacionesUsadas[idxExistente] = nuevoRegistro;
+        } else {
+            animacionesUsadas.push(nuevoRegistro);
+        }
+        guardarHistorialPersistido();
+    }
+
     function envolverLineasHUD(texto, maxCharsPorLinea, maxLineas) {
         const limpio = normalizarASCII(texto)
             .replace(/["'<>]/g, '')
@@ -831,31 +1362,24 @@
         return lineas.slice(0, maxLineas);
     }
 
-    function extraerDatosParaEscena3D(context, descripcionConfirmada) {
-        const textoFinal = String(descripcionConfirmada || context.analisisSistema || '').trim();
-        const dominio = detectarDominioTematico(
-            `${context.nombrePresentacion} ${context.nombreDiapositiva} ${textoFinal}`
-        );
+    function extraerDatosParaEscena3D(context, descripcionConfirmada, combinacion) {
+        const textoFinal = String(descripcionConfirmada || (context && context.analisisSistema) || '').trim();
+        const nombrePres = String((context && context.nombrePresentacion) || 'Presentacion');
+        const nombreDiap = String((context && context.nombreDiapositiva) || 'Diapositiva');
+        const dominio = detectarDominioTematico(`${nombrePres} ${nombreDiap} ${textoFinal}`);
 
-        const conceptos = extraerConceptosClaveDeTexto(
-            context.nombrePresentacion,
-            context.nombreDiapositiva,
-            textoFinal,
-            dominio
-        );
+        const conceptos = extraerConceptosClaveDeTexto(nombrePres, nombreDiap, textoFinal, dominio);
 
-        // Construir insignia superior con presentación y diapositiva
-        const badgeRaw = normalizarASCII(`${context.nombreDiapositiva} | ${context.nombrePresentacion}`).toUpperCase();
+        const badgeRaw = normalizarASCII(`${nombreDiap} | ${nombrePres}`).toUpperCase();
         const badgeTexto = badgeRaw.length > 36 ? badgeRaw.slice(0, 36) : (badgeRaw || 'DIAPOSITIVA AR - UABC');
 
-        // Filtrar encabezados numerados del reporte del sistema para extraer oraciones sustantivas reales
         const lineasSustantivas = textoFinal
             .split(/\r?\n/)
             .map((linea) =>
                 linea
                     .replace(/^[📌📑📊🖼️🎯•\-\s]+/, '')
                     .replace(/^\d+\.\s*(TEMA PRINCIPAL|SUBTEMAS|DATOS CLAVE|ELEMENTOS VISUALES|PROPOSITO|PROPÓSITO).*$/i, '')
-                    .replace(/^(Titulo \/ Tema central|Título \/ Tema central|Tema central|Tema identificado|Presentacion \/ Unidad|Presentación \/ Unidad|Clasificacion disciplinar|Clasificación disciplinar|Area tematica clasificada|Área temática clasificada|Conceptos nucleares|Conceptos centrales detectados|Texto leido directamente[^:]*|Texto leído directamente[^:]*|Dimensiones y formato|Contraste y calidad[^:]*|Paleta cromatica dominante|Paleta cromática dominante|Estructura visual|Dato detectado #\d+ en lamina|Dato detectado #\d+ en lámina|Proposito de la diapositiva|Propósito de la diapositiva)\s*:\s*/i, '')
+                    .replace(/^(Titulo \/ Tema central|Título \/ Tema central|Tema central|Tema identificado|Presentacion \/ Unidad|Presentación \/ Unidad|Clasificacion disciplinar|Clasificación disciplinar|Coreografia visual recomendada|Coreografía visual recomendada|Area tematica clasificada|Área temática clasificada|Conceptos nucleares|Conceptos centrales detectados|Texto leido directamente[^:]*|Texto leído directamente[^:]*|Dimensiones y formato|Contraste y calidad[^:]*|Paleta cromatica dominante|Paleta cromática dominante|Estructura visual|Dato detectado #\d+ en lamina|Dato detectado #\d+ en lámina|Proposito de la diapositiva|Propósito de la diapositiva)\s*:\s*/i, '')
                     .replace(/^-\s*/, '')
                     .replace(/["'<>]/g, '')
                     .trim()
@@ -868,36 +1392,49 @@
                 !/^Franja (superior|inferior)/i.test(l)
             );
 
-        // Si el usuario ingresó información manual libre, sus líneas están intactas en lineasSustantivas
         const frasePrincipal = lineasSustantivas.length > 0
             ? lineasSustantivas.slice(0, 2).join(' - ')
-            : `${context.nombreDiapositiva}: ${conceptos.slice(0, 4).join(', ')}`;
+            : `${nombreDiap}: ${conceptos.slice(0, 4).join(', ')}`;
 
         const lineasHUD = envolverLineasHUD(frasePrincipal, 32, 3);
         const valorHUD = lineasHUD.join('\\n');
         const subtituloHUD = conceptos.slice(0, 4).join('  |  ');
 
-        // Extraer 4 tarjetas informativas detalladas (Subtemas / Bloques de datos vinculados a la diapositiva)
-        const bloquesFuente = (context.modoInformacionManual && lineasSustantivas.length > 0)
+        const bloquesFuente = (context && context.modoInformacionManual && lineasSustantivas.length > 0)
             ? lineasSustantivas
-            : (Array.isArray(context.subtemasDetectados) && context.subtemasDetectados.length >= 2
+            : (context && Array.isArray(context.subtemasDetectados) && context.subtemasDetectados.length >= 2
                 ? context.subtemasDetectados
                 : (lineasSustantivas.length >= 2 ? lineasSustantivas : dominio.subtemasDefault));
 
+        const cifras = (combinacion && combinacion.cifrasDetectadas && combinacion.cifrasDetectadas.length > 0)
+            ? combinacion.cifrasDetectadas
+            : [];
+
+        const prefijoPorModo = {
+            metricas_datos: ['METRICA 01', 'METRICA 02', 'INDICADOR 03', 'PROYECCION 04'],
+            procesos_secuencias: ['FASE 01', 'FASE 02', 'FASE 03', 'FASE 04'],
+            comparativas_listas: ['EJE A-1', 'EJE B-1', 'EJE A-2', 'EJE B-2'],
+            conceptos_definiciones: ['CONCEPTO 01', 'CONCEPTO 02', 'NUCLEO 03', 'SINTESIS 04']
+        };
+        const etiquetasModo = prefijoPorModo[(combinacion && combinacion.modoCoreografia) || 'conceptos_definiciones'] || prefijoPorModo.conceptos_definiciones;
+
+        const seedVal = (combinacion && combinacion.seed) || 17;
         const tarjetasInformativas = [];
         for (let i = 0; i < 4; i++) {
-            const conceptoTitulo = normalizarASCII(conceptos[i] || dominio.conceptosDefault[i] || `Bloque ${i + 1}`).toUpperCase().slice(0, 18);
+            const conceptoTitulo = normalizarASCII(conceptos[i] || dominio.conceptosDefault[i] || `Bloque ${i + 1}`).toUpperCase().slice(0, 16);
             const textoDetalleRaw = bloquesFuente[i] || dominio.datosClaveDefault[i] || dominio.proposito;
             const lineasDetalle = envolverLineasHUD(textoDetalleRaw, 24, 3);
+            const cifraTexto = cifras[i]
+                ? normalizarASCII(cifras[i]).slice(0, 8)
+                : `${72 + (((seedVal >> i) * 7 + i * 9) % 27)}%`;
             tarjetasInformativas.push({
-                etiqueta: `SUBTEMA 0${i + 1} | ${conceptoTitulo}`,
+                etiqueta: `${etiquetasModo[i]} | ${conceptoTitulo}`,
                 conceptoCorto: normalizarASCII(conceptos[i] || `Clave ${i + 1}`).slice(0, 12),
                 detalle3Lineas: lineasDetalle.join('\\n'),
-                indicador: `${78 + ((i * 7) % 21)}%`
+                indicador: cifraTexto
             });
         }
 
-        // Construir 4 pasos del diagrama de flujo 3D
         const pasos = dominio.pasosDefault.slice(0, 4);
         for (let i = 0; i < Math.min(4, conceptos.length); i++) {
             const c = normalizarASCII(conceptos[i]).slice(0, 11);
@@ -917,688 +1454,546 @@
         };
     }
 
-    // Bloque 3D compartido de Tarjetas Holográficas Laterales de Subtemas e Indicadores vinculados a la diapositiva
-    function construirPanelesLateralesDetallados(datos) {
+    // Construye las 4 tarjetas holográficas aplicando la Disposición Espacial, Dirección de Movimiento, Stagger y Paleta únicos de la diapositiva
+    function construirTarjetasCoreografiadas(datos, combinacion) {
         const t = datos.tarjetasInformativas;
+        const disp = combinacion.disposicion;
+        const dir = combinacion.direccion;
+        const ritmo = combinacion.ritmo;
+        const pal = combinacion.paleta;
+        const coloresBorde = [pal.primario, pal.acento, pal.secundario, pal.contraste];
+
+        return disp.slots.map((slot, idx) => {
+            const [x, y, z] = slot.pos;
+            const [rx, ry, rz] = slot.rot;
+            const esIzquierda = x <= 0;
+            const mov = esIzquierda ? dir.cardOffsetLeft(x, y, z) : dir.cardOffsetRight(x, y, z);
+            const delay = idx * ritmo.staggerMs;
+            const dur = ritmo.durBase + idx * 180;
+            const colorBorde = coloresBorde[idx % coloresBorde.length];
+            const card = t[idx];
+
+            // Si la coreografía es de métricas, añadir un badge lateral con el indicador numérico
+            const badgeMetricaExtra = combinacion.modoCoreografia === 'metricas_datos'
+                ? `<a-box width="0.58" height="0.22" depth="0.03" position="0.72 -0.36 0.025" material="color: ${colorBorde}; emissive: ${colorBorde}; emissiveIntensity: 0.9">
+                       <a-text value="${card.indicador}" align="center" color="#030712" width="1.9" position="0 0 0.02"></a-text>
+                   </a-box>`
+                : '';
+
+            return `
+    <!-- Tarjeta Coreografiada #${idx + 1} (${disp.id} | ${dir.id} | stagger ${delay}ms) -->
+    <a-entity position="${mov.fromPos}" rotation="${rx} ${ry} ${rz}"
+        animation="property: position; from: ${mov.fromPos}; to: ${mov.toPos}; dir: alternate; dur: ${dur}; delay: ${delay}; loop: true; easing: ${ritmo.id}">
+        <a-plane width="2.18" height="1.08" material="color: ${pal.hudBg}; opacity: 0.89; transparent: true; side: double"></a-plane>
+        <a-box width="2.22" height="0.036" depth="0.03" position="0 0.53 0.01" material="color: ${colorBorde}; emissive: ${colorBorde}; emissiveIntensity: 1.35"></a-box>
+        <a-box width="2.22" height="0.036" depth="0.03" position="0 -0.53 0.01" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.0"></a-box>
+        <a-box width="2.04" height="0.22" depth="0.02" position="0 0.37 0.015" material="color: ${pal.badgeBg}; emissive: ${colorBorde}; emissiveIntensity: 0.45">
+            <a-text value="${card.etiqueta}" align="center" color="#ffffff" width="2.38" position="0 0 0.02"></a-text>
+        </a-box>
+        <a-text value="${card.detalle3Lineas}" align="center" color="#f8fafc" width="2.32" line-height="56" position="0 -0.07 0.02"></a-text>
+        ${badgeMetricaExtra}
+    </a-entity>`;
+        }).join('\n');
+    }
+
+    // Construye el módulo inferior/medio adaptado específicamente al Modo Coreográfico detectado en el texto
+    function construirModuloCoreograficoInferior(datos, combinacion) {
+        const [p1, p2, p3, p4] = datos.pasos;
+        const t = datos.tarjetasInformativas;
+        const pal = combinacion.paleta;
+        const ritmo = combinacion.ritmo;
+        const flowY = combinacion.disposicion.flowY;
+
+        if (combinacion.modoCoreografia === 'metricas_datos') {
+            // Coreografía de Métricas, Cifras y Contadores Progresivos
+            return `
+    <!-- COREOGRAFÍA DE MÉTRICAS Y CIFRAS PROGRESIVAS (Stagger numérico) -->
+    <a-entity position="0 ${flowY} 0.96">
+        <a-entity position="-1.74 0 0"
+            animation="property: scale; from: 0.82 0.35 0.82; to: 1.08 1.12 1.08; dir: alternate; dur: ${ritmo.durBase}; delay: 0; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.98" height="0.34" depth="0.06" material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.65"></a-box>
+            <a-text value="${t[0].indicador} | ${t[0].conceptoCorto}" align="center" color="#ffffff" width="2.15" position="0 0 0.04"></a-text>
+        </a-entity>
+        <a-entity position="-0.58 0 0"
+            animation="property: scale; from: 0.82 0.35 0.82; to: 1.08 1.12 1.08; dir: alternate; dur: ${ritmo.durBase}; delay: 320; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.98" height="0.34" depth="0.06" material="color: ${pal.badgeBg}; emissive: ${pal.acento}; emissiveIntensity: 0.65"></a-box>
+            <a-text value="${t[1].indicador} | ${t[1].conceptoCorto}" align="center" color="#ffffff" width="2.15" position="0 0 0.04"></a-text>
+        </a-entity>
+        <a-entity position="0.58 0 0"
+            animation="property: scale; from: 0.82 0.35 0.82; to: 1.08 1.12 1.08; dir: alternate; dur: ${ritmo.durBase}; delay: 640; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.98" height="0.34" depth="0.06" material="color: ${pal.badgeBg}; emissive: ${pal.secundario}; emissiveIntensity: 0.65"></a-box>
+            <a-text value="${t[2].indicador} | ${t[2].conceptoCorto}" align="center" color="#ffffff" width="2.15" position="0 0 0.04"></a-text>
+        </a-entity>
+        <a-entity position="1.74 0 0"
+            animation="property: scale; from: 0.82 0.35 0.82; to: 1.08 1.12 1.08; dir: alternate; dur: ${ritmo.durBase}; delay: 960; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.98" height="0.34" depth="0.06" material="color: ${pal.badgeBg}; emissive: ${pal.contraste}; emissiveIntensity: 0.65"></a-box>
+            <a-text value="${t[3].indicador} | ${t[3].conceptoCorto}" align="center" color="#ffffff" width="2.15" position="0 0 0.04"></a-text>
+        </a-entity>
+    </a-entity>`;
+        }
+
+        if (combinacion.modoCoreografia === 'comparativas_listas') {
+            // Coreografía Comparativa con Entrada Alternada desde Ejes Opuestos
+            return `
+    <!-- COREOGRAFÍA COMPARATIVA CON ENTRADA ALTERNADA DESDE EJES OPUESTOS -->
+    <a-entity position="0 ${flowY} 0.96">
+        <a-entity position="-1.85 0.06 0"
+            animation="property: position; from: -2.25 0.06 0; to: -1.68 0.06 0.12; dir: alternate; dur: ${ritmo.durBase}; delay: 0; loop: true; easing: ${ritmo.id}">
+            <a-box width="1.02" height="0.3" depth="0.05" material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.7"></a-box>
+            <a-text value="A1: ${t[0].conceptoCorto}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
+        </a-entity>
+        <a-entity position="-0.62 -0.06 0"
+            animation="property: position; from: -0.62 -0.28 0; to: -0.62 0.12 0.12; dir: alternate; dur: ${ritmo.durBase}; delay: 280; loop: true; easing: ${ritmo.id}">
+            <a-box width="1.02" height="0.3" depth="0.05" material="color: ${pal.badgeBg}; emissive: ${pal.secundario}; emissiveIntensity: 0.7"></a-box>
+            <a-text value="A2: ${t[1].conceptoCorto}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
+        </a-entity>
+        <a-octahedron radius="0.11" position="0 0 0.08" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.4"
+            animation="property: rotation; to: 0 360 360; dur: 3200; loop: true; easing: linear"></a-octahedron>
+        <a-entity position="0.62 0.06 0"
+            animation="property: position; from: 0.62 0.28 0; to: 0.62 -0.12 0.12; dir: alternate; dur: ${ritmo.durBase}; delay: 280; loop: true; easing: ${ritmo.id}">
+            <a-box width="1.02" height="0.3" depth="0.05" material="color: ${pal.badgeBg}; emissive: ${pal.acento}; emissiveIntensity: 0.7"></a-box>
+            <a-text value="B1: ${t[2].conceptoCorto}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
+        </a-entity>
+        <a-entity position="1.85 -0.06 0"
+            animation="property: position; from: 2.25 -0.06 0; to: 1.68 -0.06 0.12; dir: alternate; dur: ${ritmo.durBase}; delay: 0; loop: true; easing: ${ritmo.id}">
+            <a-box width="1.02" height="0.3" depth="0.05" material="color: ${pal.badgeBg}; emissive: ${pal.contraste}; emissiveIntensity: 0.7"></a-box>
+            <a-text value="B2: ${t[3].conceptoCorto}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
+        </a-entity>
+    </a-entity>`;
+        }
+
+        // Coreografía Secuencial (Stagger) y Conectores Progresivos
         return `
-    <!-- PANELES HOLOGRÁFICOS DE SUBTEMAS Y DATOS CLAVE VINCULADOS A LA DIAPOSITIVA -->
-    <!-- Tarjeta Informativa Superior Izquierda (Subtema 1) -->
-    <a-entity position="-3.45 0.55 0.65" rotation="0 22 0"
-        animation="property: position; to: -3.45 0.67 0.65; dir: alternate; dur: 2400; loop: true; easing: easeInOutSine">
-        <a-plane width="2.15" height="1.08" material="color: #040d21; opacity: 0.88; transparent: true; side: double"></a-plane>
-        <a-box width="2.18" height="0.035" depth="0.03" position="0 0.53 0.01" material="color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.3"></a-box>
-        <a-box width="2.18" height="0.035" depth="0.03" position="0 -0.53 0.01" material="color: #0284c7; emissive: #0284c7; emissiveIntensity: 1.0"></a-box>
-        <a-box width="2.0" height="0.22" depth="0.02" position="0 0.37 0.015" material="color: #092468; emissive: #0284c7; emissiveIntensity: 0.5">
-            <a-text value="${t[0].etiqueta}" align="center" color="#38bdf8" width="2.4" position="0 0 0.02"></a-text>
-        </a-box>
-        <a-text value="${t[0].detalle3Lineas}" align="center" color="#f8fafc" width="2.35" line-height="56" position="0 -0.08 0.02"></a-text>
-    </a-entity>
+    <!-- COREOGRAFÍA SECUENCIAL ESCALONADA (STAGGER) CON CONECTORES PROGRESIVOS -->
+    <a-entity position="0 ${flowY} 0.96">
+        <a-entity position="-1.72 0 0"
+            animation="property: scale; from: 0.92 0.92 0.92; to: 1.1 1.1 1.1; dir: alternate; dur: 950; delay: 0; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.96" height="0.29" depth="0.05" material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.6"></a-box>
+            <a-text value="${p1}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
+        </a-entity>
+        <a-cone radius-bottom="0.075" radius-top="0" height="0.17" position="-1.14 0 0.03" rotation="0 0 -90"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.3"
+            animation="property: position; from: -1.18 0 0.03; to: -1.06 0 0.03; dir: alternate; dur: 580; delay: 0; loop: true; easing: easeInOutSine"></a-cone>
 
-    <!-- Tarjeta Informativa Superior Derecha (Subtema 2) -->
-    <a-entity position="3.45 0.55 0.65" rotation="0 -22 0"
-        animation="property: position; to: 3.45 0.67 0.65; dir: alternate; dur: 2600; delay: 300; loop: true; easing: easeInOutSine">
-        <a-plane width="2.15" height="1.08" material="color: #040d21; opacity: 0.88; transparent: true; side: double"></a-plane>
-        <a-box width="2.18" height="0.035" depth="0.03" position="0 0.53 0.01" material="color: #fbbf24; emissive: #f59e0b; emissiveIntensity: 1.3"></a-box>
-        <a-box width="2.18" height="0.035" depth="0.03" position="0 -0.53 0.01" material="color: #d97706; emissive: #d97706; emissiveIntensity: 1.0"></a-box>
-        <a-box width="2.0" height="0.22" depth="0.02" position="0 0.37 0.015" material="color: #78350f; emissive: #d97706; emissiveIntensity: 0.5">
-            <a-text value="${t[1].etiqueta}" align="center" color="#fde047" width="2.4" position="0 0 0.02"></a-text>
-        </a-box>
-        <a-text value="${t[1].detalle3Lineas}" align="center" color="#f8fafc" width="2.35" line-height="56" position="0 -0.08 0.02"></a-text>
-    </a-entity>
+        <a-entity position="-0.58 0 0"
+            animation="property: scale; from: 0.92 0.92 0.92; to: 1.1 1.1 1.1; dir: alternate; dur: 950; delay: 380; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.96" height="0.29" depth="0.05" material="color: ${pal.badgeBg}; emissive: ${pal.acento}; emissiveIntensity: 0.6"></a-box>
+            <a-text value="${p2}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
+        </a-entity>
+        <a-cone radius-bottom="0.075" radius-top="0" height="0.17" position="0 0 0.03" rotation="0 0 -90"
+            material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.3"
+            animation="property: position; from: -0.04 0 0.03; to: 0.08 0 0.03; dir: alternate; dur: 580; delay: 190; loop: true; easing: easeInOutSine"></a-cone>
 
-    <!-- Tarjeta de Datos Destacados Inferior Frontal Izquierda (Subtema 3) -->
-    <a-entity position="-1.55 -1.35 0.92" rotation="-12 8 0"
-        animation="property: position; to: -1.55 -1.27 0.92; dir: alternate; dur: 2200; delay: 150; loop: true; easing: easeInOutSine">
-        <a-plane width="2.25" height="0.76" material="color: #031525; opacity: 0.88; transparent: true; side: double"></a-plane>
-        <a-box width="2.28" height="0.03" depth="0.02" position="0 0.37 0.01" material="color: #10b981; emissive: #10b981; emissiveIntensity: 1.3"></a-box>
-        <a-text value="${t[2].etiqueta}" align="center" color="#6ee7b7" width="2.4" position="0 0.22 0.02"></a-text>
-        <a-text value="${t[2].detalle3Lineas}" align="center" color="#e2e8f0" width="2.3" line-height="54" position="0 -0.08 0.02"></a-text>
-    </a-entity>
+        <a-entity position="0.58 0 0"
+            animation="property: scale; from: 0.92 0.92 0.92; to: 1.1 1.1 1.1; dir: alternate; dur: 950; delay: 760; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.96" height="0.29" depth="0.05" material="color: ${pal.badgeBg}; emissive: ${pal.contraste}; emissiveIntensity: 0.6"></a-box>
+            <a-text value="${p3}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
+        </a-entity>
+        <a-cone radius-bottom="0.075" radius-top="0" height="0.17" position="1.14 0 0.03" rotation="0 0 -90"
+            material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.3"
+            animation="property: position; from: 1.10 0 0.03; to: 1.22 0 0.03; dir: alternate; dur: 580; delay: 380; loop: true; easing: easeInOutSine"></a-cone>
 
-    <!-- Tarjeta de Datos Destacados Inferior Frontal Derecha (Subtema 4) -->
-    <a-entity position="1.55 -1.35 0.92" rotation="-12 -8 0"
-        animation="property: position; to: 1.55 -1.27 0.92; dir: alternate; dur: 2200; delay: 450; loop: true; easing: easeInOutSine">
-        <a-plane width="2.25" height="0.76" material="color: #190726; opacity: 0.88; transparent: true; side: double"></a-plane>
-        <a-box width="2.28" height="0.03" depth="0.02" position="0 0.37 0.01" material="color: #ec4899; emissive: #ec4899; emissiveIntensity: 1.3"></a-box>
-        <a-text value="${t[3].etiqueta}" align="center" color="#f9a8d4" width="2.4" position="0 0.22 0.02"></a-text>
-        <a-text value="${t[3].detalle3Lineas}" align="center" color="#e2e8f0" width="2.3" line-height="54" position="0 -0.08 0.02"></a-text>
+        <a-entity position="1.72 0 0"
+            animation="property: scale; from: 0.92 0.92 0.92; to: 1.1 1.1 1.1; dir: alternate; dur: 950; delay: 1140; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.96" height="0.29" depth="0.05" material="color: ${pal.badgeBg}; emissive: ${pal.secundario}; emissiveIntensity: 0.6"></a-box>
+            <a-text value="${p4}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
+        </a-entity>
     </a-entity>`;
     }
 
-    const VARIANTES_CATALOGO = [
-        {
-            id: 'laboratorio_holografico',
-            nombre: 'Variante 1 • Laboratorio Científico Holográfico, Tarjetas de Subtemas, Investigador 3D y Gráfica de Conceptos',
-            descripcion: 'Incluye 4 tarjetas holográficas con los subtemas y datos clave de la diapositiva, gráfica 3D etiquetada con los conceptos detectados, investigador 3D animado, microscopio láser, ADN, diagrama de 4 etapas y panel HUD central a 60 FPS.'
-        },
-        {
-            id: 'comando_cibernetico',
-            nombre: 'Variante 2 • Centro de Comando Cibernético, Paneles de Telemetría, Núcleo Orbital y Torres de Datos',
-            descripcion: 'Incluye 4 paneles de telemetría con los subtemas de la lámina, núcleo icosaédrico con triple giroscopio, 4 satélites conceptuales 360°, servidor holográfico con indicadores LED, ruta de 4 nodos y HUD neón a 60 FPS.'
-        },
-        {
-            id: 'ejecutivo_analitico',
-            nombre: 'Variante 3 • Escenario Ejecutivo UABC, Tableros de Indicadores, Globo de Red Global y Columnas KPI',
-            descripcion: 'Incluye 4 tableros ejecutivos con los datos clave de la diapositiva, podio institucional UABC (Azul/Oro/Verde), globo 3D de red conectada, columnas KPI etiquetadas, balanza estratégica y HUD a 60 FPS.'
-        },
-        {
-            id: 'aula_interactiva',
-            nombre: 'Variante 4 • Aula Virtual Interactiva, Módulos de Aprendizaje, Libro Proyector 3D y Carrusel Conceptual',
-            descripcion: 'Incluye 4 módulos flotantes de aprendizaje con los subtemas de la diapositiva, libro 3D gigante con haz holográfico, carrusel de cristales etiquetados, ruta secuencial de 4 etapas y HUD académico a 60 FPS.'
-        }
-    ];
+    // Construye el Panel HUD Central personalizado con la paleta, posición y animación de la combinación única
+    function construirPanelHUDCoreografiado(datos, combinacion) {
+        const pal = combinacion.paleta;
+        const [hx, hy, hz] = combinacion.disposicion.hudPos;
+        return `
+    <!-- PANEL HUD CENTRAL PERSONALIZADO (${pal.nombre} | ${combinacion.direccion.id}) -->
+    <a-entity position="${hx} ${hy} ${hz}"
+        animation="${combinacion.direccion.hudAnim}">
+        <a-plane width="4.42" height="2.02" position="0 0.08 -0.06"
+            material="color: ${pal.hudBg}; opacity: 0.89; transparent: true; roughness: 0.35; side: double">
+        </a-plane>
+        <a-box width="4.46" height="0.045" depth="0.04" position="0 1.09 -0.04"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.45"></a-box>
+        <a-box width="4.46" height="0.045" depth="0.04" position="0 -0.93 -0.04"
+            material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.45"></a-box>
 
-    // Generador de Variante 1: Laboratorio Holográfico & Investigador 3D + Tarjetas de Subtemas
-    function construirEscenaVariante1(datos) {
-        const [p1, p2, p3, p4] = datos.pasos;
-        const [c1, c2, c3, c4] = datos.conceptos;
-        const panelesSubtemas = construirPanelesLateralesDetallados(datos);
-        return `<a-entity id="escena_estudio_pro" position="0 0 0" scale="0.12 0.12 0.12">
-
-    <!-- 1. ILUMINACIÓN OPTIMIZADA -->
-    <a-light type="ambient" color="#dbeafe" intensity="0.9"></a-light>
-    <a-light type="hemisphere" color="#38bdf8" groundColor="#0f172a" intensity="0.9"></a-light>
-    <a-light type="directional" color="#ffffff" intensity="1.2" position="2 6 5"></a-light>
-
-    <!-- 2. BASE HOLOGRÁFICA MULTINIVEL + HAZ DE PROYECCIÓN -->
-    <a-entity position="0 -2.0 0">
-        <a-circle radius="4.3" rotation="-90 0 0" position="0 -0.02 0"
-            material="color: #0284c7; opacity: 0.22; transparent: true; roughness: 0.15; metalness: 0.9; side: double">
-        </a-circle>
-        <a-cone radius-bottom="3.6" radius-top="4.3" height="2.5" open-ended="true" position="0 1.2 0"
-            material="color: #00f0ff; emissive: #0284c7; emissiveIntensity: 0.6; opacity: 0.08; transparent: true; side: double"
-            animation="property: material.opacity; from: 0.05; to: 0.13; dir: alternate; dur: 2200; loop: true; easing: easeInOutSine">
-        </a-cone>
-        <a-ring radius-inner="3.65" radius-outer="3.85" rotation="-90 0 0"
-            material="color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.0; opacity: 0.85; transparent: true; side: double"
-            animation="property: rotation; to: -90 360 0; dur: 24000; loop: true; easing: linear">
-        </a-ring>
-        <a-ring radius-inner="2.65" radius-outer="2.8" rotation="-90 0 0"
-            material="color: #fbbf24; emissive: #f59e0b; emissiveIntensity: 0.95; opacity: 0.82; transparent: true; side: double"
-            animation="property: rotation; to: -90 -360 0; dur: 18000; loop: true; easing: linear">
-        </a-ring>
-        <a-ring radius-inner="1.5" radius-outer="1.65" rotation="-90 0 0"
-            material="color: #10b981; emissive: #059669; emissiveIntensity: 1.0; opacity: 0.78; transparent: true; side: double"
-            animation="property: scale; to: 1.12 1.12 1.12; dir: alternate; dur: 1700; loop: true; easing: easeInOutSine">
-        </a-ring>
-    </a-entity>
-
-    <!-- 3. SISTEMA DE PARTÍCULAS HOLOGRÁFICAS ORBITALES -->
-    <a-entity position="0 0.2 0" animation="property: rotation; to: 0 360 0; dur: 16000; loop: true; easing: linear">
-        <a-octahedron radius="0.09" position="3.7 1.3 0.4" material="color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.4"
-            animation="property: position; to: 3.7 1.8 0.4; dir: alternate; dur: 1900; loop: true; easing: easeInOutSine"></a-octahedron>
-        <a-octahedron radius="0.08" position="-3.6 1.5 -0.6" material="color: #fbbf24; emissive: #f59e0b; emissiveIntensity: 1.4"
-            animation="property: position; to: -3.6 2.0 -0.6; dir: alternate; dur: 2300; loop: true; easing: easeInOutSine"></a-octahedron>
-        <a-octahedron radius="0.07" position="1.9 2.5 -1.2" material="color: #ec4899; emissive: #db2777; emissiveIntensity: 1.4"
-            animation="property: position; to: 1.9 2.9 -1.2; dir: alternate; dur: 2100; loop: true; easing: easeInOutSine"></a-octahedron>
-        <a-octahedron radius="0.08" position="-2.1 -0.9 1.3" material="color: #10b981; emissive: #059669; emissiveIntensity: 1.4"
-            animation="property: position; to: -2.1 -0.4 1.3; dir: alternate; dur: 1800; loop: true; easing: easeInOutSine"></a-octahedron>
-    </a-entity>
-
-    <!-- 4. GRÁFICA DE BARRAS 3D CON ETIQUETAS DE LOS CONCEPTOS DE LA DIAPOSITIVA (Izquierda Baja) -->
-    <a-entity position="-3.4 -1.45 0.35" rotation="0 24 0">
-        <a-box width="2.25" height="0.08" depth="0.75" position="0 0 0" material="color: #0f172a; metalness: 0.7; roughness: 0.3"></a-box>
-        <a-plane width="2.25" height="1.35" position="0 0.7 -0.34"
-            material="color: #020617; opacity: 0.72; transparent: true; side: double"></a-plane>
-        <a-text value="METRICAS: ${normalizarASCII(c1).toUpperCase().slice(0, 12)}" align="center" color="#38bdf8" width="2.4" position="0 1.2 -0.3"></a-text>
-
-        <a-entity position="-0.72 0.04 0"
-            animation="property: scale; from: 1 0.3 1; to: 1 1 1; dir: alternate; dur: 2200; loop: true; easing: easeInOutSine">
-            <a-box width="0.26" height="0.58" depth="0.24" position="0 0.29 0"
-                material="color: #00f0ff; emissive: #0284c7; emissiveIntensity: 0.85"></a-box>
-        </a-entity>
-        <a-text value="${normalizarASCII(c1).slice(0, 7)}" align="center" color="#67e8f9" width="1.7" position="-0.72 0.74 0.14"></a-text>
-
-        <a-entity position="-0.24 0.04 0"
-            animation="property: scale; from: 1 0.35 1; to: 1 1 1; dir: alternate; dur: 2200; delay: 350; loop: true; easing: easeInOutSine">
-            <a-box width="0.26" height="0.82" depth="0.24" position="0 0.41 0"
-                material="color: #fbbf24; emissive: #d97706; emissiveIntensity: 0.85"></a-box>
-        </a-entity>
-        <a-text value="${normalizarASCII(c2).slice(0, 7)}" align="center" color="#fde047" width="1.7" position="-0.24 0.96 0.14"></a-text>
-
-        <a-entity position="0.24 0.04 0"
-            animation="property: scale; from: 1 0.3 1; to: 1 1 1; dir: alternate; dur: 2200; delay: 700; loop: true; easing: easeInOutSine">
-            <a-box width="0.26" height="0.7" depth="0.24" position="0 0.35 0"
-                material="color: #ec4899; emissive: #be185d; emissiveIntensity: 0.85"></a-box>
-        </a-entity>
-        <a-text value="${normalizarASCII(c3).slice(0, 7)}" align="center" color="#f9a8d4" width="1.7" position="0.24 0.84 0.14"></a-text>
-
-        <a-entity position="0.72 0.04 0"
-            animation="property: scale; from: 1 0.4 1; to: 1 1 1; dir: alternate; dur: 2200; delay: 1050; loop: true; easing: easeInOutSine">
-            <a-box width="0.26" height="0.98" depth="0.24" position="0 0.49 0"
-                material="color: #10b981; emissive: #059669; emissiveIntensity: 0.9"></a-box>
-        </a-entity>
-        <a-text value="${normalizarASCII(c4).slice(0, 7)}" align="center" color="#6ee7b7" width="1.7" position="0.72 1.1 0.14"></a-text>
-    </a-entity>
-
-    <!-- 5. PROFESOR / INVESTIGADOR ANIMADO SALUDANDO (Derecha) -->
-    <a-entity position="3.15 -1.05 0.4" rotation="0 -24 0"
-        animation="property: position; to: 3.15 -0.96 0.4; dir: alternate; dur: 2000; loop: true; easing: easeInOutSine"
-        animation__tilt="property: rotation; to: 2 -20 -1; dir: alternate; dur: 3200; loop: true; easing: easeInOutSine">
-        <a-sphere radius="0.22" position="0 1.22 0" material="color: #fed7aa; roughness: 0.6"></a-sphere>
-        <a-sphere radius="0.23" position="0 1.28 -0.04" material="color: #332414; roughness: 0.8"></a-sphere>
-        <a-torus radius="0.055" radius-tubular="0.009" position="-0.07 1.24 0.2" material="color: #0f172a; metalness: 0.9"></a-torus>
-        <a-torus radius="0.055" radius-tubular="0.009" position="0.07 1.24 0.2" material="color: #0f172a; metalness: 0.9"></a-torus>
-        <a-cylinder radius="0.007" height="0.05" position="0 1.24 0.2" rotation="0 0 90" material="color: #0f172a"></a-cylinder>
-        <a-cylinder radius="0.26" height="0.75" position="0 0.68 0" material="color: #f8fafc; roughness: 0.4"></a-cylinder>
-        <a-box width="0.12" height="0.38" depth="0.03" position="0 0.75 0.24" material="color: #0284c7"></a-box>
-        <a-cylinder radius="0.06" height="0.45" position="-0.26 0.65 0.08" rotation="20 0 15" material="color: #f8fafc"></a-cylinder>
-        <a-box width="0.26" height="0.34" depth="0.02" position="-0.32 0.52 0.22" rotation="-15 20 0" material="color: #0f172a">
-            <a-plane width="0.22" height="0.28" position="0 0 0.015"
-                material="color: #38bdf8; emissive: #0284c7; emissiveIntensity: 0.9; side: double"></a-plane>
+        <a-box width="3.92" height="0.34" depth="0.03" position="0 0.94 0.01"
+            material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.48">
+            <a-text value="${datos.badgeTexto}" align="center" color="#ffffff" width="3.82" position="0 0 0.025"></a-text>
         </a-box>
-        <a-entity position="0.28 0.88 0"
-            animation="property: rotation; to: 0 0 -35; dir: alternate; dur: 650; loop: true; easing: easeInOutSine">
+
+        <a-text class="texto-glow-cambiante"
+            value="${datos.valorHUD}"
+            color="${pal.primario}" align="center" width="4.32" line-height="62" position="0.02 0.22 -0.01">
+        </a-text>
+        <a-text class="texto-color-cambiante"
+            value="${datos.valorHUD}"
+            color="#ffffff" align="center" width="4.16" line-height="62" position="0 0.22 0.02">
+        </a-text>
+        <a-text class="texto-acento-cambiante"
+            value="${datos.subtituloHUD}"
+            color="${pal.acento}" align="center" width="3.55" position="0 -0.52 0.02">
+        </a-text>
+    </a-entity>`;
+    }
+
+    // Construye los elementos 3D exclusivos de cada uno de los 8 Arquetipos Escénicos
+    function construirEscenarioPorArquetipo(datos, combinacion) {
+        const [c1, c2, c3, c4] = datos.conceptos;
+        const t = datos.tarjetasInformativas;
+        const pal = combinacion.paleta;
+        const arqId = combinacion.arquetipo.id;
+
+        if (arqId === 'arq_0_lab') {
+            return `
+    <!-- ARQUETIPO 1: LABORATORIO CIENTÍFICO HOLOGRÁFICO E INVESTIGADOR 3D -->
+    <a-entity position="-3.4 -1.45 0.35" rotation="0 24 0">
+        <a-box width="2.25" height="0.08" depth="0.75" material="color: #0f172a; metalness: 0.7"></a-box>
+        <a-text value="METRICAS: ${normalizarASCII(c1).toUpperCase().slice(0, 12)}" align="center" color="${pal.primario}" width="2.4" position="0 1.2 -0.3"></a-text>
+        <a-entity position="-0.72 0.04 0" animation="property: scale; from: 1 0.3 1; to: 1 1 1; dir: alternate; dur: 2100; loop: true">
+            <a-box width="0.26" height="0.58" depth="0.24" position="0 0.29 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.85"></a-box>
+        </a-entity>
+        <a-entity position="-0.24 0.04 0" animation="property: scale; from: 1 0.35 1; to: 1 1 1; dir: alternate; dur: 2100; delay: 300; loop: true">
+            <a-box width="0.26" height="0.82" depth="0.24" position="0 0.41 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 0.85"></a-box>
+        </a-entity>
+        <a-entity position="0.24 0.04 0" animation="property: scale; from: 1 0.3 1; to: 1 1 1; dir: alternate; dur: 2100; delay: 600; loop: true">
+            <a-box width="0.26" height="0.7" depth="0.24" position="0 0.35 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 0.85"></a-box>
+        </a-entity>
+        <a-entity position="0.72 0.04 0" animation="property: scale; from: 1 0.4 1; to: 1 1 1; dir: alternate; dur: 2100; delay: 900; loop: true">
+            <a-box width="0.26" height="0.98" depth="0.24" position="0 0.49 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 0.9"></a-box>
+        </a-entity>
+    </a-entity>
+    <!-- Investigador 3D saludando -->
+    <a-entity position="3.15 -1.05 0.4" rotation="0 -24 0"
+        animation="property: position; to: 3.15 -0.95 0.4; dir: alternate; dur: 2000; loop: true; easing: easeInOutSine">
+        <a-sphere radius="0.22" position="0 1.22 0" material="color: #fed7aa"></a-sphere>
+        <a-sphere radius="0.23" position="0 1.28 -0.04" material="color: #332414"></a-sphere>
+        <a-cylinder radius="0.26" height="0.75" position="0 0.68 0" material="color: #f8fafc"></a-cylinder>
+        <a-box width="0.12" height="0.38" depth="0.03" position="0 0.75 0.24" material="color: ${pal.primario}"></a-box>
+        <a-entity position="0.28 0.88 0" animation="property: rotation; to: 0 0 -35; dir: alternate; dur: 650; loop: true">
             <a-cylinder radius="0.06" height="0.48" position="0.16 0.16 0.05" rotation="0 0 -45" material="color: #f8fafc"></a-cylinder>
             <a-sphere radius="0.075" position="0.34 0.34 0.05" material="color: #fed7aa"></a-sphere>
         </a-entity>
         <a-cylinder radius="0.085" height="0.65" position="-0.11 0.05 0" material="color: #1e293b"></a-cylinder>
         <a-cylinder radius="0.085" height="0.65" position="0.11 0.05 0" material="color: #1e293b"></a-cylinder>
     </a-entity>
+    <!-- Doble Hélice ADN -->
+    <a-entity position="-3.25 2.05 0.2" animation="property: rotation; to: 0 360 0; dur: 7500; loop: true; easing: linear">
+        <a-cylinder radius="0.03" height="0.85" position="0 0.45 0" rotation="0 0 90" material="color: #94a3b8"></a-cylinder>
+        <a-sphere radius="0.11" position="-0.42 0.45 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 0.9"></a-sphere>
+        <a-sphere radius="0.11" position="0.42 0.45 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.9"></a-sphere>
+        <a-cylinder radius="0.03" height="0.85" position="0 0.1 0" rotation="0 45 90" material="color: #94a3b8"></a-cylinder>
+        <a-sphere radius="0.11" position="-0.3 0.1 0.3" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 0.9"></a-sphere>
+        <a-sphere radius="0.11" position="0.3 0.1 -0.3" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 0.9"></a-sphere>
+    </a-entity>`;
+        }
 
-    <!-- 6. MICROSCOPIO CON ESCÁNER LÁSER (Derecha Fondo) -->
-    <a-entity position="3.8 -1.25 -0.6" rotation="0 -40 0">
-        <a-cylinder radius="0.55" height="0.1" position="0 0 0" material="color: #1e293b; metalness: 0.8"></a-cylinder>
-        <a-box width="0.16" height="1.25" depth="0.18" position="-0.3 0.68 0" rotation="0 0 -15" material="color: #334155; metalness: 0.8"></a-box>
-        <a-box width="0.75" height="0.04" depth="0.65" position="0.05 0.65 0" material="color: #020617; metalness: 0.9"></a-box>
-        <a-ring radius-inner="0.08" radius-outer="0.24" position="0.05 0.72 0" rotation="-90 0 0"
-            material="color: #4ade80; emissive: #22c55e; emissiveIntensity: 1.2; opacity: 0.8; transparent: true; side: double"
-            animation="property: position; to: 0.05 1.1 0; dir: alternate; dur: 1200; loop: true; easing: easeInOutSine">
-        </a-ring>
-    </a-entity>
-
-    <!-- 7. DOBLE HÉLICE DE ADN ROTATORIA (Izquierda Arriba) -->
-    <a-entity position="-3.25 2.05 0.2"
-        animation="property: rotation; to: 0 360 0; dur: 7500; loop: true; easing: linear">
-        <a-cylinder radius="0.03" height="0.85" position="0 0.5 0" rotation="0 0 90" material="color: #94a3b8"></a-cylinder>
-        <a-sphere radius="0.11" position="-0.42 0.5 0" material="color: #ef4444; emissive: #dc2626; emissiveIntensity: 0.9"></a-sphere>
-        <a-sphere radius="0.11" position="0.42 0.5 0" material="color: #00f0ff; emissive: #0284c7; emissiveIntensity: 0.9"></a-sphere>
-        <a-cylinder radius="0.03" height="0.85" position="0 0.15 0" rotation="0 45 90" material="color: #94a3b8"></a-cylinder>
-        <a-sphere radius="0.11" position="-0.3 0.15 0.3" material="color: #eab308; emissive: #ca8a04; emissiveIntensity: 0.9"></a-sphere>
-        <a-sphere radius="0.11" position="0.3 0.15 -0.3" material="color: #22c55e; emissive: #16a34a; emissiveIntensity: 0.9"></a-sphere>
-        <a-cylinder radius="0.03" height="0.85" position="0 -0.2 0" rotation="90 0 0" material="color: #94a3b8"></a-cylinder>
-        <a-sphere radius="0.11" position="0 -0.2 0.42" material="color: #ec4899; emissive: #db2777; emissiveIntensity: 0.9"></a-sphere>
-        <a-sphere radius="0.11" position="0 -0.2 -0.42" material="color: #a855f7; emissive: #7e22ce; emissiveIntensity: 0.9"></a-sphere>
-    </a-entity>
-
-    <!-- 8. BOMBILLA EUREKA CON TRIPLE ÓRBITA ATÓMICA (Centro Superior) -->
-    <a-entity position="0 2.75 0.1"
-        animation="property: position; to: 0 2.98 0.1; dir: alternate; dur: 2200; loop: true; easing: easeInOutSine">
-        <a-sphere radius="0.42" material="color: #fef08a; opacity: 0.85; transparent: true; emissive: #facc15; emissiveIntensity: 1.1"></a-sphere>
-        <a-entity rotation="60 30 0" animation="property: rotation; to: 60 390 0; dur: 5200; loop: true; easing: linear">
-            <a-torus radius="0.82" radius-tubular="0.015" material="color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1; opacity: 0.8; transparent: true"></a-torus>
-            <a-sphere radius="0.07" position="0.82 0 0" material="color: #ffffff; emissive: #00f0ff; emissiveIntensity: 1.6"></a-sphere>
-        </a-entity>
-        <a-entity rotation="-60 -30 0" animation="property: rotation; to: -60 -390 0; dur: 6800; loop: true; easing: linear">
-            <a-torus radius="0.95" radius-tubular="0.015" material="color: #facc15; emissive: #f59e0b; emissiveIntensity: 1; opacity: 0.8; transparent: true"></a-torus>
-            <a-sphere radius="0.07" position="-0.95 0 0" material="color: #ffffff; emissive: #facc15; emissiveIntensity: 1.6"></a-sphere>
-        </a-entity>
-    </a-entity>
-
-    ${panelesSubtemas}
-
-    <!-- 10. DIAGRAMA DE FLUJO SECUENCIAL CON FLECHAS 3D REALES -->
-    <a-entity position="0 -0.52 0.96">
-        <a-entity position="-1.72 0 0"
-            animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 0; loop: true; easing: easeInOutSine">
-            <a-box width="0.96" height="0.28" depth="0.04" material="color: #0369a1; emissive: #0284c7; emissiveIntensity: 0.45"></a-box>
-            <a-text value="${p1}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-cone radius-bottom="0.07" radius-top="0" height="0.16" position="-1.14 0 0.02" rotation="0 0 -90"
-            material="color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.2"
-            animation="property: position; to: -1.07 0 0.02; dir: alternate; dur: 600; loop: true; easing: easeInOutSine"></a-cone>
-
-        <a-entity position="-0.58 0 0"
-            animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 450; loop: true; easing: easeInOutSine">
-            <a-box width="0.96" height="0.28" depth="0.04" material="color: #b45309; emissive: #d97706; emissiveIntensity: 0.45"></a-box>
-            <a-text value="${p2}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-cone radius-bottom="0.07" radius-top="0" height="0.16" position="0 0 0.02" rotation="0 0 -90"
-            material="color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.2"
-            animation="property: position; to: 0.07 0 0.02; dir: alternate; dur: 600; delay: 150; loop: true; easing: easeInOutSine"></a-cone>
-
-        <a-entity position="0.58 0 0"
-            animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 900; loop: true; easing: easeInOutSine">
-            <a-box width="0.96" height="0.28" depth="0.04" material="color: #701a75; emissive: #a21caf; emissiveIntensity: 0.45"></a-box>
-            <a-text value="${p3}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-cone radius-bottom="0.07" radius-top="0" height="0.16" position="1.14 0 0.02" rotation="0 0 -90"
-            material="color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.2"
-            animation="property: position; to: 1.21 0 0.02; dir: alternate; dur: 600; delay: 300; loop: true; easing: easeInOutSine"></a-cone>
-
-        <a-entity position="1.72 0 0"
-            animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 1350; loop: true; easing: easeInOutSine">
-            <a-box width="0.96" height="0.28" depth="0.04" material="color: #15803d; emissive: #16a34a; emissiveIntensity: 0.45"></a-box>
-            <a-text value="${p4}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-    </a-entity>
-
-    <!-- 11. PANEL HUD HOLOGRÁFICO PRINCIPAL CON CAMBIO DE COLOR A 60 FPS -->
-    <a-entity position="0 0.56 0.92"
-        animation="property: position; to: 0 0.68 0.92; dir: alternate; dur: 2500; loop: true; easing: easeInOutSine">
-        <a-plane width="4.4" height="2.0" position="0 0.08 -0.06"
-            material="color: #030712; opacity: 0.88; transparent: true; roughness: 0.4; side: double">
-        </a-plane>
-        <a-box width="4.44" height="0.04" depth="0.03" position="0 1.08 -0.05"
-            material="color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.4"></a-box>
-        <a-box width="4.44" height="0.04" depth="0.03" position="0 -0.92 -0.05"
-            material="color: #10b981; emissive: #10b981; emissiveIntensity: 1.4"></a-box>
-
-        <a-box width="3.9" height="0.34" depth="0.03" position="0 0.94 0.01"
-            material="color: #092468; emissive: #1d4ed8; emissiveIntensity: 0.4">
-            <a-text value="${datos.badgeTexto}" align="center" color="#38bdf8" width="3.8" position="0 0 0.025"></a-text>
-        </a-box>
-
-        <a-text class="texto-glow-cambiante"
-            value="${datos.valorHUD}"
-            color="#00f0ff" align="center" width="4.3" line-height="62" position="0.02 0.22 -0.01">
-        </a-text>
-
-        <a-text class="texto-color-cambiante"
-            value="${datos.valorHUD}"
-            color="#ffffff" align="center" width="4.15" line-height="62" position="0 0.22 0.02">
-        </a-text>
-
-        <a-text class="texto-acento-cambiante"
-            value="${datos.subtituloHUD}"
-            color="#fbbf24" align="center" width="3.5" position="0 -0.52 0.02">
-        </a-text>
-    </a-entity>
-
-</a-entity>`;
-    }
-
-    // Generador de Variante 2: Centro de Comando Cibernético & Núcleo Orbital 360° + Paneles de Telemetría
-    function construirEscenaVariante2(datos) {
-        const [p1, p2, p3, p4] = datos.pasos;
-        const [c1, c2, c3, c4] = datos.conceptos;
-        const panelesSubtemas = construirPanelesLateralesDetallados(datos);
-        return `<a-entity id="escena_comando_cyber" position="0 0 0" scale="0.12 0.12 0.12">
-
-    <!-- 1. ILUMINACIÓN CIBERNÉTICA DE ALTO CONTRASTE -->
-    <a-light type="ambient" color="#e0f2fe" intensity="0.95"></a-light>
-    <a-light type="hemisphere" color="#00f0ff" groundColor="#092468" intensity="1.0"></a-light>
-    <a-light type="directional" color="#ffffff" intensity="1.3" position="0 7 5"></a-light>
-
-    <!-- 2. PLATAFORMA DE COMANDO RADIAL Y ESCÁNER DE ONDA -->
-    <a-entity position="0 -2.0 0">
-        <a-cylinder radius="4.1" height="0.08" position="0 -0.04 0"
-            material="color: #091936; metalness: 0.85; roughness: 0.2; opacity: 0.78; transparent: true"></a-cylinder>
-        <a-ring radius-inner="3.75" radius-outer="4.0" rotation="-90 0 0"
-            material="color: #38bdf8; emissive: #0284c7; emissiveIntensity: 1.2; side: double"
-            animation="property: rotation; to: -90 -360 0; dur: 18000; loop: true; easing: linear"></a-ring>
-        <a-ring radius-inner="2.1" radius-outer="2.35" rotation="-90 0 0"
-            material="color: #a855f7; emissive: #9333ea; emissiveIntensity: 1.1; side: double"
-            animation="property: scale; from: 0.85 0.85 0.85; to: 1.22 1.22 1.22; dir: alternate; dur: 1600; loop: true; easing: easeInOutSine"></a-ring>
-    </a-entity>
-
-    <!-- 3. NÚCLEO CENTRAL HOLOGRÁFICO (ICOSAEDRO + TRIPLE GIROSCOPIO SUPERIOR) -->
+        if (arqId === 'arq_1_cyber') {
+            return `
+    <!-- ARQUETIPO 2: CENTRO DE COMANDO CIBERNÉTICO Y NÚCLEO GIROSCÓPICO 360° -->
     <a-entity position="0 2.72 0.15">
-        <a-icosahedron radius="0.46"
-            material="color: #00f0ff; emissive: #0284c7; emissiveIntensity: 1.3; metalness: 0.8; roughness: 0.15"
-            animation="property: rotation; to: 360 360 0; dur: 9000; loop: true; easing: linear"></a-icosahedron>
-        <a-torus radius="0.76" radius-tubular="0.022"
-            material="color: #fbbf24; emissive: #f59e0b; emissiveIntensity: 1.2"
-            animation="property: rotation; to: 360 180 0; dur: 5400; loop: true; easing: linear"></a-torus>
-        <a-torus radius="0.96" radius-tubular="0.018"
-            material="color: #ec4899; emissive: #db2777; emissiveIntensity: 1.2"
-            animation="property: rotation; to: -360 0 360; dur: 7200; loop: true; easing: linear"></a-torus>
+        <a-icosahedron radius="0.46" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.3; metalness: 0.8"
+            animation="property: rotation; to: 360 360 0; dur: 8500; loop: true; easing: linear"></a-icosahedron>
+        <a-torus radius="0.76" radius-tubular="0.022" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"
+            animation="property: rotation; to: 360 180 0; dur: 5200; loop: true; easing: linear"></a-torus>
+        <a-torus radius="0.96" radius-tubular="0.018" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.2"
+            animation="property: rotation; to: -360 0 360; dur: 6800; loop: true; easing: linear"></a-torus>
     </a-entity>
-
-    <!-- 4. TORRE SERVIDOR HOLOGRÁFICO CON LEDS PULSANTES (Izquierda Fondo) -->
+    <!-- Torre Servidor LED -->
     <a-entity position="-3.6 -1.1 -0.3" rotation="0 25 0">
-        <a-box width="1.1" height="1.9" depth="0.7" material="color: #0f172a; metalness: 0.85; roughness: 0.2"></a-box>
-        <a-box width="0.9" height="0.2" depth="0.05" position="0 0.58 0.36"
-            material="color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.2"
+        <a-box width="1.1" height="1.9" depth="0.7" material="color: #0f172a; metalness: 0.85"></a-box>
+        <a-box width="0.9" height="0.2" depth="0.05" position="0 0.58 0.36" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.2"
             animation="property: material.emissiveIntensity; from: 0.4; to: 1.5; dir: alternate; dur: 700; loop: true"></a-box>
-        <a-box width="0.9" height="0.2" depth="0.05" position="0 0.18 0.36"
-            material="color: #10b981; emissive: #10b981; emissiveIntensity: 1.2"
+        <a-box width="0.9" height="0.2" depth="0.05" position="0 0.18 0.36" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.2"
             animation="property: material.emissiveIntensity; from: 0.4; to: 1.5; dir: alternate; dur: 900; delay: 250; loop: true"></a-box>
-        <a-box width="0.9" height="0.2" depth="0.05" position="0 -0.22 0.36"
-            material="color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.2"
-            animation="property: material.emissiveIntensity; from: 0.4; to: 1.5; dir: alternate; dur: 800; delay: 500; loop: true"></a-box>
-        <a-text value="${normalizarASCII(c1).toUpperCase().slice(0, 12)}" align="center" color="#38bdf8" width="2.3" position="0 1.15 0"></a-text>
+        <a-text value="${normalizarASCII(c1).toUpperCase().slice(0, 12)}" align="center" color="${pal.primario}" width="2.3" position="0 1.15 0"></a-text>
     </a-entity>
-
-    <!-- 5. RADAR HOLOGRÁFICO 3D Y CÁPSULA DE ENERGÍA (Derecha Fondo) -->
-    <a-entity position="3.6 -1.1 -0.3" rotation="0 -25 0">
-        <a-cylinder radius="0.68" height="1.65" open-ended="true"
-            material="color: #00f0ff; emissive: #0284c7; emissiveIntensity: 0.8; opacity: 0.25; transparent: true; side: double"></a-cylinder>
-        <a-dodecahedron radius="0.42" position="0 0.1 0"
-            material="color: #10b981; emissive: #059669; emissiveIntensity: 1.1"
-            animation="property: rotation; to: 0 360 360; dur: 6500; loop: true; easing: linear"></a-dodecahedron>
-        <a-text value="${normalizarASCII(c2).toUpperCase().slice(0, 12)}" align="center" color="#fbbf24" width="2.3" position="0 1.12 0"></a-text>
-    </a-entity>
-
-    <!-- 6. SATÉLITES CONCEPTUALES ORBITANDO EN 360 GRADOS -->
-    <a-entity position="0 1.75 0" animation="property: rotation; to: 0 360 0; dur: 22000; loop: true; easing: linear">
+    <!-- Satélites conceptuales 360° -->
+    <a-entity position="0 1.75 0" animation="property: rotation; to: 0 360 0; dur: 20000; loop: true; easing: linear">
         <a-entity position="3.45 0.35 0">
-            <a-box width="1.35" height="0.34" depth="0.06" material="color: #092468; emissive: #0284c7; emissiveIntensity: 0.7"></a-box>
+            <a-box width="1.35" height="0.34" depth="0.06" material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.7"></a-box>
             <a-text value="${normalizarASCII(c1).slice(0, 14)}" align="center" color="#ffffff" width="2.6" position="0 0 0.04"></a-text>
         </a-entity>
         <a-entity position="-3.45 0.35 0" rotation="0 180 0">
-            <a-box width="1.35" height="0.34" depth="0.06" material="color: #065f46; emissive: #10b981; emissiveIntensity: 0.7"></a-box>
+            <a-box width="1.35" height="0.34" depth="0.06" material="color: ${pal.badgeBg}; emissive: ${pal.secundario}; emissiveIntensity: 0.7"></a-box>
             <a-text value="${normalizarASCII(c2).slice(0, 14)}" align="center" color="#ffffff" width="2.6" position="0 0 0.04"></a-text>
         </a-entity>
-        <a-entity position="0 0.35 3.45">
-            <a-box width="1.35" height="0.34" depth="0.06" material="color: #78350f; emissive: #f59e0b; emissiveIntensity: 0.7"></a-box>
-            <a-text value="${normalizarASCII(c3).slice(0, 14)}" align="center" color="#ffffff" width="2.6" position="0 0 0.04"></a-text>
-        </a-entity>
-        <a-entity position="0 0.35 -3.45" rotation="0 180 0">
-            <a-box width="1.35" height="0.34" depth="0.06" material="color: #701a75; emissive: #ec4899; emissiveIntensity: 0.7"></a-box>
-            <a-text value="${normalizarASCII(c4).slice(0, 14)}" align="center" color="#ffffff" width="2.6" position="0 0 0.04"></a-text>
-        </a-entity>
+    </a-entity>`;
+        }
+
+        if (arqId === 'arq_2_ejecutivo') {
+            return `
+    <!-- ARQUETIPO 3: ESCENARIO EJECUTIVO ANALÍTICO, RED GLOBAL Y BALANZA ESTRATÉGICA -->
+    <a-entity position="0 2.75 0.15" animation="property: rotation; to: 0 360 0; dur: 14000; loop: true; easing: linear">
+        <a-sphere radius="0.6" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.7; wireframe: true"></a-sphere>
+        <a-sphere radius="0.44" material="color: ${pal.badgeBg}; opacity: 0.78; transparent: true"></a-sphere>
+        <a-torus radius="0.82" radius-tubular="0.018" rotation="45 0 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"></a-torus>
     </a-entity>
-
-    ${panelesSubtemas}
-
-    <!-- 7. RUTA DE PROCESAMIENTO DE 4 NODOS (Frontal Bajo) -->
-    <a-entity position="0 -0.52 0.96">
-        <a-entity position="-1.72 0 0" animation="property: scale; from: 1 1 1; to: 1.08 1.08 1.08; dir: alternate; dur: 850; loop: true">
-            <a-box width="0.96" height="0.3" depth="0.05" material="color: #0284c7; emissive: #00f0ff; emissiveIntensity: 0.5"></a-box>
-            <a-text value="${p1}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="-0.58 0 0" animation="property: scale; from: 1 1 1; to: 1.08 1.08 1.08; dir: alternate; dur: 850; delay: 300; loop: true">
-            <a-box width="0.96" height="0.3" depth="0.05" material="color: #7c3aed; emissive: #a855f7; emissiveIntensity: 0.5"></a-box>
-            <a-text value="${p2}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="0.58 0 0" animation="property: scale; from: 1 1 1; to: 1.08 1.08 1.08; dir: alternate; dur: 850; delay: 600; loop: true">
-            <a-box width="0.96" height="0.3" depth="0.05" material="color: #d97706; emissive: #fbbf24; emissiveIntensity: 0.5"></a-box>
-            <a-text value="${p3}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="1.72 0 0" animation="property: scale; from: 1 1 1; to: 1.08 1.08 1.08; dir: alternate; dur: 850; delay: 900; loop: true">
-            <a-box width="0.96" height="0.3" depth="0.05" material="color: #059669; emissive: #10b981; emissiveIntensity: 0.5"></a-box>
-            <a-text value="${p4}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
+    <!-- Columnas KPI -->
+    <a-entity position="-3.45 -1.45 0.3" rotation="0 22 0">
+        <a-box width="2.1" height="0.1" depth="0.7" material="color: ${pal.badgeBg}; metalness: 0.8"></a-box>
+        <a-text value="KPI: ${normalizarASCII(c1).toUpperCase().slice(0, 12)}" align="center" color="${pal.acento}" width="2.5" position="0 1.48 -0.2"></a-text>
+        <a-cylinder radius="0.15" height="0.65" position="-0.6 0.35 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.9"
+            animation="property: scale; from: 1 0.4 1; to: 1 1.18 1; dir: alternate; dur: 1700; loop: true"></a-cylinder>
+        <a-cylinder radius="0.15" height="0.95" position="-0.2 0.5 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 0.9"
+            animation="property: scale; from: 1 0.5 1; to: 1 1.22 1; dir: alternate; dur: 1700; delay: 300; loop: true"></a-cylinder>
+        <a-cylinder radius="0.15" height="1.22" position="0.2 0.64 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 0.95"
+            animation="property: scale; from: 1 0.5 1; to: 1 1.25 1; dir: alternate; dur: 1700; delay: 600; loop: true"></a-cylinder>
+        <a-cylinder radius="0.15" height="1.42" position="0.6 0.74 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 0.95"
+            animation="property: scale; from: 1 0.6 1; to: 1 1.25 1; dir: alternate; dur: 1700; delay: 900; loop: true"></a-cylinder>
     </a-entity>
+    <!-- Balanza Estratégica -->
+    <a-entity position="3.45 -1.35 0.3" rotation="0 -22 0">
+        <a-cylinder radius="0.45" height="0.12" material="color: ${pal.acento}; metalness: 0.9"></a-cylinder>
+        <a-cylinder radius="0.065" height="1.35" position="0 0.7 0" material="color: #e2e8f0; metalness: 0.9"></a-cylinder>
+        <a-entity position="0 1.32 0" animation="property: rotation; from: 0 0 -12; to: 0 0 12; dir: alternate; dur: 2200; loop: true; easing: easeInOutSine">
+            <a-box width="1.45" height="0.06" depth="0.06" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 0.8"></a-box>
+            <a-sphere radius="0.21" position="-0.66 -0.32 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1"></a-sphere>
+            <a-sphere radius="0.21" position="0.66 -0.32 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1"></a-sphere>
+        </a-entity>
+    </a-entity>`;
+        }
 
-    <!-- 8. PANEL HUD CIBERNÉTICO PRINCIPAL A 60 FPS -->
-    <a-entity position="0 0.56 0.92"
-        animation="property: position; to: 0 0.68 0.92; dir: alternate; dur: 2400; loop: true; easing: easeInOutSine">
-        <a-plane width="4.4" height="2.0" position="0 0.08 -0.06"
-            material="color: #040b1a; opacity: 0.88; transparent: true; side: double"></a-plane>
-        <a-box width="4.44" height="0.045" depth="0.04" position="0 1.08 -0.04"
-            material="color: #a855f7; emissive: #a855f7; emissiveIntensity: 1.5"></a-box>
-        <a-box width="4.44" height="0.045" depth="0.04" position="0 -0.92 -0.04"
-            material="color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 1.5"></a-box>
-
-        <a-box width="3.9" height="0.34" depth="0.03" position="0 0.94 0.01"
-            material="color: #3b0764; emissive: #7e22ce; emissiveIntensity: 0.55">
-            <a-text value="${datos.badgeTexto}" align="center" color="#f0abfc" width="3.8" position="0 0 0.025"></a-text>
-        </a-box>
-
-        <a-text class="texto-glow-cambiante"
-            value="${datos.valorHUD}"
-            color="#00f0ff" align="center" width="4.3" line-height="62" position="0.02 0.22 -0.01">
-        </a-text>
-        <a-text class="texto-color-cambiante"
-            value="${datos.valorHUD}"
-            color="#ffffff" align="center" width="4.15" line-height="62" position="0 0.22 0.02">
-        </a-text>
-        <a-text class="texto-acento-cambiante"
-            value="${datos.subtituloHUD}"
-            color="#fbbf24" align="center" width="3.5" position="0 -0.52 0.02">
-        </a-text>
+        if (arqId === 'arq_3_aula') {
+            return `
+    <!-- ARQUETIPO 4: AULA VIRTUAL INTERACTIVA, LIBRO PROYECTOR 3D Y CRISTALES -->
+    <a-entity position="0 -1.88 0.15" rotation="18 0 0">
+        <a-cylinder radius="0.1" height="2.1" position="0 0 -0.05" rotation="90 0 0" material="color: ${pal.acento}; metalness: 0.9"></a-cylinder>
+        <a-box width="1.65" height="0.08" depth="2.0" position="-0.8 0.08 0" rotation="0 0 12" material="color: #fffbeb"></a-box>
+        <a-box width="1.72" height="0.05" depth="2.08" position="-0.82 0.02 0" rotation="0 0 12" material="color: ${pal.badgeBg}"></a-box>
+        <a-box width="1.65" height="0.08" depth="2.0" position="0.8 0.08 0" rotation="0 0 -12" material="color: #fffbeb"></a-box>
+        <a-box width="1.72" height="0.05" depth="2.08" position="0.82 0.02 0" rotation="0 0 -12" material="color: ${pal.secundario}"></a-box>
+        <a-cone radius-bottom="1.2" radius-top="3.4" height="2.5" open-ended="true" position="0 1.35 0"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.8; opacity: 0.12; transparent: true; side: double"></a-cone>
     </a-entity>
+    <a-entity position="0 1.65 0" animation="property: rotation; to: 0 -360 0; dur: 15000; loop: true; easing: linear">
+        <a-octahedron radius="0.33" position="3.5 0.35 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.2"
+            animation="property: rotation; to: 360 360 0; dur: 4000; loop: true; easing: linear"></a-octahedron>
+        <a-dodecahedron radius="0.33" position="-3.5 0.35 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"
+            animation="property: rotation; to: 360 360 0; dur: 4000; loop: true; easing: linear"></a-dodecahedron>
+        <a-icosahedron radius="0.33" position="0 0.35 3.5" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.2"
+            animation="property: rotation; to: 360 360 0; dur: 4000; loop: true; easing: linear"></a-icosahedron>
+        <a-octahedron radius="0.33" position="0 0.35 -3.5" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.2"
+            animation="property: rotation; to: 360 360 0; dur: 4000; loop: true; easing: linear"></a-octahedron>
+    </a-entity>
+    <a-entity position="0 2.75 0.1" animation="property: position; to: 0 2.98 0.1; dir: alternate; dur: 2000; loop: true">
+        <a-torus-knot radius="0.4" radius-tubular="0.06" p="2" q="3" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.1"
+            animation="property: rotation; to: 360 360 0; dur: 8000; loop: true; easing: linear"></a-torus-knot>
+    </a-entity>`;
+        }
 
-</a-entity>`;
+        if (arqId === 'arq_4_observatorio') {
+            return `
+    <!-- ARQUETIPO 5: OBSERVATORIO CUÁNTICO DE MÉTRICAS, MEDIDORES CIRCULARES Y CONTADORES 3D -->
+    <!-- Medidor Circular Izquierdo -->
+    <a-entity position="-3.35 2.05 0.35" rotation="0 18 0">
+        <a-ring radius-inner="0.48" radius-outer="0.62" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.2; side: double"
+            animation="property: rotation; to: 0 0 360; dur: 8000; loop: true; easing: linear"></a-ring>
+        <a-ring radius-inner="0.32" radius-outer="0.42" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.1; side: double"
+            animation="property: scale; from: 0.88 0.88 0.88; to: 1.14 1.14 1.14; dir: alternate; dur: 1400; loop: true"></a-ring>
+        <a-text value="${t[0].indicador}" align="center" color="#ffffff" width="3.2" position="0 0 0.04"></a-text>
+        <a-text value="${t[0].conceptoCorto}" align="center" color="${pal.primario}" width="2.4" position="0 -0.78 0.04"></a-text>
+    </a-entity>
+    <!-- Medidor Circular Derecho -->
+    <a-entity position="3.35 2.05 0.35" rotation="0 -18 0">
+        <a-ring radius-inner="0.48" radius-outer="0.62" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.2; side: double"
+            animation="property: rotation; to: 0 0 -360; dur: 8000; loop: true; easing: linear"></a-ring>
+        <a-ring radius-inner="0.32" radius-outer="0.42" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.1; side: double"
+            animation="property: scale; from: 0.88 0.88 0.88; to: 1.14 1.14 1.14; dir: alternate; dur: 1400; delay: 350; loop: true"></a-ring>
+        <a-text value="${t[1].indicador}" align="center" color="#ffffff" width="3.2" position="0 0 0.04"></a-text>
+        <a-text value="${t[1].conceptoCorto}" align="center" color="${pal.secundario}" width="2.4" position="0 -0.78 0.04"></a-text>
+    </a-entity>
+    <!-- Cúpula Observatorio Central -->
+    <a-entity position="0 2.75 0.12">
+        <a-dodecahedron radius="0.52" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.0; wireframe: true"
+            animation="property: rotation; to: 360 -360 0; dur: 11000; loop: true; easing: linear"></a-dodecahedron>
+        <a-sphere radius="0.28" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.4"
+            animation="property: scale; from: 0.85 0.85 0.85; to: 1.2 1.2 1.2; dir: alternate; dur: 1500; loop: true"></a-sphere>
+    </a-entity>`;
+        }
+
+        if (arqId === 'arq_5_espiral') {
+            return `
+    <!-- ARQUETIPO 6: CIRCUITO SECUENCIAL EN ESPIRAL 3D Y PUENTE DE PROCESOS -->
+    <!-- Arco de Energía Progresivo Superior -->
+    <a-entity position="0 2.35 0.15">
+        <a-torus radius="1.55" radius-tubular="0.03" arc="180" rotation="0 0 0"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.3"></a-torus>
+        <a-sphere radius="0.16" position="-1.55 0 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.5"
+            animation="property: scale; from: 0.8 0.8 0.8; to: 1.35 1.35 1.35; dir: alternate; dur: 900; delay: 0; loop: true"></a-sphere>
+        <a-sphere radius="0.16" position="-0.78 1.34 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.5"
+            animation="property: scale; from: 0.8 0.8 0.8; to: 1.35 1.35 1.35; dir: alternate; dur: 900; delay: 300; loop: true"></a-sphere>
+        <a-sphere radius="0.16" position="0.78 1.34 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.5"
+            animation="property: scale; from: 0.8 0.8 0.8; to: 1.35 1.35 1.35; dir: alternate; dur: 900; delay: 600; loop: true"></a-sphere>
+        <a-sphere radius="0.16" position="1.55 0 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.5"
+            animation="property: scale; from: 0.8 0.8 0.8; to: 1.35 1.35 1.35; dir: alternate; dur: 900; delay: 900; loop: true"></a-sphere>
+    </a-entity>
+    <!-- Turbinas Secuenciales Laterales -->
+    <a-entity position="-3.4 -1.3 0.4" animation="property: rotation; to: 0 0 -360; dur: 6000; loop: true; easing: linear">
+        <a-torus radius="0.45" radius-tubular="0.04" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1"></a-torus>
+        <a-box width="0.85" height="0.08" depth="0.05" material="color: ${pal.acento}"></a-box>
+        <a-box width="0.08" height="0.85" depth="0.05" material="color: ${pal.acento}"></a-box>
+    </a-entity>
+    <a-entity position="3.4 -1.3 0.4" animation="property: rotation; to: 0 0 360; dur: 6000; loop: true; easing: linear">
+        <a-torus radius="0.45" radius-tubular="0.04" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.1"></a-torus>
+        <a-box width="0.85" height="0.08" depth="0.05" material="color: ${pal.contraste}"></a-box>
+        <a-box width="0.08" height="0.85" depth="0.05" material="color: ${pal.contraste}"></a-box>
+    </a-entity>`;
+        }
+
+        if (arqId === 'arq_6_comparativo') {
+            return `
+    <!-- ARQUETIPO 7: MATRIZ COMPARATIVA DUAL EN EJES OPUESTOS Y HEMISFERIOS DE CONTRASTE -->
+    <!-- Polo A (Izquierda) -->
+    <a-entity position="-2.35 2.45 0.25"
+        animation="property: position; from: -2.65 2.45 0.25; to: -2.05 2.45 0.25; dir: alternate; dur: 2100; loop: true; easing: easeInOutSine">
+        <a-octahedron radius="0.42" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.3"
+            animation="property: rotation; to: 0 360 0; dur: 6000; loop: true; easing: linear"></a-octahedron>
+        <a-text value="POLO A: ${normalizarASCII(c1).toUpperCase().slice(0, 10)}" align="center" color="${pal.primario}" width="2.6" position="0 -0.62 0"></a-text>
+    </a-entity>
+    <!-- Puente de Contraste Central -->
+    <a-entity position="0 2.45 0.25">
+        <a-cylinder radius="0.035" height="3.2" rotation="0 0 90" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"></a-cylinder>
+        <a-torus radius="0.32" radius-tubular="0.03" material="color: #ffffff; emissive: ${pal.acento}; emissiveIntensity: 1.4"
+            animation="property: rotation; to: 360 360 0; dur: 4500; loop: true; easing: linear"></a-torus>
+    </a-entity>
+    <!-- Polo B (Derecha) -->
+    <a-entity position="2.35 2.45 0.25"
+        animation="property: position; from: 2.65 2.45 0.25; to: 2.05 2.45 0.25; dir: alternate; dur: 2100; loop: true; easing: easeInOutSine">
+        <a-dodecahedron radius="0.42" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.3"
+            animation="property: rotation; to: 0 -360 0; dur: 6000; loop: true; easing: linear"></a-dodecahedron>
+        <a-text value="POLO B: ${normalizarASCII(c2).toUpperCase().slice(0, 10)}" align="center" color="${pal.contraste}" width="2.6" position="0 -0.62 0"></a-text>
+    </a-entity>`;
+        }
+
+        // arq_7_multicapa_z: Anfiteatro Holográfico Multicapa en Eje Z y Constelación Conceptual
+        return `
+    <!-- ARQUETIPO 8: ANFITEATRO HOLOGRÁFICO MULTICAPA EN EJE Z Y CONSTELACIÓN CONCEPTUAL -->
+    <!-- Portales Concéntricos en Profundidad Z -->
+    <a-entity position="0 0.55 0.1">
+        <a-ring radius-inner="2.85" radius-outer="2.95" position="0 0 -0.45"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1; opacity: 0.45; transparent: true; side: double"
+            animation="property: position; from: 0 0 -0.65; to: 0 0 0.15; dir: alternate; dur: 2600; delay: 0; loop: true; easing: easeInOutCubic"></a-ring>
+        <a-ring radius-inner="3.25" radius-outer="3.35" position="0 0 -0.15"
+            material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.1; opacity: 0.45; transparent: true; side: double"
+            animation="property: position; from: 0 0 -0.35; to: 0 0 0.45; dir: alternate; dur: 2600; delay: 400; loop: true; easing: easeInOutCubic"></a-ring>
+    </a-entity>
+    <!-- Nodos de Constelación Superior -->
+    <a-entity position="0 2.68 0.35"
+        animation="property: position; from: 0 2.58 0.1; to: 0 2.82 0.65; dir: alternate; dur: 2400; loop: true; easing: easeInOutCubic">
+        <a-icosahedron radius="0.38" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.3"
+            animation="property: rotation; to: 360 360 0; dur: 7000; loop: true; easing: linear"></a-icosahedron>
+        <a-sphere radius="0.14" position="-1.25 -0.15 0.25" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.14" position="1.25 -0.15 0.25" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.4"></a-sphere>
+        <a-cylinder radius="0.02" height="2.5" rotation="0 0 90" position="0 -0.08 0.12" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1"></a-cylinder>
+    </a-entity>`;
     }
 
-    // Generador de Variante 3: Escenario Ejecutivo de Análisis, Gráficas & Red Global + Tableros de Datos
-    function construirEscenaVariante3(datos) {
-        const [p1, p2, p3, p4] = datos.pasos;
-        const [c1, c2, c3, c4] = datos.conceptos;
-        const panelesSubtemas = construirPanelesLateralesDetallados(datos);
-        return `<a-entity id="escena_ejecutiva_uabc" position="0 0 0" scale="0.12 0.12 0.12">
+    // Ensamblador maestro que construye la escena 3D completa única para la diapositiva
+    function ensamblarEscenaCoreografiadaUnica(datos, combinacion) {
+        const pal = combinacion.paleta;
+        const uid = (combinacion.seed % 90000) + 10000;
+        const rootId = `${combinacion.arquetipo.id}_${uid}`;
+        const tarjetasHtml = construirTarjetasCoreografiadas(datos, combinacion);
+        const moduloInferiorHtml = construirModuloCoreograficoInferior(datos, combinacion);
+        const hudCentralHtml = construirPanelHUDCoreografiado(datos, combinacion);
+        const escenarioArquetipoHtml = construirEscenarioPorArquetipo(datos, combinacion);
 
-    <!-- 1. ILUMINACIÓN INSTITUCIONAL DORADA Y ESMERALDA -->
-    <a-light type="ambient" color="#fef3c7" intensity="0.95"></a-light>
-    <a-light type="hemisphere" color="#fbbf24" groundColor="#092468" intensity="0.95"></a-light>
+        return `<a-entity id="${rootId}" data-anim-signature="${combinacion.firma}" data-choreography="${combinacion.modoCoreografia}" position="0 0 0" scale="0.12 0.12 0.12">
+
+    <!-- 1. ILUMINACIÓN PERSONALIZADA (${pal.nombre}) -->
+    <a-light type="ambient" color="#e2e8f0" intensity="0.92"></a-light>
+    <a-light type="hemisphere" color="${pal.primario}" groundColor="${pal.hudBg}" intensity="0.95"></a-light>
     <a-light type="directional" color="#ffffff" intensity="1.25" position="2 6 5"></a-light>
 
-    <!-- 2. PODIO HOLOGRÁFICO UABC (AZUL, ORO Y VERDE) -->
+    <!-- 2. PLATAFORMA HOLOGRÁFICA DE ANCLAJE AL TARGET .MIND -->
     <a-entity position="0 -2.0 0">
-        <a-circle radius="4.2" rotation="-90 0 0" position="0 -0.02 0"
-            material="color: #092468; opacity: 0.35; transparent: true; metalness: 0.85; side: double"></a-circle>
-        <a-ring radius-inner="3.65" radius-outer="3.9" rotation="-90 0 0"
-            material="color: #f5b316; emissive: #d97706; emissiveIntensity: 1.1; side: double"
-            animation="property: rotation; to: -90 360 0; dur: 20000; loop: true; easing: linear"></a-ring>
-        <a-ring radius-inner="2.4" radius-outer="2.6" rotation="-90 0 0"
-            material="color: #00843d; emissive: #10b981; emissiveIntensity: 1.1; side: double"
-            animation="property: rotation; to: -90 -360 0; dur: 15000; loop: true; easing: linear"></a-ring>
+        <a-circle radius="4.25" rotation="-90 0 0" position="0 -0.02 0"
+            material="color: ${pal.badgeBg}; opacity: 0.26; transparent: true; roughness: 0.15; metalness: 0.9; side: double">
+        </a-circle>
+        <a-cone radius-bottom="3.55" radius-top="4.25" height="2.45" open-ended="true" position="0 1.2 0"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.6; opacity: 0.08; transparent: true; side: double"
+            animation="property: material.opacity; from: 0.04; to: 0.12; dir: alternate; dur: ${combinacion.ritmo.durBase}; loop: true; easing: ${combinacion.ritmo.id}">
+        </a-cone>
+        <a-ring radius-inner="3.62" radius-outer="3.82" rotation="-90 0 0"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1; opacity: 0.86; transparent: true; side: double"
+            animation="property: rotation; to: -90 360 0; dur: 22000; loop: true; easing: linear">
+        </a-ring>
+        <a-ring radius-inner="2.55" radius-outer="2.72" rotation="-90 0 0"
+            material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.0; opacity: 0.82; transparent: true; side: double"
+            animation="property: rotation; to: -90 -360 0; dur: 16000; loop: true; easing: linear">
+        </a-ring>
+        <a-ring radius-inner="1.48" radius-outer="1.64" rotation="-90 0 0"
+            material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.05; opacity: 0.78; transparent: true; side: double"
+            animation="property: scale; to: 1.14 1.14 1.14; dir: alternate; dur: 1650; loop: true; easing: ${combinacion.ritmo.id}">
+        </a-ring>
     </a-entity>
 
-    <!-- 3. GLOBO TERRÁQUEO 3D DE RED GLOBAL INTERCONECTADA (Centro Superior) -->
-    <a-entity position="0 2.75 0.15"
-        animation="property: rotation; to: 0 360 0; dur: 14000; loop: true; easing: linear">
-        <a-sphere radius="0.6"
-            material="color: #0284c7; emissive: #00f0ff; emissiveIntensity: 0.7; wireframe: true"></a-sphere>
-        <a-sphere radius="0.44"
-            material="color: #092468; opacity: 0.75; transparent: true"></a-sphere>
-        <a-torus radius="0.8" radius-tubular="0.018" rotation="45 0 0"
-            material="color: #f5b316; emissive: #fbbf24; emissiveIntensity: 1.2"></a-torus>
-        <a-sphere radius="0.08" position="0.8 0 0" material="color: #10b981; emissive: #10b981; emissiveIntensity: 1.5"></a-sphere>
-        <a-sphere radius="0.08" position="-0.8 0 0" material="color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 1.5"></a-sphere>
-    </a-entity>
+    ${escenarioArquetipoHtml}
 
-    <!-- 4. COLUMNAS EJECUTIVAS DE CRECIMIENTO ETIQUETADAS (Izquierda Baja) -->
-    <a-entity position="-3.45 -1.45 0.3" rotation="0 22 0">
-        <a-box width="2.1" height="0.1" depth="0.7" material="color: #092468; metalness: 0.8"></a-box>
-        <a-text value="KPI: ${normalizarASCII(c1).toUpperCase().slice(0, 12)}" align="center" color="#fbbf24" width="2.5" position="0 1.48 -0.2"></a-text>
-        <a-cylinder radius="0.15" height="0.62" position="-0.62 0.34 0"
-            material="color: #38bdf8; emissive: #0284c7; emissiveIntensity: 0.9"
-            animation="property: scale; from: 1 0.4 1; to: 1 1.15 1; dir: alternate; dur: 1800; loop: true"></a-cylinder>
-        <a-cylinder radius="0.15" height="0.88" position="-0.21 0.47 0"
-            material="color: #f5b316; emissive: #d97706; emissiveIntensity: 0.9"
-            animation="property: scale; from: 1 0.5 1; to: 1 1.2 1; dir: alternate; dur: 1800; delay: 300; loop: true"></a-cylinder>
-        <a-cylinder radius="0.15" height="1.12" position="0.21 0.59 0"
-            material="color: #10b981; emissive: #059669; emissiveIntensity: 0.95"
-            animation="property: scale; from: 1 0.5 1; to: 1 1.25 1; dir: alternate; dur: 1800; delay: 600; loop: true"></a-cylinder>
-        <a-cylinder radius="0.15" height="1.34" position="0.62 0.7 0"
-            material="color: #a855f7; emissive: #9333ea; emissiveIntensity: 0.95"
-            animation="property: scale; from: 1 0.6 1; to: 1 1.25 1; dir: alternate; dur: 1800; delay: 900; loop: true"></a-cylinder>
-    </a-entity>
+    ${tarjetasHtml}
 
-    <!-- 5. BALANZA DE EQUILIBRIO Y ESTRATEGIA 3D (Derecha Baja) -->
-    <a-entity position="3.45 -1.35 0.3" rotation="0 -22 0">
-        <a-cylinder radius="0.45" height="0.12" position="0 0 0" material="color: #f5b316; metalness: 0.9"></a-cylinder>
-        <a-cylinder radius="0.065" height="1.35" position="0 0.7 0" material="color: #e2e8f0; metalness: 0.9"></a-cylinder>
-        <a-entity position="0 1.32 0"
-            animation="property: rotation; from: 0 0 -10; to: 0 0 10; dir: alternate; dur: 2400; loop: true; easing: easeInOutSine">
-            <a-box width="1.45" height="0.06" depth="0.06" material="color: #fbbf24; emissive: #d97706; emissiveIntensity: 0.8"></a-box>
-            <a-sphere radius="0.2" position="-0.66 -0.32 0" material="color: #00f0ff; emissive: #0284c7; emissiveIntensity: 1"></a-sphere>
-            <a-sphere radius="0.2" position="0.66 -0.32 0" material="color: #10b981; emissive: #059669; emissiveIntensity: 1"></a-sphere>
-        </a-entity>
-    </a-entity>
+    ${moduloInferiorHtml}
 
-    ${panelesSubtemas}
-
-    <!-- 6. DIAGRAMA ESTRATÉGICO DE 4 ETAPAS (Frontal Bajo) -->
-    <a-entity position="0 -0.52 0.96">
-        <a-entity position="-1.72 0 0" animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; loop: true">
-            <a-box width="0.96" height="0.29" depth="0.05" material="color: #092468; emissive: #1d4ed8; emissiveIntensity: 0.55"></a-box>
-            <a-text value="${p1}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="-0.58 0 0" animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 300; loop: true">
-            <a-box width="0.96" height="0.29" depth="0.05" material="color: #b45309; emissive: #f59e0b; emissiveIntensity: 0.55"></a-box>
-            <a-text value="${p2}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="0.58 0 0" animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 600; loop: true">
-            <a-box width="0.96" height="0.29" depth="0.05" material="color: #00843d; emissive: #10b981; emissiveIntensity: 0.55"></a-box>
-            <a-text value="${p3}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="1.72 0 0" animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 900; loop: true">
-            <a-box width="0.96" height="0.29" depth="0.05" material="color: #0369a1; emissive: #00f0ff; emissiveIntensity: 0.55"></a-box>
-            <a-text value="${p4}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-    </a-entity>
-
-    <!-- 7. PANEL HUD EJECUTIVO UABC A 60 FPS -->
-    <a-entity position="0 0.56 0.92"
-        animation="property: position; to: 0 0.68 0.92; dir: alternate; dur: 2500; loop: true; easing: easeInOutSine">
-        <a-plane width="4.4" height="2.0" position="0 0.08 -0.06"
-            material="color: #061539; opacity: 0.88; transparent: true; side: double"></a-plane>
-        <a-box width="4.44" height="0.045" depth="0.04" position="0 1.08 -0.04"
-            material="color: #f5b316; emissive: #fbbf24; emissiveIntensity: 1.4"></a-box>
-        <a-box width="4.44" height="0.045" depth="0.04" position="0 -0.92 -0.04"
-            material="color: #00843d; emissive: #10b981; emissiveIntensity: 1.4"></a-box>
-
-        <a-box width="3.9" height="0.34" depth="0.03" position="0 0.94 0.01"
-            material="color: #00843d; emissive: #059669; emissiveIntensity: 0.5">
-            <a-text value="${datos.badgeTexto}" align="center" color="#fef08a" width="3.8" position="0 0 0.025"></a-text>
-        </a-box>
-
-        <a-text class="texto-glow-cambiante"
-            value="${datos.valorHUD}"
-            color="#00f0ff" align="center" width="4.3" line-height="62" position="0.02 0.22 -0.01">
-        </a-text>
-        <a-text class="texto-color-cambiante"
-            value="${datos.valorHUD}"
-            color="#ffffff" align="center" width="4.15" line-height="62" position="0 0.22 0.02">
-        </a-text>
-        <a-text class="texto-acento-cambiante"
-            value="${datos.subtituloHUD}"
-            color="#fbbf24" align="center" width="3.5" position="0 -0.52 0.02">
-        </a-text>
-    </a-entity>
-
-</a-entity>`;
-    }
-
-    // Generador de Variante 4: Aula Virtual Interactiva & Carrusel Conceptual 3D + Módulos de Aprendizaje
-    function construirEscenaVariante4(datos) {
-        const [p1, p2, p3, p4] = datos.pasos;
-        const panelesSubtemas = construirPanelesLateralesDetallados(datos);
-        return `<a-entity id="escena_aula_virtual" position="0 0 0" scale="0.12 0.12 0.12">
-
-    <!-- 1. ILUMINACIÓN DE AULA HOLOGRÁFICA -->
-    <a-light type="ambient" color="#f0fdf4" intensity="0.95"></a-light>
-    <a-light type="hemisphere" color="#10b981" groundColor="#092468" intensity="0.95"></a-light>
-    <a-light type="directional" color="#ffffff" intensity="1.25" position="0 7 5"></a-light>
-
-    <!-- 2. LIBRO GIGANTE PROYECTOR DE CONOCIMIENTO EN LA BASE -->
-    <a-entity position="0 -1.9 0.1" rotation="18 0 0">
-        <a-cylinder radius="0.1" height="2.1" position="0 0 -0.05" rotation="90 0 0" material="color: #f5b316; metalness: 0.9"></a-cylinder>
-        <a-box width="1.65" height="0.08" depth="2.0" position="-0.8 0.08 0" rotation="0 0 12" material="color: #fffbeb"></a-box>
-        <a-box width="1.72" height="0.05" depth="2.08" position="-0.82 0.02 0" rotation="0 0 12" material="color: #092468"></a-box>
-        <a-box width="1.65" height="0.08" depth="2.0" position="0.8 0.08 0" rotation="0 0 -12" material="color: #fffbeb"></a-box>
-        <a-box width="1.72" height="0.05" depth="2.08" position="0.82 0.02 0" rotation="0 0 -12" material="color: #00843d"></a-box>
-        <a-cone radius-bottom="1.2" radius-top="3.4" height="2.5" open-ended="true" position="0 1.35 0"
-            material="color: #38bdf8; emissive: #0284c7; emissiveIntensity: 0.8; opacity: 0.11; transparent: true; side: double"></a-cone>
-    </a-entity>
-
-    <!-- 3. CARRUSEL ORBITAL DE CRISTALES DE CONOCIMIENTO 3D -->
-    <a-entity position="0 1.65 0" animation="property: rotation; to: 0 -360 0; dur: 16000; loop: true; easing: linear">
-        <a-octahedron radius="0.32" position="3.5 0.35 0"
-            material="color: #00f0ff; emissive: #0284c7; emissiveIntensity: 1.2"
-            animation="property: rotation; to: 360 360 0; dur: 4000; loop: true; easing: linear"></a-octahedron>
-        <a-dodecahedron radius="0.32" position="-3.5 0.35 0"
-            material="color: #fbbf24; emissive: #d97706; emissiveIntensity: 1.2"
-            animation="property: rotation; to: 360 360 0; dur: 4000; loop: true; easing: linear"></a-dodecahedron>
-        <a-icosahedron radius="0.32" position="0 0.35 3.5"
-            material="color: #10b981; emissive: #059669; emissiveIntensity: 1.2"
-            animation="property: rotation; to: 360 360 0; dur: 4000; loop: true; easing: linear"></a-icosahedron>
-        <a-octahedron radius="0.32" position="0 0.35 -3.5"
-            material="color: #ec4899; emissive: #db2777; emissiveIntensity: 1.2"
-            animation="property: rotation; to: 360 360 0; dur: 4000; loop: true; easing: linear"></a-octahedron>
-    </a-entity>
-
-    <!-- 4. CORONA ESTELAR SUPERIOR DE SÍNTESIS ACADÉMICA -->
-    <a-entity position="0 2.75 0.1"
-        animation="property: position; to: 0 2.98 0.1; dir: alternate; dur: 2000; loop: true; easing: easeInOutSine">
-        <a-torus-knot radius="0.4" radius-tubular="0.06" p="2" q="3"
-            material="color: #fbbf24; emissive: #f59e0b; emissiveIntensity: 1.1; metalness: 0.8"
-            animation="property: rotation; to: 360 360 0; dur: 8000; loop: true; easing: linear"></a-torus-knot>
-    </a-entity>
-
-    ${panelesSubtemas}
-
-    <!-- 5. SECUENCIA DE APRENDIZAJE EN 4 BLOQUES (Frontal Bajo) -->
-    <a-entity position="0 -0.52 0.96">
-        <a-entity position="-1.72 0 0" animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; loop: true">
-            <a-box width="0.96" height="0.28" depth="0.05" material="color: #0284c7; emissive: #38bdf8; emissiveIntensity: 0.5"></a-box>
-            <a-text value="${p1}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="-0.58 0 0" animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 300; loop: true">
-            <a-box width="0.96" height="0.28" depth="0.05" material="color: #059669; emissive: #10b981; emissiveIntensity: 0.5"></a-box>
-            <a-text value="${p2}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="0.58 0 0" animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 600; loop: true">
-            <a-box width="0.96" height="0.28" depth="0.05" material="color: #d97706; emissive: #fbbf24; emissiveIntensity: 0.5"></a-box>
-            <a-text value="${p3}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-        <a-entity position="1.72 0 0" animation="property: scale; from: 1 1 1; to: 1.07 1.07 1.07; dir: alternate; dur: 900; delay: 900; loop: true">
-            <a-box width="0.96" height="0.28" depth="0.05" material="color: #be185d; emissive: #ec4899; emissiveIntensity: 0.5"></a-box>
-            <a-text value="${p4}" align="center" color="#ffffff" width="2.2" position="0 0 0.03"></a-text>
-        </a-entity>
-    </a-entity>
-
-    <!-- 6. PANEL HUD ACADÉMICO PRINCIPAL A 60 FPS -->
-    <a-entity position="0 0.56 0.92"
-        animation="property: position; to: 0 0.68 0.92; dir: alternate; dur: 2500; loop: true; easing: easeInOutSine">
-        <a-plane width="4.4" height="2.0" position="0 0.08 -0.06"
-            material="color: #02122c; opacity: 0.88; transparent: true; side: double"></a-plane>
-        <a-box width="4.44" height="0.045" depth="0.04" position="0 1.08 -0.04"
-            material="color: #10b981; emissive: #10b981; emissiveIntensity: 1.4"></a-box>
-        <a-box width="4.44" height="0.045" depth="0.04" position="0 -0.92 -0.04"
-            material="color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 1.4"></a-box>
-
-        <a-box width="3.9" height="0.34" depth="0.03" position="0 0.94 0.01"
-            material="color: #092468; emissive: #0284c7; emissiveIntensity: 0.5">
-            <a-text value="${datos.badgeTexto}" align="center" color="#6ee7b7" width="3.8" position="0 0 0.025"></a-text>
-        </a-box>
-
-        <a-text class="texto-glow-cambiante"
-            value="${datos.valorHUD}"
-            color="#00f0ff" align="center" width="4.3" line-height="62" position="0.02 0.22 -0.01">
-        </a-text>
-        <a-text class="texto-color-cambiante"
-            value="${datos.valorHUD}"
-            color="#ffffff" align="center" width="4.15" line-height="62" position="0 0.22 0.02">
-        </a-text>
-        <a-text class="texto-acento-cambiante"
-            value="${datos.subtituloHUD}"
-            color="#fbbf24" align="center" width="3.5" position="0 -0.52 0.02">
-        </a-text>
-    </a-entity>
+    ${hudCentralHtml}
 
 </a-entity>`;
     }
 
     class SlideAnimationGenerator {
         static obtenerVariantesDisponibles() {
-            return VARIANTES_CATALOGO;
+            return ARQUETIPOS_ESCENA;
         }
 
-        static determinarIndiceInicialPorDominio(dominioId) {
-            if (dominioId === 'sistemas') return 1;
-            if (dominioId === 'finanzas' || dominioId === 'administracion') return 2;
-            if (dominioId === 'investigacion' || dominioId === 'estadistica') return 0;
-            return 0;
+        static obtenerHistorialAnimacionesUsadas() {
+            return animacionesUsadas.slice();
+        }
+
+        // Sincroniza animacionesUsadas con las diapositivas existentes en diapositivas.json (dbData)
+        static sincronizarHistorialDesdeCatalogo(listaDiapositivas) {
+            if (!Array.isArray(listaDiapositivas)) return;
+            listaDiapositivas.forEach((item) => {
+                if (!item || !item.codigoAnimacion) return;
+                const huella = extraerHuellaDeCodigoExistente(item);
+                const idx = animacionesUsadas.findIndex((x) => x.idDiapositiva === huella.idDiapositiva);
+                if (idx !== -1) {
+                    animacionesUsadas[idx] = huella;
+                } else {
+                    animacionesUsadas.push(huella);
+                }
+            });
+            guardarHistorialPersistido();
+        }
+
+        // Determina el índice inicial evitando repetir el arquetipo de las diapositivas anteriores
+        static determinarIndiceInicialPorDominio(dominioId, contextoOpcional = null) {
+            const comb = seleccionarCombinacionAntiRepeticion(
+                contextoOpcional || { nombrePresentacion: '', nombreDiapositiva: dominioId || '' },
+                dominioId || '',
+                0
+            );
+            return comb.arquetipo.indice;
         }
 
         static generarAnimacion3D(context, descripcionConfirmada, varianteIndex = 0) {
-            const datos = extraerDatosParaEscena3D(context, descripcionConfirmada);
-            const totalVariantes = VARIANTES_CATALOGO.length;
-            const idx = ((varianteIndex % totalVariantes) + totalVariantes) % totalVariantes;
-            const infoVariante = VARIANTES_CATALOGO[idx];
+            const offset = typeof varianteIndex === 'number' && varianteIndex >= 0 ? varianteIndex : 0;
+            const combinacion = seleccionarCombinacionAntiRepeticion(context, descripcionConfirmada, offset);
+            const datos = extraerDatosParaEscena3D(context, descripcionConfirmada, combinacion);
+            const codigo = ensamblarEscenaCoreografiadaUnica(datos, combinacion);
 
-            let codigo = '';
-            if (idx === 0) {
-                codigo = construirEscenaVariante1(datos);
-            } else if (idx === 1) {
-                codigo = construirEscenaVariante2(datos);
-            } else if (idx === 2) {
-                codigo = construirEscenaVariante3(datos);
-            } else {
-                codigo = construirEscenaVariante4(datos);
-            }
+            registrarAnimacionEnHistorial(context, combinacion);
+
+            const nombreCompuesto = `${combinacion.arquetipo.nombre} — [${combinacion.etiquetaCoreografia}]`;
+            const descripcionCompuesta = `${combinacion.arquetipo.descripcion} Disposición: ${combinacion.disposicion.etiqueta} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
 
             return {
                 codigoAnimacion: codigo,
-                varianteIndex: idx,
-                nombreVariante: infoVariante.nombre,
-                descripcionVariante: infoVariante.descripcion,
+                varianteIndex: offset,
+                arquetipoIndice: combinacion.arquetipo.indice,
+                nombreVariante: nombreCompuesto,
+                descripcionVariante: descripcionCompuesta,
+                firmaAnimacion: combinacion.firma,
+                modoCoreografia: combinacion.modoCoreografia,
                 datosAplicados: datos
             };
         }

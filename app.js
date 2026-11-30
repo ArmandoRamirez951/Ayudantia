@@ -110,17 +110,30 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
+    // Aísla los IDs internos y metadatos de la animación de cada diapositiva por su targetIndex
+    // para que ningún marcador .mind comparta referencias DOM ni sobrescriba el comportamiento de otro.
+    function aislarCodigoPorTargetIndex(codigoHtml, targetIndex, diapoId) {
+        const codigo = String(codigoHtml || '');
+        const sufijo = `_target_${targetIndex}_${String(diapoId || targetIndex).replace(/[^a-zA-Z0-9]/g, '')}`;
+        return codigo.replace(/\bid="([^"]+)"/g, (match, idVal) => {
+            return `id="${idVal}${sufijo}" data-isolated-target="${targetIndex}"`;
+        });
+    }
+
     function aplicarEntidadesTargetEnEscena(lista) {
         // 1. Primera diapositiva en #ar-content (targetIndex: 0)
         // IMPORTANTE: Nunca llamar arContent.setAttribute('visible', 'false') sobre el contenedor mindar-image-target,
         // porque MindAR utiliza el.object3D.visible internamente para emitir targetFound / targetLost.
         const primeraDiapo = lista[0];
         if (arContent && primeraDiapo && primeraDiapo.codigoAnimacion) {
-            arContent.innerHTML = primeraDiapo.codigoAnimacion;
+            arContent.setAttribute('data-target-index', '0');
+            arContent.setAttribute('data-slide-id', String(primeraDiapo.id || '0'));
+            arContent.setAttribute('data-hue-offset', '0');
+            arContent.innerHTML = aislarCodigoPorTargetIndex(primeraDiapo.codigoAnimacion, 0, primeraDiapo.id);
             cambiarVisibilidadHijosTarget(arContent, false);
         }
 
-        // 2. Diapositivas adicionales (targetIndex: 1, 2, 3, ...)
+        // 2. Diapositivas adicionales (targetIndex: 1, 2, 3, ...) con instancia y configuración 100% aislada
         for (let i = 1; i < lista.length; i++) {
             const diapoExtra = lista[i];
             let extraEntity = document.getElementById(`ar-content-${i}`);
@@ -130,7 +143,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 extraEntity.setAttribute('mindar-image-target', `targetIndex: ${i}`);
                 sceneEl.appendChild(extraEntity);
             }
-            extraEntity.innerHTML = diapoExtra.codigoAnimacion;
+            extraEntity.setAttribute('data-target-index', String(i));
+            extraEntity.setAttribute('data-slide-id', String(diapoExtra.id || i));
+            extraEntity.setAttribute('data-hue-offset', String((i * 73) % 360));
+            extraEntity.innerHTML = aislarCodigoPorTargetIndex(diapoExtra.codigoAnimacion, i, diapoExtra.id);
             cambiarVisibilidadHijosTarget(extraEntity, false);
         }
 
@@ -460,27 +476,36 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // Motor de cambio de color dinámico a 60 FPS + verificación continua de enfoque en el cuadro guía
+    // Motor de cambio de color dinámico a 60 FPS aislado por targetIndex + verificación continua de enfoque en el cuadro guía
     let hueCromatico = 180;
     function animarColoresTexto() {
         hueCromatico = (hueCromatico + 1.2) % 360;
-        const colorFrontal = `hsl(${hueCromatico}, 100%, 78%)`;
-        const colorGlow = `hsl(${(hueCromatico + 50) % 360}, 100%, 60%)`;
-        const colorAcento = `hsl(${(hueCromatico + 120) % 360}, 100%, 70%)`;
 
-        const textosFrontales = document.querySelectorAll('.texto-color-cambiante');
-        for (let i = 0; i < textosFrontales.length; i++) {
-            textosFrontales[i].setAttribute('color', colorFrontal);
-        }
+        // Aplicar ciclo cromático independiente por cada contenedor mindar-image-target (targetIndex aislado)
+        const targetsEscena = sceneEl ? sceneEl.querySelectorAll('[mindar-image-target]') : [];
+        for (let tIdx = 0; tIdx < targetsEscena.length; tIdx++) {
+            const targetNode = targetsEscena[tIdx];
+            const offsetTarget = parseFloat(targetNode.getAttribute('data-hue-offset') || '0') || 0;
+            const hueLocal = (hueCromatico + offsetTarget) % 360;
 
-        const textosGlow = document.querySelectorAll('.texto-glow-cambiante');
-        for (let i = 0; i < textosGlow.length; i++) {
-            textosGlow[i].setAttribute('color', colorGlow);
-        }
+            const colorFrontal = `hsl(${hueLocal}, 100%, 78%)`;
+            const colorGlow = `hsl(${(hueLocal + 50) % 360}, 100%, 60%)`;
+            const colorAcento = `hsl(${(hueLocal + 120) % 360}, 100%, 70%)`;
 
-        const textosAcento = document.querySelectorAll('.texto-acento-cambiante');
-        for (let i = 0; i < textosAcento.length; i++) {
-            textosAcento[i].setAttribute('color', colorAcento);
+            const textosFrontales = targetNode.querySelectorAll('.texto-color-cambiante');
+            for (let i = 0; i < textosFrontales.length; i++) {
+                textosFrontales[i].setAttribute('color', colorFrontal);
+            }
+
+            const textosGlow = targetNode.querySelectorAll('.texto-glow-cambiante');
+            for (let i = 0; i < textosGlow.length; i++) {
+                textosGlow[i].setAttribute('color', colorGlow);
+            }
+
+            const textosAcento = targetNode.querySelectorAll('.texto-acento-cambiante');
+            for (let i = 0; i < textosAcento.length; i++) {
+                textosAcento[i].setAttribute('color', colorAcento);
+            }
         }
 
         // Verificar si algún target está actualmente visible para MindAR

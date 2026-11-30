@@ -2978,13 +2978,16 @@
         let dbData = [];
         let currentItem = null;
 
-        // 1. Cargar datos al iniciar
+        // 1. Cargar datos al iniciar y sincronizar historial anti-repetición de animaciones
         async function cargarDatos() {
             try {
                 // Truco para evitar cache en Github Pages durante el desarrollo: ?t=Date.now()
                 const res = await fetch('diapositivas.json?t=' + Date.now());
                 const json = await res.json();
                 dbData = json.diapositivas;
+                if (window.SlideCreatorEngine && window.SlideCreatorEngine.SlideAnimationGenerator && typeof window.SlideCreatorEngine.SlideAnimationGenerator.sincronizarHistorialDesdeCatalogo === 'function') {
+                    window.SlideCreatorEngine.SlideAnimationGenerator.sincronizarHistorialDesdeCatalogo(dbData);
+                }
                 renderGrid();
             } catch (err) {
                 console.error("Error cargando la base de datos JSON", err);
@@ -3271,9 +3274,16 @@
 
         function detectarVarianteActualPorCodigo(codigoStr) {
             const c = String(codigoStr || '');
-            if (c.includes('id="escena_comando_cyber"')) return 1;
-            if (c.includes('id="escena_ejecutiva_uabc"')) return 2;
-            if (c.includes('id="escena_aula_virtual"')) return 3;
+            const totalVar = (window.SlideCreatorEngine && window.SlideCreatorEngine.SlideAnimationGenerator)
+                ? window.SlideCreatorEngine.SlideAnimationGenerator.obtenerVariantesDisponibles().length
+                : 8;
+            if (c.includes('arq_1_cyber') || c.includes('id="escena_comando_cyber"')) return 1 % totalVar;
+            if (c.includes('arq_2_ejecutivo') || c.includes('id="escena_ejecutiva_uabc"')) return 2 % totalVar;
+            if (c.includes('arq_3_aula') || c.includes('id="escena_aula_virtual"')) return 3 % totalVar;
+            if (c.includes('arq_4_observatorio')) return 4 % totalVar;
+            if (c.includes('arq_5_espiral')) return 5 % totalVar;
+            if (c.includes('arq_6_comparativo')) return 6 % totalVar;
+            if (c.includes('arq_7_multicapa_z')) return 7 % totalVar;
             return 0;
         }
 
@@ -3281,16 +3291,26 @@
             const modalSelector = document.getElementById('modal-selector-animacion-edicion');
             if (!modalSelector) return;
 
+            if (window.SlideCreatorEngine && window.SlideCreatorEngine.SlideAnimationGenerator) {
+                window.SlideCreatorEngine.SlideAnimationGenerator.sincronizarHistorialDesdeCatalogo(dbData);
+            }
+            const totalVar = (window.SlideCreatorEngine && window.SlideCreatorEngine.SlideAnimationGenerator)
+                ? window.SlideCreatorEngine.SlideAnimationGenerator.obtenerVariantesDisponibles().length
+                : 8;
+
             const codigoActualEnEditor = (document.getElementById('input-codigo')?.value || '').trim();
-            // Empezar en la siguiente variante distinta a la que tiene actualmente en el cuadro de edición
-            indiceVarianteEdicionActual = (detectarVarianteActualPorCodigo(codigoActualEnEditor) + 1) % 4;
+            // Empezar en la siguiente combinación anti-repetición distinta a la que tiene actualmente en el cuadro de edición
+            indiceVarianteEdicionActual = (detectarVarianteActualPorCodigo(codigoActualEnEditor) + 1) % totalVar;
 
             modalSelector.style.display = 'flex';
             ejecutarGeneracionVarianteEnEdicion(indiceVarianteEdicionActual);
         }
 
         function generarSiguienteVarianteEnEdicion() {
-            indiceVarianteEdicionActual = (indiceVarianteEdicionActual + 1) % 4;
+            const totalVar = (window.SlideCreatorEngine && window.SlideCreatorEngine.SlideAnimationGenerator)
+                ? window.SlideCreatorEngine.SlideAnimationGenerator.obtenerVariantesDisponibles().length
+                : 8;
+            indiceVarianteEdicionActual = (indiceVarianteEdicionActual + 1) % totalVar;
             ejecutarGeneracionVarianteEnEdicion(indiceVarianteEdicionActual);
         }
 
@@ -4085,9 +4105,13 @@
 
                 actualizarBarraCargaMindFlujo(100, `¡Archivo <code>${escaparHTML(nombreArchivoMind)}</code> y análisis completados!`);
 
-                const indiceInicialVariante = window.SlideCreatorEngine.SlideAnimationGenerator.determinarIndiceInicialPorDominio(
-                    resultadoAnalisis.dominioId
-                );
+                // Sincronizar historial de animaciones existentes en el catálogo antes de asignar combinación inicial
+                if (window.SlideCreatorEngine && window.SlideCreatorEngine.SlideAnimationGenerator) {
+                    window.SlideCreatorEngine.SlideAnimationGenerator.sincronizarHistorialDesdeCatalogo(dbData);
+                }
+
+                // offset 0 selecciona automáticamente la combinación de mayor puntaje anti-repetición para esta diapositiva
+                const indiceInicialVariante = 0;
 
                 timerTransicionMindId = setTimeout(() => {
                     timerTransicionMindId = null;
@@ -4117,6 +4141,8 @@
                         temaDetectado: resultadoAnalisis.temaDetectado,
                         subtemasDetectados: resultadoAnalisis.subtemasDetectados || [],
                         datosClaveDetectados: resultadoAnalisis.datosClaveDetectados || [],
+                        cifrasDetectadas: resultadoAnalisis.cifrasDetectadas || [],
+                        modoCoreografiaDetectado: resultadoAnalisis.modoCoreografiaDetectado || '',
                         conceptosClave: resultadoAnalisis.conceptosClave,
                         pasosFlujo: resultadoAnalisis.pasosFlujo,
                         metricasVisuales: resultadoAnalisis.metricasVisuales,
