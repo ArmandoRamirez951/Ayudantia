@@ -3334,11 +3334,19 @@
                 ? (currentItem.descripcionDiapositiva || currentItem.analisisSistema)
                 : `${nombreDiap} - ${nombrePres}`;
 
-            timerGeneracionEdicionId = setTimeout(() => {
+            timerGeneracionEdicionId = setTimeout(async () => {
                 timerGeneracionEdicionId = null;
                 try {
-                    const resultado = window.SlideCreatorEngine.SlideAnimationGenerator.generarAnimacion3D(
+                    const idxTarget = (currentItem && Array.isArray(dbData))
+                        ? Math.max(0, dbData.findIndex((d) => d.id === currentItem.id))
+                        : 0;
+                    const genFn = window.SlideCreatorEngine.SlideAnimationGenerator.generarAnimacionHibridaPython3D
+                        || window.SlideCreatorEngine.SlideAnimationGenerator.generarAnimacion3D;
+                    const resultado = await genFn.call(
+                        window.SlideCreatorEngine.SlideAnimationGenerator,
                         {
+                            id: currentItem ? currentItem.id : undefined,
+                            targetIndex: idxTarget,
                             nombrePresentacion: nombrePres,
                             nombreDiapositiva: nombreDiap,
                             analisisSistema: descripcionRef,
@@ -4230,33 +4238,46 @@
                 paso++;
                 if (paso >= etapas.length) {
                     detenerTimersFlujoCreacion();
-                    try {
-                        const resultado3D = window.SlideCreatorEngine.SlideAnimationGenerator.generarAnimacion3D(
-                            flujoCreacionSM.getContext(),
-                            flujoCreacionSM.getContext().descripcionConfirmada,
-                            nuevoIndice
-                        );
+                    (async () => {
+                        try {
+                            const ctxActual = flujoCreacionSM.getContext();
+                            const targetIdxEstimado = Array.isArray(dbData) ? dbData.length : 0;
+                            ctxActual.targetIndex = targetIdxEstimado;
+                            const genFn = window.SlideCreatorEngine.SlideAnimationGenerator.generarAnimacionHibridaPython3D
+                                || window.SlideCreatorEngine.SlideAnimationGenerator.generarAnimacion3D;
+                            const resultado3D = await genFn.call(
+                                window.SlideCreatorEngine.SlideAnimationGenerator,
+                                ctxActual,
+                                ctxActual.descripcionConfirmada,
+                                nuevoIndice
+                            );
 
-                        const varTitle = document.getElementById('flow-anim-variant-title');
-                        const varDesc = document.getElementById('flow-anim-variant-desc');
-                        const codeBox = document.getElementById('flow-anim-code-box');
-                        const iframe = document.getElementById('flow-anim-preview-iframe');
+                            if (flujoCreacionSM.getContext().runId !== runIdActual || flujoCreacionSM.getState() !== 'loading_animation') {
+                                return;
+                            }
 
-                        if (varTitle) varTitle.textContent = resultado3D.nombreVariante;
-                        if (varDesc) varDesc.textContent = resultado3D.descripcionVariante;
-                        if (codeBox) codeBox.value = resultado3D.codigoAnimacion;
-                        if (iframe) iframe.srcdoc = construirHtmlEscenaPrueba(resultado3D.codigoAnimacion);
+                            const varTitle = document.getElementById('flow-anim-variant-title');
+                            const varDesc = document.getElementById('flow-anim-variant-desc');
+                            const codeBox = document.getElementById('flow-anim-code-box');
+                            const iframe = document.getElementById('flow-anim-preview-iframe');
 
-                        flujoCreacionSM.transitionTo('select_animation', {
-                            codigoAnimacionGenerado: resultado3D.codigoAnimacion,
-                            nombreVarianteActual: resultado3D.nombreVariante,
-                            varianteIndex: resultado3D.varianteIndex
-                        });
-                    } catch (errGen) {
-                        console.error("Error generando animación 3D:", errGen);
-                        alert("Error al generar la vista previa de la animación.");
-                        flujoCreacionSM.transitionTo('review_mind');
-                    }
+                            if (varTitle) varTitle.textContent = resultado3D.nombreVariante;
+                            if (varDesc) varDesc.textContent = resultado3D.descripcionVariante;
+                            if (codeBox) codeBox.value = resultado3D.codigoAnimacion;
+                            if (iframe) iframe.srcdoc = construirHtmlEscenaPrueba(resultado3D.codigoAnimacion);
+
+                            flujoCreacionSM.transitionTo('select_animation', {
+                                codigoAnimacionGenerado: resultado3D.codigoAnimacion,
+                                pythonCoreografiaActual: resultado3D.pythonCoreografia || null,
+                                nombreVarianteActual: resultado3D.nombreVariante,
+                                varianteIndex: resultado3D.varianteIndex
+                            });
+                        } catch (errGen) {
+                            console.error("Error generando animación 3D:", errGen);
+                            alert("Error al generar la vista previa de la animación.");
+                            flujoCreacionSM.transitionTo('review_mind');
+                        }
+                    })();
                 }
             }, 260);
         }
@@ -4313,6 +4334,11 @@
             formData.append('foto', ctx.archivoFoto);
             formData.append('mindFile', ctx.mindFile);
             formData.append('codigoAnimacion', ctx.codigoAnimacionGenerado);
+            if (ctx.pythonCoreografiaActual) {
+                try {
+                    formData.append('pythonCoreografia', JSON.stringify(ctx.pythonCoreografiaActual));
+                } catch (ePyStr) {}
+            }
             formData.append('usuarioAutor', sesionAutor ? sesionAutor.usuario : 'admin');
             formData.append('nombreAutor', sesionAutor ? sesionAutor.nombre : 'Administrador General');
             formData.append('fechaHora', new Date().toLocaleString('es-MX', { dateStyle: 'short', timeStyle: 'short' }));

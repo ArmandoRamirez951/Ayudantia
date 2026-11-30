@@ -151,9 +151,25 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Aísla los IDs internos y metadatos de la animación de cada diapositiva por su targetIndex
-    // para que ningún marcador .mind comparta referencias DOM ni sobrescriba el comportamiento de otro.
-    function aislarCodigoPorTargetIndex(codigoHtml, targetIndex, diapoId) {
-        const codigo = String(codigoHtml || '');
+    // e inyecta dinámicamente los fragmentos/texturas de pythonCoreografia si el código base aún no los incluye.
+    function aislarCodigoPorTargetIndex(codigoHtml, targetIndex, diapoId, pythonCoreografia = null) {
+        let codigo = String(codigoHtml || '');
+        if (
+            pythonCoreografia &&
+            pythonCoreografia.fragmentosAFrame &&
+            pythonCoreografia.fragmentosAFrame.panelHolograficoPythonHtml &&
+            !codigo.includes('ar-python-hologram-panel')
+        ) {
+            const cierreIdx = codigo.lastIndexOf('</a-entity>');
+            if (cierreIdx !== -1) {
+                codigo =
+                    codigo.slice(0, cierreIdx) +
+                    '\n' +
+                    pythonCoreografia.fragmentosAFrame.panelHolograficoPythonHtml +
+                    '\n' +
+                    codigo.slice(cierreIdx);
+            }
+        }
         const sufijo = `_target_${targetIndex}_${String(diapoId || targetIndex).replace(/[^a-zA-Z0-9]/g, '')}`;
         return codigo.replace(/\bid="([^"]+)"/g, (match, idVal) => {
             return `id="${idVal}${sufijo}" data-isolated-target="${targetIndex}"`;
@@ -166,14 +182,23 @@ document.addEventListener("DOMContentLoaded", () => {
         // porque MindAR utiliza el.object3D.visible internamente para emitir targetFound / targetLost.
         const primeraDiapo = lista[0];
         if (arContent && primeraDiapo && primeraDiapo.codigoAnimacion) {
-            const firmaNueva0 = `${primeraDiapo.id || '0'}_${(primeraDiapo.codigoAnimacion || '').length}`;
+            const firmaPy0 = primeraDiapo.pythonCoreografia ? (primeraDiapo.pythonCoreografia.firma || 'py') : '';
+            const firmaNueva0 = `${primeraDiapo.id || '0'}_${(primeraDiapo.codigoAnimacion || '').length}_${firmaPy0}`;
             if (arContent.getAttribute('data-instance-hash') !== firmaNueva0) {
                 liberarMemoriaRecursosThreeTarget(arContent);
                 arContent.setAttribute('data-target-index', '0');
                 arContent.setAttribute('data-slide-id', String(primeraDiapo.id || '0'));
                 arContent.setAttribute('data-hue-offset', '0');
                 arContent.setAttribute('data-instance-hash', firmaNueva0);
-                arContent.innerHTML = aislarCodigoPorTargetIndex(primeraDiapo.codigoAnimacion, 0, primeraDiapo.id);
+                if (primeraDiapo.pythonCoreografia) {
+                    arContent.setAttribute('data-python-engine', primeraDiapo.pythonCoreografia.motor || 'PythonHybridWebAR_v1');
+                }
+                arContent.innerHTML = aislarCodigoPorTargetIndex(
+                    primeraDiapo.codigoAnimacion,
+                    0,
+                    primeraDiapo.id,
+                    primeraDiapo.pythonCoreografia
+                );
             }
             cambiarVisibilidadHijosTarget(arContent, false);
         }
@@ -188,14 +213,23 @@ document.addEventListener("DOMContentLoaded", () => {
                 extraEntity.setAttribute('mindar-image-target', `targetIndex: ${i}`);
                 sceneEl.appendChild(extraEntity);
             }
-            const firmaNuevaI = `${diapoExtra.id || i}_${(diapoExtra.codigoAnimacion || '').length}`;
+            const firmaPyI = diapoExtra.pythonCoreografia ? (diapoExtra.pythonCoreografia.firma || 'py') : '';
+            const firmaNuevaI = `${diapoExtra.id || i}_${(diapoExtra.codigoAnimacion || '').length}_${firmaPyI}`;
             if (extraEntity.getAttribute('data-instance-hash') !== firmaNuevaI) {
                 liberarMemoriaRecursosThreeTarget(extraEntity);
                 extraEntity.setAttribute('data-target-index', String(i));
                 extraEntity.setAttribute('data-slide-id', String(diapoExtra.id || i));
                 extraEntity.setAttribute('data-hue-offset', String((i * 73) % 360));
                 extraEntity.setAttribute('data-instance-hash', firmaNuevaI);
-                extraEntity.innerHTML = aislarCodigoPorTargetIndex(diapoExtra.codigoAnimacion, i, diapoExtra.id);
+                if (diapoExtra.pythonCoreografia) {
+                    extraEntity.setAttribute('data-python-engine', diapoExtra.pythonCoreografia.motor || 'PythonHybridWebAR_v1');
+                }
+                extraEntity.innerHTML = aislarCodigoPorTargetIndex(
+                    diapoExtra.codigoAnimacion,
+                    i,
+                    diapoExtra.id,
+                    diapoExtra.pythonCoreografia
+                );
             }
             cambiarVisibilidadHijosTarget(extraEntity, false);
         }

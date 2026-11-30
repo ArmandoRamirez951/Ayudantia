@@ -67,7 +67,9 @@
             conceptosClave: [],
             pasosFlujo: [],
             metricasVisuales: null,
+            kodeAnimacionGenerado: '',
             codigoAnimacionGenerado: '',
+            pythonCoreografiaActual: null,
             varianteIndex: 0,
             nombreVarianteActual: '',
             firmaAnimacionActual: '',
@@ -2428,7 +2430,8 @@
     }
 
     // Ensamblador maestro que construye la escena 3D completa única para la diapositiva
-    function ensamblarEscenaCoreografiadaUnica(datos, combinacion) {
+    // (Si recibe coreografía/texturas procesadas por Python, combina el objeto 3D de Python y el panel holográfico Matplotlib/Pillow)
+    function ensamblarEscenaCoreografiadaUnica(datos, combinacion, pythonCoreo = null) {
         const pal = combinacion.paleta;
         const uid = (combinacion.seed % 90000) + 10000;
         const rootId = `${combinacion.arquetipo.id}_${uid}`;
@@ -2436,11 +2439,19 @@
         const moduloInferiorHtml = construirModuloCoreograficoInferior(datos, combinacion);
         const hudCentralHtml = construirPanelHUDCoreografiado(datos, combinacion);
         const escenarioArquetipoHtml = construirEscenarioPorArquetipo(datos, combinacion);
-        const elementoVisualTematicoHtml = construirElementoVisualTematico3D(datos, combinacion);
+        const elementoVisualTematicoHtml = (pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml)
+            ? pythonCoreo.fragmentosAFrame.elemento3DTematicoHtml
+            : construirElementoVisualTematico3D(datos, combinacion);
+        const panelHolograficoPythonHtml = (pythonCoreo && pythonCoreo.fragmentosAFrame && pythonCoreo.fragmentosAFrame.panelHolograficoPythonHtml)
+            ? pythonCoreo.fragmentosAFrame.panelHolograficoPythonHtml
+            : '';
         const elemId = combinacion.elementoVisual ? combinacion.elementoVisual.id : 'elem_ciencia_atomo_orbital';
         const zonaId = combinacion.zonaElemento ? combinacion.zonaElemento.id : 'zona_corona_superior';
+        const attrPythonAsset = (pythonCoreo && pythonCoreo.recursoVisualPython && pythonCoreo.recursoVisualPython.archivoRelativo)
+            ? ` data-python-asset="${pythonCoreo.recursoVisualPython.archivoRelativo}"`
+            : '';
 
-        return `<a-entity id="${rootId}" data-anim-signature="${combinacion.firma}" data-choreography="${combinacion.modoCoreografia}" data-visual-element="${elemId}" data-visual-zone="${zonaId}" position="0 0 0" scale="0.12 0.12 0.12">
+        return `<a-entity id="${rootId}" data-anim-signature="${combinacion.firma}" data-choreography="${combinacion.modoCoreografia}" data-visual-element="${elemId}" data-visual-zone="${zonaId}"${attrPythonAsset} position="0 0 0" scale="0.12 0.12 0.12">
 
     <!-- 1. ILUMINACIÓN PERSONALIZADA (${pal.nombre}) -->
     <a-light type="ambient" color="#e2e8f0" intensity="0.92"></a-light>
@@ -2474,6 +2485,8 @@
 
     ${elementoVisualTematicoHtml}
 
+    ${panelHolograficoPythonHtml}
+
     ${tarjetasHtml}
 
     ${moduloInferiorHtml}
@@ -2481,6 +2494,52 @@
     ${hudCentralHtml}
 
 </a-entity>`;
+    }
+
+    function aplicarOverridesDePythonEnCombinacion(combinacionBase, pythonCoreo) {
+        if (!pythonCoreo || typeof pythonCoreo !== 'object') return combinacionBase;
+        const comb = Object.assign({}, combinacionBase);
+        if (pythonCoreo.arquetipoId) {
+            const arqMatch = ARQUETIPOS_ESCENA.find((a) => a.id === pythonCoreo.arquetipoId);
+            if (arqMatch) comb.arquetipo = arqMatch;
+        }
+        if (pythonCoreo.paleta && pythonCoreo.paleta.id) {
+            const palMatch = PALETAS_CROMATICAS.find((p) => p.id === pythonCoreo.paleta.id);
+            if (palMatch) comb.paleta = palMatch;
+        }
+        if (pythonCoreo.direccionEntrada) {
+            const dirMatch = DIRECCIONES_MOVIMIENTO.find((d) => d.id === pythonCoreo.direccionEntrada);
+            if (dirMatch) comb.direccion = dirMatch;
+        }
+        if (pythonCoreo.disposicionEspacial) {
+            const dispMatch = DISPOSICIONES_ESPACIALES.find((d) => d.id === pythonCoreo.disposicionEspacial);
+            if (dispMatch) comb.disposicion = dispMatch;
+        }
+        if (pythonCoreo.patronMovimiento) {
+            const patMatch = RITMOS_EASING.find((r) => r.id === pythonCoreo.patronMovimiento);
+            if (patMatch) comb.ritmo = patMatch;
+        }
+        if (pythonCoreo.elementoVisualId) {
+            const elemMatch = CATALOGO_ELEMENTOS_VISUALES.find((e) => e.id === pythonCoreo.elementoVisualId);
+            if (elemMatch) comb.elementoVisual = elemMatch;
+        }
+        if (pythonCoreo.zonaElementoId) {
+            const zonaMatch = ZONAS_ELEMENTO_VISUAL.find((z) => z.id === pythonCoreo.zonaElementoId);
+            if (zonaMatch) comb.zonaElemento = zonaMatch;
+        }
+        if (pythonCoreo.modoCoreografia) {
+            comb.modoCoreografia = pythonCoreo.modoCoreografia;
+        }
+        if (pythonCoreo.etiquetaCoreografia) {
+            comb.etiquetaCoreografia = pythonCoreo.etiquetaCoreografia;
+        }
+        if (Array.isArray(pythonCoreo.cifrasDetectadas) && pythonCoreo.cifrasDetectadas.length > 0) {
+            comb.cifrasDetectadas = pythonCoreo.cifrasDetectadas;
+        }
+        if (pythonCoreo.firma) {
+            comb.firma = pythonCoreo.firma;
+        }
+        return comb;
     }
 
     class SlideAnimationGenerator {
@@ -2522,18 +2581,22 @@
             return comb.arquetipo.indice;
         }
 
-        static generarAnimacion3D(context, descripcionConfirmada, varianteIndex = 0) {
+        static generarAnimacion3D(context, descripcionConfirmada, varianteIndex = 0, pythonCoreoOpcional = null) {
             const offset = typeof varianteIndex === 'number' && varianteIndex >= 0 ? varianteIndex : 0;
-            const combinacion = seleccionarCombinacionAntiRepeticion(context, descripcionConfirmada, offset);
+            const combinacionLocal = seleccionarCombinacionAntiRepeticion(context, descripcionConfirmada, offset);
+            const combinacion = aplicarOverridesDePythonEnCombinacion(combinacionLocal, pythonCoreoOpcional);
             const datos = extraerDatosParaEscena3D(context, descripcionConfirmada, combinacion);
-            const codigo = ensamblarEscenaCoreografiadaUnica(datos, combinacion);
+            const codigo = ensamblarEscenaCoreografiadaUnica(datos, combinacion, pythonCoreoOpcional);
 
             registrarAnimacionEnHistorial(context, combinacion);
 
             const elemNombre = combinacion.elementoVisual ? combinacion.elementoVisual.nombre : 'Holograma Conceptual 3D';
             const zonaNombre = combinacion.zonaElemento ? combinacion.zonaElemento.etiqueta : 'Corona Superior';
+            const etiquetaPython = (pythonCoreoOpcional && pythonCoreoOpcional.recursoVisualPython && pythonCoreoOpcional.recursoVisualPython.archivoRelativo)
+                ? ` • Gráfica Python: ${pythonCoreoOpcional.recursoVisualPython.generadoCon}`
+                : '';
             const nombreCompuesto = `${combinacion.arquetipo.nombre} — [${combinacion.etiquetaCoreografia}]`;
-            const descripcionCompuesta = `${combinacion.arquetipo.descripcion} Elemento AR: ${elemNombre} (${zonaNombre}) • Disposición: ${combinacion.disposicion.etiqueta} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
+            const descripcionCompuesta = `${combinacion.arquetipo.descripcion} Elemento AR: ${elemNombre} (${zonaNombre})${etiquetaPython} • Disposición: ${combinacion.disposicion.etiqueta} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
 
             return {
                 codigoAnimacion: codigo,
@@ -2546,8 +2609,45 @@
                 elementoVisualId: combinacion.elementoVisual ? combinacion.elementoVisual.id : '',
                 elementoVisualNombre: elemNombre,
                 zonaElementoId: combinacion.zonaElemento ? combinacion.zonaElemento.id : '',
+                pythonCoreografia: pythonCoreoOpcional || null,
                 datosAplicados: datos
             };
+        }
+
+        // Método híbrido asíncrono: invoca al motor Python (/api/python/generar-animacion) para procesar
+        // el contenido de la diapositiva, generar la textura Matplotlib/Pillow y combinarla con la escena 3D WebAR.
+        static async generarAnimacionHibridaPython3D(context, descripcionConfirmada, varianteIndex = 0) {
+            const offset = typeof varianteIndex === 'number' && varianteIndex >= 0 ? varianteIndex : 0;
+            let pythonCoreo = null;
+
+            if (typeof fetch === 'function') {
+                try {
+                    const resp = await fetch('/api/python/generar-animacion', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            id: context && context.id ? context.id : undefined,
+                            nombrePresentacion: (context && context.nombrePresentacion) || 'Presentacion',
+                            nombreDiapositiva: (context && context.nombreDiapositiva) || 'Diapositiva',
+                            descripcionConfirmada: descripcionConfirmada || (context && context.analisisSistema) || '',
+                            conceptosClave: (context && context.conceptosClave) || [],
+                            cifrasDetectadas: (context && context.cifrasDetectadas) || [],
+                            targetIndex: (context && typeof context.targetIndex === 'number') ? context.targetIndex : 0,
+                            varianteIndex: offset
+                        })
+                    });
+                    if (resp && resp.ok) {
+                        const data = await resp.json();
+                        if (data && data.ok && data.coreografia) {
+                            pythonCoreo = data.coreografia;
+                        }
+                    }
+                } catch (ePy) {
+                    // Fallback limpio al motor procedural local si se ejecuta offline en GitHub Pages
+                }
+            }
+
+            return SlideAnimationGenerator.generarAnimacion3D(context, descripcionConfirmada, offset, pythonCoreo);
         }
     }
 
