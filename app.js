@@ -98,15 +98,55 @@ document.addEventListener("DOMContentLoaded", () => {
         );
     }
 
+    // Libera recursos WebGL / Three.js (geometrías, materiales y texturas) de un nodo target antes de reemplazarlo o al eliminarlo
+    function liberarMemoriaRecursosThreeTarget(targetEl) {
+        if (!targetEl || !targetEl.object3D) return;
+        try {
+            targetEl.object3D.traverse((obj) => {
+                if (obj.geometry && typeof obj.geometry.dispose === 'function') {
+                    obj.geometry.dispose();
+                }
+                if (obj.material) {
+                    const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+                    mats.forEach((m) => {
+                        if (!m) return;
+                        if (m.map && typeof m.map.dispose === 'function') m.map.dispose();
+                        if (m.emissiveMap && typeof m.emissiveMap.dispose === 'function') m.emissiveMap.dispose();
+                        if (typeof m.dispose === 'function') m.dispose();
+                    });
+                }
+            });
+        } catch (e) {}
+    }
+
     function cambiarVisibilidadHijosTarget(targetEl, visible) {
         if (!targetEl) return;
+        const mostrar = Boolean(visible);
+        const estadoPrevio = targetEl.getAttribute('data-target-active') === '1';
+        targetEl.setAttribute('data-target-active', mostrar ? '1' : '0');
+
         const hijos = targetEl.children;
         for (let i = 0; i < hijos.length; i++) {
             const hijo = hijos[i];
             if (hijo.object3D) {
-                hijo.object3D.visible = Boolean(visible);
+                hijo.object3D.visible = mostrar;
             }
-            hijo.setAttribute('visible', visible ? 'true' : 'false');
+            hijo.setAttribute('visible', mostrar ? 'true' : 'false');
+        }
+
+        // Pausar o reanudar componentes de animación internos cuando cambia de marcador para ahorrar CPU/GPU
+        if (estadoPrevio !== mostrar) {
+            const nodosAnimados = targetEl.querySelectorAll('[animation]');
+            for (let j = 0; j < nodosAnimados.length; j++) {
+                const nodo = nodosAnimados[j];
+                try {
+                    if (mostrar && typeof nodo.play === 'function') {
+                        nodo.play();
+                    } else if (!mostrar && typeof nodo.pause === 'function') {
+                        nodo.pause();
+                    }
+                } catch (e) {}
+            }
         }
     }
 
@@ -126,10 +166,15 @@ document.addEventListener("DOMContentLoaded", () => {
         // porque MindAR utiliza el.object3D.visible internamente para emitir targetFound / targetLost.
         const primeraDiapo = lista[0];
         if (arContent && primeraDiapo && primeraDiapo.codigoAnimacion) {
-            arContent.setAttribute('data-target-index', '0');
-            arContent.setAttribute('data-slide-id', String(primeraDiapo.id || '0'));
-            arContent.setAttribute('data-hue-offset', '0');
-            arContent.innerHTML = aislarCodigoPorTargetIndex(primeraDiapo.codigoAnimacion, 0, primeraDiapo.id);
+            const firmaNueva0 = `${primeraDiapo.id || '0'}_${(primeraDiapo.codigoAnimacion || '').length}`;
+            if (arContent.getAttribute('data-instance-hash') !== firmaNueva0) {
+                liberarMemoriaRecursosThreeTarget(arContent);
+                arContent.setAttribute('data-target-index', '0');
+                arContent.setAttribute('data-slide-id', String(primeraDiapo.id || '0'));
+                arContent.setAttribute('data-hue-offset', '0');
+                arContent.setAttribute('data-instance-hash', firmaNueva0);
+                arContent.innerHTML = aislarCodigoPorTargetIndex(primeraDiapo.codigoAnimacion, 0, primeraDiapo.id);
+            }
             cambiarVisibilidadHijosTarget(arContent, false);
         }
 
@@ -143,19 +188,25 @@ document.addEventListener("DOMContentLoaded", () => {
                 extraEntity.setAttribute('mindar-image-target', `targetIndex: ${i}`);
                 sceneEl.appendChild(extraEntity);
             }
-            extraEntity.setAttribute('data-target-index', String(i));
-            extraEntity.setAttribute('data-slide-id', String(diapoExtra.id || i));
-            extraEntity.setAttribute('data-hue-offset', String((i * 73) % 360));
-            extraEntity.innerHTML = aislarCodigoPorTargetIndex(diapoExtra.codigoAnimacion, i, diapoExtra.id);
+            const firmaNuevaI = `${diapoExtra.id || i}_${(diapoExtra.codigoAnimacion || '').length}`;
+            if (extraEntity.getAttribute('data-instance-hash') !== firmaNuevaI) {
+                liberarMemoriaRecursosThreeTarget(extraEntity);
+                extraEntity.setAttribute('data-target-index', String(i));
+                extraEntity.setAttribute('data-slide-id', String(diapoExtra.id || i));
+                extraEntity.setAttribute('data-hue-offset', String((i * 73) % 360));
+                extraEntity.setAttribute('data-instance-hash', firmaNuevaI);
+                extraEntity.innerHTML = aislarCodigoPorTargetIndex(diapoExtra.codigoAnimacion, i, diapoExtra.id);
+            }
             cambiarVisibilidadHijosTarget(extraEntity, false);
         }
 
-        // 3. Limpiar entidades sobrantes si se eliminó alguna diapositiva
+        // 3. Limpiar entidades sobrantes y liberar su memoria Three.js si se eliminó alguna diapositiva
         const todosTargets = sceneEl.querySelectorAll('[mindar-image-target]');
         todosTargets.forEach((el) => {
             if (el.id && el.id.startsWith('ar-content-')) {
                 const idx = parseInt(el.id.replace('ar-content-', ''), 10);
                 if (!isNaN(idx) && idx >= lista.length) {
+                    liberarMemoriaRecursosThreeTarget(el);
                     el.remove();
                 }
             }

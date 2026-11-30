@@ -61,6 +61,9 @@
             datosClaveDetectados: [],
             cifrasDetectadas: [],
             modoCoreografiaDetectado: '',
+            categoriaVisualDetectada: '',
+            conceptoVisualPrincipal: '',
+            metadatosVisualesSemanticos: null,
             conceptosClave: [],
             pasosFlujo: [],
             metricasVisuales: null,
@@ -657,6 +660,131 @@
         };
     }
 
+    // =========================================================================
+    // INTÉRPRETE SEMÁNTICO DE CONCEPTO VISUAL PRINCIPAL POR TEMA DE DIAPOSITIVA
+    // Clasifica el tema y extrae el concepto visual 3D que mejor representa la lámina:
+    //  1. 'finanzas_metricas'    : Finanzas, ventas, métricas, contabilidad o crecimiento
+    //  2. 'tecnologia_redes_ia'  : Tecnología, redes, nube, software, datos o IA
+    //  3. 'procesos_operacion'   : Procesos, operación, logística, gestión o industria
+    //  4. 'seguridad_normas'     : Seguridad, normas, auditoría, leyes o protección
+    //  5. 'ciencia_educacion'    : Ciencia, educación, salud, metodología o teoría
+    //  6. 'insignia_conceptual'  : Otros temas específicos (composición e insignia dinámica)
+    // =========================================================================
+    function interpretarConceptoVisualSemantico(textoCompleto, dominio, conceptosClave, cifrasDetectadas) {
+        const clean = normalizarMinusculas(textoCompleto);
+        const cifras = Array.isArray(cifrasDetectadas) ? cifrasDetectadas : [];
+
+        const reglasVisuales = [
+            {
+                categoriaId: 'finanzas_metricas',
+                etiquetaTema: 'Finanzas, Ventas, Métricas y Crecimiento',
+                conceptoVisualBase: 'Gráfica de Barras 3D en Crecimiento, Flechas Ascendentes y Anillo de Porcentaje',
+                keywords: [
+                    'finanzas', 'financiero', 'ventas', 'metrica', 'metricas', 'crecimiento',
+                    'contabilidad', 'contaduria', 'costo', 'costos', 'presupuesto', 'balance',
+                    'activo', 'pasivo', 'capital', 'inversion', 'rentabilidad', 'ingresos',
+                    'utilidad', 'liquidez', 'mercado', 'economia', 'estadistica', 'kpi',
+                    'porcentaje', 'tasa', 'grafica', 'proyeccion', 'ganancia', 'valor'
+                ],
+                bonusDominio: ['finanzas', 'estadistica']
+            },
+            {
+                categoriaId: 'tecnologia_redes_ia',
+                etiquetaTema: 'Tecnología, Redes, Nube, Software e Inteligencia Artificial',
+                conceptoVisualBase: 'Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos',
+                keywords: [
+                    'tecnologia', 'red', 'redes', 'nube', 'cloud', 'software', 'ia',
+                    'inteligencia', 'artificial', 'sistema', 'sistemas', 'programacion',
+                    'codigo', 'algoritmo', 'computacion', 'informatica', 'digital',
+                    'servidor', 'web', 'aplicacion', 'hardware', 'api', 'base de datos',
+                    'automatizacion', 'virtual', 'realidad', 'cibernetico', 'plataforma'
+                ],
+                bonusDominio: ['sistemas']
+            },
+            {
+                categoriaId: 'procesos_operacion',
+                etiquetaTema: 'Procesos, Operación, Logística e Industria',
+                conceptoVisualBase: 'Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial',
+                keywords: [
+                    'proceso', 'procesos', 'operacion', 'operaciones', 'logistica',
+                    'industria', 'industrial', 'produccion', 'cadena', 'suministro',
+                    'manufactura', 'flujo', 'etapa', 'etapas', 'paso', 'pasos', 'ciclo',
+                    'procedimiento', 'implementacion', 'ejecucion', 'planeacion',
+                    'organizacion', 'administracion', 'eficiencia', 'planta', 'ensamblaje'
+                ],
+                bonusDominio: ['administracion']
+            },
+            {
+                categoriaId: 'seguridad_normas',
+                etiquetaTema: 'Seguridad, Normas, Auditoría y Protección',
+                conceptoVisualBase: 'Escudo Holográfico 3D con Haz Láser de Escaneo Vertical y Sello de Validación',
+                keywords: [
+                    'seguridad', 'norma', 'normas', 'normatividad', 'auditoria', 'proteccion',
+                    'control', 'calidad', 'riesgo', 'riesgos', 'cumplimiento', 'ley',
+                    'legal', 'juridico', 'fiscal', 'impuesto', 'regulacion', 'privacidad',
+                    'cifrado', 'defensa', 'verificacion', 'validacion', 'certificacion',
+                    'estandar', 'iso', 'protocolo', 'integridad', 'ética', 'etica'
+                ],
+                bonusDominio: []
+            },
+            {
+                categoriaId: 'ciencia_educacion',
+                etiquetaTema: 'Ciencia, Educación, Salud y Conceptos Teóricos',
+                conceptoVisualBase: 'Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z',
+                keywords: [
+                    'ciencia', 'cientifico', 'cientifica', 'educacion', 'salud', 'teoria',
+                    'teorico', 'metodologia', 'investigacion', 'hipotesis', 'experimento',
+                    'observacion', 'laboratorio', 'biologia', 'medicina', 'quimica', 'fisica',
+                    'academico', 'universidad', 'aprendizaje', 'conocimiento', 'estudio',
+                    'epistemologia', 'fundamento', 'fundamentos', 'evidencia', 'descubrimiento'
+                ],
+                bonusDominio: ['investigacion', 'academico']
+            }
+        ];
+
+        const puntuaciones = reglasVisuales.map((regla) => {
+            let score = 0;
+            regla.keywords.forEach((kw) => {
+                if (clean.includes(kw)) {
+                    score += kw.length >= 7 ? 4 : 3;
+                }
+            });
+            if (dominio && regla.bonusDominio.includes(dominio.id)) {
+                score += 3;
+            }
+            if (regla.categoriaId === 'finanzas_metricas' && cifras.length >= 2) {
+                score += 5;
+            }
+            return { ...regla, score };
+        }).sort((a, b) => b.score - a.score);
+
+        const mejor = puntuaciones[0];
+        const conceptoNuclear = (Array.isArray(conceptosClave) && conceptosClave.length > 0)
+            ? conceptosClave[0]
+            : 'Concepto';
+
+        // Si ningún tema específico alcanzó umbral claro, usar la fábrica de Insignia Conceptual Dinámica ("Otros temas específicos")
+        if (!mejor || mejor.score < 3) {
+            return {
+                categoriaId: 'insignia_conceptual',
+                etiquetaTema: 'Composición Conceptual e Insignia Holográfica Dinámica',
+                conceptoVisualPrincipal: `Insignia Holográfica 3D para "${conceptoNuclear}"`,
+                rankingCategorias: ['insignia_conceptual', ...puntuaciones.map((p) => p.categoriaId)],
+                entidadesClave: Array.isArray(conceptosClave) ? conceptosClave.slice(0, 4) : ['Concepto', 'Síntesis'],
+                cifraDestacada: cifras[0] || '100%'
+            };
+        }
+
+        return {
+            categoriaId: mejor.categoriaId,
+            etiquetaTema: mejor.etiquetaTema,
+            conceptoVisualPrincipal: `${mejor.conceptoVisualBase} (${conceptoNuclear})`,
+            rankingCategorias: [mejor.categoriaId, ...puntuaciones.filter((p) => p.categoriaId !== mejor.categoriaId).map((p) => p.categoriaId), 'insignia_conceptual'],
+            entidadesClave: Array.isArray(conceptosClave) ? conceptosClave.slice(0, 4) : ['Concepto', 'Síntesis'],
+            cifraDestacada: cifras[0] || '+94%'
+        };
+    }
+
     function extraerConceptosClaveDeTexto(nombrePres, nombreDiap, textoExtra, dominio) {
         const stopwords = new Set([
             'para', 'como', 'este', 'esta', 'estos', 'estas', 'sobre', 'entre',
@@ -777,6 +905,13 @@
                             metricas
                         );
 
+                        const interpretacionVisual = interpretarConceptoVisualSemantico(
+                            `${nombrePresentacion} ${nombreDiapositiva} ${textoOCR} ${estructurado.subtemas.join(' ')}`,
+                            dominio,
+                            conceptosClave,
+                            coreografiaInfo.cifrasDetectadas
+                        );
+
                         const bloqueTextoExtraido = estructurado.lineasDetectadasOCR.length > 0
                             ? `   • Texto leído directamente de la imagen (${estructurado.lineasDetectadasOCR.length} línea(s)):\n` +
                               estructurado.lineasDetectadasOCR.slice(0, 6).map((l) => `     - "${l}"`).join('\n')
@@ -817,6 +952,9 @@
                             datosClaveDetectados: estructurado.datosClave,
                             cifrasDetectadas: coreografiaInfo.cifrasDetectadas,
                             modoCoreografiaDetectado: coreografiaInfo.modoPrincipal,
+                            categoriaVisualDetectada: interpretacionVisual.categoriaId,
+                            conceptoVisualPrincipal: interpretacionVisual.conceptoVisualPrincipal,
+                            metadatosVisualesSemanticos: interpretacionVisual,
                             dominioId: dominio.id,
                             conceptosClave,
                             pasosFlujo: dominio.pasosDefault.slice(0, 4),
@@ -827,6 +965,12 @@
                         const dominio = detectarDominioTematico(`${nombrePresentacion} ${nombreDiapositiva}`);
                         const conceptosClave = dominio.conceptosDefault.slice(0, 4);
                         const coreografiaInfo = analizarCoreografiaPorTexto(`${nombrePresentacion} ${nombreDiapositiva}`, null);
+                        const interpretacionVisual = interpretarConceptoVisualSemantico(
+                            `${nombrePresentacion} ${nombreDiapositiva}`,
+                            dominio,
+                            conceptosClave,
+                            coreografiaInfo.cifrasDetectadas
+                        );
                         const analisisSistema = [
                             `📌 1. TEMA PRINCIPAL Y CONTEXTO ACADÉMICO`,
                             `   • Tema central: "${nombreDiapositiva}" dentro de "${nombrePresentacion}"`,
@@ -854,6 +998,9 @@
                             datosClaveDetectados: dominio.datosClaveDefault,
                             cifrasDetectadas: coreografiaInfo.cifrasDetectadas,
                             modoCoreografiaDetectado: coreografiaInfo.modoPrincipal,
+                            categoriaVisualDetectada: interpretacionVisual.categoriaId,
+                            conceptoVisualPrincipal: interpretacionVisual.conceptoVisualPrincipal,
+                            metadatosVisualesSemanticos: interpretacionVisual,
                             dominioId: dominio.id,
                             conceptosClave,
                             pasosFlujo: dominio.pasosDefault.slice(0, 4),
@@ -909,6 +1056,8 @@
         const id = String((itemDiapo && itemDiapo.id) || diap);
 
         const matchSig = codigo.match(/data-anim-signature="([^"]+)"/);
+        const matchObj = codigo.match(/data-visual-element="([^"]+)"/);
+        const matchPosObj = codigo.match(/data-visual-zone="([^"]+)"/);
         if (matchSig && matchSig[1]) {
             const partes = matchSig[1].split('|');
             return {
@@ -921,6 +1070,8 @@
                 disposicionEspacial: partes[3] || 'arco_panoramico',
                 ritmoEasing: partes[4] || 'easeInOutSine',
                 paletaId: partes[5] || 'pal_cian_oro',
+                elementoVisualId: partes[6] || (matchObj && matchObj[1]) || 'elem_orbital_atomo',
+                zonaElementoId: partes[7] || (matchPosObj && matchPosObj[1]) || 'zona_corona_superior',
                 firma: matchSig[1]
             };
         }
@@ -931,7 +1082,7 @@
         else if (codigo.includes('escena_ejecutiva_uabc')) arquetipoId = 'arq_2_ejecutivo';
         else if (codigo.includes('escena_aula_virtual')) arquetipoId = 'arq_3_aula';
 
-        const firmaLegada = `${arquetipoId}|conceptos_definiciones|vertical_alternado|lateral_simetrico|easeInOutSine|pal_0`;
+        const firmaLegada = `${arquetipoId}|conceptos_definiciones|vertical_alternado|lateral_simetrico|easeInOutSine|pal_0|elem_orbital_atomo|zona_corona_superior`;
         return {
             idDiapositiva: id,
             nombrePresentacion: pres,
@@ -942,9 +1093,125 @@
             disposicionEspacial: 'lateral_simetrico',
             ritmoEasing: 'easeInOutSine',
             paletaId: 'pal_0',
+            elementoVisualId: 'elem_orbital_atomo',
+            zonaElementoId: 'zona_corona_superior',
             firma: firmaLegada
         };
     }
+
+    // Catálogo de Elementos Visuales 3D Animados por Tema (2 variantes procedurales por categoría para máxima diversidad)
+    const CATALOGO_ELEMENTOS_VISUALES = [
+        // 1. Finanzas, ventas, métricas o crecimiento
+        {
+            id: 'elem_finanzas_barras_flecha',
+            categoriaId: 'finanzas_metricas',
+            nombre: 'Gráfica de Barras 3D Progresiva con Flecha Ascendente',
+            subtipo: 'barras_flecha'
+        },
+        {
+            id: 'elem_finanzas_anillos_kpi',
+            categoriaId: 'finanzas_metricas',
+            nombre: 'Anillos Dinámicos de Porcentaje 3D y Prisma de Crecimiento',
+            subtipo: 'anillos_porcentaje'
+        },
+        // 2. Tecnología, redes, nube, software o IA
+        {
+            id: 'elem_tech_nodos_pulsos',
+            categoriaId: 'tecnologia_redes_ia',
+            nombre: 'Red de Nodos Interconectados 3D con Pulsos de Energía',
+            subtipo: 'nodos_energia'
+        },
+        {
+            id: 'elem_tech_esfera_particulas',
+            categoriaId: 'tecnologia_redes_ia',
+            nombre: 'Esfera de Red Cibernética Giratoria y Flujo de Partículas de Datos',
+            subtipo: 'esfera_flujo_datos'
+        },
+        // 3. Procesos, operación, logística o industria
+        {
+            id: 'elem_procesos_engranajes',
+            categoriaId: 'procesos_operacion',
+            nombre: 'Sistema de Engranajes Sincronizados 3D en Movimiento',
+            subtipo: 'engranajes_sincronizados'
+        },
+        {
+            id: 'elem_procesos_ensamblaje',
+            categoriaId: 'procesos_operacion',
+            nombre: 'Bloques Modulares 3D Ensamblándose con Conectores de Flujo',
+            subtipo: 'bloques_ensamblaje'
+        },
+        // 4. Seguridad, normas, auditoría o protección
+        {
+            id: 'elem_seguridad_escudo_laser',
+            categoriaId: 'seguridad_normas',
+            nombre: 'Escudo Holográfico 3D con Haz de Escaneo Vertical',
+            subtipo: 'escudo_haz_vertical'
+        },
+        {
+            id: 'elem_seguridad_boveda_sello',
+            categoriaId: 'seguridad_normas',
+            nombre: 'Domo de Auditoría y Anillo Validador de Normatividad',
+            subtipo: 'validador_auditoria'
+        },
+        // 5. Ciencia, educación, salud o conceptos teóricos
+        {
+            id: 'elem_ciencia_atomo_orbital',
+            categoriaId: 'ciencia_educacion',
+            nombre: 'Estructura Orbital Atómica/Molecular 3D con Electrones en Movimiento',
+            subtipo: 'atomo_molecular'
+        },
+        {
+            id: 'elem_ciencia_capas_z',
+            categoriaId: 'ciencia_educacion',
+            nombre: 'Capas Conceptuales Desplegables en Profundidad Eje Z y Hélice Teórica',
+            subtipo: 'capas_profundidad_z'
+        },
+        // 6. Otros temas específicos (Insignia/Composición dinámica por palabras clave)
+        {
+            id: 'elem_insignia_holografica',
+            categoriaId: 'insignia_conceptual',
+            nombre: 'Insignia Holográfica 3D Dinámica de Palabras Clave',
+            subtipo: 'insignia_estelar'
+        },
+        {
+            id: 'elem_insignia_totem_prisma',
+            categoriaId: 'insignia_conceptual',
+            nombre: 'Tótem Prismático Conceptual con Satélites Temáticos',
+            subtipo: 'totem_conceptual'
+        }
+    ];
+
+    // Zonas de Ubicación Espacial Equilibradas respecto al marcador .mind (sin tapar ni obstruir el HUD ni las tarjetas de texto)
+    const ZONAS_ELEMENTO_VISUAL = [
+        {
+            id: 'zona_corona_superior',
+            etiqueta: 'Corona Superior en Relieve 3D sobre el Marcador',
+            pos: [0, 3.38, 1.08],
+            rot: [6, 0, 0],
+            escala: [1.05, 1.05, 1.05]
+        },
+        {
+            id: 'zona_flanco_izquierdo_alto',
+            etiqueta: 'Flanco Superior Izquierdo Flotante en Paralelo',
+            pos: [-2.42, 2.75, 1.12],
+            rot: [6, 18, 0],
+            escala: [0.96, 0.96, 0.96]
+        },
+        {
+            id: 'zona_flanco_derecho_alto',
+            etiqueta: 'Flanco Superior Derecho Flotante en Paralelo',
+            pos: [2.42, 2.75, 1.12],
+            rot: [6, -18, 0],
+            escala: [0.96, 0.96, 0.96]
+        },
+        {
+            id: 'zona_relieve_frontal_bajo',
+            etiqueta: 'Podio Frontal en Relieve Z Delante de la Plataforma',
+            pos: [0, -1.55, 1.52],
+            rot: [-10, 0, 0],
+            escala: [0.94, 0.94, 0.94]
+        }
+    ];
 
     // Catálogo de 8 Arquetipos Escénicos 3D distintos
     const ARQUETIPOS_ESCENA = [
@@ -1213,7 +1480,46 @@
         const direccionesUsadasPres = new Set(historialPresentacion.map((h) => h.direccionEntrada));
         const disposicionesUsadasPres = new Set(historialPresentacion.map((h) => h.disposicionEspacial));
         const paletasUsadasPres = new Set(historialPresentacion.map((h) => h.paletaId));
+        const elementosUsadosPres = new Set(historialPresentacion.map((h) => h.elementoVisualId).filter(Boolean));
+        const zonasUsadasPres = new Set(historialPresentacion.map((h) => h.zonaElementoId).filter(Boolean));
         const firmasUsadasGlobal = new Set(historialGlobal.map((h) => h.firma));
+
+        // 2.5 Interpretar semánticamente el contenido de la diapositiva para determinar el elemento visual 3D ideal
+        const dominioSem = detectarDominioTematico(`${nombrePres} ${nombreDiap} ${descripcionConfirmada || ''}`);
+        const conceptosSem = extraerConceptosClaveDeTexto(nombrePres, nombreDiap, descripcionConfirmada || '', dominioSem);
+        const semVisual = interpretarConceptoVisualSemantico(
+            `${nombrePres} ${nombreDiap} ${descripcionConfirmada || ''}`,
+            dominioSem,
+            conceptosSem,
+            analisisCoreo.cifrasDetectadas
+        );
+        const categoriaPreferida = (offsetentoVariante === 0 && context && context.categoriaVisualDetectada)
+            ? context.categoriaVisualDetectada
+            : semVisual.categoriaId;
+
+        // Seleccionar Elemento Visual 3D Animado coherente con el tema y que NO repita el de la diapositiva anterior
+        const candidatosElemento = CATALOGO_ELEMENTOS_VISUALES.map((elem, idx) => {
+            let score = 0;
+            if (elem.categoriaId === categoriaPreferida) score += 65;
+            else if (semVisual.rankingCategorias && semVisual.rankingCategorias.indexOf(elem.categoriaId) === 1) score += 22;
+            if (!elementosUsadosPres.has(elem.id)) score += 38;
+            if (ultimaDiapo && ultimaDiapo.elementoVisualId === elem.id) score -= 240; // Bloqueo estricto contra consecutivo idéntico
+            score += ((seed >> 4) + idx * 19) % 17;
+            return { elem, score };
+        }).sort((a, b) => b.score - a.score);
+
+        const elementoVisualElegido = candidatosElemento[offsetentoVariante % candidatosElemento.length].elem;
+
+        // Seleccionar Zona Espacial equilibrada que no obstruya el texto y alterne respecto a la diapositiva anterior
+        const candidatosZona = ZONAS_ELEMENTO_VISUAL.map((z, idx) => {
+            let score = 0;
+            if (!zonasUsadasPres.has(z.id)) score += 30;
+            if (ultimaDiapo && ultimaDiapo.zonaElementoId === z.id) score -= 160;
+            score += ((seed >> 7) + idx * 11) % 13;
+            return { z, score };
+        }).sort((a, b) => b.score - a.score);
+
+        const zonaElementoElegida = candidatosZona[offsetentoVariante % candidatosZona.length].z;
 
         // 3. Ordenar los 8 arquetipos priorizando:
         //    a) Afinidad con modoCoreografia
@@ -1281,11 +1587,12 @@
 
         const paletaElegida = candidatosPaleta[offsetentoVariante % candidatosPaleta.length].pal;
 
-        let firma = `${arqElegido.id}|${modoCoreografia}|${direccionElegida.id}|${disposicionElegida.id}|${ritmoElegido.id}|${paletaElegida.id}`;
+        let firma = `${arqElegido.id}|${modoCoreografia}|${direccionElegida.id}|${disposicionElegida.id}|${ritmoElegido.id}|${paletaElegida.id}|${elementoVisualElegido.id}|${zonaElementoElegida.id}`;
         if (firmasUsadasGlobal.has(firma)) {
             const altDisp = candidatosDisp[(offsetentoVariante + 1) % candidatosDisp.length].disp;
             const altPal = candidatosPaleta[(offsetentoVariante + 1) % candidatosPaleta.length].pal;
-            firma = `${arqElegido.id}|${modoCoreografia}|${direccionElegida.id}|${altDisp.id}|${ritmoElegido.id}|${altPal.id}`;
+            const altElem = candidatosElemento[(offsetentoVariante + 1) % candidatosElemento.length].elem;
+            firma = `${arqElegido.id}|${modoCoreografia}|${direccionElegida.id}|${altDisp.id}|${ritmoElegido.id}|${altPal.id}|${altElem.id}|${zonaElementoElegida.id}`;
         }
 
         return {
@@ -1297,6 +1604,9 @@
             disposicion: disposicionElegida,
             ritmo: ritmoElegido,
             paleta: paletaElegida,
+            elementoVisual: elementoVisualElegido,
+            zonaElemento: zonaElementoElegida,
+            interpretacionVisual: semVisual,
             seed,
             firma
         };
@@ -1320,6 +1630,8 @@
             disposicionEspacial: combinacion.disposicion.id,
             ritmoEasing: combinacion.ritmo.id,
             paletaId: combinacion.paleta.id,
+            elementoVisualId: combinacion.elementoVisual ? combinacion.elementoVisual.id : 'elem_ciencia_atomo_orbital',
+            zonaElementoId: combinacion.zonaElemento ? combinacion.zonaElemento.id : 'zona_corona_superior',
             firma: combinacion.firma,
             timestamp: Date.now()
         };
@@ -1889,6 +2201,232 @@
     </a-entity>`;
     }
 
+    // =========================================================================
+    // 4. FÁBRICA DE ELEMENTOS VISUALES ANIMADOS 3D PROCEDURALES POR TEMA
+    //    Construye un objeto 3D procedural / holograma dinámico directamente
+    //    relacionado con el tema específico de la diapositiva, ubicado en una
+    //    zona equilibrada que no obstruye ni tapa el texto principal.
+    // =========================================================================
+    function construirElementoVisualTematico3D(datos, combinacion) {
+        const pal = combinacion.paleta;
+        const ritmo = combinacion.ritmo;
+        const elem = combinacion.elementoVisual || CATALOGO_ELEMENTOS_VISUALES[0];
+        const zona = combinacion.zonaElemento || ZONAS_ELEMENTO_VISUAL[0];
+        const [zx, zy, zz] = zona.pos;
+        const [rx, ry, rz] = zona.rot;
+        const [sx, sy, sz] = zona.escala;
+        const [c1, c2, c3, c4] = datos.conceptos;
+        const t = datos.tarjetasInformativas;
+        const conceptoTag = normalizarASCII(c1 || 'CONCEPTO').toUpperCase().slice(0, 14);
+        const conceptoSec = normalizarASCII(c2 || 'ANALISIS').toUpperCase().slice(0, 14);
+        const cifraTag = normalizarASCII((t[0] && t[0].indicador) || '+95%').slice(0, 8);
+        const uidElem = `holograma_${elem.id}_${(combinacion.seed % 9000) + 1000}`;
+
+        let geometriaTematicaHtml = '';
+
+        // 1. FINANZAS, VENTAS, MÉTRICAS O CRECIMIENTO
+        if (elem.subtipo === 'barras_flecha') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: GRÁFICA DE BARRAS 3D PROGRESIVA Y FLECHA ASCENDENTE -->
+        <a-box width="1.95" height="0.06" depth="0.45" position="0 -0.42 0" material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.6"></a-box>
+        <a-box width="0.24" height="0.44" depth="0.22" position="-0.62 -0.18 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 0.95"
+            animation="property: scale; from: 1 0.25 1; to: 1 1.15 1; dir: alternate; dur: ${ritmo.durBase}; delay: 0; loop: true; easing: ${ritmo.id}"></a-box>
+        <a-box width="0.24" height="0.64" depth="0.22" position="-0.21 -0.08 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.05"
+            animation="property: scale; from: 1 0.3 1; to: 1 1.2 1; dir: alternate; dur: ${ritmo.durBase}; delay: 240; loop: true; easing: ${ritmo.id}"></a-box>
+        <a-box width="0.24" height="0.86" depth="0.22" position="0.21 0.03 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.15"
+            animation="property: scale; from: 1 0.35 1; to: 1 1.25 1; dir: alternate; dur: ${ritmo.durBase}; delay: 480; loop: true; easing: ${ritmo.id}"></a-box>
+        <a-box width="0.24" height="1.08" depth="0.22" position="0.62 0.14 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.25"
+            animation="property: scale; from: 1 0.4 1; to: 1 1.3 1; dir: alternate; dur: ${ritmo.durBase}; delay: 720; loop: true; easing: ${ritmo.id}"></a-box>
+        <!-- Flecha Ascendente 3D de Crecimiento -->
+        <a-entity position="0 0.32 0.18" rotation="0 0 28"
+            animation="property: position; from: -0.15 0.22 0.18; to: 0.18 0.46 0.24; dir: alternate; dur: 1550; loop: true; easing: easeInOutSine">
+            <a-cylinder radius="0.038" height="1.45" rotation="0 0 -90" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.4"></a-cylinder>
+            <a-cone radius-bottom="0.12" radius-top="0" height="0.26" position="0.76 0 0" rotation="0 0 -90" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.5"></a-cone>
+        </a-entity>
+        <a-text value="${cifraTag} • ${conceptoTag}" align="center" color="#ffffff" width="2.4" position="0 -0.62 0.08"></a-text>`;
+        } else if (elem.subtipo === 'anillos_porcentaje') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: ANILLOS DINÁMICOS DE PORCENTAJE 3D E INDICADOR FINANCIERO -->
+        <a-torus radius="0.58" radius-tubular="0.042" arc="290" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.35"
+            animation="property: rotation; to: 0 0 360; dur: 5400; loop: true; easing: linear"></a-torus>
+        <a-torus radius="0.42" radius-tubular="0.034" arc="230" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.25"
+            animation="property: rotation; to: 0 0 -360; dur: 4100; loop: true; easing: linear"></a-torus>
+        <a-octahedron radius="0.2" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.3"
+            animation="property: scale; from: 0.85 0.85 0.85; to: 1.22 1.22 1.22; dir: alternate; dur: 1300; loop: true"></a-octahedron>
+        <a-text value="${cifraTag}" align="center" color="#ffffff" width="3.1" position="0 0 0.24"></a-text>
+        <a-text value="KPI: ${conceptoTag}" align="center" color="${pal.acento}" width="2.35" position="0 -0.74 0.08"></a-text>`;
+        }
+        // 2. TECNOLOGÍA, REDES, NUBE, SOFTWARE O IA
+        else if (elem.subtipo === 'nodos_energia') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: RED DE NODOS INTERCONECTADOS CON PULSOS DE ENERGÍA -->
+        <a-icosahedron radius="0.28" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.4; wireframe: false"
+            animation="property: rotation; to: 360 360 0; dur: 5200; loop: true; easing: linear"></a-icosahedron>
+        <!-- Enlaces de Red -->
+        <a-cylinder radius="0.018" height="1.35" rotation="0 0 60" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.1"></a-cylinder>
+        <a-cylinder radius="0.018" height="1.35" rotation="0 0 -60" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.1"></a-cylinder>
+        <a-cylinder radius="0.018" height="1.35" rotation="0 0 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1"></a-cylinder>
+        <!-- Nodos Periféricos y Pulsos de Energía Viajeros -->
+        <a-sphere radius="0.12" position="-0.58 0.34 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.12" position="0.58 0.34 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.12" position="-0.58 -0.34 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.12" position="0.58 -0.34 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.075" position="0 0 0.08" material="color: #ffffff; emissive: ${pal.primario}; emissiveIntensity: 1.8"
+            animation="property: position; from: -0.58 -0.34 0.08; to: 0.58 0.34 0.08; dir: alternate; dur: 950; loop: true; easing: easeInOutSine"></a-sphere>
+        <a-sphere radius="0.075" position="0 0 0.08" material="color: #ffffff; emissive: ${pal.acento}; emissiveIntensity: 1.8"
+            animation="property: position; from: -0.58 0.34 0.08; to: 0.58 -0.34 0.08; dir: alternate; dur: 1150; delay: 300; loop: true; easing: easeInOutSine"></a-sphere>
+        <a-text value="RED IA • ${conceptoTag}" align="center" color="${pal.primario}" width="2.4" position="0 -0.68 0.08"></a-text>`;
+        } else if (elem.subtipo === 'esfera_flujo_datos') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: ESFERA DE RED GIRATORIA Y FLUJO DE PARTÍCULAS DE DATOS -->
+        <a-sphere radius="0.5" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1; wireframe: true"
+            animation="property: rotation; to: 0 360 360; dur: 7500; loop: true; easing: linear"></a-sphere>
+        <a-torus radius="0.66" radius-tubular="0.018" rotation="55 25 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.3"
+            animation="property: rotation; to: 415 385 0; dur: 4600; loop: true; easing: linear"></a-torus>
+        <!-- Flujo de Partículas de Datos Orbitando -->
+        <a-entity animation="property: rotation; to: 0 -360 0; dur: 3200; loop: true; easing: linear">
+            <a-box width="0.11" height="0.11" depth="0.11" position="0.68 0.12 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.5"></a-box>
+            <a-box width="0.11" height="0.11" depth="0.11" position="-0.68 -0.12 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.5"></a-box>
+            <a-box width="0.11" height="0.11" depth="0.11" position="0 0.18 0.68" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.5"></a-box>
+        </a-entity>
+        <a-text value="CLOUD/DATA • ${conceptoTag}" align="center" color="#ffffff" width="2.4" position="0 -0.76 0.08"></a-text>`;
+        }
+        // 3. PROCESOS, OPERACIÓN, LOGÍSTICA O INDUSTRIA
+        else if (elem.subtipo === 'engranajes_sincronizados') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: ENGRANAJES 3D SINCRONIZADOS EN MOVIMIENTO -->
+        <!-- Engranaje Maestro Izquierdo (giro horario) -->
+        <a-entity position="-0.38 0.05 0" animation="property: rotation; to: 0 0 -360; dur: 5200; loop: true; easing: linear">
+            <a-torus radius="0.34" radius-tubular="0.065" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.2; metalness: 0.85"></a-torus>
+            <a-box width="0.86" height="0.11" depth="0.09" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.11" height="0.86" depth="0.09" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.86" height="0.11" depth="0.09" rotation="0 0 45" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.86" height="0.11" depth="0.09" rotation="0 0 -45" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1"></a-box>
+            <a-cylinder radius="0.13" height="0.14" rotation="90 0 0" material="color: ${pal.hudBg}"></a-cylinder>
+        </a-entity>
+        <!-- Engranaje Secundario Derecho (giro antihorario sincronizado) -->
+        <a-entity position="0.39 -0.08 0" animation="property: rotation; to: 0 0 360; dur: 5200; loop: true; easing: linear">
+            <a-torus radius="0.28" radius-tubular="0.055" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.25; metalness: 0.85"></a-torus>
+            <a-box width="0.72" height="0.095" depth="0.08" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.095" height="0.72" depth="0.08" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.72" height="0.095" depth="0.08" rotation="0 0 45" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.72" height="0.095" depth="0.08" rotation="0 0 -45" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.1"></a-box>
+            <a-cylinder radius="0.1" height="0.13" rotation="90 0 0" material="color: ${pal.hudBg}"></a-cylinder>
+        </a-entity>
+        <a-text value="PROCESO • ${conceptoTag}" align="center" color="#ffffff" width="2.4" position="0 -0.68 0.08"></a-text>`;
+        } else if (elem.subtipo === 'bloques_ensamblaje') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: BLOQUES MODULARES 3D ENSAMBLÁNDOSE Y FLUJO SECUENCIAL -->
+        <a-box width="0.38" height="0.32" depth="0.28" position="-0.56 0 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.15"
+            animation="property: position; from: -0.82 0 0; to: -0.44 0 0; dir: alternate; dur: 1350; loop: true; easing: easeInOutCubic"></a-box>
+        <a-box width="0.38" height="0.32" depth="0.28" position="0 0.08 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"
+            animation="property: position; from: 0 0.36 0; to: 0 0 0; dir: alternate; dur: 1350; delay: 220; loop: true; easing: easeInOutCubic"></a-box>
+        <a-box width="0.38" height="0.32" depth="0.28" position="0.56 0 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.15"
+            animation="property: position; from: 0.82 0 0; to: 0.44 0 0; dir: alternate; dur: 1350; delay: 440; loop: true; easing: easeInOutCubic"></a-box>
+        <a-cylinder radius="0.025" height="1.65" rotation="0 0 90" position="0 -0.26 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.3"></a-cylinder>
+        <a-text value="OPERACION • ${conceptoTag}" align="center" color="${pal.acento}" width="2.4" position="0 -0.58 0.08"></a-text>`;
+        }
+        // 4. SEGURIDAD, NORMAS, AUDITORÍA O PROTECCIÓN
+        else if (elem.subtipo === 'escudo_haz_vertical') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: ESCUDO HOLOGRÁFICO 3D CON HAZ LÁSER DE ESCANEO VERTICAL -->
+        <!-- Cuerpo Hexagonal/Escudo Protector -->
+        <a-cylinder radius="0.52" height="0.08" segments-radial="6" rotation="90 0 0"
+            material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.85; opacity: 0.88; transparent: true"></a-cylinder>
+        <a-torus radius="0.54" radius-tubular="0.032" segments-tubular="6"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.4"></a-torus>
+        <a-octahedron radius="0.22" position="0 0 0.08" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.3"
+            animation="property: rotation; to: 0 360 0; dur: 4500; loop: true; easing: linear"></a-octahedron>
+        <!-- Haz Láser de Escaneo Vertical -->
+        <a-box width="1.18" height="0.045" depth="0.16" position="0 0.42 0.09"
+            material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.8; opacity: 0.92; transparent: true"
+            animation="property: position; from: 0 -0.44 0.09; to: 0 0.44 0.09; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine"></a-box>
+        <a-text value="VALIDADO • ${conceptoTag}" align="center" color="#ffffff" width="2.4" position="0 -0.74 0.08"></a-text>`;
+        } else if (elem.subtipo === 'validador_auditoria') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: DOMO DE AUDITORÍA Y ANILLO VALIDADOR DE NORMATIVIDAD -->
+        <a-dodecahedron radius="0.46" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.15; wireframe: true"
+            animation="property: rotation; to: 360 -360 0; dur: 7000; loop: true; easing: linear"></a-dodecahedron>
+        <a-ring radius-inner="0.54" radius-outer="0.64" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.35; side: double"
+            animation="property: scale; from: 0.9 0.9 0.9; to: 1.12 1.12 1.12; dir: alternate; dur: 1500; loop: true"></a-ring>
+        <!-- Indicador Check 3D Central -->
+        <a-box width="0.18" height="0.06" depth="0.06" position="-0.08 -0.04 0.12" rotation="0 0 -38" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.5"></a-box>
+        <a-box width="0.34" height="0.06" depth="0.06" position="0.10 0.04 0.12" rotation="0 0 46" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.5"></a-box>
+        <a-text value="NORMA/CONTROL • ${conceptoTag}" align="center" color="${pal.secundario}" width="2.4" position="0 -0.78 0.08"></a-text>`;
+        }
+        // 5. CIENCIA, EDUCACIÓN, SALUD O CONCEPTOS TEÓRICOS
+        else if (elem.subtipo === 'atomo_molecular') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: ESTRUCTURA ORBITAL ATÓMICA/MOLECULAR 3D -->
+        <a-sphere radius="0.21" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.45"
+            animation="property: scale; from: 0.9 0.9 0.9; to: 1.18 1.18 1.18; dir: alternate; dur: 1350; loop: true"></a-sphere>
+        <!-- Órbita 1 + Electrón -->
+        <a-entity rotation="35 20 0" animation="property: rotation; to: 35 380 360; dur: 4200; loop: true; easing: linear">
+            <a-torus radius="0.58" radius-tubular="0.016" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.25"></a-torus>
+            <a-sphere radius="0.075" position="0.58 0 0" material="color: #ffffff; emissive: ${pal.primario}; emissiveIntensity: 1.7"></a-sphere>
+        </a-entity>
+        <!-- Órbita 2 + Electrón -->
+        <a-entity rotation="-35 -20 60" animation="property: rotation; to: -35 -380 420; dur: 4800; loop: true; easing: linear">
+            <a-torus radius="0.58" radius-tubular="0.016" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.25"></a-torus>
+            <a-sphere radius="0.075" position="-0.58 0 0" material="color: #ffffff; emissive: ${pal.secundario}; emissiveIntensity: 1.7"></a-sphere>
+        </a-entity>
+        <!-- Órbita 3 + Electrón -->
+        <a-entity rotation="85 0 -30" animation="property: rotation; to: 445 0 330; dur: 5400; loop: true; easing: linear">
+            <a-torus radius="0.58" radius-tubular="0.016" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.25"></a-torus>
+            <a-sphere radius="0.075" position="0 0.58 0" material="color: #ffffff; emissive: ${pal.contraste}; emissiveIntensity: 1.7"></a-sphere>
+        </a-entity>
+        <a-text value="CIENCIA • ${conceptoTag}" align="center" color="#ffffff" width="2.4" position="0 -0.78 0.08"></a-text>`;
+        } else if (elem.subtipo === 'capas_profundidad_z') {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: CAPAS DESPLEGABLES EN PROFUNDIDAD EJE Z -->
+        <a-plane width="1.15" height="0.62" position="0 0 -0.22"
+            material="color: ${pal.badgeBg}; emissive: ${pal.secundario}; emissiveIntensity: 0.7; opacity: 0.75; transparent: true; side: double"
+            animation="property: position; from: 0 0 -0.34; to: 0 0.08 -0.14; dir: alternate; dur: 1900; delay: 0; loop: true; easing: easeInOutCubic">
+            <a-text value="${conceptoSec}" align="center" color="${pal.secundario}" width="2.2" position="0 0.16 0.02"></a-text>
+        </a-plane>
+        <a-plane width="1.15" height="0.62" position="0 0 0"
+            material="color: ${pal.hudBg}; emissive: ${pal.acento}; emissiveIntensity: 0.8; opacity: 0.82; transparent: true; side: double"
+            animation="property: position; from: 0 0 -0.06; to: 0 0 0.12; dir: alternate; dur: 1900; delay: 260; loop: true; easing: easeInOutCubic">
+            <a-text value="${normalizarASCII(c3 || 'TEORIA').toUpperCase().slice(0, 14)}" align="center" color="${pal.acento}" width="2.2" position="0 0 0.02"></a-text>
+        </a-plane>
+        <a-plane width="1.15" height="0.62" position="0 0 0.22"
+            material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.95; opacity: 0.9; transparent: true; side: double"
+            animation="property: position; from: 0 -0.06 0.16; to: 0 -0.1 0.38; dir: alternate; dur: 1900; delay: 520; loop: true; easing: easeInOutCubic">
+            <a-text value="${conceptoTag}" align="center" color="#ffffff" width="2.3" position="0 -0.12 0.02"></a-text>
+        </a-plane>
+        <a-text value="MODELO TEORICO • CAPAS Z" align="center" color="${pal.primario}" width="2.4" position="0 -0.58 0.22"></a-text>`;
+        }
+        // 6. OTROS TEMAS ESPECÍFICOS (INSIGNIA / TÓTEM HOLOGRÁFICO POR PALABRAS CLAVE)
+        else {
+            geometriaTematicaHtml = `
+        <!-- ELEMENTO TEMÁTICO: INSIGNIA HOLOGRÁFICA 3D DINÁMICA DE PALABRAS CLAVE -->
+        <a-torus-knot radius="0.34" radius-tubular="0.048" p="2" q="3"
+            material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.3; metalness: 0.8"
+            animation="property: rotation; to: 360 360 0; dur: 6500; loop: true; easing: linear"></a-torus-knot>
+        <a-ring radius-inner="0.52" radius-outer="0.58"
+            material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.25; side: double"
+            animation="property: rotation; to: 0 0 -360; dur: 9000; loop: true; easing: linear"></a-ring>
+        <a-entity animation="property: rotation; to: 0 360 0; dur: 5800; loop: true; easing: linear">
+            <a-octahedron radius="0.09" position="0.64 0 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.5"></a-octahedron>
+            <a-octahedron radius="0.09" position="-0.64 0 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.5"></a-octahedron>
+        </a-entity>
+        <a-text value="${conceptoTag} • ${conceptoSec}" align="center" color="#ffffff" width="2.4" position="0 -0.74 0.08"></a-text>`;
+        }
+
+        return `
+    <!-- ELEMENTO VISUAL 3D ANIMADO TEMÁTICO (${elem.nombre} | Zona: ${zona.etiqueta}) -->
+    <a-entity id="${uidElem}" class="ar-thematic-visual-element"
+        data-visual-element="${elem.id}"
+        data-visual-category="${elem.categoriaId}"
+        data-visual-zone="${zona.id}"
+        position="${zx} ${zy} ${zz}"
+        rotation="${rx} ${ry} ${rz}"
+        scale="${sx} ${sy} ${sz}"
+        animation="property: position; from: ${zx} ${(zy - 0.1).toFixed(2)} ${zz}; to: ${zx} ${(zy + 0.14).toFixed(2)} ${(zz + 0.08).toFixed(2)}; dir: alternate; dur: 2250; loop: true; easing: easeInOutSine">
+        ${geometriaTematicaHtml}
+    </a-entity>`;
+    }
+
     // Ensamblador maestro que construye la escena 3D completa única para la diapositiva
     function ensamblarEscenaCoreografiadaUnica(datos, combinacion) {
         const pal = combinacion.paleta;
@@ -1898,8 +2436,11 @@
         const moduloInferiorHtml = construirModuloCoreograficoInferior(datos, combinacion);
         const hudCentralHtml = construirPanelHUDCoreografiado(datos, combinacion);
         const escenarioArquetipoHtml = construirEscenarioPorArquetipo(datos, combinacion);
+        const elementoVisualTematicoHtml = construirElementoVisualTematico3D(datos, combinacion);
+        const elemId = combinacion.elementoVisual ? combinacion.elementoVisual.id : 'elem_ciencia_atomo_orbital';
+        const zonaId = combinacion.zonaElemento ? combinacion.zonaElemento.id : 'zona_corona_superior';
 
-        return `<a-entity id="${rootId}" data-anim-signature="${combinacion.firma}" data-choreography="${combinacion.modoCoreografia}" position="0 0 0" scale="0.12 0.12 0.12">
+        return `<a-entity id="${rootId}" data-anim-signature="${combinacion.firma}" data-choreography="${combinacion.modoCoreografia}" data-visual-element="${elemId}" data-visual-zone="${zonaId}" position="0 0 0" scale="0.12 0.12 0.12">
 
     <!-- 1. ILUMINACIÓN PERSONALIZADA (${pal.nombre}) -->
     <a-light type="ambient" color="#e2e8f0" intensity="0.92"></a-light>
@@ -1931,6 +2472,8 @@
 
     ${escenarioArquetipoHtml}
 
+    ${elementoVisualTematicoHtml}
+
     ${tarjetasHtml}
 
     ${moduloInferiorHtml}
@@ -1943,6 +2486,10 @@
     class SlideAnimationGenerator {
         static obtenerVariantesDisponibles() {
             return ARQUETIPOS_ESCENA;
+        }
+
+        static obtenerCatalogoElementosVisuales() {
+            return CATALOGO_ELEMENTOS_VISUALES;
         }
 
         static obtenerHistorialAnimacionesUsadas() {
@@ -1983,8 +2530,10 @@
 
             registrarAnimacionEnHistorial(context, combinacion);
 
+            const elemNombre = combinacion.elementoVisual ? combinacion.elementoVisual.nombre : 'Holograma Conceptual 3D';
+            const zonaNombre = combinacion.zonaElemento ? combinacion.zonaElemento.etiqueta : 'Corona Superior';
             const nombreCompuesto = `${combinacion.arquetipo.nombre} — [${combinacion.etiquetaCoreografia}]`;
-            const descripcionCompuesta = `${combinacion.arquetipo.descripcion} Disposición: ${combinacion.disposicion.etiqueta} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
+            const descripcionCompuesta = `${combinacion.arquetipo.descripcion} Elemento AR: ${elemNombre} (${zonaNombre}) • Disposición: ${combinacion.disposicion.etiqueta} • Movimiento: ${combinacion.direccion.etiqueta} • Paleta: ${combinacion.paleta.nombre}.`;
 
             return {
                 codigoAnimacion: codigo,
@@ -1994,6 +2543,9 @@
                 descripcionVariante: descripcionCompuesta,
                 firmaAnimacion: combinacion.firma,
                 modoCoreografia: combinacion.modoCoreografia,
+                elementoVisualId: combinacion.elementoVisual ? combinacion.elementoVisual.id : '',
+                elementoVisualNombre: elemNombre,
+                zonaElementoId: combinacion.zonaElemento ? combinacion.zonaElemento.id : '',
                 datosAplicados: datos
             };
         }
