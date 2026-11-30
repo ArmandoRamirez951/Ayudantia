@@ -693,11 +693,11 @@
                 etiquetaTema: 'Tecnología, Redes, Nube, Software e Inteligencia Artificial',
                 conceptoVisualBase: 'Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos',
                 keywords: [
-                    'tecnologia', 'red', 'redes', 'nube', 'cloud', 'software', 'ia',
-                    'inteligencia', 'artificial', 'sistema', 'sistemas', 'programacion',
-                    'codigo', 'algoritmo', 'computacion', 'informatica', 'digital',
-                    'servidor', 'web', 'aplicacion', 'hardware', 'api', 'base de datos',
-                    'automatizacion', 'virtual', 'realidad', 'cibernetico', 'plataforma'
+                    'tecnologia', 'redes', 'nube', 'cloud', 'software', 'inteligencia',
+                    'artificial', 'sistema', 'sistemas', 'programacion', 'codigo',
+                    'algoritmo', 'computacion', 'informatica', 'digital', 'servidor',
+                    'aplicacion', 'hardware', 'base de datos', 'automatizacion',
+                    'virtual', 'realidad', 'cibernetico', 'plataforma'
                 ],
                 bonusDominio: ['sistemas']
             },
@@ -720,10 +720,10 @@
                 conceptoVisualBase: 'Escudo Holográfico 3D con Haz Láser de Escaneo Vertical y Sello de Validación',
                 keywords: [
                     'seguridad', 'norma', 'normas', 'normatividad', 'auditoria', 'proteccion',
-                    'control', 'calidad', 'riesgo', 'riesgos', 'cumplimiento', 'ley',
-                    'legal', 'juridico', 'fiscal', 'impuesto', 'regulacion', 'privacidad',
+                    'control', 'calidad', 'riesgo', 'riesgos', 'cumplimiento', 'legal',
+                    'juridico', 'fiscal', 'impuesto', 'regulacion', 'privacidad',
                     'cifrado', 'defensa', 'verificacion', 'validacion', 'certificacion',
-                    'estandar', 'iso', 'protocolo', 'integridad', 'ética', 'etica'
+                    'estandar', 'protocolo', 'integridad', 'etica'
                 ],
                 bonusDominio: []
             },
