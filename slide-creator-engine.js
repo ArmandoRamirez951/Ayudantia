@@ -2357,28 +2357,43 @@
         <a-box width="0.34" height="0.06" depth="0.06" position="0.10 0.04 0.12" rotation="0 0 46" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.5"></a-box>
         <a-text value="NORMA/CONTROL • ${conceptoTag}" align="center" color="${pal.secundario}" width="2.4" position="0 -0.78 0.08"></a-text>`;
         }
-        // 5. CIENCIA, EDUCACIÓN, SALUD O CONCEPTOS TEÓRICOS
+        // 5. Ciencia, educación, salud o conceptos teóricos (Microscopio articulado + Matraces con burbujas + Molécula enlazada)
         else if (elem.subtipo === 'atomo_molecular') {
             geometriaTematicaHtml = `
-        <!-- ELEMENTO TEMÁTICO: ESTRUCTURA ORBITAL ATÓMICA/MOLECULAR 3D -->
-        <a-sphere radius="0.21" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.45"
-            animation="property: scale; from: 0.9 0.9 0.9; to: 1.18 1.18 1.18; dir: alternate; dur: 1350; loop: true"></a-sphere>
-        <!-- Órbita 1 + Electrón -->
-        <a-entity rotation="35 20 0" animation="property: rotation; to: 35 380 360; dur: 4200; loop: true; easing: linear">
-            <a-torus radius="0.58" radius-tubular="0.016" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.25"></a-torus>
-            <a-sphere radius="0.075" position="0.58 0 0" material="color: #ffffff; emissive: ${pal.primario}; emissiveIntensity: 1.7"></a-sphere>
+        <!-- HERO: MICROSCOPIO ÓPTICO ARTICULADO + MATRAZ CON BURBUJAS + MOLÉCULA ENLAZADA -->
+        <a-cylinder radius="0.56" height="0.1" position="0 -0.62 0" material="color: ${pal.badgeBg}; metalness: 0.85"></a-cylinder>
+        <a-box width="0.16" height="1.15" depth="0.2" position="-0.3 -0.02 -0.06" rotation="0 0 -12" material="color: #334155; metalness: 0.85"></a-box>
+        <a-entity position="0.05 -0.1 0.04"
+            animation="property: position; from: 0.05 -0.2 0.04; to: 0.05 0.04 0.04; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.74" height="0.05" depth="0.6" material="color: #0f172a; metalness: 0.9"></a-box>
+            <a-ring radius-inner="0.06" radius-outer="0.2" position="0 0.04 0" rotation="-90 0 0"
+                material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.5; side: double"
+                animation="property: scale; from: 0.75 0.75 0.75; to: 1.3 1.3 1.3; dir: alternate; dur: 1100; loop: true"></a-ring>
         </a-entity>
-        <!-- Órbita 2 + Electrón -->
-        <a-entity rotation="-35 -20 60" animation="property: rotation; to: -35 -380 420; dur: 4800; loop: true; easing: linear">
-            <a-torus radius="0.58" radius-tubular="0.016" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.25"></a-torus>
-            <a-sphere radius="0.075" position="-0.58 0 0" material="color: #ffffff; emissive: ${pal.secundario}; emissiveIntensity: 1.7"></a-sphere>
+        <a-entity position="0.06 0.48 0.04"
+            animation="property: position; from: 0.06 0.56 0.04; to: 0.06 0.4 0.04; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: ${ritmo.id}">
+            <a-cylinder radius="0.12" height="0.54" rotation="0 0 -18" position="-0.05 0.22 0" material="color: #1e293b; metalness: 0.85"></a-cylinder>
+            <a-cone radius-bottom="0.22" radius-top="0.03" height="0.5" position="0.02 -0.34 0"
+                material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.4; opacity: 0.35; transparent: true; side: double"></a-cone>
         </a-entity>
-        <!-- Órbita 3 + Electrón -->
-        <a-entity rotation="85 0 -30" animation="property: rotation; to: 445 0 330; dur: 5400; loop: true; easing: linear">
-            <a-torus radius="0.58" radius-tubular="0.016" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.25"></a-torus>
-            <a-sphere radius="0.075" position="0 0.58 0" material="color: #ffffff; emissive: ${pal.contraste}; emissiveIntensity: 1.7"></a-sphere>
+        <!-- Secundario 1: Matraz Erlenmeyer con burbujas ascendentes -->
+        <a-entity position="-0.92 -0.25 0.18">
+            <a-cone radius-bottom="0.3" radius-top="0.09" height="0.44" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 0.7; opacity: 0.48; transparent: true"></a-cone>
+            <a-cone radius-bottom="0.26" radius-top="0.14" height="0.22" position="0 -0.1 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.3; opacity: 0.88; transparent: true"></a-cone>
+            <a-sphere radius="0.045" position="-0.04 -0.05 0" material="color: #ffffff; emissive: ${pal.acento}; emissiveIntensity: 1.8"
+                animation="property: position; from: -0.04 -0.08 0; to: -0.02 0.44 0; dur: 1200; loop: true; easing: easeInQuad"></a-sphere>
+            <a-sphere radius="0.038" position="0.05 -0.05 0.03" material="color: #ffffff; emissive: ${pal.contraste}; emissiveIntensity: 1.8"
+                animation="property: position; from: 0.05 -0.08 0.03; to: 0.02 0.48 0.02; dur: 1450; delay: 400; loop: true; easing: easeInQuad"></a-sphere>
         </a-entity>
-        <a-text value="CIENCIA • ${conceptoTag}" align="center" color="#ffffff" width="2.4" position="0 -0.78 0.08"></a-text>`;
+        <!-- Secundario 2: Molécula tetraédrica enlazada en órbita -->
+        <a-entity position="0.92 0.15 0.18" animation="property: rotation; to: 360 360 0; dur: 4800; loop: true; easing: linear">
+            <a-sphere radius="0.13" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.4"></a-sphere>
+            <a-cylinder radius="0.02" height="0.42" position="0 0.21 0" material="color: #e2e8f0"></a-cylinder>
+            <a-sphere radius="0.09" position="0 0.42 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.4"></a-sphere>
+            <a-cylinder radius="0.02" height="0.42" position="-0.18 -0.11 0.1" rotation="0 0 -58" material="color: #e2e8f0"></a-cylinder>
+            <a-sphere radius="0.09" position="-0.36 -0.22 0.18" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.4"></a-sphere>
+        </a-entity>
+        <a-text value="CIENCIA • ${conceptoTag}" align="center" color="#ffffff" width="2.4" position="0 -0.82 0.08"></a-text>`;
         } else if (elem.subtipo === 'capas_profundidad_z') {
             geometriaTematicaHtml = `
         <!-- ELEMENTO TEMÁTICO: CAPAS DESPLEGABLES EN PROFUNDIDAD EJE Z -->
@@ -2600,11 +2615,30 @@
         }
         if (pythonCoreo.elementoVisualId) {
             const elemMatch = CATALOGO_ELEMENTOS_VISUALES.find((e) => e.id === pythonCoreo.elementoVisualId);
-            if (elemMatch) comb.elementoVisual = elemMatch;
+            if (elemMatch) {
+                comb.elementoVisual = elemMatch;
+            } else {
+                comb.elementoVisual = {
+                    id: pythonCoreo.elementoVisualId,
+                    categoriaId: pythonCoreo.categoriaTematica || 'ciencia_investigacion',
+                    nombre: pythonCoreo.elementoVisualNombre || pythonCoreo.elementoVisualId,
+                    subtipo: pythonCoreo.elementoVisualId
+                };
+            }
         }
         if (pythonCoreo.zonaElementoId) {
             const zonaMatch = ZONAS_ELEMENTO_VISUAL.find((z) => z.id === pythonCoreo.zonaElementoId);
-            if (zonaMatch) comb.zonaElemento = zonaMatch;
+            if (zonaMatch) {
+                comb.zonaElemento = zonaMatch;
+            } else {
+                comb.zonaElemento = {
+                    id: pythonCoreo.zonaElementoId,
+                    etiqueta: pythonCoreo.zonaElementoEtiqueta || pythonCoreo.zonaElementoId,
+                    pos: [0, 1.55, 1.08],
+                    rot: [0, 0, 0],
+                    escala: [1, 1, 1]
+                };
+            }
         }
         if (pythonCoreo.modoCoreografia) {
             comb.modoCoreografia = pythonCoreo.modoCoreografia;

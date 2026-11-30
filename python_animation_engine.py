@@ -3,19 +3,49 @@
 """
 python_animation_engine.py
 ==============================================================================
-Motor Contextual Híbrido de Animaciones 3D/AR y Generación Procedural en Python
-para el Sistema de Realidad Virtual (WebAR / MindAR / Three.js / A-Frame) - UABC.
+Motor Contextual Híbrido de Animaciones 3D/AR, Extracción Semántica Profunda (NLP)
+y Ensamblador Procedural de Micro-Escenas Compuestas (Python + Three.js / A-Frame).
 
-REGLA VISUAL ESTRICTA (PORTADA vs. DIAPOSITIVAS INTERNAS):
-- Portada (targetIndex == 0 / primera diapositiva):
-  Permite elementos de texto animados (título principal y subtítulo de bienvenida)
-  acompañados de su animación de entrada limpia.
-- Demás diapositivas (targetIndex > 0 / diapositivas internas):
-  CERO TEXTO en la escena AR. Fuerza los campos de texto de la animación a vacío/nulo,
-  omite por completo cualquier nodo <a-text>, título, etiqueta, letrero o número
-  escrito tanto en la geometría 3D como en las texturas Matplotlib/Pillow. El texto
-  extraído de la diapositiva se utiliza exclusivamente como entrada de análisis
-  semántico en Python para decidir qué objeto 3D y visualización pura proyectar.
+CARACTERÍSTICAS TÉCNICAS:
+1. Extracción Semántica Profunda (Del Texto al Concepto Visual):
+   - Extrae sustantivos clave, acciones/verbos, herramientas/instrumentos,
+     metáforas visuales, cifras y contexto disciplinar de cada diapositiva.
+   - Construye un descriptor JSON rico (`descriptorEscenaCompuesta`) que define:
+     * Objeto Protagonista articulado (`heroObject`)
+     * De 2 a 3 Elementos Secundarios complementarios (`secondaryElements`) con
+       movimientos independientes pero coordinados
+     * Jerarquía espacial (`spatialLayout`), ángulo de entrada (`entryAngle`),
+       materiales/paleta cromática y ritmo de coreografía.
+2. Biblioteca Procedural de Micro-Escenas Compuestas (7 Familias, 14 Hero Objects +
+   21 Elementos Secundarios articulados):
+   - Ciencia / Investigación / Método Científico: Microscopio articulado (con
+     tubo óptico y platina móviles) + matraces con burbujas ascendentes +
+     moléculas enlazadas + anillos atómicos orbitales.
+   - Tecnología / Software / IA / Redes: Núcleo procesador / servidor cuántico
+     con haces de luz pulsantes + paquetes de datos viajando por rutas hacia
+     nodos satélite + ondas de escaneo.
+   - Ingeniería / Manufactura / Logística / Procesos: Sistema de engranajes
+     dentados interconectados girando en sentidos opuestos + brazos robóticos
+     articulados + bloques ensamblándose sobre línea de flujo.
+   - Finanzas / Ventas / Métricas / Crecimiento: Gráfica de barras 3D
+     escalonadas creciendo a distintos ritmos + línea de tendencia ascendente
+     luminosa + partículas de impulso.
+   - Seguridad / Auditoría / Leyes / Protección: Escudo multicapa translúcido
+     con anillo de escaneo láser vertical + candado/nodo central protegido +
+     barreras concéntricas.
+   - Salud / Biología / Medio Ambiente: Doble hélice de ADN rotando con pulsos
+     de energía + estructura celular orgánica con membrana + ecosistema orbital.
+   - Estrategia / Negocios / Educación / Temas Personalizados: Composición
+     arquitectónica original con plataformas escalonadas, brújula/balanza
+     estratégica, nodos conectores y trayectorias orbitales.
+3. Regla Estricta de Portada (`es_portada`):
+   - `es_portada == True`: Incluye texto animado de bienvenida.
+   - `es_portada == False`: CERO TEXTO (0 nodos `<a-text>`, 0 etiquetas en
+     texturas Matplotlib/Pillow). Toda la comunicación es 100% visual 3D.
+4. Registro Global Anti-Repetición por Presentación:
+   - Registra y bloquea cualquier `heroObjectId`, combinación de
+     `secondaryElements`, `spatialLayout`, `entryAngle` y `paletaId` ya usados
+     en la presentación para forzar composiciones 100% inéditas en cada lámina.
 ==============================================================================
 """
 
@@ -73,10 +103,6 @@ def hash_deterministico(texto: str) -> int:
 
 
 def determinar_es_portada(payload: dict) -> bool:
-    """
-    Determina si la diapositiva corresponde a una portada según la casilla seleccionada
-    por el usuario (es_portada / esPortada: true | false), o por defecto si es targetIndex == 0.
-    """
     if "es_portada" in payload and payload["es_portada"] is not None:
         val = payload["es_portada"]
         if isinstance(val, str):
@@ -103,7 +129,7 @@ def determinar_es_portada(payload: dict) -> bool:
 
 
 # ==============================================================================
-# CATÁLOGO DE DIMENSIONES VISUALES Y ELEMENTOS 3D PROCEDURALES EN PYTHON
+# CATÁLOGO DE DIMENSIONES VISUALES, COMPOSICIONES Y MICRO-ESCENAS COMPUESTAS
 # ==============================================================================
 PALETAS_CROMATICAS = [
     {
@@ -171,96 +197,96 @@ PALETAS_CROMATICAS = [
 DIRECCIONES_ENTRADA = [
     {
         "id": "eje_z_profundidad",
-        "etiqueta": "Revelado Multicapa en Eje Z (Profundidad Progresiva)",
-        "dx": 0.0, "dy": 0.05, "dz": 0.48,
-        "hudAnim": "property: position; from: 0 0.54 0.68; to: 0 0.62 1.02; dir: alternate; dur: 2650; loop: true; easing: easeInOutCubic"
+        "etiqueta": "Revelado Multicapa desde Profundidad Z",
+        "fromOffset": [0.0, 0.0, -0.55],
+        "toOffset": [0.0, 0.14, 0.14]
     },
     {
         "id": "cascada_lateral_stagger",
-        "etiqueta": "Flujo Direccional Escalonado (Stagger Izquierda -> Derecha)",
-        "dx": 0.34, "dy": 0.10, "dz": 0.06,
-        "hudAnim": "property: position; from: -0.14 0.58 0.92; to: 0.14 0.64 0.92; dir: alternate; dur: 2850; loop: true; easing: easeInOutSine"
+        "etiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "fromOffset": [-0.36, -0.08, 0.0],
+        "toOffset": [0.16, 0.12, 0.08]
     },
     {
         "id": "ejes_opuestos_alternados",
-        "etiqueta": "Entrada Alternada desde Ejes Opuestos con Contraste",
-        "dx": -0.32, "dy": -0.14, "dz": 0.10,
-        "hudAnim": "property: rotation; from: -3 -5 0; to: 3 5 0; dir: alternate; dur: 3050; loop: true; easing: easeInOutQuad"
+        "etiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "fromOffset": [0.34, 0.14, -0.12],
+        "toOffset": [-0.14, -0.06, 0.12]
     },
     {
         "id": "ascenso_vertical_progresivo",
-        "etiqueta": "Elevación Progresiva de Indicadores y Énfasis Numérico",
-        "dx": 0.0, "dy": 0.28, "dz": 0.08,
-        "hudAnim": "property: position; from: 0 0.44 0.92; to: 0 0.74 0.96; dir: alternate; dur: 2300; loop: true; easing: easeInOutSine"
+        "etiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "fromOffset": [0.0, -0.38, 0.0],
+        "toOffset": [0.0, 0.22, 0.1]
     },
     {
         "id": "orbita_radial_expansiva",
-        "etiqueta": "Despliegue Radial Expansivo alrededor del Marcador",
-        "dx": 0.22, "dy": 0.12, "dz": 0.26,
-        "hudAnim": "property: scale; from: 0.95 0.95 0.95; to: 1.06 1.06 1.06; dir: alternate; dur: 2500; loop: true; easing: easeInOutCubic"
+        "etiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "fromOffset": [-0.22, -0.14, -0.25],
+        "toOffset": [0.22, 0.16, 0.18]
     }
 ]
 
 DISPOSICIONES_ESPACIALES = [
     {
         "id": "arco_panoramico",
-        "etiqueta": "Arco Panorámico Envolvente",
-        "slots": [
-            {"pos": [-3.48, 0.78, 0.62], "rot": [0, 24, 0]},
-            {"pos": [3.48, 0.78, 0.62], "rot": [0, -24, 0]},
-            {"pos": [-1.62, -1.36, 0.94], "rot": [-12, 10, 0]},
-            {"pos": [1.62, -1.36, 0.94], "rot": [-12, -10, 0]}
+        "etiqueta": "Central con Satélites en Arco Panorámico",
+        "heroPos": [0.0, 1.55, 1.08],
+        "secSlots": [
+            {"pos": [-2.65, 1.65, 0.88], "rot": [4, 22, 0]},
+            {"pos": [2.65, 1.65, 0.88], "rot": [4, -22, 0]},
+            {"pos": [0.0, 3.25, 0.82], "rot": [10, 0, 0]}
         ],
-        "flowY": -0.52,
-        "hudPos": [0, 0.58, 0.92]
+        "panelPythonPos": [0.0, -0.45, 1.18],
+        "panelPythonRot": [-10, 0, 0]
     },
     {
         "id": "columnas_opuestas_duales",
-        "etiqueta": "Torres Gemelas Comparativas en Ejes Opuestos",
-        "slots": [
-            {"pos": [-3.55, 1.38, 0.72], "rot": [4, 28, 0]},
-            {"pos": [3.55, 1.38, 0.72], "rot": [4, -28, 0]},
-            {"pos": [-3.55, -0.32, 0.82], "rot": [-6, 28, 0]},
-            {"pos": [3.55, -0.32, 0.82], "rot": [-6, -28, 0]}
+        "etiqueta": "Diorama Escalonado en Flancos Opuestos",
+        "heroPos": [-1.85, 1.48, 1.06],
+        "secSlots": [
+            {"pos": [1.95, 2.25, 0.96], "rot": [6, -20, 0]},
+            {"pos": [1.95, 0.35, 1.04], "rot": [-6, -20, 0]},
+            {"pos": [-1.85, 3.18, 0.85], "rot": [8, 18, 0]}
         ],
-        "flowY": -1.28,
-        "hudPos": [0, 0.42, 0.95]
+        "panelPythonPos": [0.05, 1.45, 0.72],
+        "panelPythonRot": [0, 0, 0]
     },
     {
         "id": "escalera_diagonal_3d",
-        "etiqueta": "Escalera Secuencial Ascendente 3D",
-        "slots": [
-            {"pos": [-3.52, -0.45, 0.55], "rot": [0, 22, 2]},
-            {"pos": [-2.85, 1.42, 0.75], "rot": [4, 18, 0]},
-            {"pos": [2.85, 1.42, 0.75], "rot": [4, -18, 0]},
-            {"pos": [3.52, -0.45, 0.95], "rot": [0, -22, -2]}
+        "etiqueta": "Flujo Diagonal Ascendente en 3 Niveles",
+        "heroPos": [0.0, 1.25, 1.12],
+        "secSlots": [
+            {"pos": [-2.75, 0.45, 0.78], "rot": [0, 24, 4]},
+            {"pos": [2.75, 2.45, 0.98], "rot": [6, -24, -4]},
+            {"pos": [-1.65, 2.95, 0.86], "rot": [8, 14, 0]}
         ],
-        "flowY": -0.58,
-        "hudPos": [0, 0.52, 0.88]
+        "panelPythonPos": [2.45, 0.35, 0.94],
+        "panelPythonRot": [-4, -18, 0]
     },
     {
         "id": "constelacion_multicapa_z",
-        "etiqueta": "Profundidad Escalonada en Capas Z",
-        "slots": [
-            {"pos": [-3.35, 1.15, 0.38], "rot": [6, 20, 0]},
-            {"pos": [3.35, 1.15, 1.08], "rot": [6, -20, 0]},
-            {"pos": [-1.75, -1.32, 1.18], "rot": [-14, 12, 0]},
-            {"pos": [1.75, -1.32, 0.52], "rot": [-14, -12, 0]}
+        "etiqueta": "Capas de Profundidad Z Concéntricas",
+        "heroPos": [0.0, 1.75, 1.22],
+        "secSlots": [
+            {"pos": [-2.45, 2.15, 0.58], "rot": [6, 20, 0]},
+            {"pos": [2.45, 2.15, 0.58], "rot": [6, -20, 0]},
+            {"pos": [0.0, -0.55, 1.28], "rot": [-12, 0, 0]}
         ],
-        "flowY": -0.48,
-        "hudPos": [0, 0.62, 0.94]
+        "panelPythonPos": [0.0, 3.28, 0.78],
+        "panelPythonRot": [8, 0, 0]
     },
     {
         "id": "diamante_orbital",
-        "etiqueta": "Disposición en Diamante Radial",
-        "slots": [
-            {"pos": [-3.6, 0.35, 0.78], "rot": [0, 26, 0]},
-            {"pos": [3.6, 0.35, 0.78], "rot": [0, -26, 0]},
-            {"pos": [0, 2.28, 0.82], "rot": [14, 0, 0]},
-            {"pos": [0, -1.48, 0.96], "rot": [-16, 0, 0]}
+        "etiqueta": "Formación en Diamante Orbital 360°",
+        "heroPos": [1.75, 1.52, 1.08],
+        "secSlots": [
+            {"pos": [-2.15, 2.35, 0.96], "rot": [6, 20, 0]},
+            {"pos": [-2.15, 0.42, 1.02], "rot": [-6, 20, 0]},
+            {"pos": [1.75, 3.22, 0.86], "rot": [10, -16, 0]}
         ],
-        "flowY": -0.55,
-        "hudPos": [0, 0.48, 0.90]
+        "panelPythonPos": [-0.15, 1.48, 0.75],
+        "panelPythonRot": [0, 4, 0]
     }
 ]
 
@@ -276,166 +302,159 @@ ARQUETIPOS_ESCENA = [
     {
         "id": "arq_0_lab",
         "indice": 0,
-        "nombre": "Variante 1 • Laboratorio Científico Holográfico, Investigador 3D y Torres de Evidencia",
-        "descripcion": "Escenario de laboratorio con investigador 3D animado, microscopio láser, doble hélice de ADN y visualización Python-AR.",
-        "afinidades": ["ciencia_educacion", "finanzas_metricas"]
+        "nombre": "Variante 1 • Laboratorio Científico Articulado, Microscopio Óptico y Matraces Reactivos",
+        "descripcion": "Micro-escena de laboratorio con microscopio articulado en movimiento, matraces con burbujas ascendentes y enlaces moleculares.",
+        "afinidades": ["ciencia_investigacion", "salud_biologia"]
     },
     {
         "id": "arq_1_cyber",
         "indice": 1,
-        "nombre": "Variante 2 • Centro de Comando Cibernético, Giroscopio Cuántico y Nodos Satelitales",
-        "descripcion": "Plataforma radial cibernética con núcleo icosaédrico de triple giroscopio, servidor de telemetría LED y satélites 360°.",
-        "afinidades": ["tecnologia_redes_ia", "procesos_operacion"]
+        "nombre": "Variante 2 • Núcleo Procesador de IA, Servidor Cuántico y Rutas de Paquetes de Datos",
+        "descripcion": "Micro-escena tecnológica con procesador central pulsante, paquetes de datos viajando hacia satélites y ondas de escaneo.",
+        "afinidades": ["tecnologia_redes_ia", "ingenieria_procesos"]
     },
     {
         "id": "arq_2_ejecutivo",
         "indice": 2,
-        "nombre": "Variante 3 • Escenario Ejecutivo Analítico, Red Global 3D y Balanza Estratégica",
-        "descripcion": "Podio institucional con globo terráqueo 3D interconectado, medidores de crecimiento KPI y balanza de precisión.",
-        "afinidades": ["finanzas_metricas", "seguridad_normas"]
+        "nombre": "Variante 3 • Escenario Analítico de Finanzas, Barras 3D Escalonadas y Tendencia Luminosa",
+        "descripcion": "Micro-escena financiera con torres de métricas creciendo a distintos ritmos, curva de tendencia ascendente y partículas de impulso.",
+        "afinidades": ["finanzas_metricas", "estrategia_educacion"]
     },
     {
         "id": "arq_3_aula",
         "indice": 3,
-        "nombre": "Variante 4 • Aula Virtual Interactiva, Libro Proyector 3D y Cristales de Conocimiento",
-        "descripcion": "Anfiteatro académico con libro 3D gigante que proyecta un haz holográfico y carrusel de cristales geométricos.",
-        "afinidades": ["ciencia_educacion", "seguridad_normas"]
+        "nombre": "Variante 4 • Composición Arquitectónica Conceptual, Brújula Estratégica y Nodos Conectores",
+        "descripcion": "Micro-escena conceptual con plataformas escalonadas, giroscopio estratégico, libro proyector y satélites orbitales.",
+        "afinidades": ["estrategia_educacion", "ciencia_investigacion"]
     },
     {
         "id": "arq_4_observatorio",
         "indice": 4,
-        "nombre": "Variante 5 • Observatorio Cuántico de Métricas, Anillos de Progreso y Contadores 3D",
-        "descripcion": "Estación de telemetría cuantitativa con velocímetros circulares 3D, columnas de crecimiento progresivo y cúpula de datos.",
+        "nombre": "Variante 5 • Observatorio Cuántico de Telemetría, Anillos KPI y Balanza de Precisión",
+        "descripcion": "Micro-escena de medición con anillos concéntricos de progreso, balanza articulada y columnas cuantitativas.",
         "afinidades": ["finanzas_metricas", "tecnologia_redes_ia"]
     },
     {
         "id": "arq_5_espiral",
         "indice": 5,
-        "nombre": "Variante 6 • Circuito Secuencial en Espiral 3D, Puente de Procesos y Flujo Direccional",
-        "descripcion": "Arquitectura de flujo paso a paso con aparición escalonada (stagger), arcos conectores luminosos y turbinas.",
-        "afinidades": ["procesos_operacion", "finanzas_metricas"]
+        "nombre": "Variante 6 • Complejo Industrial de Engranajes Sincronizados, Brazo Articulado y Línea de Flujo",
+        "descripcion": "Micro-escena de ingeniería con tren de engranajes dentados en rotación opuesta, brazo robótico y cinta de ensamblaje.",
+        "afinidades": ["ingenieria_procesos", "tecnologia_redes_ia"]
     },
     {
         "id": "arq_6_comparativo",
         "indice": 6,
-        "nombre": "Variante 7 • Matriz Comparativa Dual en Ejes Opuestos y Hemisferios de Contraste",
-        "descripcion": "Escenario dividido en dos alas contrapuestas con entrada alternada desde ejes opuestos y puente de síntesis central.",
-        "afinidades": ["seguridad_normas", "ciencia_educacion"]
+        "nombre": "Variante 7 • Bóveda de Ciberseguridad, Escudo Multicapa con Escáner Láser y Candado 3D",
+        "descripcion": "Micro-escena de seguridad y auditoría con escudo translúcido, haz láser vertical, candado cuántico y barreras concéntricas.",
+        "afinidades": ["seguridad_normas", "estrategia_educacion"]
     },
     {
         "id": "arq_7_multicapa_z",
         "indice": 7,
-        "nombre": "Variante 8 • Anfiteatro Holográfico Multicapa en Eje Z y Constelación Conceptual",
-        "descripcion": "Composición de profundidad escalonada en el eje Z con portales holográficos concéntricos y red neuronal 3D.",
-        "afinidades": ["ciencia_educacion", "tecnologia_redes_ia"]
+        "nombre": "Variante 8 • Ecosistema Biomédico, Doble Hélice de ADN Pulsante y Estructura Celular",
+        "descripcion": "Micro-escena biológica con cadena de ADN articulada, célula orgánica translúcida con núcleo y esporas de energía flotantes.",
+        "afinidades": ["salud_biologia", "ciencia_investigacion"]
     }
 ]
 
-ELEMENTOS_3D_TEMATICOS = [
+# 14 Objetos Protagonistas (Hero Objects) agrupados en las 7 familias temáticas
+CATALOGO_HERO_OBJECTS = [
+    # 1. Ciencia, investigación o método científico
     {
-        "id": "elem_finanzas_barras_flecha",
-        "categoriaId": "finanzas_metricas",
-        "nombre": "Gráfica de Barras 3D Ascendente y Flecha Tridimensional",
-        "subtipo": "barras_flecha"
+        "id": "hero_microscopio_articulado",
+        "categoriaId": "ciencia_investigacion",
+        "nombre": "Microscopio Óptico Articulado 3D con Platina Móvil y Lente Láser",
+        "secundariosCompatibles": ["sec_matraces_burbujas", "sec_molecula_enlazada", "sec_anillos_atomicos"]
     },
     {
-        "id": "elem_finanzas_anillos_kpi",
-        "categoriaId": "finanzas_metricas",
-        "nombre": "Anillos Dinámicos de Progreso 3D y Prisma de Crecimiento",
-        "subtipo": "anillos_porcentaje"
+        "id": "hero_acelerador_atomico_lab",
+        "categoriaId": "ciencia_investigacion",
+        "nombre": "Reactor Orbital de Método Científico con Cámara de Partículas",
+        "secundariosCompatibles": ["sec_anillos_atomicos", "sec_matraces_burbujas", "sec_ondas_armonicas"]
     },
+    # 2. Tecnología, software, IA o redes
     {
-        "id": "elem_tech_nodos_pulsos",
+        "id": "hero_nucleo_procesador_ia",
         "categoriaId": "tecnologia_redes_ia",
-        "nombre": "Red de Nodos Interconectados 3D con Pulsos de Energía",
-        "subtipo": "nodos_energia"
+        "nombre": "Núcleo Procesador Cuántico de IA con Haces de Luz Pulsantes",
+        "secundariosCompatibles": ["sec_paquetes_datos_rutas", "sec_nodos_satelite_red", "sec_ondas_escaneo_radar"]
     },
     {
-        "id": "elem_tech_esfera_particulas",
+        "id": "hero_servidor_holografico_cloud",
         "categoriaId": "tecnologia_redes_ia",
-        "nombre": "Esfera Orbital Cibernética y Flujo de Partículas Dinámicas",
-        "subtipo": "esfera_flujo_datos"
+        "nombre": "Torre Servidor Cloud Multicapa con Buses de Telemetría",
+        "secundariosCompatibles": ["sec_nodos_satelite_red", "sec_paquetes_datos_rutas", "sec_ondas_escaneo_radar"]
+    },
+    # 3. Ingeniería, manufactura, logística o procesos
+    {
+        "id": "hero_tren_engranajes_industriales",
+        "categoriaId": "ingenieria_procesos",
+        "nombre": "Sistema de 3 Engranajes Dentados Interconectados en Rotación Opuesta",
+        "secundariosCompatibles": ["sec_brazo_articulado", "sec_linea_flujo_bloques", "sec_turbina_sincronica"]
     },
     {
-        "id": "elem_procesos_engranajes",
-        "categoriaId": "procesos_operacion",
-        "nombre": "Engranajes 3D Sincronizados Girando en Movimiento",
-        "subtipo": "engranajes_sincronizados"
+        "id": "hero_celda_manufactura_robotica",
+        "categoriaId": "ingenieria_procesos",
+        "nombre": "Estación de Ensamblaje Automatizado con Prensa y Riel Secuencial",
+        "secundariosCompatibles": ["sec_linea_flujo_bloques", "sec_brazo_articulado", "sec_turbina_sincronica"]
+    },
+    # 4. Finanzas, ventas, métricas o crecimiento
+    {
+        "id": "hero_grafica_barras_tendencia",
+        "categoriaId": "finanzas_metricas",
+        "nombre": "Gráfica de Barras 3D Escalonadas con Línea de Tendencia Luminosa",
+        "secundariosCompatibles": ["sec_flecha_impulso_particulas", "sec_anillos_kpi_progreso", "sec_balanza_activos"]
     },
     {
-        "id": "elem_procesos_ensamblaje",
-        "categoriaId": "procesos_operacion",
-        "nombre": "Bloques Geométricos 3D Ensamblándose y Conectores Secuenciales",
-        "subtipo": "bloques_ensamblaje"
+        "id": "hero_torre_financiera_kpi",
+        "categoriaId": "finanzas_metricas",
+        "nombre": " Giroscopio Financiero de Rentabilidad con Columnas Ascendentes",
+        "secundariosCompatibles": ["sec_anillos_kpi_progreso", "sec_flecha_impulso_particulas", "sec_balanza_activos"]
     },
+    # 5. Seguridad, auditoría, leyes o protección
     {
-        "id": "elem_seguridad_escudo_laser",
+        "id": "hero_escudo_multicapa_laser",
         "categoriaId": "seguridad_normas",
-        "nombre": "Escudo Holográfico 3D con Haz Láser de Escaneo Vertical",
-        "subtipo": "escudo_haz_vertical"
+        "nombre": "Escudo Holográfico Multicapa con Anillo de Escaneo Láser Vertical",
+        "secundariosCompatibles": ["sec_candado_nodo_protegido", "sec_barreras_concentricas", "sec_ondas_escaneo_radar"]
     },
     {
-        "id": "elem_seguridad_boveda_sello",
+        "id": "hero_boveda_auditoria_normativa",
         "categoriaId": "seguridad_normas",
-        "nombre": "Domo de Protección y Anillos Concéntricos de Seguridad",
-        "subtipo": "validador_auditoria"
+        "nombre": "Bóveda Criptográfica de Auditoría con Sello de Verificación 3D",
+        "secundariosCompatibles": ["sec_barreras_concentricas", "sec_candado_nodo_protegido", "sec_balanza_activos"]
+    },
+    # 6. Salud, biología o medio ambiente
+    {
+        "id": "hero_doble_helice_adn",
+        "categoriaId": "salud_biologia",
+        "nombre": "Doble Hélice de ADN Articulada con Pulsos de Energía Genómica",
+        "secundariosCompatibles": ["sec_celula_organica", "sec_ecosistema_particulas", "sec_molecula_enlazada"]
     },
     {
-        "id": "elem_ciencia_atomo_orbital",
-        "categoriaId": "ciencia_educacion",
-        "nombre": "Estructura Molecular/Atómica 3D en Rotación con Electrones",
-        "subtipo": "atomo_molecular"
+        "id": "hero_estructura_celular_biosfera",
+        "categoriaId": "salud_biologia",
+        "nombre": "Biosfera Celular Translúcida con Núcleo Mitocondrial Activo",
+        "secundariosCompatibles": ["sec_ecosistema_particulas", "sec_celula_organica", "sec_matraces_burbujas"]
+    },
+    # 7. Estrategia, negocios, educación o temas personalizados
+    {
+        "id": "hero_arquitectura_estrategica",
+        "categoriaId": "estrategia_educacion",
+        "nombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
+        "secundariosCompatibles": ["sec_plataformas_escalonadas", "sec_nodos_conectores_orbitales", "sec_ondas_armonicas"]
     },
     {
-        "id": "elem_ciencia_capas_z",
-        "categoriaId": "ciencia_educacion",
-        "nombre": "Ondas Armónicas y Capas Geométricas Desplegables en Eje Z",
-        "subtipo": "capas_profundidad_z"
-    }
-]
-
-ZONAS_ELEMENTO_VISUAL = [
-    {
-        "id": "zona_corona_superior",
-        "etiqueta": "Corona Superior en Relieve 3D sobre el Marcador",
-        "pos": [0.0, 2.85, 1.05],
-        "rot": [6, 0, 0],
-        "escala": [1.18, 1.18, 1.18],
-        "panelPythonPos": [0.0, 0.62, 0.92],
-        "panelPythonRot": [0, 0, 0]
-    },
-    {
-        "id": "zona_flanco_izquierdo_alto",
-        "etiqueta": "Flanco Izquierdo Flotante en Paralelo",
-        "pos": [-2.25, 1.65, 1.08],
-        "rot": [6, 18, 0],
-        "escala": [1.15, 1.15, 1.15],
-        "panelPythonPos": [2.25, 1.65, 1.08],
-        "panelPythonRot": [6, -18, 0]
-    },
-    {
-        "id": "zona_flanco_derecho_alto",
-        "etiqueta": "Flanco Derecho Flotante en Paralelo",
-        "pos": [2.25, 1.65, 1.08],
-        "rot": [6, -18, 0],
-        "escala": [1.15, 1.15, 1.15],
-        "panelPythonPos": [-2.25, 1.65, 1.08],
-        "panelPythonRot": [6, 18, 0]
-    },
-    {
-        "id": "zona_relieve_frontal_bajo",
-        "etiqueta": "Nucleo Central en Relieve Z sobre la Plataforma",
-        "pos": [0.0, 0.65, 1.15],
-        "rot": [4, 0, 0],
-        "escala": [1.22, 1.22, 1.22],
-        "panelPythonPos": [0.0, 2.68, 0.96],
-        "panelPythonRot": [6, 0, 0]
+        "id": "hero_planetario_conocimiento",
+        "categoriaId": "estrategia_educacion",
+        "nombre": "Planetario Conceptual de Síntesis con Libro Holográfico y Cristales",
+        "secundariosCompatibles": ["sec_nodos_conectores_orbitales", "sec_plataformas_escalonadas", "sec_anillos_atomicos"]
     }
 ]
 
 
 # ==============================================================================
-# 1. CLASIFICADOR SEMÁNTICO EN PYTHON
+# 1. EXTRACCIÓN SEMÁNTICA PROFUNDA EN PYTHON (NLP DEL TEXTO AL CONCEPTO VISUAL)
 # ==============================================================================
 def clasificar_semantica_diapositiva(payload: dict) -> dict:
     nombre_pres = str(payload.get("nombrePresentacion") or "Presentacion").strip()
@@ -448,6 +467,27 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
     texto_sin_res = re.sub(r"\(\d+%\)", "", texto_sin_res)
     hallazgos = re.findall(r"\b\d+(?:[.,]\d+)?%?", texto_sin_res)
     cifras = [c for c in hallazgos if c not in ("1", "2", "3", "4", "5")][:4]
+
+    # Extracción NLP de sustantivos clave, verbos/acciones, herramientas y metáforas
+    diccionario_herramientas = [
+        "microscopio", "matraz", "laboratorio", "experimento", "instrumento", "hipotesis",
+        "servidor", "procesador", "algoritmo", "red", "nube", "base de datos", "sensor",
+        "engranaje", "turbina", "linea", "cadena", "planta", "robot", "bloque",
+        "grafica", "balance", "indicador", "kpi", "presupuesto", "tasa", "capital",
+        "escudo", "auditoria", "norma", "ley", "candado", "protocolo", "control",
+        "adn", "celula", "molecula", "ecosistema", "organismo", "salud", "biologia",
+        "estrategia", "arquitectura", "modelo", "mapa", "sistema"
+    ]
+    diccionario_acciones = [
+        "observar", "analizar", "experimentar", "validar", "medir", "comprobar",
+        "procesar", "conectar", "transmitir", "automatizar", "entrenar", "programar",
+        "ensamblar", "producir", "operar", "distribuir", "transformar", "optimizar",
+        "crecer", "invertir", "proyectar", "evaluar", "proteger", "auditar",
+        "verificar", "cumplir", "evolucionar", "sintetizar", "planear", "organizar"
+    ]
+
+    herramientas_detectadas = [h for h in diccionario_herramientas if h in clean][:5]
+    acciones_detectadas = [a for a in diccionario_acciones if a in clean][:5]
 
     conceptos_entrada = payload.get("conceptosClave")
     if isinstance(conceptos_entrada, list) and len(conceptos_entrada) >= 2:
@@ -484,10 +524,52 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
 
     reglas_categorias = [
         {
+            "id": "ciencia_investigacion",
+            "etiqueta": "Ciencia, Investigación y Método Científico",
+            "modoCoreografia": "conceptos_definiciones",
+            "etiquetaCoreografia": "Microscopio Articulado, Matraces con Burbujas y Enlaces Moleculares",
+            "metaforaVisual": "Laboratorio Experimental Articulado",
+            "keywords": [
+                "metodo cientifico", "metodologia", "investigacion", "cientifico", "cientifica",
+                "ciencia", "hipotesis", "experimento", "experimentacion", "observacion",
+                "laboratorio", "microscopio", "matraz", "muestra", "evidencia", "empírica",
+                "empirica", "teoria", "variables", "descubrimiento", "validacion cientifica",
+                "epistemologia", "fisica", "quimica", "instrumento"
+            ]
+        },
+        {
+            "id": "tecnologia_redes_ia",
+            "etiqueta": "Tecnología, Software, IA y Redes",
+            "modoCoreografia": "procesos_secuencias",
+            "etiquetaCoreografia": "Núcleo Procesador Cuántico, Paquetes de Datos y Nodos Satélite",
+            "metaforaVisual": "Centro de Procesamiento Neuronal y Flujo de Red",
+            "keywords": [
+                "tecnologia", "redes", "nube", "cloud", "software", "inteligencia",
+                "artificial", "programacion", "codigo", "algoritmo", "computacion",
+                "informatica", "digital", "servidor", "procesador", "hardware",
+                "base de datos", "automatizacion", "virtual", "cibernetico", "telecomunicaciones"
+            ]
+        },
+        {
+            "id": "ingenieria_procesos",
+            "etiqueta": "Ingeniería, Manufactura, Logística y Procesos",
+            "modoCoreografia": "procesos_secuencias",
+            "etiquetaCoreografia": "Engranajes Dentados Sincronizados, Brazo Articulado y Línea de Flujo",
+            "metaforaVisual": "Mecanismo Industrial Sincronizado",
+            "keywords": [
+                "ingenieria", "manufactura", "logistica", "proceso", "procesos",
+                "operacion", "operaciones", "industria", "industrial", "produccion",
+                "cadena", "suministro", "flujo", "etapa", "etapas", "paso", "pasos",
+                "ciclo", "procedimiento", "implementacion", "ejecucion", "ensamblaje",
+                "maquinaria", "engranaje", "planta"
+            ]
+        },
+        {
             "id": "finanzas_metricas",
-            "etiqueta": "Finanzas, Métricas y Crecimiento",
+            "etiqueta": "Finanzas, Ventas, Métricas y Crecimiento",
             "modoCoreografia": "metricas_datos",
-            "etiquetaCoreografia": "Métricas, Barras 3D Ascendentes y Anillos de Progreso",
+            "etiquetaCoreografia": "Barras 3D Escalonadas, Línea de Tendencia Luminosa y Partículas de Impulso",
+            "metaforaVisual": "Observatorio de Crecimiento Cuantitativo",
             "keywords": [
                 "finanzas", "financiero", "ventas", "metrica", "metricas", "crecimiento",
                 "contabilidad", "contaduria", "costo", "costos", "presupuesto", "balance",
@@ -497,55 +579,43 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
             ]
         },
         {
-            "id": "tecnologia_redes_ia",
-            "etiqueta": "Tecnología, Redes, Nube e Inteligencia Artificial",
-            "modoCoreografia": "procesos_secuencias",
-            "etiquetaCoreografia": "Red de Nodos Interconectados y Pulsos de Energía",
-            "keywords": [
-                "tecnologia", "redes", "nube", "cloud", "software", "inteligencia",
-                "artificial", "sistema", "sistemas", "programacion", "codigo",
-                "algoritmo", "computacion", "informatica", "digital", "servidor",
-                "aplicacion", "hardware", "base de datos", "automatizacion",
-                "virtual", "realidad", "cibernetico", "plataforma"
-            ]
-        },
-        {
-            "id": "procesos_operacion",
-            "etiqueta": "Procesos, Operación, Logística e Industria",
-            "modoCoreografia": "procesos_secuencias",
-            "etiquetaCoreografia": "Engranajes Sincronizados y Conectores Secuenciales",
-            "keywords": [
-                "proceso", "procesos", "operacion", "operaciones", "logistica",
-                "industria", "industrial", "produccion", "cadena", "suministro",
-                "manufactura", "flujo", "etapa", "etapas", "paso", "pasos", "ciclo",
-                "procedimiento", "implementacion", "ejecucion", "planeacion",
-                "organizacion", "administracion", "eficiencia", "ensamblaje"
-            ]
-        },
-        {
             "id": "seguridad_normas",
-            "etiqueta": "Seguridad, Normas, Auditoría y Protección",
+            "etiqueta": "Seguridad, Auditoría, Leyes y Protección",
             "modoCoreografia": "comparativas_listas",
-            "etiquetaCoreografia": "Escudo Holográfico 3D con Haz de Escaneo Vertical",
+            "etiquetaCoreografia": "Escudo Multicapa con Escáner Láser, Candado 3D y Barreras Concéntricas",
+            "metaforaVisual": "Bóveda de Protección y Cumplimiento Normativo",
             "keywords": [
                 "seguridad", "norma", "normas", "normatividad", "auditoria", "proteccion",
                 "control", "calidad", "riesgo", "riesgos", "cumplimiento", "legal",
-                "juridico", "fiscal", "impuesto", "regulacion", "privacidad",
-                "cifrado", "defensa", "verificacion", "validacion", "certificacion",
-                "estandar", "protocolo", "integridad", "etica"
+                "ley", "leyes", "juridico", "fiscal", "impuesto", "regulacion",
+                "privacidad", "cifrado", "defensa", "verificacion", "certificacion",
+                "estandar", "iso", "protocolo", "integridad", "etica"
             ]
         },
         {
-            "id": "ciencia_educacion",
-            "etiqueta": "Ciencia, Educación, Salud y Conceptos Teóricos",
+            "id": "salud_biologia",
+            "etiqueta": "Salud, Biología y Medio Ambiente",
             "modoCoreografia": "conceptos_definiciones",
-            "etiquetaCoreografia": "Estructura Orbital Molecular y Ondas Armónicas 3D",
+            "etiquetaCoreografia": "Doble Hélice de ADN Pulsante, Estructura Celular y Ecosistema Orbital",
+            "metaforaVisual": "Biosfera Genómica y Celular",
             "keywords": [
-                "ciencia", "cientifico", "cientifica", "educacion", "salud", "teoria",
-                "teorico", "metodologia", "investigacion", "hipotesis", "experimento",
-                "observacion", "laboratorio", "biologia", "medicina", "quimica", "fisica",
-                "academico", "universidad", "aprendizaje", "conocimiento", "estudio",
-                "epistemologia", "fundamento", "fundamentos", "evidencia", "descubrimiento"
+                "salud", "biologia", "biologico", "medicina", "medico", "clinico",
+                "adn", "genetica", "genoma", "celula", "celular", "organico",
+                "medio ambiente", "ambiental", "ecologia", "ecosistema", "sustentable",
+                "sostenible", "naturaleza", "biodiversidad", "vida", "anatomia"
+            ]
+        },
+        {
+            "id": "estrategia_educacion",
+            "etiqueta": "Estrategia, Negocios, Educación y Síntesis Conceptual",
+            "modoCoreografia": "conceptos_definiciones",
+            "etiquetaCoreografia": "Arquitectura Escalonada, Brújula Estratégica y Nodos Conectores",
+            "metaforaVisual": "Arquitectura Estratégica y Planetario Conceptual",
+            "keywords": [
+                "estrategia", "estrategico", "negocios", "educacion", "planeacion",
+                "organizacion", "direccion", "administracion", "liderazgo", "gestion",
+                "universidad", "aprendizaje", "conocimiento", "conceptual", "fundamento",
+                "fundamentos", "marco", "sintesis", "objetivos", "metas", "cultura"
             ]
         }
     ]
@@ -555,13 +625,13 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
         score = 0
         for kw in r["keywords"]:
             if kw in clean:
-                score += 4 if len(kw) >= 7 else 3
+                score += 5 if len(kw) >= 8 else 3
         if r["id"] == "finanzas_metricas" and len(cifras) >= 2:
             score += 6
         ranking.append({**r, "score": score})
 
     ranking.sort(key=lambda x: x["score"], reverse=True)
-    ganador = ranking[0]
+    ganador = ranking[0] if ranking[0]["score"] > 0 else reglas_categorias[-1]
 
     seed = hash_deterministico(texto_total)
     valores_numericos = []
@@ -570,11 +640,11 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
             num_str = re.sub(r"[^0-9.]", "", cifras[idx].replace(",", "."))
             try:
                 val = float(num_str)
-                val_norm = max(18.0, min(99.0, val if val <= 100 else (val % 85) + 15))
+                val_norm = max(22.0, min(98.0, val if val <= 100 else (val % 82) + 18))
             except Exception:
-                val_norm = float(68 + ((seed >> (idx * 3)) % 28))
+                val_norm = float(65 + ((seed >> (idx * 3)) % 30))
         else:
-            val_norm = float(64 + (((seed >> idx) * 9 + idx * 11) % 33))
+            val_norm = float(58 + (((seed >> idx) * 11 + idx * 13) % 38))
         valores_numericos.append(round(val_norm, 1))
 
     etiquetas_cifras = [
@@ -587,7 +657,11 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
         "etiquetaTema": ganador["etiqueta"],
         "modoCoreografia": ganador["modoCoreografia"],
         "etiquetaCoreografia": ganador["etiquetaCoreografia"],
+        "metaforaVisual": ganador["metaforaVisual"],
         "rankingCategorias": [r["id"] for r in ranking],
+        "sustantivosClave": conceptos[:4],
+        "accionesDetectadas": acciones_detectadas or ["analizar", "proyectar", "integrar"],
+        "herramientasDetectadas": herramientas_detectadas or [ganador["id"]],
         "conceptosClave": conceptos[:4],
         "cifrasDetectadas": etiquetas_cifras,
         "valoresNumericos": valores_numericos,
@@ -596,7 +670,7 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
 
 
 # ==============================================================================
-# 2. HISTORIAL PERSISTENTE DE PRESENTACIÓN EN PYTHON (ANTI-REPETICIÓN)
+# 2. HISTORIAL PERSISTENTE DE PRESENTACIÓN EN PYTHON (ANTI-REPETICIÓN GLOBAL)
 # ==============================================================================
 def cargar_historial_python() -> list:
     historial = []
@@ -631,8 +705,8 @@ def cargar_historial_python() -> list:
                             "disposicionEspacial": partes[3] if len(partes) > 3 else "arco_panoramico",
                             "patronMovimiento": partes[4] if len(partes) > 4 else "easeInOutSine",
                             "paletaId": partes[5] if len(partes) > 5 else "pal_cian_esmeralda",
-                            "elementoVisualId": partes[6] if len(partes) > 6 else "elem_ciencia_atomo_orbital",
-                            "zonaElementoId": partes[7] if len(partes) > 7 else "zona_corona_superior",
+                            "elementoVisualId": partes[6] if len(partes) > 6 else "hero_microscopio_articulado",
+                            "secundariosClave": partes[7] if len(partes) > 7 else "sec_matraces_burbujas+sec_molecula_enlazada",
                             "firma": m_sig.group(1)
                         }
                         idx_exist = next((i for i, h in enumerate(historial) if h.get("idDiapositiva") == id_diapo), -1)
@@ -670,109 +744,105 @@ def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_
     hist_global = [h for h in historial if h.get("idDiapositiva") != id_actual]
     ultima = hist_pres[-1] if hist_pres else (hist_global[-1] if hist_global else None)
 
-    usados_elem = {h.get("elementoVisualId") for h in hist_pres}
+    usados_hero = {h.get("elementoVisualId") for h in hist_pres}
     usados_pal = {h.get("paletaId") for h in hist_pres}
     usados_dir = {h.get("direccionEntrada") for h in hist_pres}
     usados_disp = {h.get("disposicionEspacial") for h in hist_pres}
     usados_arq = {h.get("arquetipoId") for h in hist_pres}
-    usados_zona = {h.get("zonaElementoId") for h in hist_pres}
+    usados_sec = {h.get("secundariosClave") for h in hist_pres}
 
-    # 1. Elemento 3D temático (bloqueo estricto contra repetición consecutiva)
-    cand_elem = []
-    for idx, el in enumerate(ELEMENTOS_3D_TEMATICOS):
+    # 1. Seleccionar Hero Object (Objeto Protagonista articulado) evitando cualquiera ya usado en la presentación
+    cand_hero = []
+    for idx, h_obj in enumerate(CATALOGO_HERO_OBJECTS):
         sc = 0
-        if el["categoriaId"] == cat_id:
-            sc += 70
-        elif cat_id in semantica["rankingCategorias"] and el["categoriaId"] == semantica["rankingCategorias"][1]:
-            sc += 25
-        if el["id"] not in usados_elem:
-            sc += 40
-        if ultima and ultima.get("elementoVisualId") == el["id"]:
-            sc -= 300
+        if h_obj["categoriaId"] == cat_id:
+            sc += 85
+        elif len(semantica["rankingCategorias"]) > 1 and h_obj["categoriaId"] == semantica["rankingCategorias"][1]:
+            sc += 30
+        if h_obj["id"] not in usados_hero:
+            sc += 55
+        if ultima and ultima.get("elementoVisualId") == h_obj["id"]:
+            sc -= 400
         sc += ((seed >> 3) + idx * 17) % 19
-        cand_elem.append((sc, el))
-    cand_elem.sort(key=lambda x: x[0], reverse=True)
-    elemento_elegido = cand_elem[offset_variante % len(cand_elem)][1]
+        cand_hero.append((sc, h_obj))
+    cand_hero.sort(key=lambda x: x[0], reverse=True)
+    hero_elegido = cand_hero[offset_variante % len(cand_hero)][1]
 
-    # 2. Arquetipo Escénico 3D
+    # 2. Seleccionar los 3 Elementos Secundarios complementarios rotando su orden jerárquico para no repetir combinación
+    compatibles = list(hero_elegido["secundariosCompatibles"])
+    rot_sec = (offset_variante + (seed % 3)) % len(compatibles)
+    secundarios_ordenados = compatibles[rot_sec:] + compatibles[:rot_sec]
+    clave_sec = "+".join(secundarios_ordenados)
+    if clave_sec in usados_sec and len(compatibles) >= 2:
+        secundarios_ordenados = list(reversed(secundarios_ordenados))
+        clave_sec = "+".join(secundarios_ordenados)
+
+    # 3. Seleccionar Arquetipo Escénico 3D
     cand_arq = []
     for idx, arq in enumerate(ARQUETIPOS_ESCENA):
         sc = 0
         if cat_id in arq["afinidades"]:
-            sc += 35
+            sc += 40
         if arq["id"] not in usados_arq:
-            sc += 45
+            sc += 50
         if ultima and ultima.get("arquetipoId") == arq["id"]:
-            sc -= 300
+            sc -= 350
         sc += ((seed >> 5) + idx * 13) % 17
         cand_arq.append((sc, arq))
     cand_arq.sort(key=lambda x: x[0], reverse=True)
     arquetipo_elegido = cand_arq[offset_variante % len(cand_arq)][1]
 
-    # 3. Paleta de colores
+    # 4. Seleccionar Paleta Cromática armónica
     cand_pal = []
     for idx, pal in enumerate(PALETAS_CROMATICAS):
         sc = 0
         if pal["id"] not in usados_pal:
-            sc += 45
+            sc += 50
         if ultima and ultima.get("paletaId") == pal["id"]:
-            sc -= 300
+            sc -= 350
         sc += ((seed >> 7) + idx * 11) % 15
         cand_pal.append((sc, pal))
     cand_pal.sort(key=lambda x: x[0], reverse=True)
     paleta_elegida = cand_pal[offset_variante % len(cand_pal)][1]
 
-    # 4. Dirección de entrada
+    # 5. Seleccionar Ángulo y Dirección de Entrada
     cand_dir = []
     for idx, d in enumerate(DIRECCIONES_ENTRADA):
         sc = 0
         if d["id"] not in usados_dir:
-            sc += 40
+            sc += 45
         if ultima and ultima.get("direccionEntrada") == d["id"]:
-            sc -= 300
+            sc -= 350
         sc += ((seed >> 9) + idx * 7) % 13
         cand_dir.append((sc, d))
     cand_dir.sort(key=lambda x: x[0], reverse=True)
     direccion_elegida = cand_dir[offset_variante % len(cand_dir)][1]
 
-    # 5. Disposición espacial
+    # 6. Seleccionar Distribución Espacial (diorama / satélites / flujo diagonal)
     cand_disp = []
     for idx, dp in enumerate(DISPOSICIONES_ESPACIALES):
         sc = 0
         if dp["id"] not in usados_disp:
-            sc += 40
+            sc += 45
         if ultima and ultima.get("disposicionEspacial") == dp["id"]:
-            sc -= 300
+            sc -= 350
         sc += ((seed >> 11) + idx * 9) % 13
         cand_disp.append((sc, dp))
     cand_disp.sort(key=lambda x: x[0], reverse=True)
     disposicion_elegida = cand_disp[offset_variante % len(cand_disp)][1]
 
-    # 6. Patrón de movimiento (easing/stagger)
+    # 7. Seleccionar Patrón de Movimiento (Easing/Stagger)
     cand_pat = [
         p for p in PATRONES_MOVIMIENTO
         if not ultima or ultima.get("patronMovimiento") != p["id"]
     ] or PATRONES_MOVIMIENTO
     patron_elegido = cand_pat[((seed >> 13) + offset_variante) % len(cand_pat)]
 
-    # 7. Zona espacial equilibrada para el objeto 3D y la textura Python
-    cand_zona = []
-    for idx, zn in enumerate(ZONAS_ELEMENTO_VISUAL):
-        sc = 0
-        if zn["id"] not in usados_zona:
-            sc += 35
-        if ultima and ultima.get("zonaElementoId") == zn["id"]:
-            sc -= 250
-        sc += ((seed >> 15) + idx * 5) % 11
-        cand_zona.append((sc, zn))
-    cand_zona.sort(key=lambda x: x[0], reverse=True)
-    zona_elegida = cand_zona[offset_variante % len(cand_zona)][1]
-
     firma = (
         f"{arquetipo_elegido['id']}|{semantica['modoCoreografia']}|"
         f"{direccion_elegida['id']}|{disposicion_elegida['id']}|"
         f"{patron_elegido['id']}|{paleta_elegida['id']}|"
-        f"{elemento_elegido['id']}|{zona_elegida['id']}"
+        f"{hero_elegido['id']}|{clave_sec}"
     )
 
     nuevo_reg = {
@@ -786,8 +856,8 @@ def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_
         "disposicionEspacial": disposicion_elegida["id"],
         "patronMovimiento": patron_elegido["id"],
         "paletaId": paleta_elegida["id"],
-        "elementoVisualId": elemento_elegido["id"],
-        "zonaElementoId": zona_elegida["id"],
+        "elementoVisualId": hero_elegido["id"],
+        "secundariosClave": clave_sec,
         "firma": firma,
         "timestamp": int(time.time())
     }
@@ -801,29 +871,28 @@ def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_
 
     return {
         "arquetipo": arquetipo_elegido,
-        "elementoVisual": elemento_elegido,
+        "heroObject": hero_elegido,
+        "secundariosIds": secundarios_ordenados,
+        "elementoVisual": hero_elegido,
         "paleta": paleta_elegida,
         "direccion": direccion_elegida,
         "disposicion": disposicion_elegida,
-        "patron": patron_elegida_val(patron_elegido),
-        "zona": zona_elegida,
+        "patron": patron_elegido,
+        "zona": {
+            "id": disposicion_elegida["id"],
+            "etiqueta": disposicion_elegida["etiqueta"],
+            "pos": disposicion_elegida["heroPos"],
+            "panelPythonPos": disposicion_elegida["panelPythonPos"],
+            "panelPythonRot": disposicion_elegida["panelPythonRot"]
+        },
         "firma": firma
     }
-
-
-def patron_elegida_val(p):
-    return p
 
 
 # ==============================================================================
 # 3. GENERADOR DE TEXTURAS Y GRÁFICAS HOLOGRÁFICAS CON PYTHON (100% CERO TEXTO)
 # ==============================================================================
 def generar_textura_holografica_python(payload: dict, semantica: dict, combinacion: dict, es_portada: bool) -> dict:
-    """
-    Genera una visualización gráfica PNG de alta resolución usando Matplotlib / Pillow
-    SIN NINGÚN TEXTO, LETRA NI NÚMERO (100% formas, barras, nodos, radar u ondas puras)
-    para que en las diapositivas internas jamás aparezca texto pintado en la textura.
-    """
     nombre_pres = normalizar_ascii(payload.get("nombrePresentacion") or "Presentacion")
     nombre_diap = normalizar_ascii(payload.get("nombreDiapositiva") or "Diapositiva")
     slug = re.sub(r"[^a-zA-Z0-9_-]+", "_", f"{nombre_pres}_{nombre_diap}").strip("_")
@@ -848,17 +917,15 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
             colores = [pal["primario"], pal["acento"], pal["secundario"], pal["contraste"]]
 
             if cat_id == "finanzas_metricas":
-                # Gráfica visual pura de barras ascendentes + curva luminosa (CERO TEXTO / CERO NÚMEROS)
                 x = np.arange(len(valores))
                 ax.bar(x, valores, color=colores, width=0.52, edgecolor="#ffffff", linewidth=1.5, alpha=0.92)
-                ax.plot(x, [v + 8 for v in valores], color="#ffffff", marker="o", markersize=8, linewidth=2.6, linestyle="-")
+                ax.plot(x, [v + 8 for v in valores], color="#ffffff", marker="o", markersize=8, linewidth=2.6)
                 ax.scatter(x, [v + 8 for v in valores], s=140, c=colores, edgecolors="#ffffff", linewidths=1.8, zorder=5)
                 ax.set_ylim(0, 118)
                 ax.set_xticks([])
                 ax.set_yticks([])
 
             elif cat_id == "tecnologia_redes_ia":
-                # Topología de Red Neuronal / Nodos de IA (CERO TEXTO)
                 angulos = np.linspace(0, 2 * np.pi, 7, endpoint=False)
                 nx = np.cos(angulos) * 0.82
                 ny = np.sin(angulos) * 0.72
@@ -872,8 +939,7 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
                 ax.set_ylim(-1.05, 1.05)
                 ax.axis("off")
 
-            elif cat_id == "procesos_operacion":
-                # Diagrama geométrico de bloques de proceso escalonados y curva de flujo (CERO TEXTO)
+            elif cat_id == "ingenieria_procesos":
                 y = np.arange(len(valores))
                 ax.barh(y, valores, color=colores, height=0.52, edgecolor="#ffffff", linewidth=1.4, alpha=0.92)
                 ax.plot(valores, y, color="#ffffff", marker="D", markersize=7, linewidth=2.2)
@@ -882,7 +948,6 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
                 ax.set_yticks([])
 
             elif cat_id == "seguridad_normas":
-                # Radar / Escáner polar geométrico de anillos concéntricos sin etiquetas (CERO TEXTO)
                 fig.clf()
                 ax = fig.add_subplot(111, polar=True)
                 ax.set_facecolor(pal["hudBg"])
@@ -896,8 +961,18 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
                 ax.set_yticklabels([])
                 ax.grid(color=pal["acento"], alpha=0.45, linewidth=1.2)
 
+            elif cat_id == "salud_biologia":
+                t_arr = np.linspace(0, 3 * np.pi, 140)
+                h1 = np.sin(t_arr)
+                h2 = np.sin(t_arr + np.pi)
+                ax.plot(t_arr, h1, color=pal["primario"], linewidth=3.0)
+                ax.plot(t_arr, h2, color=pal["contraste"], linewidth=3.0)
+                for k in range(0, len(t_arr), 10):
+                    ax.plot([t_arr[k], t_arr[k]], [h1[k], h2[k]], color=pal["acento"], linewidth=1.8, alpha=0.85)
+                ax.set_xticks([])
+                ax.set_yticks([])
+
             else:
-                # Ciencia / Educación / Teoría: Ondas armónicas interferentes puras (CERO TEXTO)
                 t_arr = np.linspace(0, 4 * np.pi, 180)
                 y1 = np.sin(t_arr) * (valores[0] / 100.0)
                 y2 = np.cos(t_arr * 0.85) * (valores[1] / 100.0)
@@ -955,163 +1030,480 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
 
 
 # ==============================================================================
-# 4. ENSAMBLADOR DE ELEMENTOS 3D PUROS (SIN TEXTO EN DIAPOSITIVAS INTERNAS)
+# 4. BIBLIOTECA PROCEDURAL DE MICRO-ESCENAS COMPUESTAS (HERO + 2-3 SECUNDARIOS)
 # ==============================================================================
-def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool) -> str:
+def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valores: list) -> str:
     """
-    Construye el objeto 3D procedural temático referente al contenido de la lámina.
-    Si es_portada es False (targetIndex > 0), NO incluye absolutamente ningún <a-text>.
+    Construye el Objeto Protagonista (Hero Object) altamente detallado y articulado.
     """
-    pal = combinacion["paleta"]
-    patron = combinacion["patron"]
-    elem = combinacion["elementoVisual"]
-    zona = combinacion["zona"]
-    zx, zy, zz = zona["pos"]
-    rx, ry, rz = zona["rot"]
-    sx, sy, sz = zona["escala"]
-    uid_elem = f"py_elem_{elem['id']}_{(semantica['seed'] % 9000) + 1000}"
+    dur = patron["durBase"]
+    easing = patron["id"]
 
-    sub = elem["subtipo"]
-    if sub == "barras_flecha":
-        geom = f"""
-        <a-box width="2.05" height="0.07" depth="0.5" position="0 -0.42 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.7"></a-box>
-        <a-box width="0.26" height="0.46" depth="0.24" position="-0.64 -0.18 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"
-            animation="property: scale; from: 1 0.25 1; to: 1 1.18 1; dir: alternate; dur: {patron['durBase']}; delay: 0; loop: true; easing: {patron['id']}"></a-box>
-        <a-box width="0.26" height="0.68" depth="0.24" position="-0.21 -0.08 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
-            animation="property: scale; from: 1 0.3 1; to: 1 1.24 1; dir: alternate; dur: {patron['durBase']}; delay: 240; loop: true; easing: {patron['id']}"></a-box>
-        <a-box width="0.26" height="0.88" depth="0.24" position="0.21 0.03 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"
-            animation="property: scale; from: 1 0.35 1; to: 1 1.28 1; dir: alternate; dur: {patron['durBase']}; delay: 480; loop: true; easing: {patron['id']}"></a-box>
-        <a-box width="0.26" height="1.12" depth="0.24" position="0.64 0.14 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.25"
-            animation="property: scale; from: 1 0.4 1; to: 1 1.34 1; dir: alternate; dur: {patron['durBase']}; delay: 720; loop: true; easing: {patron['id']}"></a-box>
-        <a-entity position="0 0.36 0.2" rotation="0 0 28"
-            animation="property: position; from: -0.16 0.22 0.2; to: 0.2 0.5 0.26; dir: alternate; dur: 1550; loop: true; easing: easeInOutSine">
-            <a-cylinder radius="0.042" height="1.52" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-cylinder>
-            <a-cone radius-bottom="0.13" radius-top="0" height="0.28" position="0.8 0 0" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-cone>
-        </a-entity>"""
-    elif sub == "anillos_porcentaje":
-        geom = f"""
-        <a-torus radius="0.64" radius-tubular="0.046" arc="295" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35"
-            animation="property: rotation; to: 0 0 360; dur: 5200; loop: true; easing: linear"></a-torus>
-        <a-torus radius="0.46" radius-tubular="0.038" arc="235" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.25"
-            animation="property: rotation; to: 0 0 -360; dur: 3900; loop: true; easing: linear"></a-torus>
-        <a-torus radius="0.3" radius-tubular="0.028" arc="180" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.2"
-            animation="property: rotation; to: 360 0 0; dur: 4500; loop: true; easing: linear"></a-torus>
-        <a-octahedron radius="0.2" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"
-            animation="property: scale; from: 0.82 0.82 0.82; to: 1.26 1.26 1.26; dir: alternate; dur: 1300; loop: true"></a-octahedron>"""
-    elif sub == "nodos_energia":
-        geom = f"""
-        <a-icosahedron radius="0.3" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"
-            animation="property: rotation; to: 360 360 0; dur: 5200; loop: true; easing: linear"></a-icosahedron>
-        <a-cylinder radius="0.02" height="1.42" rotation="0 0 60" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-cylinder>
-        <a-cylinder radius="0.02" height="1.42" rotation="0 0 -60" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-cylinder>
-        <a-cylinder radius="0.02" height="1.42" rotation="0 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-cylinder>
-        <a-sphere radius="0.13" position="-0.62 0.36 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
-        <a-sphere radius="0.13" position="0.62 0.36 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
-        <a-sphere radius="0.13" position="-0.62 -0.36 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
-        <a-sphere radius="0.13" position="0.62 -0.36 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
-        <a-sphere radius="0.08" position="0 0 0.08" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.8"
-            animation="property: position; from: -0.62 -0.36 0.08; to: 0.62 0.36 0.08; dir: alternate; dur: 950; loop: true; easing: easeInOutSine"></a-sphere>
-        <a-sphere radius="0.08" position="0 0 0.08" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.8"
-            animation="property: position; from: -0.62 0.36 0.08; to: 0.62 -0.36 0.08; dir: alternate; dur: 1100; delay: 280; loop: true; easing: easeInOutSine"></a-sphere>"""
-    elif sub == "esfera_flujo_datos":
-        geom = f"""
-        <a-sphere radius="0.54" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; wireframe: true"
-            animation="property: rotation; to: 0 360 360; dur: 7200; loop: true; easing: linear"></a-sphere>
-        <a-torus radius="0.7" radius-tubular="0.02" rotation="55 25 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"
-            animation="property: rotation; to: 415 385 0; dur: 4600; loop: true; easing: linear"></a-torus>
-        <a-entity animation="property: rotation; to: 0 -360 0; dur: 3100; loop: true; easing: linear">
-            <a-box width="0.12" height="0.12" depth="0.12" position="0.72 0.14 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.5"></a-box>
-            <a-box width="0.12" height="0.12" depth="0.12" position="-0.72 -0.14 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.5"></a-box>
-            <a-box width="0.12" height="0.12" depth="0.12" position="0 0.16 0.72" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-box>
-        </a-entity>"""
-    elif sub == "engranajes_sincronizados":
-        geom = f"""
-        <a-entity position="-0.4 0.05 0" animation="property: rotation; to: 0 0 -360; dur: 5000; loop: true; easing: linear">
-            <a-torus radius="0.36" radius-tubular="0.07" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-torus>
-            <a-box width="0.9" height="0.12" depth="0.1" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.12" height="0.9" depth="0.1" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.9" height="0.12" depth="0.1" rotation="0 0 45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.9" height="0.12" depth="0.1" rotation="0 0 -45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+    # 1. CIENCIA / MÉTODO CIENTÍFICO: Microscopio Articulado con lente, revólver y platina móvil
+    if hero_id in ("hero_microscopio_articulado", "hero_acelerador_atomico_lab"):
+        return f"""
+        <!-- HERO OBJECT: MICROSCOPIO ÓPTICO ARTICULADO EN MOVIMIENTO -->
+        <a-cylinder radius="0.62" height="0.12" position="0 -0.68 0" material="color: {pal['badgeBg']}; metalness: 0.85; roughness: 0.2"></a-cylinder>
+        <a-ring radius-inner="0.48" radius-outer="0.64" position="0 -0.61 0" rotation="-90 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2; side: double"></a-ring>
+        <!-- Columna y Brazo Curvo Articulado -->
+        <a-box width="0.18" height="1.28" depth="0.22" position="-0.34 -0.02 -0.08" rotation="0 0 -12" material="color: #334155; metalness: 0.85"></a-box>
+        <a-cylinder radius="0.1" height="0.42" position="-0.38 0.22 -0.08" rotation="90 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 0.9"
+            animation="property: rotation; from: 90 0 0; to: 90 360 0; dur: 3600; loop: true; easing: linear"></a-cylinder>
+        <!-- Platina Móvil que sube y baja enfocando la muestra -->
+        <a-entity position="0.06 -0.12 0.04"
+            animation="property: position; from: 0.06 -0.22 0.04; to: 0.06 0.04 0.04; dir: alternate; dur: {dur}; loop: true; easing: {easing}">
+            <a-box width="0.82" height="0.055" depth="0.68" material="color: #0f172a; metalness: 0.9"></a-box>
+            <a-plane width="0.48" height="0.22" position="0 0.035 0" rotation="-90 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3; opacity: 0.85; transparent: true; side: double"></a-plane>
+            <a-ring radius-inner="0.06" radius-outer="0.22" position="0 0.045 0" rotation="-90 0 0"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5; side: double"
+                animation="property: scale; from: 0.75 0.75 0.75; to: 1.35 1.35 1.35; dir: alternate; dur: 1100; loop: true"></a-ring>
         </a-entity>
-        <a-entity position="0.41 -0.08 0" animation="property: rotation; to: 0 0 360; dur: 5000; loop: true; easing: linear">
-            <a-torus radius="0.3" radius-tubular="0.06" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.25"></a-torus>
-            <a-box width="0.76" height="0.1" depth="0.09" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.1" height="0.76" depth="0.09" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.76" height="0.1" depth="0.09" rotation="0 0 45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.76" height="0.1" depth="0.09" rotation="0 0 -45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+        <!-- Cabezal Óptico, Revólver Giratorio de 3 Lentes y Haz Láser de Observación -->
+        <a-entity position="0.08 0.56 0.04"
+            animation="property: position; from: 0.08 0.62 0.04; to: 0.08 0.46 0.04; dir: alternate; dur: {dur}; loop: true; easing: {easing}">
+            <a-cylinder radius="0.14" height="0.62" rotation="0 0 -18" position="-0.06 0.25 0" material="color: #1e293b; metalness: 0.85"></a-cylinder>
+            <a-cylinder radius="0.09" height="0.28" rotation="0 0 -18" position="0.04 0.62 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 0.8"></a-cylinder>
+            <!-- Revólver de objetivos girando -->
+            <a-entity position="0.02 -0.08 0" animation="property: rotation; to: 0 360 0; dur: 5200; loop: true; easing: linear">
+                <a-cylinder radius="0.22" height="0.07" material="color: #475569; metalness: 0.9"></a-cylinder>
+                <a-cylinder radius="0.05" height="0.26" position="0.12 -0.14 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-cylinder>
+                <a-cylinder radius="0.05" height="0.3" position="-0.08 -0.16 0.1" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-cylinder>
+                <a-cylinder radius="0.05" height="0.32" position="-0.08 -0.17 -0.1" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.1"></a-cylinder>
+            </a-entity>
+            <!-- Haz Láser de Enfoque Vertical -->
+            <a-cone radius-bottom="0.24" radius-top="0.03" height="0.58" position="0.02 -0.38 0"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4; opacity: 0.35; transparent: true; side: double"></a-cone>
         </a-entity>"""
-    elif sub == "bloques_ensamblaje":
+
+    # 2. TECNOLOGÍA / IA / REDES: Núcleo Procesador Cuántico o Servidor Cloud Multicapa
+    if hero_id in ("hero_nucleo_procesador_ia", "hero_servidor_holografico_cloud"):
+        return f"""
+        <!-- HERO OBJECT: NÚCLEO PROCESADOR CUÁNTICO DE IA Y SERVIDOR CENTRAL -->
+        <a-box width="1.15" height="0.14" depth="1.15" position="0 -0.58 0" material="color: {pal['hudBg']}; metalness: 0.9"></a-box>
+        <!-- Pines de Circuito Luminosos -->
+        <a-box width="1.32" height="0.04" depth="0.08" position="0 -0.56 0.35" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"></a-box>
+        <a-box width="1.32" height="0.04" depth="0.08" position="0 -0.56 -0.35" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"></a-box>
+        <a-box width="0.08" height="0.04" depth="1.32" position="0.35 -0.56 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.3"></a-box>
+        <a-box width="0.08" height="0.04" depth="1.32" position="-0.35 -0.56 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.3"></a-box>
+        <!-- Capas de Servidor Flotantes que respiran verticalmente -->
+        <a-box width="0.92" height="0.16" depth="0.92" position="0 -0.25 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.7"
+            animation="property: position; from: 0 -0.3 0; to: 0 -0.18 0; dir: alternate; dur: 1400; loop: true; easing: easeInOutSine"></a-box>
+        <a-box width="0.82" height="0.16" depth="0.82" position="0 0.06 0" material="color: {pal['badgeBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.85"
+            animation="property: position; from: 0 0.0 0; to: 0 0.14 0; dir: alternate; dur: 1400; delay: 250; loop: true; easing: easeInOutSine"></a-box>
+        <!-- Núcleo Icosaédrico de IA en levitación superior con giroscopios -->
+        <a-entity position="0 0.56 0">
+            <a-icosahedron radius="0.34" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.45; metalness: 0.8"
+                animation="property: rotation; to: 360 360 0; dur: 4800; loop: true; easing: linear"></a-icosahedron>
+            <a-torus radius="0.54" radius-tubular="0.022" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.35"
+                animation="property: rotation; to: 360 -360 0; dur: 3800; loop: true; easing: linear"></a-torus>
+            <a-torus radius="0.68" radius-tubular="0.018" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.25"
+                animation="property: rotation; to: -360 180 360; dur: 5400; loop: true; easing: linear"></a-torus>
+        </a-entity>
+        <!-- Columna de Haz de Luz Pulsante -->
+        <a-cylinder radius="0.22" height="1.25" position="0 0.05 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5; opacity: 0.25; transparent: true"
+            animation="property: scale; from: 0.8 1 0.8; to: 1.35 1 1.35; dir: alternate; dur: 950; loop: true"></a-cylinder>"""
+
+    # 3. INGENIERÍA / MANUFACTURA / PROCESOS: Tren de 3 Engranajes Dentados Sincronizados
+    if hero_id in ("hero_tren_engranajes_industriales", "hero_celda_manufactura_robotica"):
+        return f"""
+        <!-- HERO OBJECT: SISTEMA DE 3 ENGRANAJES DENTADOS INTERCONECTADOS EN SINCRONÍA -->
+        <a-box width="1.85" height="0.1" depth="0.45" position="0 -0.68 -0.1" material="color: {pal['hudBg']}; metalness: 0.9"></a-box>
+        <!-- Engranaje Principal Central (Giro Horario) -->
+        <a-entity position="-0.42 0.08 0" animation="property: rotation; to: 0 0 -360; dur: 5200; loop: true; easing: linear">
+            <a-torus radius="0.44" radius-tubular="0.08" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; metalness: 0.85"></a-torus>
+            <a-box width="1.12" height="0.14" depth="0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.14" height="1.12" depth="0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="1.12" height="0.14" depth="0.12" rotation="0 0 45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="1.12" height="0.14" depth="0.12" rotation="0 0 -45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
+            <a-cylinder radius="0.18" height="0.18" rotation="90 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-cylinder>
+        </a-entity>
+        <!-- Engranaje Secundario Derecho (Giro Antihorario) -->
+        <a-entity position="0.48 -0.12 0" animation="property: rotation; to: 0 0 360; dur: 5200; loop: true; easing: linear">
+            <a-torus radius="0.34" radius-tubular="0.068" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2; metalness: 0.85"></a-torus>
+            <a-box width="0.88" height="0.12" depth="0.11" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.12" height="0.88" depth="0.11" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.88" height="0.12" depth="0.11" rotation="0 0 45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.88" height="0.12" depth="0.11" rotation="0 0 -45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+            <a-cylinder radius="0.13" height="0.16" rotation="90 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.2"></a-cylinder>
+        </a-entity>
+        <!-- Tercer Engranaje Superior de Transmisión (Giro Horario Rápido) -->
+        <a-entity position="0.22 0.64 0" animation="property: rotation; to: 0 0 -360; dur: 3600; loop: true; easing: linear">
+            <a-torus radius="0.25" radius-tubular="0.052" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.25"></a-torus>
+            <a-box width="0.66" height="0.09" depth="0.1" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.09" height="0.66" depth="0.1" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.66" height="0.09" depth="0.1" rotation="0 0 45" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.66" height="0.09" depth="0.1" rotation="0 0 -45" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
+        </a-entity>"""
+
+    # 4. FINANZAS / VENTAS / MÉTRICAS: Gráfica de Barras 3D Escalonadas + Línea de Tendencia Luminosa
+    if hero_id in ("hero_grafica_barras_tendencia", "hero_torre_financiera_kpi"):
+        h1 = round(0.42 + (valores[0] / 100.0) * 0.55, 2)
+        h2 = round(0.55 + (valores[1] / 100.0) * 0.62, 2)
+        h3 = round(0.68 + (valores[2] / 100.0) * 0.68, 2)
+        h4 = round(0.82 + (valores[3] / 100.0) * 0.75, 2)
+        return f"""
+        <!-- HERO OBJECT: GRÁFICA DE BARRAS 3D ESCALONADAS Y LÍNEA DE TENDENCIA LUMINOSA -->
+        <a-box width="2.25" height="0.1" depth="0.68" position="0 -0.58 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.65; metalness: 0.85"></a-box>
+        <!-- 4 Torres 3D creciendo a distintos ritmos (Stagger) -->
+        <a-box width="0.3" height="{h1}" depth="0.28" position="-0.72 {round(-0.52 + h1/2, 2)} 0"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"
+            animation="property: scale; from: 1 0.25 1; to: 1 1.18 1; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.3" height="{h2}" depth="0.28" position="-0.24 {round(-0.52 + h2/2, 2)} 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
+            animation="property: scale; from: 1 0.3 1; to: 1 1.24 1; dir: alternate; dur: {dur}; delay: 260; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.3" height="{h3}" depth="0.28" position="0.24 {round(-0.52 + h3/2, 2)} 0"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"
+            animation="property: scale; from: 1 0.35 1; to: 1 1.28 1; dir: alternate; dur: {dur}; delay: 520; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.3" height="{h4}" depth="0.28" position="0.72 {round(-0.52 + h4/2, 2)} 0"
+            material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.25"
+            animation="property: scale; from: 1 0.4 1; to: 1 1.35 1; dir: alternate; dur: {dur}; delay: 780; loop: true; easing: {easing}"></a-box>
+        <!-- Línea de Tendencia Luminosa 3D con Nodos y Flecha de Impulso -->
+        <a-entity position="0 0.38 0.24" rotation="0 0 26"
+            animation="property: position; from: -0.12 0.28 0.24; to: 0.16 0.52 0.3; dir: alternate; dur: 1650; loop: true; easing: easeInOutSine">
+            <a-cylinder radius="0.045" height="1.75" rotation="0 0 -90" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.6"></a-cylinder>
+            <a-cone radius-bottom="0.15" radius-top="0" height="0.32" position="0.92 0 0" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.7"></a-cone>
+            <a-sphere radius="0.085" position="-0.65 0 0.04" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.8"></a-sphere>
+            <a-sphere radius="0.085" position="-0.15 0 0.04" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.8"></a-sphere>
+            <a-sphere radius="0.085" position="0.35 0 0.04" material="color: #ffffff; emissive: {pal['contraste']}; emissiveIntensity: 1.8"></a-sphere>
+        </a-entity>"""
+
+    # 5. SEGURIDAD / AUDITORÍA / LEYES: Escudo Multicapa Translúcido con Escáner Láser Vertical
+    if hero_id in ("hero_escudo_multicapa_laser", "hero_boveda_auditoria_normativa"):
+        return f"""
+        <!-- HERO OBJECT: ESCUDO MULTICAPA TRANSLÚCIDO CON ANILLO DE ESCANEO LÁSER VERTICAL -->
+        <!-- Capa 1 Trasera Hexagonal -->
+        <a-cylinder radius="0.72" height="0.07" segments-radial="6" position="0 0 -0.1" rotation="90 0 0"
+            material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.75; opacity: 0.72; transparent: true"></a-cylinder>
+        <!-- Capa 2 Intermedia Blindada -->
+        <a-cylinder radius="0.56" height="0.08" segments-radial="6" position="0 0 0.02" rotation="90 0 0"
+            material="color: {pal['hudBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95; opacity: 0.86; transparent: true"
+            animation="property: scale; from: 0.94 0.94 0.94; to: 1.06 1.06 1.06; dir: alternate; dur: 1700; loop: true"></a-cylinder>
+        <a-torus radius="0.74" radius-tubular="0.036" segments-tubular="6"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.45"></a-torus>
+        <!-- Nodo Central Protegido -->
+        <a-octahedron radius="0.25" position="0 0 0.14" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"
+            animation="property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear"></a-octahedron>
+        <!-- Anillo y Haz de Escaneo Láser Vertical -->
+        <a-entity position="0 0.52 0.16"
+            animation="property: position; from: 0 -0.58 0.16; to: 0 0.58 0.16; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine">
+            <a-box width="1.52" height="0.055" depth="0.22"
+                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.9; opacity: 0.92; transparent: true"></a-box>
+            <a-ring radius-inner="0.74" radius-outer="0.82" rotation="90 0 0"
+                material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.7; side: double"></a-ring>
+        </a-entity>"""
+
+    # 6. SALUD / BIOLOGÍA / MEDIO AMBIENTE: Doble Hélice de ADN Articulada con 6 peldaños y pulsos
+    if hero_id in ("hero_doble_helice_adn", "hero_estructura_celular_biosfera"):
+        return f"""
+        <!-- HERO OBJECT: DOBLE HÉLICE DE ADN ROTANDO CON PULSOS DE ENERGÍA GENÓMICA -->
+        <a-entity animation="property: rotation; to: 0 360 0; dur: 6400; loop: true; easing: linear">
+            <!-- Peldaño 1 -->
+            <a-entity position="0 0.62 0" rotation="0 0 0">
+                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
+                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
+            </a-entity>
+            <!-- Peldaño 2 -->
+            <a-entity position="0 0.37 0" rotation="0 36 0">
+                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
+                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
+            </a-entity>
+            <!-- Peldaño 3 -->
+            <a-entity position="0 0.12 0" rotation="0 72 0">
+                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
+                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
+            </a-entity>
+            <!-- Peldaño 4 -->
+            <a-entity position="0 -0.13 0" rotation="0 108 0">
+                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
+                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
+            </a-entity>
+            <!-- Peldaño 5 -->
+            <a-entity position="0 -0.38 0" rotation="0 144 0">
+                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
+                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
+            </a-entity>
+            <!-- Peldaño 6 -->
+            <a-entity position="0 -0.63 0" rotation="0 180 0">
+                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
+                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
+            </a-entity>
+            <!-- Pulso de Energía Viajero por la Hélice -->
+            <a-sphere radius="0.09" position="0 0 0" material="color: #ffffff; emissive: #ffffff; emissiveIntensity: 2.0"
+                animation="property: position; from: 0 -0.62 0; to: 0 0.62 0; dir: alternate; dur: 1200; loop: true; easing: easeInOutSine"></a-sphere>
+        </a-entity>"""
+
+    # 7. ESTRATEGIA / NEGOCIOS / EDUCACIÓN / PERSONALIZADO: Arquitectura Escalonada + Brújula Orbital
+    return f"""
+        <!-- HERO OBJECT: COMPOSICIÓN ARQUITECTÓNICA ESCALONADA Y BRÚJULA ESTRATÉGICA 3D -->
+        <a-cylinder radius="0.72" height="0.12" position="0 -0.58 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.7; metalness: 0.85"></a-cylinder>
+        <a-cylinder radius="0.52" height="0.14" position="0 -0.4 0" material="color: {pal['hudBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.85; metalness: 0.85"
+            animation="property: scale; from: 0.94 1 0.94; to: 1.08 1 1.08; dir: alternate; dur: 1600; loop: true"></a-cylinder>
+        <a-cylinder radius="0.34" height="0.16" position="0 -0.2 0" material="color: {pal['badgeBg']}; emissive: {pal['acento']}; emissiveIntensity: 0.95"></a-cylinder>
+        <!-- Giroscopio / Brújula Estratégica Central -->
+        <a-entity position="0 0.35 0">
+            <a-torus-knot radius="0.32" radius-tubular="0.048" p="2" q="3"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35; metalness: 0.85"
+                animation="property: rotation; to: 360 360 0; dur: 5800; loop: true; easing: linear"></a-torus-knot>
+            <a-torus radius="0.58" radius-tubular="0.022" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"
+                animation="property: rotation; to: 0 360 360; dur: 4600; loop: true; easing: linear"></a-torus>
+        </a-entity>"""
+
+
+def construir_geometria_elemento_secundario(sec_id: str, slot: dict, idx: int, pal: dict, patron: dict) -> str:
+    """
+    Construye un Elemento Secundario complementario con su propia animación independiente
+    y desfase de tiempo (stagger) coordinado con el Hero Object.
+    """
+    x, y, z = slot["pos"]
+    rx, ry, rz = slot["rot"]
+    delay = idx * patron["staggerMs"]
+    dur = patron["durBase"] + idx * 240
+    easing = patron["id"]
+
+    if sec_id == "sec_matraces_burbujas":
         geom = f"""
-        <a-box width="0.4" height="0.34" depth="0.3" position="-0.58 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15"
-            animation="property: position; from: -0.86 0 0; to: -0.44 0 0; dir: alternate; dur: 1350; loop: true; easing: easeInOutCubic"></a-box>
-        <a-box width="0.4" height="0.34" depth="0.3" position="0 0.1 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
-            animation="property: position; from: 0 0.4 0; to: 0 0 0; dir: alternate; dur: 1350; delay: 220; loop: true; easing: easeInOutCubic"></a-box>
-        <a-box width="0.4" height="0.34" depth="0.3" position="0.58 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.15"
-            animation="property: position; from: 0.86 0 0; to: 0.44 0 0; dir: alternate; dur: 1350; delay: 440; loop: true; easing: easeInOutCubic"></a-box>
-        <a-cylinder radius="0.03" height="1.75" rotation="0 0 90" position="0 -0.28 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.3"></a-cylinder>"""
-    elif sub == "escudo_haz_vertical":
+        <!-- SECUNDARIO: MATRAZ ERLENMEYER DE LABORATORIO CON BURBUJAS ASCENDENTES -->
+        <a-cone radius-bottom="0.38" radius-top="0.11" height="0.52" position="0 -0.15 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.7; opacity: 0.48; transparent: true; side: double"></a-cone>
+        <a-cylinder radius="0.11" height="0.24" position="0 0.22 0"
+            material="color: #e2e8f0; opacity: 0.55; transparent: true"></a-cylinder>
+        <a-torus radius="0.12" radius-tubular="0.02" position="0 0.34 0" rotation="90 0 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-torus>
+        <!-- Líquido Reactivo Luminoso -->
+        <a-cone radius-bottom="0.33" radius-top="0.18" height="0.26" position="0 -0.25 0"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.35; opacity: 0.88; transparent: true"></a-cone>
+        <!-- Burbujas Ascendentes con desfase -->
+        <a-sphere radius="0.055" position="-0.06 -0.2 0" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.8"
+            animation="property: position; from: -0.06 -0.24 0; to: -0.02 0.48 0; dur: 1250; delay: 0; loop: true; easing: easeInQuad"></a-sphere>
+        <a-sphere radius="0.045" position="0.07 -0.2 0.04" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.8"
+            animation="property: position; from: 0.07 -0.24 0.04; to: 0.03 0.52 0.02; dur: 1450; delay: 420; loop: true; easing: easeInQuad"></a-sphere>
+        <a-sphere radius="0.04" position="0 -0.2 -0.04" material="color: #ffffff; emissive: {pal['contraste']}; emissiveIntensity: 1.8"
+            animation="property: position; from: 0 -0.24 -0.04; to: 0 0.55 -0.02; dur: 1650; delay: 840; loop: true; easing: easeInQuad"></a-sphere>"""
+
+    elif sec_id == "sec_molecula_enlazada":
         geom = f"""
-        <a-cylinder radius="0.56" height="0.09" segments-radial="6" rotation="90 0 0"
-            material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.85; opacity: 0.88; transparent: true"></a-cylinder>
-        <a-torus radius="0.58" radius-tubular="0.036" segments-tubular="6"
-            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-torus>
-        <a-octahedron radius="0.24" position="0 0 0.08" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3"
-            animation="property: rotation; to: 0 360 0; dur: 4400; loop: true; easing: linear"></a-octahedron>
-        <a-box width="1.24" height="0.05" depth="0.18" position="0 0.44 0.1"
-            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.8; opacity: 0.92; transparent: true"
-            animation="property: position; from: 0 -0.46 0.1; to: 0 0.46 0.1; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine"></a-box>"""
-    elif sub == "validador_auditoria":
+        <!-- SECUNDARIO: ESTRUCTURA MOLECULAR TETRAÉDRICA ENLAZADA -->
+        <a-entity animation="property: rotation; to: 360 360 0; dur: 5400; loop: true; easing: linear">
+            <a-sphere radius="0.16" position="0 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
+            <a-cylinder radius="0.025" height="0.52" position="0 0.26 0" material="color: #e2e8f0"></a-cylinder>
+            <a-sphere radius="0.11" position="0 0.52 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
+            <a-cylinder radius="0.025" height="0.52" position="-0.22 -0.14 0.12" rotation="0 0 -58" material="color: #e2e8f0"></a-cylinder>
+            <a-sphere radius="0.11" position="-0.44 -0.26 0.22" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
+            <a-cylinder radius="0.025" height="0.52" position="0.22 -0.14 -0.12" rotation="0 0 58" material="color: #e2e8f0"></a-cylinder>
+            <a-sphere radius="0.11" position="0.44 -0.26 -0.22" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
+        </a-entity>"""
+
+    elif sec_id == "sec_anillos_atomicos":
         geom = f"""
-        <a-dodecahedron radius="0.5" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; wireframe: true"
-            animation="property: rotation; to: 360 -360 0; dur: 7000; loop: true; easing: linear"></a-dodecahedron>
-        <a-ring radius-inner="0.58" radius-outer="0.68" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.35; side: double"
-            animation="property: scale; from: 0.9 0.9 0.9; to: 1.14 1.14 1.14; dir: alternate; dur: 1500; loop: true"></a-ring>
-        <a-box width="0.2" height="0.065" depth="0.065" position="-0.09 -0.04 0.12" rotation="0 0 -38" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-box>
-        <a-box width="0.36" height="0.065" depth="0.065" position="0.11 0.04 0.12" rotation="0 0 46" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-box>"""
-    elif sub == "capas_profundidad_z":
+        <!-- SECUNDARIO: ANILLOS ATÓMICOS ORBITALES CON ELECTRONES -->
+        <a-sphere radius="0.14" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5"></a-sphere>
+        <a-entity rotation="40 20 0" animation="property: rotation; to: 40 380 360; dur: 3800; loop: true; easing: linear">
+            <a-torus radius="0.46" radius-tubular="0.016" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"></a-torus>
+            <a-sphere radius="0.065" position="0.46 0 0" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.8"></a-sphere>
+        </a-entity>
+        <a-entity rotation="-40 -20 60" animation="property: rotation; to: -40 -380 420; dur: 4400; loop: true; easing: linear">
+            <a-torus radius="0.46" radius-tubular="0.016" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3"></a-torus>
+            <a-sphere radius="0.065" position="-0.46 0 0" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.8"></a-sphere>
+        </a-entity>"""
+
+    elif sec_id == "sec_paquetes_datos_rutas":
         geom = f"""
-        <a-ring radius-inner="0.38" radius-outer="0.58" position="0 0 -0.24"
-            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1; opacity: 0.8; transparent: true; side: double"
-            animation="property: position; from: 0 0 -0.36; to: 0 0.08 -0.14; dir: alternate; dur: 1900; delay: 0; loop: true; easing: easeInOutCubic"></a-ring>
-        <a-ring radius-inner="0.28" radius-outer="0.46" position="0 0 0.0"
-            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2; opacity: 0.85; transparent: true; side: double"
-            animation="property: position; from: 0 0 -0.06; to: 0 0 0.14; dir: alternate; dur: 1900; delay: 240; loop: true; easing: easeInOutCubic"></a-ring>
-        <a-octahedron radius="0.22" position="0 0 0.24"
-            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"
-            animation="property: rotation; to: 360 360 0; dur: 4800; loop: true; easing: linear"></a-octahedron>"""
+        <!-- SECUNDARIO: PAQUETES DE DATOS VIAJANDO POR RUTAS CURVAS HACIA SATÉLITES -->
+        <a-torus radius="0.48" radius-tubular="0.018" rotation="25 15 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-torus>
+        <a-entity rotation="25 15 0" animation="property: rotation; to: 25 15 360; dur: 2400; loop: true; easing: linear">
+            <a-box width="0.13" height="0.13" depth="0.13" position="0.48 0 0" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.8"></a-box>
+            <a-box width="0.13" height="0.13" depth="0.13" position="-0.48 0 0" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.8"></a-box>
+        </a-entity>
+        <a-sphere radius="0.14" position="0.48 0.2 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
+        <a-sphere radius="0.14" position="-0.48 -0.2 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>"""
+
+    elif sec_id == "sec_nodos_satelite_red":
+        geom = f"""
+        <!-- SECUNDARIO: CONSTELACIÓN DE NODOS SATÉLITE INTERCONECTADOS -->
+        <a-dodecahedron radius="0.22" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3; wireframe: true"
+            animation="property: rotation; to: 0 360 360; dur: 4800; loop: true; easing: linear"></a-dodecahedron>
+        <a-cylinder radius="0.016" height="0.85" rotation="0 0 45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-cylinder>
+        <a-cylinder radius="0.016" height="0.85" rotation="0 0 -45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-cylinder>
+        <a-sphere radius="0.09" position="0.32 0.32 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.6"></a-sphere>
+        <a-sphere radius="0.09" position="-0.32 -0.32 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.6"></a-sphere>"""
+
+    elif sec_id == "sec_ondas_escaneo_radar":
+        geom = f"""
+        <!-- SECUNDARIO: EMISOR DE ONDAS DE ESCANEO Y PULSO RADAR -->
+        <a-ring radius-inner="0.12" radius-outer="0.18" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5; side: double"></a-ring>
+        <a-ring radius-inner="0.28" radius-outer="0.34" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4; side: double"
+            animation="property: scale; from: 0.65 0.65 0.65; to: 1.55 1.55 1.55; dir: alternate; dur: 1350; loop: true; easing: easeInOutSine"></a-ring>
+        <a-cone radius-bottom="0.45" radius-top="0.02" height="0.38" rotation="90 0 0"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1; opacity: 0.32; transparent: true; side: double"></a-cone>"""
+
+    elif sec_id == "sec_brazo_articulado":
+        geom = f"""
+        <!-- SECUNDARIO: BRAZO ROBÓTICO INDUSTRIAL ARTICULADO EN MOVIMIENTO -->
+        <a-cylinder radius="0.26" height="0.1" position="0 -0.35 0" material="color: #334155; metalness: 0.9"></a-cylinder>
+        <a-entity position="0 -0.28 0"
+            animation="property: rotation; from: 0 -25 -18; to: 0 25 22; dir: alternate; dur: 1900; loop: true; easing: easeInOutCubic">
+            <a-box width="0.12" height="0.52" depth="0.12" position="0 0.24 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 0.9"></a-box>
+            <a-sphere radius="0.1" position="0 0.5 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.3"></a-sphere>
+            <a-entity position="0 0.5 0"
+                animation="property: rotation; from: 0 0 -35; to: 0 0 -75; dir: alternate; dur: 1350; loop: true; easing: easeInOutSine">
+                <a-box width="0.1" height="0.44" depth="0.1" position="0 0.2 0" material="color: #e2e8f0; metalness: 0.85"></a-box>
+                <a-torus radius="0.11" radius-tubular="0.025" position="0 0.44 0" arc="240" rotation="0 0 30"
+                    material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-torus>
+            </a-entity>
+        </a-entity>"""
+
+    elif sec_id == "sec_linea_flujo_bloques":
+        geom = f"""
+        <!-- SECUNDARIO: LÍNEA DE FLUJO CON BLOQUES ENSAMBLÁNDOSE EN SECUENCIA -->
+        <a-box width="1.15" height="0.06" depth="0.32" position="0 -0.22 0" material="color: #1e293b; metalness: 0.85"></a-box>
+        <a-box width="0.24" height="0.24" depth="0.24" position="-0.36 -0.05 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"
+            animation="property: position; from: -0.48 -0.05 0; to: -0.18 -0.05 0; dir: alternate; dur: 1200; loop: true; easing: easeInOutCubic"></a-box>
+        <a-box width="0.24" height="0.24" depth="0.24" position="0.36 -0.05 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
+            animation="property: position; from: 0.48 -0.05 0; to: 0.18 -0.05 0; dir: alternate; dur: 1200; loop: true; easing: easeInOutCubic"></a-box>
+        <a-octahedron radius="0.12" position="0 0.22 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.5"
+            animation="property: position; from: 0 0.34 0; to: 0 0.08 0; dir: alternate; dur: 1200; loop: true; easing: easeInOutCubic"></a-octahedron>"""
+
+    elif sec_id == "sec_flecha_impulso_particulas":
+        geom = f"""
+        <!-- SECUNDARIO: COHETE/FLECHA DE IMPULSO CON PARTÍCULAS ASCENDENTES -->
+        <a-entity animation="property: position; from: 0 -0.18 0; to: 0 0.22 0; dir: alternate; dur: 1300; loop: true; easing: easeInOutSine">
+            <a-cone radius-bottom="0.22" radius-top="0" height="0.42" position="0 0.18 0"
+                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.45"></a-cone>
+            <a-cylinder radius="0.1" height="0.32" position="0 -0.12 0"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-cylinder>
+        </a-entity>
+        <a-sphere radius="0.06" position="-0.16 -0.32 0" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.8"
+            animation="property: position; from: -0.16 -0.38 0; to: -0.16 0.35 0; dur: 1100; loop: true; easing: easeInQuad"></a-sphere>
+        <a-sphere radius="0.05" position="0.16 -0.32 0" material="color: #ffffff; emissive: {pal['contraste']}; emissiveIntensity: 1.8"
+            animation="property: position; from: 0.16 -0.38 0; to: 0.16 0.38 0; dur: 1350; delay: 350; loop: true; easing: easeInQuad"></a-sphere>"""
+
+    elif sec_id == "sec_anillos_kpi_progreso":
+        geom = f"""
+        <!-- SECUNDARIO: ANILLOS CONCÉNTRICOS DE PROGRESO KPI -->
+        <a-torus radius="0.44" radius-tubular="0.038" arc="280" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35"
+            animation="property: rotation; to: 0 0 360; dur: 4600; loop: true; easing: linear"></a-torus>
+        <a-torus radius="0.3" radius-tubular="0.03" arc="210" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"
+            animation="property: rotation; to: 0 0 -360; dur: 3400; loop: true; easing: linear"></a-torus>
+        <a-octahedron radius="0.14" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.5"></a-octahedron>"""
+
+    elif sec_id == "sec_balanza_activos":
+        geom = f"""
+        <!-- SECUNDARIO: BALANZA DE PRECISIÓN Y EQUILIBRIO ESTRATÉGICO -->
+        <a-cylinder radius="0.24" height="0.08" position="0 -0.36 0" material="color: {pal['acento']}; metalness: 0.9"></a-cylinder>
+        <a-cylinder radius="0.04" height="0.68" position="0 -0.02 0" material="color: #e2e8f0; metalness: 0.9"></a-cylinder>
+        <a-entity position="0 0.3 0"
+            animation="property: rotation; from: 0 0 -14; to: 0 0 14; dir: alternate; dur: 2100; loop: true; easing: easeInOutSine">
+            <a-box width="0.86" height="0.045" depth="0.045" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-box>
+            <a-sphere radius="0.13" position="-0.38 -0.18 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3"></a-sphere>
+            <a-sphere radius="0.13" position="0.38 -0.18 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.3"></a-sphere>
+        </a-entity>"""
+
+    elif sec_id == "sec_candado_nodo_protegido":
+        geom = f"""
+        <!-- SECUNDARIO: CANDADO CRIPTOGRÁFICO 3D Y NODO PROTEGIDO -->
+        <a-box width="0.48" height="0.42" depth="0.22" position="0 -0.12 0"
+            material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.95; metalness: 0.85"></a-box>
+        <a-torus radius="0.17" radius-tubular="0.036" arc="180" position="0 0.1 0"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-torus>
+        <a-sphere radius="0.08" position="0 -0.12 0.13" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.8"
+            animation="property: scale; from: 0.8 0.8 0.8; to: 1.35 1.35 1.35; dir: alternate; dur: 950; loop: true"></a-sphere>"""
+
+    elif sec_id == "sec_barreras_concentricas":
+        geom = f"""
+        <!-- SECUNDARIO: BARRERAS HEXAGONALES CONCÉNTRICAS DE DEFENSA -->
+        <a-torus radius="0.46" radius-tubular="0.025" segments-tubular="6"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35"
+            animation="property: rotation; to: 360 0 360; dur: 5200; loop: true; easing: linear"></a-torus>
+        <a-torus radius="0.32" radius-tubular="0.022" segments-tubular="6"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.35"
+            animation="property: rotation; to: -360 360 0; dur: 4100; loop: true; easing: linear"></a-torus>
+        <a-icosahedron radius="0.15" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-icosahedron>"""
+
+    elif sec_id == "sec_celula_organica":
+        geom = f"""
+        <!-- SECUNDARIO: ESTRUCTURA CELULAR ORGÁNICA CON MEMBRANA Y NÚCLEO -->
+        <a-sphere radius="0.42" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.65; opacity: 0.45; transparent: true"
+            animation="property: scale; from: 0.92 1.04 0.95; to: 1.08 0.94 1.06; dir: alternate; dur: 1750; loop: true; easing: easeInOutSine"></a-sphere>
+        <a-sphere radius="0.18" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.45"></a-sphere>
+        <a-sphere radius="0.07" position="0.22 0.12 0.1" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-sphere>
+        <a-sphere radius="0.06" position="-0.2 -0.14 -0.08" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5"></a-sphere>"""
+
+    elif sec_id == "sec_ecosistema_particulas":
+        geom = f"""
+        <!-- SECUNDARIO: ECOSISTEMA ORBITAL BIO-ENERGÉTICO -->
+        <a-torus-knot radius="0.24" radius-tubular="0.036" p="3" q="2"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3"
+            animation="property: rotation; to: 0 360 360; dur: 5800; loop: true; easing: linear"></a-torus-knot>
+        <a-entity animation="property: rotation; to: 0 -360 0; dur: 3600; loop: true; easing: linear">
+            <a-sphere radius="0.075" position="0.44 0.08 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.6"></a-sphere>
+            <a-sphere radius="0.075" position="-0.44 -0.08 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.6"></a-sphere>
+        </a-entity>"""
+
     else:
         geom = f"""
-        <a-sphere radius="0.23" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.45"
-            animation="property: scale; from: 0.9 0.9 0.9; to: 1.2 1.2 1.2; dir: alternate; dur: 1350; loop: true"></a-sphere>
-        <a-entity rotation="35 20 0" animation="property: rotation; to: 35 380 360; dur: 4200; loop: true; easing: linear">
-            <a-torus radius="0.62" radius-tubular="0.018" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.25"></a-torus>
-            <a-sphere radius="0.08" position="0.62 0 0" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.7"></a-sphere>
-        </a-entity>
-        <a-entity rotation="-35 -20 60" animation="property: rotation; to: -35 -380 420; dur: 4800; loop: true; easing: linear">
-            <a-torus radius="0.62" radius-tubular="0.018" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.25"></a-torus>
-            <a-sphere radius="0.08" position="-0.62 0 0" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.7"></a-sphere>
-        </a-entity>"""
+        <!-- SECUNDARIO: PLATAFORMA ARQUITECTÓNICA Y NODOS ORBITALES -->
+        <a-box width="0.52" height="0.1" depth="0.52" position="0 -0.22 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"></a-box>
+        <a-octahedron radius="0.2" position="0 0.12 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"
+            animation="property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear"></a-octahedron>
+        <a-ring radius-inner="0.34" radius-outer="0.4" position="0 0.12 0"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3; side: double"
+            animation="property: rotation; to: 360 360 0; dur: 5000; loop: true; easing: linear"></a-ring>"""
 
     return f"""
-    <!-- ELEMENTO 3D TEMÁTICO GENERADO POR PYTHON ({elem['nombre']}) -->
-    <a-entity id="{uid_elem}" class="ar-thematic-visual-element"
-        data-python-generated="true"
-        data-visual-element="{elem['id']}"
-        data-visual-category="{elem['categoriaId']}"
-        data-visual-zone="{zona['id']}"
-        position="{zx} {zy} {zz}"
+    <!-- ELEMENTO SECUNDARIO COMPLEMENTARIO #{idx + 1}: {sec_id} -->
+    <a-entity class="ar-secondary-visual-element"
+        data-secondary-id="{sec_id}"
+        position="{x} {y} {z}"
         rotation="{rx} {ry} {rz}"
-        scale="{sx} {sy} {sz}"
-        animation="property: position; from: {zx} {round(zy - 0.1, 2)} {zz}; to: {zx} {round(zy + 0.14, 2)} {round(zz + 0.08, 2)}; dir: alternate; dur: 2250; loop: true; easing: easeInOutSine">
+        animation="property: position; from: {x} {round(y - 0.12, 2)} {z}; to: {x} {round(y + 0.16, 2)} {round(z + 0.08, 2)}; dir: alternate; dur: {dur}; delay: {delay}; loop: true; easing: {easing}">
         {geom}
     </a-entity>"""
 
 
+def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool) -> str:
+    """
+    Ensambla la Micro-Escena 3D Compuesta Completa:
+    1 Objeto Protagonista (Hero Object) + 3 Elementos Secundarios complementarios
+    con movimientos independientes pero coordinados.
+    """
+    pal = combinacion["paleta"]
+    patron = combinacion["patron"]
+    hero = combinacion["heroObject"]
+    disp = combinacion["disposicion"]
+    hx, hy, hz = disp["heroPos"]
+    fx, fy, fz = combinacion["direccion"]["fromOffset"]
+    tx, ty, tz = combinacion["direccion"]["toOffset"]
+    uid_hero = f"py_hero_{hero['id']}_{(semantica['seed'] % 9000) + 1000}"
+
+    hero_geom = construir_geometria_hero_object(hero["id"], pal, patron, semantica["valoresNumericos"])
+
+    secundarios_html = []
+    for idx, sec_id in enumerate(combinacion["secundariosIds"][:3]):
+        slot = disp["secSlots"][idx % len(disp["secSlots"])]
+        secundarios_html.append(construir_geometria_elemento_secundario(sec_id, slot, idx, pal, patron))
+
+    return f"""
+    <!-- MICRO-ESCENA 3D COMPUESTA PYTHON: HERO OBJECT ({hero['nombre']}) + {len(secundarios_html)} ELEMENTOS SECUNDARIOS -->
+    <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-composite-scene"
+        data-python-generated="true"
+        data-visual-element="{hero['id']}"
+        data-visual-category="{hero['categoriaId']}"
+        data-visual-zone="{disp['id']}"
+        position="{hx} {hy} {hz}"
+        animation="property: position; from: {round(hx + fx, 2)} {round(hy + fy, 2)} {round(hz + fz, 2)}; to: {round(hx + tx, 2)} {round(hy + ty, 2)} {round(hz + tz, 2)}; dir: alternate; dur: {patron['durBase']}; loop: true; easing: {patron['id']}">
+        {hero_geom}
+    </a-entity>
+    {"".join(secundarios_html)}"""
+
+
 def construir_panel_holografico_python_html(recurso_python: dict, combinacion: dict, semantica: dict, es_portada: bool) -> str:
-    """
-    Construye el panel holográfico con la visualización Matplotlib/Pillow generada por Python.
-    En diapositivas internas (es_portada == False) NO contiene ninguna etiqueta <a-text>.
-    """
     src_img = recurso_python.get("archivoRelativo") or recurso_python.get("dataUri") or ""
     if not src_img:
         return ""
@@ -1136,12 +1528,6 @@ def construir_panel_holografico_python_html(recurso_python: dict, combinacion: d
 
 
 def procesar_diapositiva_en_python(payload: dict) -> dict:
-    """
-    Punto de entrada principal del motor Python:
-    - Si es_portada (targetIndex == 0): habilita textoAnimado (título principal y subtítulo de bienvenida).
-    - Si NO es portada (targetIndex > 0): fuerza textoAnimado = None, mostrarTextoEnAR = False y genera
-      exclusivamente objetos 3D y gráficos procedurales sin una sola letra ni etiqueta de texto.
-    """
     offset = int(payload.get("varianteIndex") or 0)
     es_portada = determinar_es_portada(payload)
     target_index = int(payload.get("targetIndex") or 0)
@@ -1162,11 +1548,36 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
             "insigniaPortada": f"{nombre_diap.upper()} - {nombre_pres.upper()}"[:36]
         }
     else:
-        # REGLA ESTRICTA DE CERO TEXTO CUANDO es_portada == False
         texto_animado = None
 
+    descriptor_escena_compuesta = {
+        "heroObject": {
+            "id": combinacion["heroObject"]["id"],
+            "nombre": combinacion["heroObject"]["nombre"],
+            "categoriaId": combinacion["heroObject"]["categoriaId"],
+            "posicion": combinacion["disposicion"]["heroPos"]
+        },
+        "secondaryElements": [
+            {
+                "id": sec_id,
+                "orden": idx + 1,
+                "posicion": combinacion["disposicion"]["secSlots"][idx % len(combinacion["disposicion"]["secSlots"])]["pos"],
+                "staggerMs": idx * combinacion["patron"]["staggerMs"]
+            }
+            for idx, sec_id in enumerate(combinacion["secundariosIds"][:3])
+        ],
+        "extraccionSemantica": {
+            "sustantivosClave": semantica["sustantivosClave"],
+            "accionesDetectadas": semantica["accionesDetectadas"],
+            "herramientasDetectadas": semantica["herramientasDetectadas"],
+            "metaforaVisual": semantica["metaforaVisual"]
+        },
+        "jerarquiaEspacial": combinacion["disposicion"]["etiqueta"],
+        "anguloEntrada": combinacion["direccion"]["etiqueta"]
+    }
+
     coreografia_json = {
-        "motor": "PythonHybridWebAR_v2_ZeroTextInternal",
+        "motor": "PythonHybridWebAR_v3_CompositeMicroScenes",
         "targetIndex": target_index,
         "es_portada": es_portada,
         "esPortada": es_portada,
@@ -1179,13 +1590,15 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
         "conceptosClave": semantica["conceptosClave"],
         "cifrasDetectadas": semantica["cifrasDetectadas"],
         "valoresNumericos": semantica["valoresNumericos"],
+        "descriptorEscenaCompuesta": descriptor_escena_compuesta,
         "arquetipoId": combinacion["arquetipo"]["id"],
         "arquetipoIndice": combinacion["arquetipo"]["indice"],
         "arquetipoNombre": combinacion["arquetipo"]["nombre"],
-        "elementoVisualId": combinacion["elementoVisual"]["id"],
-        "elementoVisualNombre": combinacion["elementoVisual"]["nombre"],
-        "zonaElementoId": combinacion["zona"]["id"],
-        "zonaElementoEtiqueta": combinacion["zona"]["etiqueta"],
+        "elementoVisualId": combinacion["heroObject"]["id"],
+        "elementoVisualNombre": combinacion["heroObject"]["nombre"],
+        "secundariosIds": combinacion["secundariosIds"][:3],
+        "zonaElementoId": combinacion["disposicion"]["id"],
+        "zonaElementoEtiqueta": combinacion["disposicion"]["etiqueta"],
         "paleta": combinacion["paleta"],
         "direccionEntrada": combinacion["direccion"]["id"],
         "direccionEtiqueta": combinacion["direccion"]["etiqueta"],
