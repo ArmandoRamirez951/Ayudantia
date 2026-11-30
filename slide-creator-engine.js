@@ -56,6 +56,12 @@
             descripcionEditableSugerida: '',
             descripcionConfirmada: '',
             modoInformacionManual: false,
+            textoExtraidoOCR: '',
+            lineasDetectadasOCR: [],
+            bloquesInformacion: [],
+            tituloDetectadoEnImagen: '',
+            deQueTrataLaDiapositiva: '',
+            informacionQueProporciona: [],
             temaDetectado: '',
             subtemasDetectados: [],
             datosClaveDetectados: [],
@@ -883,6 +889,64 @@
                     const img = new Image();
                     img.onload = async function () {
                         const metricas = analizarEstructuraVisualProfundaCanvas(img);
+
+                        // 1. Intentar primero el análisis profundo en Python + Windows Native Runtime OCR (es-MX) + OpenCV 2x Cubic/CLAHE
+                        if (typeof fetch === 'function') {
+                            try {
+                                const respPy = await fetch('/api/python/analizar-diapositiva', {
+                                    method: 'POST',
+                                    headers: { 'Content-Type': 'application/json' },
+                                    body: JSON.stringify({
+                                        nombrePresentacion,
+                                        nombreDiapositiva,
+                                        fotoDataUrl: dataUrl,
+                                        metricasVisuales: metricas
+                                    })
+                                });
+                                if (respPy && respPy.ok) {
+                                    const pyData = await respPy.json();
+                                    if (pyData && pyData.ok && pyData.analisisSistema) {
+                                        const domLocal = detectarDominioTematico(
+                                            `${pyData.textoExtraidoOCR || ''} ${pyData.deQueTrataLaDiapositiva || ''} ${nombrePresentacion} ${nombreDiapositiva}`
+                                        );
+                                        return resolve({
+                                            fotoDataUrl: dataUrl,
+                                            analisisSistema: pyData.analisisSistema,
+                                            descripcionEditableSugerida: pyData.descripcionEditableSugerida || pyData.analisisSistema,
+                                            textoExtraidoOCR: pyData.textoExtraidoOCR || '',
+                                            lineasDetectadasOCR: Array.isArray(pyData.lineasDetectadasOCR) ? pyData.lineasDetectadasOCR : [],
+                                            bloquesInformacion: Array.isArray(pyData.bloquesInformacion) ? pyData.bloquesInformacion : [],
+                                            tituloDetectadoEnImagen: pyData.tituloDetectadoEnImagen || nombreDiapositiva,
+                                            subtituloDetectado: pyData.subtituloDetectado || nombrePresentacion,
+                                            deQueTrataLaDiapositiva: pyData.deQueTrataLaDiapositiva || '',
+                                            informacionQueProporciona: Array.isArray(pyData.informacionQueProporciona) ? pyData.informacionQueProporciona : [],
+                                            temaDetectado: pyData.temaDetectado || domLocal.nombre,
+                                            subtemasDetectados: Array.isArray(pyData.subtemasDetectados) && pyData.subtemasDetectados.length > 0
+                                                ? pyData.subtemasDetectados
+                                                : domLocal.subtemasDefault,
+                                            datosClaveDetectados: Array.isArray(pyData.datosClaveDetectados) && pyData.datosClaveDetectados.length > 0
+                                                ? pyData.datosClaveDetectados
+                                                : domLocal.datosClaveDefault,
+                                            cifrasDetectadas: Array.isArray(pyData.cifrasDetectadas) ? pyData.cifrasDetectadas : [],
+                                            modoCoreografiaDetectado: pyData.modoCoreografiaDetectado || 'conceptos_definiciones',
+                                            categoriaVisualDetectada: pyData.categoriaVisualDetectada || 'ciencia_investigacion',
+                                            conceptoVisualPrincipal: pyData.conceptoVisualPrincipal || '',
+                                            metadatosVisualesSemanticos: null,
+                                            dominioId: domLocal.id,
+                                            conceptosClave: Array.isArray(pyData.conceptosClave) && pyData.conceptosClave.length > 0
+                                                ? pyData.conceptosClave
+                                                : domLocal.conceptosDefault,
+                                            pasosFlujo: domLocal.pasosDefault.slice(0, 4),
+                                            metricasVisuales: metricas
+                                        });
+                                    }
+                                }
+                            } catch (ePyAnalyze) {
+                                // Continuar con el motor OCR en navegador si se ejecuta offline
+                            }
+                        }
+
+                        // 2. Fallback local (Tesseract.js en navegador + analizador semántico local)
                         const textoOCR = await asegurarTesseractYEjecutarOCR(img, dataUrl);
                         const nombreArchivo = archivoFoto && archivoFoto.name ? archivoFoto.name.replace(/\.[^.]+$/, '') : '';
 
@@ -915,42 +979,60 @@
                             coreografiaInfo.cifrasDetectadas
                         );
 
-                        const bloqueTextoExtraido = estructurado.lineasDetectadasOCR.length > 0
-                            ? `   • Texto leído directamente de la imagen (${estructurado.lineasDetectadasOCR.length} línea(s)):\n` +
-                              estructurado.lineasDetectadasOCR.slice(0, 6).map((l) => `     - "${l}"`).join('\n')
-                            : `   • Ejes conceptuales identificados: ${conceptosClave.join(', ')}.`;
+                        const seccionTextoLiteral = estructurado.lineasDetectadasOCR.length > 0
+                            ? [
+                                `   • Total de líneas de texto leídas en la imagen: ${estructurado.lineasDetectadasOCR.length} línea(s):`,
+                                ...estructurado.lineasDetectadasOCR.map((l, idx) => `     [${idx + 1}] "${l}"`)
+                            ]
+                            : [
+                                `   • Título y contexto identificados: "${estructurado.tituloDetectadoEnImagen}"`,
+                                `   • Conceptos detectados: ${conceptosClave.join(', ')}`
+                            ];
+
+                        const deQueTrataLocal = estructurado.lineasDetectadasOCR.length > 0
+                            ? `La diapositiva aborda el tema "${estructurado.tituloDetectadoEnImagen}" dentro de "${nombrePresentacion}", exponiendo: ${estructurado.lineasDetectadasOCR.slice(0, 3).join(' ')}`
+                            : dominio.proposito;
+
+                        const infoProporcionaLocal = estructurado.lineasDetectadasOCR.length > 0
+                            ? estructurado.lineasDetectadasOCR
+                            : estructurado.subtemas;
 
                         const analisisSistema = [
-                            `📌 1. TEMA PRINCIPAL Y CONTEXTO ACADÉMICO`,
-                            `   • Título / Tema central: "${estructurado.tituloDetectadoEnImagen}"`,
+                            `📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)`,
+                            ...seccionTextoLiteral,
+                            ``,
+                            `📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)`,
+                            `   • Título / Tema central detectado: "${estructurado.tituloDetectadoEnImagen}"`,
                             `   • Presentación / Unidad: "${nombrePresentacion}" (Diapositiva: "${nombreDiapositiva}")`,
-                            `   • Clasificación disciplinar: ${dominio.nombre}`,
-                            `   • Coreografía visual recomendada: ${coreografiaInfo.etiquetaCoreografia}`,
+                            `   • Área / Clasificación disciplinar: ${dominio.nombre}`,
+                            `   • Síntesis temática: ${deQueTrataLocal}`,
                             ``,
-                            `📑 2. SUBTEMAS Y ESTRUCTURA DE CONTENIDO`,
-                            ...estructurado.subtemas.map((sub, i) => `   ${i + 1}. ${sub}`),
+                            `💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA`,
+                            `   • Conceptos nucleares identificados en el texto: ${conceptosClave.join(' • ')}`,
+                            ...infoProporcionaLocal.slice(0, 6).map((sub, i) => `   ${i + 1}. ${sub}`),
                             ``,
-                            `📊 3. DATOS CLAVE Y CONCEPTOS DETECTADOS EN LA DIAPOSITIVA`,
-                            `   • Conceptos nucleares: ${conceptosClave.join(' • ')}`,
-                            bloqueTextoExtraido,
-                            ...estructurado.datosClave.map((d) => `   • ${d}`),
+                            `🎬 4. ANIMACIÓN 3D (JAVA 21 + PYTHON 3.11) BASADA EN ESTE TEXTO E INFORMACIÓN`,
+                            `   • Objeto Protagonista 3D (Hero Object): ${interpretacionVisual.conceptoVisualPrincipal}`,
+                            `   • Coreografía y movimiento: ${coreografiaInfo.etiquetaCoreografia}`,
                             ``,
-                            `🖼️ 4. ELEMENTOS VISUALES, COMPOSICIÓN Y PATRÓN AR (.MIND)`,
+                            `🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)`,
                             `   • Dimensiones y formato: ${metricas.anchoOriginal} × ${metricas.altoOriginal} px (Relación ${metricas.aspectRatio}:1) sobre ${metricas.fondoTipo}`,
                             `   • Contraste y calidad de rastreo AR: ${metricas.nivelContraste} (Desviación lumínica: ${metricas.stdContrast}, Bordes FREAK: ${metricas.totalEdges})`,
                             `   • Paleta cromática dominante: ${metricas.paletaDominante.join(', ')}`,
-                            ...metricas.elementosDetectados.map((el) => `   • Estructura visual: ${el}`),
-                            ``,
-                            `🎯 5. PROPÓSITO DE LA DIAPOSITIVA`,
-                            `   • ${dominio.proposito}`
+                            ...metricas.elementosDetectados.map((el) => `   • Estructura visual: ${el}`)
                         ].join('\n');
 
                         resolve({
                             fotoDataUrl: dataUrl,
                             analisisSistema,
                             descripcionEditableSugerida: analisisSistema,
-                            temaDetectado: dominio.nombre,
+                            textoExtraidoOCR: estructurado.lineasDetectadasOCR.join('\n'),
+                            lineasDetectadasOCR: estructurado.lineasDetectadasOCR,
+                            bloquesInformacion: estructurado.lineasDetectadasOCR,
                             tituloDetectadoEnImagen: estructurado.tituloDetectadoEnImagen,
+                            deQueTrataLaDiapositiva: deQueTrataLocal,
+                            informacionQueProporciona: infoProporcionaLocal,
+                            temaDetectado: dominio.nombre,
                             subtemasDetectados: estructurado.subtemas,
                             datosClaveDetectados: estructurado.datosClave,
                             cifrasDetectadas: coreografiaInfo.cifrasDetectadas,
@@ -1681,20 +1763,29 @@
         const textoFinal = String(descripcionConfirmada || (context && context.analisisSistema) || '').trim();
         const nombrePres = String((context && context.nombrePresentacion) || 'Presentacion');
         const nombreDiap = String((context && context.nombreDiapositiva) || 'Diapositiva');
-        const dominio = detectarDominioTematico(`${nombrePres} ${nombreDiap} ${textoFinal}`);
+        const textoOCRReal = String((context && context.textoExtraidoOCR) || '').trim();
+        const deQueTrataReal = String((context && context.deQueTrataLaDiapositiva) || '').trim();
+        const infoReal = (context && Array.isArray(context.informacionQueProporciona)) ? context.informacionQueProporciona : [];
+        const bloquesReales = (context && Array.isArray(context.bloquesInformacion)) ? context.bloquesInformacion : [];
 
-        const conceptos = extraerConceptosClaveDeTexto(nombrePres, nombreDiap, textoFinal, dominio);
+        const dominio = detectarDominioTematico(`${nombrePres} ${nombreDiap} ${textoOCRReal} ${deQueTrataReal} ${textoFinal}`);
 
-        const badgeRaw = normalizarASCII(`${nombreDiap} | ${nombrePres}`).toUpperCase();
+        const conceptos = (context && Array.isArray(context.conceptosClave) && context.conceptosClave.length >= 2 && !(context && context.modoInformacionManual))
+            ? context.conceptosClave.slice(0, 6)
+            : extraerConceptosClaveDeTexto(nombrePres, nombreDiap, `${textoOCRReal} ${textoFinal}`, dominio);
+
+        const tituloDetectado = String((context && context.tituloDetectadoEnImagen) || nombreDiap).trim();
+        const badgeRaw = normalizarASCII(`${tituloDetectado} | ${nombrePres}`).toUpperCase();
         const badgeTexto = badgeRaw.length > 36 ? badgeRaw.slice(0, 36) : (badgeRaw || 'DIAPOSITIVA AR - UABC');
 
         const lineasSustantivas = textoFinal
             .split(/\r?\n/)
             .map((linea) =>
                 linea
-                    .replace(/^[📌📑📊🖼️🎯•\-\s]+/, '')
-                    .replace(/^\d+\.\s*(TEMA PRINCIPAL|SUBTEMAS|DATOS CLAVE|ELEMENTOS VISUALES|PROPOSITO|PROPÓSITO).*$/i, '')
-                    .replace(/^(Titulo \/ Tema central|Título \/ Tema central|Tema central|Tema identificado|Presentacion \/ Unidad|Presentación \/ Unidad|Clasificacion disciplinar|Clasificación disciplinar|Coreografia visual recomendada|Coreografía visual recomendada|Area tematica clasificada|Área temática clasificada|Conceptos nucleares|Conceptos centrales detectados|Texto leido directamente[^:]*|Texto leído directamente[^:]*|Dimensiones y formato|Contraste y calidad[^:]*|Paleta cromatica dominante|Paleta cromática dominante|Estructura visual|Dato detectado #\d+ en lamina|Dato detectado #\d+ en lámina|Proposito de la diapositiva|Propósito de la diapositiva)\s*:\s*/i, '')
+                    .replace(/^[📝📖💡🎬🖼️📌📑📊🎯•\-\s]+/, '')
+                    .replace(/^\d+\.\s*(TEXTO EXTRAIDO|TEXTO EXTRAÍDO|¿DE QUE TRATA|¿DE QUÉ TRATA|INFORMACION Y CONOCIMIENTO|INFORMACIÓN Y CONOCIMIENTO|ANIMACION 3D|ANIMACIÓN 3D|COMPOSICION VISUAL|COMPOSICIÓN VISUAL|TEMA PRINCIPAL|SUBTEMAS|DATOS CLAVE|ELEMENTOS VISUALES|PROPOSITO|PROPÓSITO).*$/i, '')
+                    .replace(/^(Total de bloques[^:]*|Total de lineas[^:]*|Total de líneas[^:]*|Titulo \/ Tema central detectado|Título \/ Tema central detectado|Titulo \/ Tema central|Título \/ Tema central|Tema central|Tema identificado|Presentacion \/ Unidad|Presentación \/ Unidad|Area \/ Clasificacion disciplinar|Área \/ Clasificación disciplinar|Clasificacion disciplinar|Clasificación disciplinar|Sintesis tematica|Síntesis temática|Coreografia visual recomendada|Coreografía visual recomendada|Conceptos nucleares[^:]*|Conceptos centrales detectados|Texto leido directamente[^:]*|Texto leído directamente[^:]*|Objeto Protagonista 3D[^:]*|Elementos Secundarios 3D[^:]*|Coreografia y movimiento|Coreografía y movimiento|Calibracion Java 21[^:]*|Calibración Java 21[^:]*|Dimensiones y formato|Contraste y calidad[^:]*|Paleta cromatica dominante|Paleta cromática dominante|Estructura visual|Dato detectado #\d+ en lamina|Dato detectado #\d+ en lámina|Proposito de la diapositiva|Propósito de la diapositiva|Explicacion central|Explicación central)\s*:\s*/i, '')
+                    .replace(/^\[\d+\]\s*/, '')
                     .replace(/^-\s*/, '')
                     .replace(/["'<>]/g, '')
                     .trim()
@@ -1704,12 +1795,15 @@
                 !/^\d+\s*[x×]\s*\d+\s*px/i.test(l) &&
                 !/^(Alto|Medio-Alto|Moderado)\s*\(/i.test(l) &&
                 !/\(\d+%\)/.test(l) &&
-                !/^Franja (superior|inferior)/i.test(l)
+                !/^Franja (superior|inferior)/i.test(l) &&
+                !/^Cinematica de 64 bits/i.test(normalizarASCII(l))
             );
 
-        const frasePrincipal = lineasSustantivas.length > 0
-            ? lineasSustantivas.slice(0, 2).join(' - ')
-            : `${nombreDiap}: ${conceptos.slice(0, 4).join(', ')}`;
+        const frasePrincipal = (!(context && context.modoInformacionManual) && bloquesReales.length > 0)
+            ? bloquesReales.slice(0, 2).join(' - ')
+            : (lineasSustantivas.length > 0
+                ? lineasSustantivas.slice(0, 2).join(' - ')
+                : `${tituloDetectado}: ${conceptos.slice(0, 4).join(', ')}`);
 
         const lineasHUD = envolverLineasHUD(frasePrincipal, 32, 3);
         const valorHUD = lineasHUD.join('\\n');
@@ -1717,9 +1811,13 @@
 
         const bloquesFuente = (context && context.modoInformacionManual && lineasSustantivas.length > 0)
             ? lineasSustantivas
-            : (context && Array.isArray(context.subtemasDetectados) && context.subtemasDetectados.length >= 2
-                ? context.subtemasDetectados
-                : (lineasSustantivas.length >= 2 ? lineasSustantivas : dominio.subtemasDefault));
+            : (infoReal.length >= 2
+                ? infoReal
+                : (bloquesReales.length >= 2
+                    ? bloquesReales
+                    : (context && Array.isArray(context.subtemasDetectados) && context.subtemasDetectados.length >= 2
+                        ? context.subtemasDetectados
+                        : (lineasSustantivas.length >= 2 ? lineasSustantivas : dominio.subtemasDefault))));
 
         const cifras = (combinacion && combinacion.cifrasDetectadas && combinacion.cifrasDetectadas.length > 0)
             ? combinacion.cifrasDetectadas
@@ -2752,8 +2850,14 @@
                             nombrePresentacion: (context && context.nombrePresentacion) || 'Presentacion',
                             nombreDiapositiva: (context && context.nombreDiapositiva) || 'Diapositiva',
                             descripcionConfirmada: descripcionConfirmada || (context && context.analisisSistema) || '',
-                            conceptosClave: (context && context.conceptosClave) || [],
-                            cifrasDetectadas: (context && context.cifrasDetectadas) || [],
+                            textoExtraidoOCR: (context && !context.modoInformacionManual && context.textoExtraidoOCR) ? context.textoExtraidoOCR : '',
+                            bloquesInformacion: (context && !context.modoInformacionManual && Array.isArray(context.bloquesInformacion)) ? context.bloquesInformacion : [],
+                            deQueTrataLaDiapositiva: (context && !context.modoInformacionManual && context.deQueTrataLaDiapositiva) ? context.deQueTrataLaDiapositiva : '',
+                            informacionQueProporciona: (context && !context.modoInformacionManual && Array.isArray(context.informacionQueProporciona)) ? context.informacionQueProporciona : [],
+                            subtemasDetectados: (context && Array.isArray(context.subtemasDetectados)) ? context.subtemasDetectados : [],
+                            datosClaveDetectados: (context && Array.isArray(context.datosClaveDetectados)) ? context.datosClaveDetectados : [],
+                            conceptosClave: (context && Array.isArray(context.conceptosClave)) ? context.conceptosClave : [],
+                            cifrasDetectadas: (context && Array.isArray(context.cifrasDetectadas)) ? context.cifrasDetectadas : [],
                             targetIndex: targetIdx,
                             es_portada: esPortada,
                             esPortada,
