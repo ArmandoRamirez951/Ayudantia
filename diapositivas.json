@@ -97,9 +97,9 @@
             "55%"
           ],
           "valoresNumericos": [
-            24.0,
-            24.0,
-            64.0,
+            24,
+            24,
+            64,
             55.3
           ],
           "descriptorEscenaCompuesta": {
@@ -108,7 +108,7 @@
               "nombre": "Microscopio Óptico Articulado 3D con Platina Móvil y Lente Láser",
               "categoriaId": "ciencia_investigacion",
               "posicion": [
-                0.0,
+                0,
                 -0.14,
                 0.75
               ]
@@ -138,7 +138,7 @@
                 "id": "sec_matraces_burbujas",
                 "orden": 3,
                 "posicion": [
-                  0.0,
+                  0,
                   1.25,
                   0.25
                 ],
@@ -310,9 +310,9 @@
           "55%"
         ],
         "valoresNumericos": [
-          24.0,
-          24.0,
-          64.0,
+          24,
+          24,
+          64,
           55.3
         ],
         "descriptorEscenaCompuesta": {
@@ -321,7 +321,7 @@
             "nombre": "Microscopio Óptico Articulado 3D con Platina Móvil y Lente Láser",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               -0.14,
               0.75
             ]
@@ -351,7 +351,7 @@
               "id": "sec_matraces_burbujas",
               "orden": 3,
               "posicion": [
-                0.0,
+                0,
                 1.25,
                 0.25
               ],
@@ -464,7 +464,7 @@
             -0.232,
             -0.232
           ],
-          "trendAngleDeg": 0.0,
+          "trendAngleDeg": 0,
           "trendLength": 1.72,
           "gearDurationsMs": [
             5200,
@@ -527,10 +527,10 @@
           "1.4"
         ],
         "valoresNumericos": [
-          24.0,
-          24.0,
-          24.0,
-          24.0
+          24,
+          24,
+          24,
+          24
         ],
         "descriptorEscenaCompuesta": {
           "heroObject": {
@@ -538,7 +538,7 @@
             "nombre": "Reactor Orbital de Método Científico con Cámara de Partículas",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               -0.18,
               0.76
             ]
@@ -568,7 +568,7 @@
               "id": "sec_anillos_atomicos",
               "orden": 3,
               "posicion": [
-                0.0,
+                0,
                 1.26,
                 0.28
               ],
@@ -672,7 +672,7 @@
               -0.232,
               -0.232
             ],
-            "trendAngleDeg": 0.0,
+            "trendAngleDeg": 0,
             "trendLength": 1.72,
             "gearDurationsMs": [
               5200,
@@ -735,10 +735,10 @@
             "1.4"
           ],
           "valoresNumericos": [
-            24.0,
-            24.0,
-            24.0,
-            24.0
+            24,
+            24,
+            24,
+            24
           ],
           "descriptorEscenaCompuesta": {
             "heroObject": {
@@ -746,7 +746,7 @@
               "nombre": "Reactor Orbital de Método Científico con Cámara de Partículas",
               "categoriaId": "ciencia_investigacion",
               "posicion": [
-                0.0,
+                0,
                 -0.18,
                 0.76
               ]
@@ -776,7 +776,7 @@
                 "id": "sec_anillos_atomicos",
                 "orden": 3,
                 "posicion": [
-                  0.0,
+                  0,
                   1.26,
                   0.28
                 ],
@@ -915,7 +915,7 @@
             -0.232,
             -0.232
           ],
-          "trendAngleDeg": 0.0,
+          "trendAngleDeg": 0,
           "trendLength": 1.72,
           "gearDurationsMs": [
             5200,
@@ -978,10 +978,10 @@
           "7"
         ],
         "valoresNumericos": [
-          24.0,
-          24.0,
-          24.0,
-          24.0
+          24,
+          24,
+          24,
+          24
         ],
         "descriptorEscenaCompuesta": {
           "heroObject": {
@@ -989,7 +989,7 @@
             "nombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               -0.12,
               0.74
             ]
@@ -1019,7 +1019,7 @@
               "id": "sec_ondas_armonicas",
               "orden": 3,
               "posicion": [
-                0.0,
+                0,
                 1.24,
                 0.24
               ],
@@ -1123,7 +1123,7 @@
               -0.232,
               -0.232
             ],
-            "trendAngleDeg": 0.0,
+            "trendAngleDeg": 0,
             "trendLength": 1.72,
             "gearDurationsMs": [
               5200,
@@ -1186,10 +1186,10 @@
             "7"
           ],
           "valoresNumericos": [
-            24.0,
-            24.0,
-            24.0,
-            24.0
+            24,
+            24,
+            24,
+            24
           ],
           "descriptorEscenaCompuesta": {
             "heroObject": {
@@ -1197,7 +1197,7 @@
               "nombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
               "categoriaId": "estrategia_educacion",
               "posicion": [
-                0.0,
+                0,
                 -0.12,
                 0.74
               ]
@@ -1227,7 +1227,7 @@
                 "id": "sec_ondas_armonicas",
                 "orden": 3,
                 "posicion": [
-                  0.0,
+                  0,
                   1.24,
                   0.24
                 ],
@@ -1334,6 +1334,24 @@
         "Sección / Eje temático: Clasificación General",
         "Tipos de Métodos"
       ]
+    },
+    {
+      "id": "1796075741827",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 4",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_64473\" data-anim-signature=\"arq_7_multicapa_z|procesos_secuencias|ejes_opuestos_alternados|escalera_diagonal_3d|easeInOutQuad|pal_esmeralda_solar|elem_tech_esfera_particulas|zona_relieve_frontal_bajo\" data-choreography=\"procesos_secuencias\" data-visual-element=\"elem_tech_esfera_particulas\" data-visual-zone=\"zona_relieve_frontal_bajo\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.12 0.12 0.12\">\r\n\r\n    <!-- 1. RIG DE ILUMINACIÓN PBR DE ESTUDIO A 4 PUNTOS (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.65\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.78\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.95\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. PLATAFORMA HOLOGRÁFICA DE ANCLAJE AL TARGET .MIND -->\r\n    <a-entity position=\"0 -2.0 0\">\r\n        <a-cylinder radius=\"4.15\" height=\"0.12\" position=\"0 -0.06 0\"\r\n            material=\"color: #0f172a; metalness: 0.88; roughness: 0.18\">\r\n        </a-cylinder>\r\n        <a-circle radius=\"4.25\" rotation=\"-90 0 0\" position=\"0 0.01 0\"\r\n            material=\"color: #065f46; opacity: 0.45; transparent: true; roughness: 0.15; metalness: 0.9; side: double\">\r\n        </a-circle>\r\n        <a-cone radius-bottom=\"3.55\" radius-top=\"4.25\" height=\"2.45\" open-ended=\"true\" position=\"0 1.2 0\"\r\n            material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 0.06; opacity: 0.06; transparent: true; side: double; metalness: 0.74; roughness: 0.22\"\r\n            animation=\"property: material.opacity; from: 0.03; to: 0.09; dir: alternate; dur: 1850; loop: true; easing: easeInOutQuad\">\r\n        </a-cone>\r\n        <a-torus radius=\"3.72\" radius-tubular=\"0.045\" rotation=\"90 0 0\" position=\"0 0.03 0\"\r\n            material=\"color: #10b981; metalness: 0.85; roughness: 0.18; emissive: #10b981; emissiveIntensity: 0.08\"\r\n            animation=\"property: rotation; to: 90 360 0; dur: 22000; loop: true; easing: linear\">\r\n        </a-torus>\r\n        <a-torus radius=\"2.64\" radius-tubular=\"0.036\" rotation=\"90 0 0\" position=\"0 0.03 0\"\r\n            material=\"color: #38bdf8; metalness: 0.85; roughness: 0.18; emissive: #38bdf8; emissiveIntensity: 0.07\"\r\n            animation=\"property: rotation; to: 90 -360 0; dur: 16000; loop: true; easing: linear\">\r\n        </a-torus>\r\n        <a-torus radius=\"1.56\" radius-tubular=\"0.032\" rotation=\"90 0 0\" position=\"0 0.03 0\"\r\n            material=\"color: #fbbf24; metalness: 0.85; roughness: 0.18; emissive: #fbbf24; emissiveIntensity: 0.08\"\r\n            animation=\"property: scale; to: 1.08 1.08 1.08; dir: alternate; dur: 1650; loop: true; easing: easeInOutQuad\">\r\n        </a-torus>\r\n    </a-entity>\r\n\r\n    \r\n\r\n    \r\n    <!-- ELEMENTO VISUAL 3D ANIMADO TEMÁTICO (Esfera de Red Cibernética Giratoria y Flujo de Partículas de Datos | Zona: Podio Central en Primer Plano sobre Plataforma) -->\r\n    <a-entity id=\"holograma_elem_tech_esfera_particulas_1473\" class=\"ar-thematic-visual-element\"\r\n        data-visual-element=\"elem_tech_esfera_particulas\"\r\n        data-visual-category=\"tecnologia_redes_ia\"\r\n        data-visual-zone=\"zona_relieve_frontal_bajo\"\r\n        position=\"0 -0.12 0.78\"\r\n        rotation=\"2 0 0\"\r\n        scale=\"1.35 1.35 1.35\"\r\n        animation=\"property: position; from: 0 -0.22 0.78; to: 0 0.02 0.86; dir: alternate; dur: 2250; loop: true; easing: easeInOutSine\">\r\n        \r\n        <!-- ELEMENTO TEMÁTICO: ESFERA DE RED GIRATORIA Y FLUJO DE PARTÍCULAS DE DATOS -->\r\n        <a-sphere radius=\"0.5\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 0.28; wireframe: true\"\r\n            animation=\"property: rotation; to: 0 360 360; dur: 7500; loop: true; easing: linear\"></a-sphere>\r\n        <a-torus radius=\"0.66\" radius-tubular=\"0.018\" rotation=\"55 25 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 0.33; metalness: 0.74; roughness: 0.22\"\r\n            animation=\"property: rotation; to: 415 385 0; dur: 4600; loop: true; easing: linear\"></a-torus>\r\n        <!-- Flujo de Partículas de Datos Orbitando -->\r\n        <a-entity animation=\"property: rotation; to: 0 -360 0; dur: 3200; loop: true; easing: linear\">\r\n            <a-box width=\"0.11\" height=\"0.11\" depth=\"0.11\" position=\"0.68 0.12 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 0.38; metalness: 0.74; roughness: 0.22\"></a-box>\r\n            <a-box width=\"0.11\" height=\"0.11\" depth=\"0.11\" position=\"-0.68 -0.12 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 0.38; metalness: 0.74; roughness: 0.22\"></a-box>\r\n            <a-box width=\"0.11\" height=\"0.11\" depth=\"0.11\" position=\"0 0.18 0.68\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 0.38; metalness: 0.74; roughness: 0.22\"></a-box>\r\n        </a-entity>\r\n        \r\n    </a-entity>\r\n\r\n    \r\n\r\n    \r\n        <a-cylinder radius=\"0.92\" height=\"0.14\" position=\"0 -1.12 0.74\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\r\n        <a-torus radius=\"0.94\" radius-tubular=\"0.022\" rotation=\"90 0 0\" position=\"0 -1.05 0.74\" material=\"color: #10b981; metalness: 0.8; roughness: 0.2; emissive: #10b981; emissiveIntensity: 0.08\"></a-torus>\r\n        <a-cylinder radius=\"0.68\" height=\"0.12\" position=\"-2.25 -1.12 0.48\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\r\n        <a-torus radius=\"0.70\" radius-tubular=\"0.018\" rotation=\"90 0 0\" position=\"-2.25 -1.06 0.48\" material=\"color: #38bdf8; metalness: 0.8; roughness: 0.2; emissive: #38bdf8; emissiveIntensity: 0.07\"></a-torus>\r\n        <a-cylinder radius=\"0.68\" height=\"0.12\" position=\"2.25 -1.12 0.48\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\r\n        <a-torus radius=\"0.70\" radius-tubular=\"0.018\" rotation=\"90 0 0\" position=\"2.25 -1.06 0.48\" material=\"color: #fbbf24; metalness: 0.8; roughness: 0.2; emissive: #fbbf24; emissiveIntensity: 0.07\"></a-torus>\r\n        <a-box width=\"1.45\" height=\"0.035\" depth=\"0.08\" position=\"-1.12 -1.06 0.60\" rotation=\"0 -10 0\" material=\"color: #10b981; metalness: 0.85; roughness: 0.2\"></a-box>\r\n        <a-box width=\"1.45\" height=\"0.035\" depth=\"0.08\" position=\"1.12 -1.06 0.60\" rotation=\"0 10 0\" material=\"color: #fbbf24; metalness: 0.85; roughness: 0.2\"></a-box>\r\n\r\n            <a-entity position=\"-2.25 -0.42 0.48\" rotation=\"22 22 0\"\r\n                animation=\"property: position; from: -2.25 -0.46 0.48; to: -2.25 -0.34 0.48; dir: alternate; dur: 2600; loop: true; easing: easeInOutSine\">\r\n                <a-cylinder radius=\"0.055\" height=\"0.95\" rotation=\"90 0 0\" material=\"color: #38bdf8; metalness: 0.85; roughness: 0.2\"></a-cylinder>\r\n                <a-box width=\"0.68\" height=\"0.05\" depth=\"0.92\" position=\"-0.33 0.04 0\" rotation=\"0 0 12\" material=\"color: #f8fafc; roughness: 0.55; metalness: 0.1\"></a-box>\r\n                <a-box width=\"0.72\" height=\"0.04\" depth=\"0.96\" position=\"-0.35 0.00 0\" rotation=\"0 0 12\" material=\"color: #065f46; metalness: 0.75; roughness: 0.25\"></a-box>\r\n                <a-box width=\"0.68\" height=\"0.05\" depth=\"0.92\" position=\"0.33 0.04 0\" rotation=\"0 0 -12\" material=\"color: #f8fafc; roughness: 0.55; metalness: 0.1\"></a-box>\r\n                <a-box width=\"0.72\" height=\"0.04\" depth=\"0.96\" position=\"0.35 0.00 0\" rotation=\"0 0 -12\" material=\"color: #065f46; metalness: 0.75; roughness: 0.25\"></a-box>\r\n                <a-torus radius=\"0.32\" radius-tubular=\"0.018\" position=\"0 0.42 0\" rotation=\"68 0 0\" material=\"color: #10b981; metalness: 0.8; roughness: 0.2; emissive: #10b981; emissiveIntensity: 0.08\"\r\n                    animation=\"property: rotation; to: 68 360 0; dur: 5400; loop: true; easing: linear\"></a-torus>\r\n            </a-entity>\r\n\r\n        <a-entity position=\"2.25 -0.48 0.48\" rotation=\"0 -22 0\">\r\n            <a-cylinder radius=\"0.36\" height=\"0.10\" position=\"0 -0.52 0\" material=\"color: #1e293b; metalness: 0.85; roughness: 0.2\"></a-cylinder>\r\n            <a-cylinder radius=\"0.052\" height=\"1.10\" position=\"0 0.02 0\" material=\"color: #94a3b8; metalness: 0.9; roughness: 0.15\"></a-cylinder>\r\n            <a-sphere radius=\"0.085\" position=\"0 0.58 0\" material=\"color: #38bdf8; metalness: 0.85; roughness: 0.18\"></a-sphere>\r\n            <a-entity position=\"0 0.58 0\" animation=\"property: rotation; from: 0 0 -10; to: 0 0 10; dir: alternate; dur: 1850; loop: true; easing: easeInOutSine\">\r\n                <a-cylinder radius=\"0.026\" height=\"1.24\" rotation=\"0 0 90\" material=\"color: #38bdf8; metalness: 0.85; roughness: 0.2\"></a-cylinder>\r\n                <a-cylinder radius=\"0.012\" height=\"0.44\" position=\"-0.58 -0.22 0\" material=\"color: #e2e8f0; metalness: 0.8\"></a-cylinder>\r\n                <a-cylinder radius=\"0.20\" height=\"0.04\" position=\"-0.58 -0.44 0\" material=\"color: #10b981; metalness: 0.75; roughness: 0.2\"></a-cylinder>\r\n                <a-dodecahedron radius=\"0.11\" position=\"-0.58 -0.33 0\" material=\"color: #10b981; metalness: 0.65; roughness: 0.2; emissive: #10b981; emissiveIntensity: 0.08\"></a-dodecahedron>\r\n                <a-cylinder radius=\"0.012\" height=\"0.44\" position=\"0.58 -0.22 0\" material=\"color: #e2e8f0; metalness: 0.8\"></a-cylinder>\r\n                <a-cylinder radius=\"0.20\" height=\"0.04\" position=\"0.58 -0.44 0\" material=\"color: #fbbf24; metalness: 0.75; roughness: 0.2\"></a-cylinder>\r\n                <a-octahedron radius=\"0.12\" position=\"0.58 -0.32 0\" material=\"color: #fbbf24; metalness: 0.65; roughness: 0.2; emissive: #fbbf24; emissiveIntensity: 0.08\"></a-octahedron>\r\n            </a-entity>\r\n        </a-entity>\r\n<a-entity position=\"0 -1.04 1.16\">\r\n            <a-box width=\"0.46\" height=\"0.100\" depth=\"0.34\" position=\"-1.20 0.050 0\" material=\"color: #10b981; metalness: 0.8; roughness: 0.2; emissive: #10b981; emissiveIntensity: 0.07\"></a-box>\r\n            <a-box width=\"0.46\" height=\"0.175\" depth=\"0.34\" position=\"-0.60 0.087 0\" material=\"color: #38bdf8; metalness: 0.8; roughness: 0.2; emissive: #38bdf8; emissiveIntensity: 0.07\"></a-box>\r\n            <a-box width=\"0.46\" height=\"0.250\" depth=\"0.34\" position=\"0.00 0.125 0\" material=\"color: #fbbf24; metalness: 0.8; roughness: 0.2; emissive: #fbbf24; emissiveIntensity: 0.07\"></a-box>\r\n            <a-box width=\"0.46\" height=\"0.325\" depth=\"0.34\" position=\"0.60 0.163 0\" material=\"color: #f43f5e; metalness: 0.8; roughness: 0.2; emissive: #f43f5e; emissiveIntensity: 0.07\"></a-box>\r\n            <a-box width=\"0.46\" height=\"0.400\" depth=\"0.34\" position=\"1.20 0.200 0\" material=\"color: #10b981; metalness: 0.8; roughness: 0.2; emissive: #10b981; emissiveIntensity: 0.07\"></a-box>\r\n            <a-sphere radius=\"0.085\" position=\"-1.20 0.24 0\" material=\"color: #ffffff; metalness: 0.6; roughness: 0.15; emissive: #38bdf8; emissiveIntensity: 0.11\"\r\n                animation=\"property: position; from: -1.20 0.22 0; to: 1.20 0.52 0; dir: alternate; dur: 3200; loop: true; easing: easeInOutSine\"></a-sphere>\r\n        </a-entity>\r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (12 bloque(s) de información):\r\n     [1] \"El Método Científico\"\r\n     [2] \"Definición\"\r\n     [3] \"Fundamento Epistemológico\"\r\n     [4] \"Procedimiento riguroso, lógico y reproducible que\"\r\n     [5] \"La ciencia no asume verdades absolutas; procesa\"\r\n     [6] \"utiliza la ciencia para formular preguntas,\"\r\n     [7] \"la realidad a través del contraste empírico y el\"\r\n     [8] \"contrastar hipótesis y generar conocimiento válido\"\r\n     [9] \"análisis racional.\"\r\n     [10] \"(Bunge, 2014).\"\r\n     [11] \"Propósito\"\r\n     [12] \"Explicar, predecir y transformar fenómenos naturales y sociales con validez comprobable.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"El Método Científico\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 4\")\r\n   • Área / Clasificación disciplinar: Ciencia, Investigación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"El Método Científico\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Procedimiento riguroso, lógico y reproducible que Organiza su contenido en torno a: Definición, Fundamento Epistemológico, análisis racional., (Bunge, 2014)..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Metodo • Cientifico • Definicion • Fundamento\r\n   1. Explicación central: Procedimiento riguroso, lógico y reproducible que\r\n   2. Explicación central: La ciencia no asume verdades absolutas; procesa\r\n   3. Explicación central: utiliza la ciencia para formular preguntas,\r\n   4. Explicación central: la realidad a través del contraste empírico y el\r\n   5. Explicación central: contrastar hipótesis y generar conocimiento válido\r\n   6. Explicación central: Explicar, predecir y transformar fenómenos naturales y sociales con validez comprobable.\r\n   7. Sección / Eje temático: Definición\r\n\r\n🎬 4. ANIMACIÓN 3D (JAVA 21 + PYTHON 3.11) BASADA EN ESTE TEXTO E INFORMACIÓN\r\n   • Objeto Protagonista 3D (Hero Object): Planetario Conceptual de Síntesis con Libro Holográfico y Cristales (hero_planetario_conocimiento)\r\n   • Elementos Secundarios 3D vinculados al tema: sec_plataformas_escalonadas, sec_anillos_atomicos, sec_nodos_conectores_orbitales\r\n   • Coreografía y movimiento: Microscopio Articulado, Matraces con Burbujas y Enlaces Moleculares (Capas de Profundidad Z sobre Plataforma)\r\n   • Calibración Java 21 + Python 3.11: Cinemática de 64 bits libre de colisiones basada en los 12 bloques informativos extraídos del texto.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 712 × 399 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (77%), Gris Pizarra (9%), Azul Celeste / Cian (3%), Azul Marino Institucional (2%)",
+      "analisisSistema": "📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (12 bloque(s) de información):\r\n     [1] \"El Método Científico\"\r\n     [2] \"Definición\"\r\n     [3] \"Fundamento Epistemológico\"\r\n     [4] \"Procedimiento riguroso, lógico y reproducible que\"\r\n     [5] \"La ciencia no asume verdades absolutas; procesa\"\r\n     [6] \"utiliza la ciencia para formular preguntas,\"\r\n     [7] \"la realidad a través del contraste empírico y el\"\r\n     [8] \"contrastar hipótesis y generar conocimiento válido\"\r\n     [9] \"análisis racional.\"\r\n     [10] \"(Bunge, 2014).\"\r\n     [11] \"Propósito\"\r\n     [12] \"Explicar, predecir y transformar fenómenos naturales y sociales con validez comprobable.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"El Método Científico\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 4\")\r\n   • Área / Clasificación disciplinar: Ciencia, Investigación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"El Método Científico\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Procedimiento riguroso, lógico y reproducible que Organiza su contenido en torno a: Definición, Fundamento Epistemológico, análisis racional., (Bunge, 2014)..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Metodo • Cientifico • Definicion • Fundamento\r\n   1. Explicación central: Procedimiento riguroso, lógico y reproducible que\r\n   2. Explicación central: La ciencia no asume verdades absolutas; procesa\r\n   3. Explicación central: utiliza la ciencia para formular preguntas,\r\n   4. Explicación central: la realidad a través del contraste empírico y el\r\n   5. Explicación central: contrastar hipótesis y generar conocimiento válido\r\n   6. Explicación central: Explicar, predecir y transformar fenómenos naturales y sociales con validez comprobable.\r\n   7. Sección / Eje temático: Definición\r\n\r\n🎬 4. ANIMACIÓN 3D (JAVA 21 + PYTHON 3.11) BASADA EN ESTE TEXTO E INFORMACIÓN\r\n   • Objeto Protagonista 3D (Hero Object): Planetario Conceptual de Síntesis con Libro Holográfico y Cristales (hero_planetario_conocimiento)\r\n   • Elementos Secundarios 3D vinculados al tema: sec_plataformas_escalonadas, sec_anillos_atomicos, sec_nodos_conectores_orbitales\r\n   • Coreografía y movimiento: Microscopio Articulado, Matraces con Burbujas y Enlaces Moleculares (Capas de Profundidad Z sobre Plataforma)\r\n   • Calibración Java 21 + Python 3.11: Cinemática de 64 bits libre de colisiones basada en los 12 bloques informativos extraídos del texto.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 712 × 399 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (77%), Gris Pizarra (9%), Azul Celeste / Cian (3%), Azul Marino Institucional (2%)",
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_4.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_4.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "30/11/26, 1:55 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "30/11/26, 1:55 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

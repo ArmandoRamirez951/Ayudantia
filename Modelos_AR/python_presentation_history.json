@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "1796063362593",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 3",
-    "targetIndex": 2,
-    "arquetipoId": "arq_6_comparativo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_arquitectura_estrategica",
-    "secundariosClave": "sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
-    "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|escalera_diagonal_3d|easeInOutQuad|pal_cian_esmeralda|hero_arquitectura_estrategica|sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
-    "timestamp": 1796073600
-  },
-  {
     "idDiapositiva": "1",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología",
     "nombreDiapositiva": "diapositiva1",
@@ -46,5 +30,37 @@
     "secundariosClave": "sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
     "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_oro_azul_uabc|hero_acelerador_atomico_lab|sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
     "timestamp": 1796073598
+  },
+  {
+    "idDiapositiva": "1796063362593",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 3",
+    "targetIndex": 2,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|escalera_diagonal_3d|easeInOutQuad|pal_cian_esmeralda|hero_arquitectura_estrategica|sec_plataformas_escalonadas+sec_nodos_conectores_orbitales+sec_ondas_armonicas",
+    "timestamp": 1796073600
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de Metodología_Actualizada__diapositiva 4",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 4",
+    "targetIndex": 3,
+    "arquetipoId": "arq_5_espiral",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_nucleo_procesador_ia",
+    "secundariosClave": "sec_paquetes_datos_rutas+sec_nodos_satelite_red+sec_ondas_escaneo_radar",
+    "firma": "arq_5_espiral|conceptos_definiciones|ascenso_vertical_progresivo|arco_panoramico|easeOutBack|pal_esmeralda_solar|hero_nucleo_procesador_ia|sec_paquetes_datos_rutas+sec_nodos_satelite_red+sec_ondas_escaneo_radar",
+    "timestamp": 1796075729
   }
 ]
