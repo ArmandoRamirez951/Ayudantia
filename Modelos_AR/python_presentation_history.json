@@ -1,5 +1,20 @@
 [
   {
+    "idDiapositiva": "1796075741827",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 4",
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "elem_tech_esfera_particulas",
+    "secundariosClave": "zona_relieve_frontal_bajo",
+    "firma": "arq_7_multicapa_z|procesos_secuencias|ejes_opuestos_alternados|escalera_diagonal_3d|easeInOutQuad|pal_esmeralda_solar|elem_tech_esfera_particulas|zona_relieve_frontal_bajo",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología",
     "nombreDiapositiva": "diapositiva1",
@@ -62,5 +77,21 @@
     "secundariosClave": "sec_paquetes_datos_rutas+sec_nodos_satelite_red+sec_ondas_escaneo_radar",
     "firma": "arq_5_espiral|conceptos_definiciones|ascenso_vertical_progresivo|arco_panoramico|easeOutBack|pal_esmeralda_solar|hero_nucleo_procesador_ia|sec_paquetes_datos_rutas+sec_nodos_satelite_red+sec_ondas_escaneo_radar",
     "timestamp": 1796075729
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de Metodología_Actualizada__diapositiva 5",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 5",
+    "targetIndex": 4,
+    "arquetipoId": "arq_1_cyber",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_boveda_auditoria_normativa",
+    "secundariosClave": "sec_balanza_activos+sec_barreras_concentricas+sec_candado_nodo_protegido",
+    "firma": "arq_1_cyber|conceptos_definiciones|cascada_lateral_stagger|columnas_opuestas_duales|easeInOutQuad|pal_indigo_aurora|hero_boveda_auditoria_normativa|sec_balanza_activos+sec_barreras_concentricas+sec_candado_nodo_protegido",
+    "timestamp": 1796084049
   }
 ]
