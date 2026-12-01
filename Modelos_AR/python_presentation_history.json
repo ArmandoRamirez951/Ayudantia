@@ -15,6 +15,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796084069386",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 5",
+    "arquetipoId": "arq_1_cyber",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_boveda_auditoria_normativa",
+    "secundariosClave": "sec_balanza_activos+sec_barreras_concentricas+sec_candado_nodo_protegido",
+    "firma": "arq_1_cyber|conceptos_definiciones|cascada_lateral_stagger|columnas_opuestas_duales|easeInOutQuad|pal_indigo_aurora|hero_boveda_auditoria_normativa|sec_balanza_activos+sec_barreras_concentricas+sec_candado_nodo_protegido",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología",
     "nombreDiapositiva": "diapositiva1",
@@ -29,22 +44,6 @@
     "secundariosClave": "sec_molecula_enlazada+sec_anillos_atomicos+sec_matraces_burbujas",
     "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutSine|pal_purpura_neon|hero_microscopio_articulado|sec_molecula_enlazada+sec_anillos_atomicos+sec_matraces_burbujas",
     "timestamp": 1796073594
-  },
-  {
-    "idDiapositiva": "1795739676516",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 2",
-    "targetIndex": 1,
-    "arquetipoId": "arq_3_aula",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "orbita_radial_expansiva",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_acelerador_atomico_lab",
-    "secundariosClave": "sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
-    "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_oro_azul_uabc|hero_acelerador_atomico_lab|sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
-    "timestamp": 1796073598
   },
   {
     "idDiapositiva": "1796063362593",
@@ -93,5 +92,21 @@
     "secundariosClave": "sec_balanza_activos+sec_barreras_concentricas+sec_candado_nodo_protegido",
     "firma": "arq_1_cyber|conceptos_definiciones|cascada_lateral_stagger|columnas_opuestas_duales|easeInOutQuad|pal_indigo_aurora|hero_boveda_auditoria_normativa|sec_balanza_activos+sec_barreras_concentricas+sec_candado_nodo_protegido",
     "timestamp": 1796084049
+  },
+  {
+    "idDiapositiva": "1795739676516",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 2",
+    "targetIndex": 1,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_celda_manufactura_robotica",
+    "secundariosClave": "sec_brazo_articulado+sec_turbina_sincronica+sec_linea_flujo_bloques",
+    "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|diamante_orbital|easeInOutCubic|pal_oro_azul_uabc|hero_celda_manufactura_robotica|sec_brazo_articulado+sec_turbina_sincronica+sec_linea_flujo_bloques",
+    "timestamp": 1796084141
   }
 ]
