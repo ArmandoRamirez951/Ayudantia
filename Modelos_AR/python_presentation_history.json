@@ -80,22 +80,6 @@
     "timestamp": 1796101125
   },
   {
-    "idDiapositiva": "1796085104551",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 10",
-    "targetIndex": 9,
-    "arquetipoId": "arq_4_observatorio",
-    "modoCoreografia": "comparativas_listas",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_columnas_comparativas",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_4_observatorio|comparativas_listas|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_columnas_comparativas|solo_idea_principal",
-    "timestamp": 1796102178
-  },
-  {
     "idDiapositiva": "Metodologia__Fases del Metodo Cientifico",
     "nombrePresentacion": "Metodologia",
     "nombreDiapositiva": "Fases del Metodo Cientifico",
@@ -270,5 +254,37 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_0_lab|procesos_secuencias|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutCubic|pal_coral_cobalto|hero_escalera_etapas|solo_idea_principal",
     "timestamp": 1796102169
+  },
+  {
+    "idDiapositiva": "1796085104551",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 10",
+    "targetIndex": 9,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_columnas_comparativas",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|comparativas_listas|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_columnas_comparativas|solo_idea_principal",
+    "timestamp": 1796102178
+  },
+  {
+    "idDiapositiva": "Metodologia__Caracteristicas del Metodo",
+    "nombrePresentacion": "Metodologia",
+    "nombreDiapositiva": "Caracteristicas del Metodo",
+    "targetIndex": 6,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutCubic|pal_purpura_neon|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1796102205
   }
 ]
