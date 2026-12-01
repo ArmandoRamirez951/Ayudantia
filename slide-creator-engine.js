@@ -2448,43 +2448,51 @@
             material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.5; opacity: 0.88; transparent: true"
             animation="property: position; from: 0 -0.52 0.18; to: 0 0.52 0.18; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine"></a-box>`;
         }
-        // 5. CIENCIA E INVESTIGACIÓN (Microscopio Óptico Articulado + Matraz + Tubos de Ensayo)
+        // 5. CIENCIA E INVESTIGACIÓN (Microscopio Binocular Articulado + Matraz + Libreta + Tubos de Ensayo)
         else if (elem.subtipo === 'atomo_molecular') {
             geometriaTematicaHtml = `
-        <a-box width="2.35" height="0.10" depth="1.10" position="0 -0.70 0" material="color: ${pal.badgeBg}; metalness: 0.85"></a-box>
+        <a-box width="2.45" height="0.10" depth="1.18" position="0 -0.70 0" material="color: ${pal.badgeBg}; metalness: 0.85"></a-box>
         <a-box width="0.96" height="0.10" depth="0.72" position="0 -0.58 0" material="color: #1e293b; metalness: 0.88"></a-box>
         <a-box width="0.17" height="1.24" depth="0.20" position="-0.32 0.02 -0.06" rotation="0 0 -12" material="color: #334155; metalness: 0.85"></a-box>
         <a-cylinder radius="0.09" height="0.38" position="-0.36 0.20 -0.06" rotation="90 0 0" material="color: ${pal.acento}"
-            animation="property: rotation; from: 90 0 0; to: 90 360 0; dur: 3600; loop: true; easing: linear"></a-cylinder>
+            animation="property: rotation; from: 90 0 0; to: 90 360 0; dur: 2200; loop: true; easing: linear"></a-cylinder>
         <a-entity position="0.06 -0.10 0.04"
-            animation="property: position; from: 0.06 -0.18 0.04; to: 0.06 0.02 0.04; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: ${ritmo.id}">
+            animation="property: position; from: 0.06 -0.22 0.04; to: 0.06 0.06 0.04; dir: alternate; dur: 1200; loop: true; easing: ${ritmo.id}">
             <a-box width="0.78" height="0.055" depth="0.62" material="color: #0f172a; metalness: 0.9"></a-box>
             <a-box width="0.46" height="0.022" depth="0.22" position="0 0.04 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.1"></a-box>
         </a-entity>
         <a-entity position="0.08 0.52 0.04"
-            animation="property: position; from: 0.08 0.58 0.04; to: 0.08 0.44 0.04; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: ${ritmo.id}">
+            animation="property: position; from: 0.08 0.64 0.04; to: 0.08 0.44 0.04; dir: alternate; dur: 1200; loop: true; easing: ${ritmo.id}">
             <a-cylinder radius="0.13" height="0.58" rotation="0 0 -18" position="-0.05 0.22 0" material="color: #1e293b; metalness: 0.85"></a-cylinder>
+            <a-entity position="0.02 -0.08 0" animation="property: rotation; to: 0 360 0; dur: 3000; loop: true; easing: linear">
+                <a-cylinder radius="0.20" height="0.07" material="color: #475569"></a-cylinder>
+                <a-cylinder radius="0.045" height="0.24" position="0.11 -0.14 0" material="color: ${pal.primario}"></a-cylinder>
+                <a-cylinder radius="0.045" height="0.28" position="-0.09 -0.15 0.08" material="color: ${pal.acento}"></a-cylinder>
+            </a-entity>
             <a-cone radius-bottom="0.18" radius-top="0.03" height="0.50" position="0.02 -0.34 0"
-                material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1; opacity: 0.30; transparent: true; side: double"></a-cone>
+                material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1; opacity: 0.32; transparent: true; side: double"></a-cone>
         </a-entity>
-        <a-entity position="-0.82 -0.36 0.14">
+        <a-entity position="-0.86 -0.36 0.14" animation="property: rotation; from: 0 0 -9; to: 0 0 9; dir: alternate; dur: 1300; loop: true">
             <a-cone radius-bottom="0.24" radius-top="0.07" height="0.38" position="0 -0.08 0" material="color: #cbd5e1; opacity: 0.44; transparent: true"></a-cone>
             <a-cone radius-bottom="0.20" radius-top="0.12" height="0.18" position="0 -0.16 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1"></a-cone>
         </a-entity>
-        <a-entity position="0.82 -0.42 0.10">
-            <a-box width="0.52" height="0.04" depth="0.22" position="0 -0.18 0" material="color: #334155"></a-box>
-            <a-cylinder radius="0.045" height="0.44" position="-0.14 0.04 0" material="color: ${pal.primario}"></a-cylinder>
-            <a-cylinder radius="0.045" height="0.44" position="0 0.04 0" material="color: ${pal.acento}"></a-cylinder>
-            <a-cylinder radius="0.045" height="0.44" position="0.14 0.04 0" material="color: ${pal.contraste}"></a-cylinder>
+        <a-entity position="0.86 -0.42 0.10">
+            <a-box width="0.54" height="0.04" depth="0.22" position="0 -0.18 0" material="color: #334155"></a-box>
+            <a-cylinder radius="0.045" height="0.46" position="-0.14 0.04 0" material="color: ${pal.primario}"
+                animation="property: position; from: -0.14 0.00 0; to: -0.14 0.18 0; dir: alternate; dur: 1050; delay: 0; loop: true"></a-cylinder>
+            <a-cylinder radius="0.045" height="0.46" position="0 0.04 0" material="color: ${pal.acento}"
+                animation="property: position; from: 0 0.00 0; to: 0 0.20 0; dir: alternate; dur: 1050; delay: 220; loop: true"></a-cylinder>
+            <a-cylinder radius="0.045" height="0.46" position="0.14 0.04 0" material="color: ${pal.contraste}"
+                animation="property: position; from: 0.14 0.00 0; to: 0.14 0.17 0; dir: alternate; dur: 1050; delay: 440; loop: true"></a-cylinder>
         </a-entity>`;
         }
-        // 6. EDUCACIÓN, MARCO CONCEPTUAL O FUNDAMENTOS (Libro Académico Abierto con Renglones, Libros y Pluma)
+        // 6. EDUCACIÓN, MARCO CONCEPTUAL O FUNDAMENTOS (Libro Abierto con Hoja Pasando, Barras, Pila de Libros y Pluma)
         else {
             geometriaTematicaHtml = `
-        <a-box width="2.20" height="0.11" depth="0.92" position="0 -0.66 0" material="color: ${pal.badgeBg}; metalness: 0.88"></a-box>
+        <a-box width="2.30" height="0.11" depth="0.98" position="0 -0.66 0" material="color: ${pal.badgeBg}; metalness: 0.88"></a-box>
         <a-cylinder radius="0.11" height="0.46" position="0 -0.38 -0.06" material="color: #334155; metalness: 0.88"></a-cylinder>
-        <a-entity position="0 0.06 0.04" rotation="24 0 0"
-            animation="property: rotation; from: 22 -5 0; to: 26 5 0; dir: alternate; dur: 2200; loop: true; easing: easeInOutSine">
+        <a-entity position="0 0.08 0.04" rotation="24 0 0"
+            animation="property: rotation; from: 19 -12 0; to: 27 12 0; dir: alternate; dur: 1650; loop: true; easing: easeInOutSine">
             <a-cylinder radius="0.075" height="1.04" rotation="90 0 0" position="0 -0.04 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.0"></a-cylinder>
             <a-entity position="-0.44 0.04 0" rotation="0 0 -14">
                 <a-box width="0.86" height="0.09" depth="0.96" material="color: #f8fafc"></a-box>
@@ -2492,21 +2500,30 @@
                 <a-box width="0.62" height="0.015" depth="0.05" position="0 0.06 0" material="color: #64748b"></a-box>
                 <a-box width="0.54" height="0.015" depth="0.05" position="0 0.06 0.20" material="color: #64748b"></a-box>
             </a-entity>
+            <a-entity position="0 0.08 0"
+                animation="property: rotation; from: 0 0 14; to: 0 0 166; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine">
+                <a-box width="0.76" height="0.02" depth="0.90" position="0.38 0.02 0" material="color: #ffffff"></a-box>
+            </a-entity>
             <a-entity position="0.44 0.04 0" rotation="0 0 14">
                 <a-box width="0.86" height="0.09" depth="0.96" material="color: #f8fafc"></a-box>
-                <a-box width="0.12" height="0.03" depth="0.22" position="-0.18 0.07 0.10" material="color: ${pal.secundario}"></a-box>
-                <a-box width="0.12" height="0.03" depth="0.34" position="0.00 0.07 0.04" material="color: ${pal.primario}"></a-box>
-                <a-box width="0.12" height="0.03" depth="0.46" position="0.18 0.07 -0.02" material="color: ${pal.acento}"></a-box>
+                <a-box width="0.12" height="0.035" depth="0.22" position="-0.18 0.07 0.10" material="color: ${pal.secundario}"
+                    animation="property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; loop: true"></a-box>
+                <a-box width="0.12" height="0.035" depth="0.34" position="0.00 0.07 0.04" material="color: ${pal.primario}"
+                    animation="property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; delay: 200; loop: true"></a-box>
+                <a-box width="0.12" height="0.035" depth="0.46" position="0.18 0.07 -0.02" material="color: ${pal.acento}"
+                    animation="property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; delay: 400; loop: true"></a-box>
             </a-entity>
             <a-box width="0.07" height="0.04" depth="1.10" position="0 0.11 0.04" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"></a-box>
         </a-entity>
-        <a-entity position="-0.80 -0.50 0.14" rotation="0 14 0">
+        <a-entity position="-0.84 -0.50 0.14" rotation="0 14 0">
             <a-box width="0.44" height="0.10" depth="0.56" material="color: ${pal.secundario}"></a-box>
-            <a-box width="0.40" height="0.09" depth="0.50" position="0.02 0.10 0" rotation="0 -8 0" material="color: ${pal.acento}"></a-box>
+            <a-box width="0.40" height="0.09" depth="0.50" position="0.02 0.10 0" rotation="0 -8 0" material="color: ${pal.acento}"
+                animation="property: position; from: -0.02 0.10 0; to: 0.06 0.14 0; dir: alternate; dur: 1200; loop: true"></a-box>
         </a-entity>
-        <a-entity position="0.80 -0.44 0.14">
+        <a-entity position="0.84 -0.44 0.14">
             <a-cylinder radius="0.11" height="0.30" material="color: #334155"></a-cylinder>
-            <a-cylinder radius="0.026" height="0.46" position="-0.02 0.14 0" rotation="0 0 12" material="color: ${pal.acento}"></a-cylinder>
+            <a-cylinder radius="0.026" height="0.46" position="-0.02 0.14 0" rotation="0 0 12" material="color: ${pal.acento}"
+                animation="property: rotation; from: 0 0 6; to: 0 0 20; dir: alternate; dur: 900; loop: true"></a-cylinder>
         </a-entity>`;
         }
 
@@ -2517,7 +2534,8 @@
         data-visual-zone="centro_idea_principal"
         position="0 ${py} 0.35"
         scale="${escala}"
-        animation="property: position; from: 0 ${(py - 0.06).toFixed(2)} 0.35; to: 0 ${(py + 0.08).toFixed(2)} 0.35; dir: alternate; dur: 2250; loop: true; easing: easeInOutSine">
+        animation="property: position; from: 0 ${(py - 0.12).toFixed(2)} 0.35; to: 0 ${(py + 0.14).toFixed(2)} 0.35; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine"
+        animation__rot="property: rotation; from: 0 -12 0; to: 0 12 0; dir: alternate; dur: 2600; loop: true; easing: easeInOutSine">
         ${geometriaTematicaHtml}
     </a-entity>`;
     }

@@ -64,22 +64,6 @@
     "timestamp": 1796084472
   },
   {
-    "idDiapositiva": "1796085104551",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 10",
-    "targetIndex": 9,
-    "arquetipoId": "arq_4_observatorio",
-    "modoCoreografia": "comparativas_listas",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_columnas_comparativas",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_4_observatorio|comparativas_listas|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_columnas_comparativas|solo_idea_principal",
-    "timestamp": 1796101650
-  },
-  {
     "idDiapositiva": "Metodologia__Metodo cientifico",
     "nombrePresentacion": "Metodologia",
     "nombreDiapositiva": "Metodo cientifico",
@@ -96,20 +80,52 @@
     "timestamp": 1796101125
   },
   {
+    "idDiapositiva": "1796085104551",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 10",
+    "targetIndex": 9,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_columnas_comparativas",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|comparativas_listas|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_columnas_comparativas|solo_idea_principal",
+    "timestamp": 1796102178
+  },
+  {
+    "idDiapositiva": "Metodologia__Fases del Metodo Cientifico",
+    "nombrePresentacion": "Metodologia",
+    "nombreDiapositiva": "Fases del Metodo Cientifico",
+    "targetIndex": 4,
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_microscopio_articulado",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutQuad|pal_coral_cobalto|hero_microscopio_articulado|solo_idea_principal",
+    "timestamp": 1796101677
+  },
+  {
     "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 11",
     "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
     "nombreDiapositiva": "diapositiva 11",
     "targetIndex": 10,
-    "arquetipoId": "arq_2_ejecutivo",
+    "arquetipoId": "arq_3_aula",
     "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_oro_azul_uabc",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_esmeralda_solar",
     "elementoVisualId": "hero_libro_academico_abierto",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|easeInOutCubic|pal_oro_azul_uabc|hero_libro_academico_abierto|solo_idea_principal",
-    "timestamp": 1796101338
+    "firma": "arq_3_aula|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_esmeralda_solar|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796101765
   },
   {
     "idDiapositiva": "1",
@@ -120,12 +136,12 @@
     "modoCoreografia": "conceptos_definiciones",
     "direccionEntrada": "ascenso_vertical_progresivo",
     "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_indigo_aurora",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_oro_azul_uabc",
     "elementoVisualId": "hero_arquitectura_estrategica",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal",
-    "timestamp": 1796101578
+    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeOutBack|pal_oro_azul_uabc|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1796102086
   },
   {
     "idDiapositiva": "1795739676516",
@@ -141,7 +157,7 @@
     "elementoVisualId": "hero_escalera_etapas",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_0_lab|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|linear|pal_oro_azul_uabc|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1796101589
+    "timestamp": 1796102100
   },
   {
     "idDiapositiva": "1796063362593",
@@ -157,14 +173,14 @@
     "elementoVisualId": "hero_escalera_etapas",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_4_observatorio|procesos_secuencias|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutCubic|pal_purpura_neon|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1796101596
+    "timestamp": 1796102111
   },
   {
     "idDiapositiva": "1796075741827",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 4",
     "targetIndex": 3,
-    "arquetipoId": "arq_7_multicapa_z",
+    "arquetipoId": "arq_3_aula",
     "modoCoreografia": "procesos_secuencias",
     "direccionEntrada": "eje_z_profundidad",
     "disposicionEspacial": "arco_panoramico",
@@ -172,15 +188,15 @@
     "paletaId": "pal_cian_esmeralda",
     "elementoVisualId": "hero_escalera_etapas",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_7_multicapa_z|procesos_secuencias|eje_z_profundidad|arco_panoramico|easeInOutSine|pal_cian_esmeralda|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1796101604
+    "firma": "arq_3_aula|procesos_secuencias|eje_z_profundidad|arco_panoramico|easeInOutSine|pal_cian_esmeralda|hero_escalera_etapas|solo_idea_principal",
+    "timestamp": 1796102121
   },
   {
     "idDiapositiva": "1796084069386",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 5",
     "targetIndex": 4,
-    "arquetipoId": "arq_3_aula",
+    "arquetipoId": "arq_7_multicapa_z",
     "modoCoreografia": "conceptos_definiciones",
     "direccionEntrada": "cascada_lateral_stagger",
     "disposicionEspacial": "constelacion_multicapa_z",
@@ -188,8 +204,8 @@
     "paletaId": "pal_purpura_neon",
     "elementoVisualId": "hero_microscopio_articulado",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_3_aula|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_purpura_neon|hero_microscopio_articulado|solo_idea_principal",
-    "timestamp": 1796101612
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_purpura_neon|hero_microscopio_articulado|solo_idea_principal",
+    "timestamp": 1796102130
   },
   {
     "idDiapositiva": "1796084352028",
@@ -205,7 +221,7 @@
     "elementoVisualId": "hero_arquitectura_estrategica",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|diamante_orbital|easeOutBack|pal_esmeralda_solar|hero_arquitectura_estrategica|solo_idea_principal",
-    "timestamp": 1796101619
+    "timestamp": 1796102139
   },
   {
     "idDiapositiva": "1796084488794",
@@ -221,7 +237,7 @@
     "elementoVisualId": "hero_libro_academico_abierto",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|escalera_diagonal_3d|easeInOutCubic|pal_oro_azul_uabc|hero_libro_academico_abierto|solo_idea_principal",
-    "timestamp": 1796101626
+    "timestamp": 1796102149
   },
   {
     "idDiapositiva": "1796084743767",
@@ -237,7 +253,7 @@
     "elementoVisualId": "hero_balanza_comparativa",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_4_observatorio|comparativas_listas|orbita_radial_expansiva|constelacion_multicapa_z|easeOutBack|pal_cian_esmeralda|hero_balanza_comparativa|solo_idea_principal",
-    "timestamp": 1796101634
+    "timestamp": 1796102159
   },
   {
     "idDiapositiva": "1796084912628",
@@ -253,6 +269,6 @@
     "elementoVisualId": "hero_escalera_etapas",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_0_lab|procesos_secuencias|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutCubic|pal_coral_cobalto|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1796101640
+    "timestamp": 1796102169
   }
 ]
