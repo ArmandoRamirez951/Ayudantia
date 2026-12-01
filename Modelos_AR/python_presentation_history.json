@@ -102,14 +102,14 @@
     "targetIndex": 10,
     "arquetipoId": "arq_3_aula",
     "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "constelacion_multicapa_z",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "arco_panoramico",
     "patronMovimiento": "linear",
     "paletaId": "pal_esmeralda_solar",
     "elementoVisualId": "hero_libro_academico_abierto",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_3_aula|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_esmeralda_solar|hero_libro_academico_abierto|solo_idea_principal",
-    "timestamp": 1796101765
+    "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|arco_panoramico|linear|pal_esmeralda_solar|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796105543
   },
   {
     "idDiapositiva": "1",
