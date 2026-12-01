@@ -108,5 +108,21 @@
     "secundariosClave": "sec_brazo_articulado+sec_turbina_sincronica+sec_linea_flujo_bloques",
     "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|diamante_orbital|easeInOutCubic|pal_oro_azul_uabc|hero_celda_manufactura_robotica|sec_brazo_articulado+sec_turbina_sincronica+sec_linea_flujo_bloques",
     "timestamp": 1796084141
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de Metodología_Actualizada__diapositiva 6",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 6",
+    "targetIndex": 5,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_planetario_conocimiento",
+    "secundariosClave": "sec_anillos_atomicos+sec_nodos_conectores_orbitales+sec_plataformas_escalonadas",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|linear|pal_coral_cobalto|hero_planetario_conocimiento|sec_anillos_atomicos+sec_nodos_conectores_orbitales+sec_plataformas_escalonadas",
+    "timestamp": 1796084323
   }
 ]
