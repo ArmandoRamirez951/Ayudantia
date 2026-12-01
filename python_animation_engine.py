@@ -843,6 +843,20 @@ CATALOGO_HERO_OBJECTS = [
         "nombre": "Templete Conceptual 3D de 4 Pilares y Síntesis",
         "keywordsDirectas": ["pilares", "estrategia", "planeacion", "administracion", "organizacion", "principios", "objetivo general"],
         "secundariosCompatibles": []
+    },
+    {
+        "id": "hero_piramide_deductiva_inductiva",
+        "categoriaId": "estructura_pasos",
+        "nombre": "Pirámide Lógica Deductiva 3D (De lo General a lo Particular)",
+        "keywordsDirectas": ["razonado", "razonados", "general a lo particular", "particular a lo general", "deductivo", "inductivo", "estructura analitica", "silogismo", "premisa"],
+        "secundariosCompatibles": []
+    },
+    {
+        "id": "hero_matriz_descomposicion_cognitiva",
+        "categoriaId": "ciencia_investigacion",
+        "nombre": "Matriz Cognitiva 3D de Descomposición Analítica en Partes",
+        "keywordsDirectas": ["cognitivos", "cognitivo", "partes o elementos", "elementos constitutivos", "descomponer", "analitico", "sintetico", "problema en sus partes"],
+        "secundariosCompatibles": []
     }
 ]
 
@@ -2166,6 +2180,86 @@ def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valor
             <a-box width="0.28" height="0.04" depth="0.04" position="-0.04 -0.04 0.05" material="color: #e2e8f0"></a-box>
         </a-entity>"""
 
+    # 0H. PIRÁMIDE DEDUCTIVA-INDUCTIVA (De lo General a lo Particular — Métodos Razonados)
+    if hero_id == "hero_piramide_deductiva_inductiva":
+        return f"""
+        <!-- MODELO PRINCIPAL: PIRÁMIDE LÓGICA DEDUCTIVA (DE LO GENERAL A LO PARTICULAR) -->
+        <a-box width="2.45" height="0.10" depth="1.10" position="0 -0.68 0" material="color: {pal['badgeBg']}; metalness: 0.85"></a-box>
+        <!-- Bloque Superior: Principio GENERAL -->
+        <a-entity position="0 0.62 0"
+            animation="property: position; from: 0 0.56 0; to: 0 0.72 0; dir: alternate; dur: 1200; loop: true; easing: {easing}">
+            <a-box width="1.56" height="0.28" depth="0.54" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="1.32" height="0.06" depth="0.58" position="0 0.08 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"></a-box>
+            <a-box width="1.10" height="0.05" depth="0.58" position="0 -0.06 0" material="color: #ffffff"></a-box>
+        </a-entity>
+        <!-- Canalizador Lógico Intermedio con 3 Flechas Descendiendo hacia lo Particular -->
+        <a-cone radius-bottom="0.14" radius-top="0" height="0.26" position="-0.42 0.24 0" rotation="180 0 18"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
+            animation="property: position; from: -0.36 0.32 0; to: -0.52 0.14 0; dir: alternate; dur: 950; delay: 0; loop: true"></a-cone>
+        <a-cone radius-bottom="0.14" radius-top="0" height="0.26" position="0 0.24 0" rotation="180 0 0"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.2"
+            animation="property: position; from: 0 0.34 0; to: 0 0.14 0; dir: alternate; dur: 950; delay: 180; loop: true"></a-cone>
+        <a-cone radius-bottom="0.14" radius-top="0" height="0.26" position="0.42 0.24 0" rotation="180 0 -18"
+            material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.2"
+            animation="property: position; from: 0.36 0.32 0; to: 0.52 0.14 0; dir: alternate; dur: 950; delay: 360; loop: true"></a-cone>
+        <!-- Capa Intermedia: Estructura Analítica / Premisas -->
+        <a-box width="0.52" height="0.20" depth="0.34" position="-0.48 -0.06 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"
+            animation="property: scale; from: 0.94 0.94 0.94; to: 1.08 1.08 1.08; dir: alternate; dur: 1100; delay: 0; loop: true"></a-box>
+        <a-box width="0.52" height="0.20" depth="0.34" position="0.48 -0.06 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 0.95"
+            animation="property: scale; from: 0.94 0.94 0.94; to: 1.08 1.08 1.08; dir: alternate; dur: 1100; delay: 240; loop: true"></a-box>
+        <!-- 4 Casos PARTICULARES en la Base Desplegándose -->
+        <a-box width="0.34" height="0.26" depth="0.30" position="-0.84 -0.46 0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"
+            animation="property: position; from: -0.84 -0.50 0.12; to: -0.84 -0.36 0.20; dir: alternate; dur: 1050; delay: 0; loop: true"></a-box>
+        <a-box width="0.34" height="0.26" depth="0.30" position="-0.28 -0.46 0.12" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.0"
+            animation="property: position; from: -0.28 -0.50 0.12; to: -0.28 -0.36 0.20; dir: alternate; dur: 1050; delay: 160; loop: true"></a-box>
+        <a-box width="0.34" height="0.26" depth="0.30" position="0.28 -0.46 0.12" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.0"
+            animation="property: position; from: 0.28 -0.50 0.12; to: 0.28 -0.36 0.20; dir: alternate; dur: 1050; delay: 320; loop: true"></a-box>
+        <a-box width="0.34" height="0.26" depth="0.30" position="0.84 -0.46 0.12" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.0"
+            animation="property: position; from: 0.84 -0.50 0.12; to: 0.84 -0.36 0.20; dir: alternate; dur: 1050; delay: 480; loop: true"></a-box>"""
+
+    # 0I. MATRIZ COGNITIVA DE DESCOMPOSICIÓN EN PARTES (Métodos Cognitivos: Problema en sus partes constitutivas)
+    if hero_id == "hero_matriz_descomposicion_cognitiva":
+        return f"""
+        <!-- MODELO PRINCIPAL: MATRIZ COGNITIVA DE DESCOMPOSICIÓN DEL PROBLEMA EN SUS PARTES -->
+        <a-cylinder radius="1.28" height="0.10" segments-radial="8" position="0 -0.68 0" material="color: {pal['badgeBg']}; metalness: 0.85"></a-cylinder>
+        <!-- Núcleo Analítico Central Revelado al Descomponer el Problema -->
+        <a-entity position="0 0.08 0" animation="property: rotation; to: 0 360 0; dur: 3800; loop: true; easing: linear">
+            <a-cone radius-bottom="0.24" radius-top="0" segments-radial="4" height="0.34" position="0 0.17 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.25"></a-cone>
+            <a-cone radius-bottom="0.24" radius-top="0" segments-radial="4" height="0.34" position="0 -0.17 0" rotation="180 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.25"></a-cone>
+        </a-entity>
+        <!-- 8 Elementos Constitutivos del Problema Separándose y Re-ensamblándose -->
+        <a-entity position="0 0.08 0" animation="property: rotation; to: 0 360 0; dur: 7600; loop: true; easing: linear">
+            <a-box width="0.30" height="0.30" depth="0.30" position="-0.22 0.22 0.22" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"
+                animation="property: position; from: -0.18 0.18 0.18; to: -0.46 0.42 0.42; dir: alternate; dur: 1400; delay: 0; loop: true; easing: {easing}"></a-box>
+            <a-box width="0.30" height="0.30" depth="0.30" position="0.22 0.22 0.22" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.0"
+                animation="property: position; from: 0.18 0.18 0.18; to: 0.46 0.42 0.42; dir: alternate; dur: 1400; delay: 120; loop: true; easing: {easing}"></a-box>
+            <a-box width="0.30" height="0.30" depth="0.30" position="-0.22 0.22 -0.22" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.0"
+                animation="property: position; from: -0.18 0.18 -0.18; to: -0.46 0.42 -0.42; dir: alternate; dur: 1400; delay: 240; loop: true; easing: {easing}"></a-box>
+            <a-box width="0.30" height="0.30" depth="0.30" position="0.22 0.22 -0.22" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.0"
+                animation="property: position; from: 0.18 0.18 -0.18; to: 0.46 0.42 -0.42; dir: alternate; dur: 1400; delay: 360; loop: true; easing: {easing}"></a-box>
+            <a-box width="0.30" height="0.30" depth="0.30" position="-0.22 -0.22 0.22" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.0"
+                animation="property: position; from: -0.18 -0.18 0.18; to: -0.46 -0.38 0.42; dir: alternate; dur: 1400; delay: 480; loop: true; easing: {easing}"></a-box>
+            <a-box width="0.30" height="0.30" depth="0.30" position="0.22 -0.22 0.22" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.0"
+                animation="property: position; from: 0.18 -0.18 0.18; to: 0.46 -0.38 0.42; dir: alternate; dur: 1400; delay: 600; loop: true; easing: {easing}"></a-box>
+            <a-box width="0.30" height="0.30" depth="0.30" position="-0.22 -0.22 -0.22" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.0"
+                animation="property: position; from: -0.18 -0.18 -0.18; to: -0.46 -0.38 -0.42; dir: alternate; dur: 1400; delay: 720; loop: true; easing: {easing}"></a-box>
+            <a-box width="0.30" height="0.30" depth="0.30" position="0.22 -0.22 -0.22" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"
+                animation="property: position; from: 0.18 -0.18 -0.18; to: 0.46 -0.38 -0.42; dir: alternate; dur: 1400; delay: 840; loop: true; easing: {easing}"></a-box>
+        </a-entity>
+        <!-- Dos Escáneres Laterales Inspeccionando los Elementos Constitutivos -->
+        <a-entity position="-0.98 -0.28 0.18" rotation="0 28 0">
+            <a-box width="0.16" height="0.54" depth="0.16" material="color: #334155; metalness: 0.88"></a-box>
+            <a-cone radius-bottom="0.22" radius-top="0.04" height="0.46" position="0.26 0.20 0" rotation="0 0 -76"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1; opacity: 0.30; transparent: true; side: double"
+                animation="property: scale; from: 0.85 1 0.85; to: 1.18 1 1.18; dir: alternate; dur: 1000; loop: true"></a-cone>
+        </a-entity>
+        <a-entity position="0.98 -0.28 0.18" rotation="0 -28 0">
+            <a-box width="0.16" height="0.54" depth="0.16" material="color: #334155; metalness: 0.88"></a-box>
+            <a-cone radius-bottom="0.22" radius-top="0.04" height="0.46" position="-0.26 0.20 0" rotation="0 0 76"
+                material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1; opacity: 0.30; transparent: true; side: double"
+                animation="property: scale; from: 0.85 1 0.85; to: 1.18 1 1.18; dir: alternate; dur: 1000; delay: 300; loop: true"></a-cone>
+        </a-entity>"""
+
     # 1A. CIENCIA E INVESTIGACIÓN: Microscopio Binocular Articulado + Estación de Laboratorio Dinámica
     if hero_id == "hero_microscopio_articulado":
         return f"""
@@ -2976,8 +3070,28 @@ CATALOGO_MODULOS_IDEA_PRINCIPAL = [
     },
     {
         "id": "mod_matraz_pipeta_tecnica",
-        "nombre": "Matraz y Pipeta de Técnica Experimental",
-        "keywords": ["tecnica", "tecnicas", "recoleccion", "experimento", "experimentacion", "cientifico", "cientifica", "cientificas", "laboratorio", "reproducible", "riguroso", "rigurosas"]
+        "nombre": "Matraz y Pipeta de Laboratorio Experimental",
+        "keywords": ["experimento", "experimentacion", "laboratorio", "matraz", "quimica", "reproducible", "riguroso", "fases del metodo", "metodo cientifico"]
+    },
+    {
+        "id": "mod_grabadora_entrevista_cualitativa",
+        "nombre": "Consola de Entrevista y Ondas de Diálogo Cualitativo",
+        "keywords": ["cualitativo", "cualitativos", "entrevista", "significados", "interpretaciones", "palabras", "social", "flexibilidad", "profundizar"]
+    },
+    {
+        "id": "mod_indice_temario_escalonado",
+        "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+        "keywords": ["temario", "estructura", "bases", "epistemologicas", "metodicas", "operativas", "diseno", "unidad", "alcances"]
+    },
+    {
+        "id": "mod_red_categorias_emergentes",
+        "nombre": "Red de Categorías Teóricas Emergentes",
+        "keywords": ["emergen", "categorias", "teoricas", "perspectivas", "interactivamente", "circular", "enfoques", "tres grandes"]
+    },
+    {
+        "id": "mod_muestra_estadistica_matriz",
+        "nombre": "Matriz de Muestreo Poblacional y Probanza",
+        "keywords": ["muestreo", "probanza", "numericamente", "cuantitativo", "medirse", "generalizar", "estadistica", "objetiva"]
     },
     {
         "id": "mod_puente_integracion_mixta",
@@ -3167,6 +3281,73 @@ def construir_geometria_modulo_idea_principal(mod_id: str, pal: dict, patron: di
             <a-cone radius-bottom="0.042" radius-top="0.01" height="0.16" position="0 -0.30 0" rotation="180 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-cone>
         </a-entity>"""
 
+    if mod_id == "mod_grabadora_entrevista_cualitativa":
+        return f"""
+        <!-- MÓDULO IDEA PRINCIPAL: CONSOLA DE ENTREVISTA Y ONDAS DE DIÁLOGO CUALITATIVO -->
+        <a-box width="0.72" height="0.10" depth="0.46" position="0 -0.36 0" material="color: {pal['badgeBg']}; metalness: 0.85"></a-box>
+        <!-- Micrófono de Campo sobre Soporte -->
+        <a-cylinder radius="0.032" height="0.46" position="-0.22 -0.08 0" material="color: #cbd5e1"></a-cylinder>
+        <a-cylinder radius="0.085" height="0.22" segments-radial="8" position="-0.22 0.22 0" rotation="0 0 -18"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
+            animation="property: rotation; from: 0 0 -24; to: 0 0 -10; dir: alternate; dur: 1100; delay: {delay}; loop: true"></a-cylinder>
+        <!-- 5 Barras Ecualizadoras de Voz / Significados -->
+        <a-box width="0.065" height="0.22" depth="0.08" position="-0.02 -0.18 0.04" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"
+            animation="property: scale; from: 1 0.5 1; to: 1 1.6 1; dir: alternate; dur: 680; delay: {delay}; loop: true"></a-box>
+        <a-box width="0.065" height="0.34" depth="0.08" position="0.08 -0.12 0.04" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"
+            animation="property: scale; from: 1 0.5 1; to: 1 1.6 1; dir: alternate; dur: 680; delay: {delay + 120}; loop: true"></a-box>
+        <a-box width="0.065" height="0.44" depth="0.08" position="0.18 -0.07 0.04" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"
+            animation="property: scale; from: 1 0.5 1; to: 1 1.6 1; dir: alternate; dur: 680; delay: {delay + 240}; loop: true"></a-box>
+        <a-box width="0.065" height="0.28" depth="0.08" position="0.28 -0.15 0.04" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.1"
+            animation="property: scale; from: 1 0.5 1; to: 1 1.6 1; dir: alternate; dur: 680; delay: {delay + 360}; loop: true"></a-box>"""
+
+    if mod_id == "mod_indice_temario_escalonado":
+        return f"""
+        <!-- MÓDULO IDEA PRINCIPAL: ÍNDICE MODULAR DE TEMARIO Y BASES -->
+        <a-box width="0.08" height="0.82" depth="0.16" position="-0.32 0 0" material="color: #334155; metalness: 0.88"></a-box>
+        <a-box width="0.56" height="0.13" depth="0.12" position="0.02 0.28 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"
+            animation="property: position; from: -0.02 0.28 0; to: 0.14 0.28 0; dir: alternate; dur: 1050; delay: {delay}; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.56" height="0.13" depth="0.12" position="0.02 0.08 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.0"
+            animation="property: position; from: -0.02 0.08 0; to: 0.18 0.08 0; dir: alternate; dur: 1050; delay: {delay + 180}; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.56" height="0.13" depth="0.12" position="0.02 -0.12 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.05"
+            animation="property: position; from: -0.02 -0.12 0; to: 0.14 -0.12 0; dir: alternate; dur: 1050; delay: {delay + 360}; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.56" height="0.13" depth="0.12" position="0.02 -0.32 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.0"
+            animation="property: position; from: -0.02 -0.32 0; to: 0.18 -0.32 0; dir: alternate; dur: 1050; delay: {delay + 540}; loop: true; easing: {easing}"></a-box>"""
+
+    if mod_id == "mod_red_categorias_emergentes":
+        return f"""
+        <!-- MÓDULO IDEA PRINCIPAL: RED DE CATEGORÍAS TEÓRICAS EMERGENTES -->
+        <a-entity animation="property: rotation; to: 0 360 0; dur: 6000; loop: true; easing: linear">
+            <a-box width="0.62" height="0.045" depth="0.045" position="0 0 0" rotation="0 0 38" material="color: #cbd5e1"></a-box>
+            <a-box width="0.62" height="0.045" depth="0.045" position="0 0 0" rotation="0 0 -38" material="color: #cbd5e1"></a-box>
+            <a-cone radius-bottom="0.15" radius-top="0" segments-radial="4" height="0.26" position="-0.28 0.22 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"
+                animation="property: scale; from: 0.85 0.85 0.85; to: 1.22 1.22 1.22; dir: alternate; dur: 1000; delay: {delay}; loop: true"></a-cone>
+            <a-cone radius-bottom="0.15" radius-top="0" segments-radial="4" height="0.26" position="0.28 0.22 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"
+                animation="property: scale; from: 0.85 0.85 0.85; to: 1.22 1.22 1.22; dir: alternate; dur: 1000; delay: {delay + 200}; loop: true"></a-cone>
+            <a-cone radius-bottom="0.15" radius-top="0" segments-radial="4" height="0.26" position="-0.28 -0.22 0" rotation="180 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
+                animation="property: scale; from: 0.85 0.85 0.85; to: 1.22 1.22 1.22; dir: alternate; dur: 1000; delay: {delay + 400}; loop: true"></a-cone>
+            <a-cone radius-bottom="0.15" radius-top="0" segments-radial="4" height="0.26" position="0.28 -0.22 0" rotation="180 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.1"
+                animation="property: scale; from: 0.85 0.85 0.85; to: 1.22 1.22 1.22; dir: alternate; dur: 1000; delay: {delay + 600}; loop: true"></a-cone>
+        </a-entity>"""
+
+    if mod_id == "mod_muestra_estadistica_matriz":
+        return f"""
+        <!-- MÓDULO IDEA PRINCIPAL: MATRIZ DE MUESTREO POBLACIONAL Y PROBANZA -->
+        <a-box width="0.76" height="0.08" depth="0.76" position="0 -0.36 0" material="color: {pal['badgeBg']}; metalness: 0.85"></a-box>
+        <!-- Cuadrícula 3x3 con 4 Casos Seleccionados Elevándose -->
+        <a-box width="0.15" height="0.18" depth="0.15" position="-0.22 -0.22 -0.22" material="color: #475569"></a-box>
+        <a-box width="0.15" height="0.44" depth="0.15" position="0 -0.09 -0.22" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"
+            animation="property: position; from: 0 -0.18 -0.22; to: 0 0.04 -0.22; dir: alternate; dur: 1050; delay: {delay}; loop: true"></a-box>
+        <a-box width="0.15" height="0.18" depth="0.15" position="0.22 -0.22 -0.22" material="color: #475569"></a-box>
+        <a-box width="0.15" height="0.42" depth="0.15" position="-0.22 -0.10 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"
+            animation="property: position; from: -0.22 -0.18 0; to: -0.22 0.04 0; dir: alternate; dur: 1050; delay: {delay + 180}; loop: true"></a-box>
+        <a-box width="0.15" height="0.18" depth="0.15" position="0 -0.22 0" material="color: #475569"></a-box>
+        <a-box width="0.15" height="0.48" depth="0.15" position="0.22 -0.07 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"
+            animation="property: position; from: 0.22 -0.16 0; to: 0.22 0.08 0; dir: alternate; dur: 1050; delay: {delay + 360}; loop: true"></a-box>
+        <a-box width="0.15" height="0.18" depth="0.15" position="-0.22 -0.22 0.22" material="color: #475569"></a-box>
+        <a-box width="0.15" height="0.40" depth="0.15" position="0 -0.11 0.22" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.1"
+            animation="property: position; from: 0 -0.19 0.22; to: 0 0.02 0.22; dir: alternate; dur: 1050; delay: {delay + 540}; loop: true"></a-box>
+        <a-box width="0.15" height="0.18" depth="0.15" position="0.22 -0.22 0.22" material="color: #475569"></a-box>"""
+
     if mod_id == "mod_puente_integracion_mixta":
         return f"""
         <!-- MÓDULO IDEA PRINCIPAL: PUENTE ARTICULADO DE INTEGRACIÓN Y CONTRASTE -->
@@ -3327,6 +3508,49 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_p
 
     modulos_html = "\n".join(modulos_html_list)
 
+    # Conectores Arquitectónicos y Micro-Detalles de Escena Unificada (Cero anillos/esferas)
+    vals = semantica.get("valoresNumericos") or [48.0, 64.0, 78.0, 90.0]
+    h_ind_1 = round(0.14 + (vals[0] / 100.0) * 0.18, 3)
+    h_ind_2 = round(0.14 + (vals[1] / 100.0) * 0.18, 3)
+    h_ind_3 = round(0.14 + (vals[2] / 100.0) * 0.18, 3)
+    h_ind_4 = round(0.14 + (vals[3] / 100.0) * 0.18, 3)
+
+    conectores_escena_html = f"""
+        <!-- CONECTORES ARQUITECTÓNICOS DEL DIORAMA Y MICRO-DETALLES TEMÁTICOS -->
+        <a-entity class="ar-diorama-stage-connectors" position="0 -0.74 0">
+            <!-- Rieles luminosos enlazando el Modelo Principal con los Módulos de la Idea Principal -->
+            <a-box width="1.62" height="0.045" depth="0.09" position="-0.92 0 0.14" rotation="0 -8 0"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.95"></a-box>
+            <a-box width="1.62" height="0.045" depth="0.09" position="0.92 0 0.14" rotation="0 8 0"
+                material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"></a-box>
+            <!-- Flechas de Flujo Direccional Animadas sobre los Rieles -->
+            <a-cone radius-bottom="0.075" radius-top="0" height="0.16" position="-1.18 0.08 0.18" rotation="0 0 90"
+                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
+                animation="property: position; from: -0.78 0.08 0.12; to: -1.42 0.08 0.22; dir: alternate; dur: 1150; loop: true; easing: easeInOutSine"></a-cone>
+            <a-cone radius-bottom="0.075" radius-top="0" height="0.16" position="1.18 0.08 0.18" rotation="0 0 -90"
+                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
+                animation="property: position; from: 0.78 0.08 0.12; to: 1.42 0.08 0.22; dir: alternate; dur: 1150; loop: true; easing: easeInOutSine"></a-cone>
+            <!-- Atriles Frontales con Micro-Indicadores Dinámicos de la Idea Principal -->
+            <a-entity position="-0.88 0.06 0.68" rotation="0 16 0">
+                <a-box width="0.46" height="0.05" depth="0.22" position="0 -0.02 0" material="color: #1e293b; metalness: 0.88"></a-box>
+                <a-box width="0.08" height="{h_ind_1}" depth="0.08" position="-0.12 {round(h_ind_1 / 2.0, 3)} 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
+                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 0; loop: true"></a-box>
+                <a-box width="0.08" height="{h_ind_2}" depth="0.08" position="0.0 {round(h_ind_2 / 2.0, 3)} 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.05"
+                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 180; loop: true"></a-box>
+                <a-box width="0.08" height="{h_ind_3}" depth="0.08" position="0.12 {round(h_ind_3 / 2.0, 3)} 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
+                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 360; loop: true"></a-box>
+            </a-entity>
+            <a-entity position="0.88 0.06 0.68" rotation="0 -16 0">
+                <a-box width="0.46" height="0.05" depth="0.22" position="0 -0.02 0" material="color: #1e293b; metalness: 0.88"></a-box>
+                <a-box width="0.08" height="{h_ind_2}" depth="0.08" position="-0.12 {round(h_ind_2 / 2.0, 3)} 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.05"
+                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 120; loop: true"></a-box>
+                <a-box width="0.08" height="{h_ind_3}" depth="0.08" position="0.0 {round(h_ind_3 / 2.0, 3)} 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
+                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 300; loop: true"></a-box>
+                <a-box width="0.08" height="{h_ind_4}" depth="0.08" position="0.12 {round(h_ind_4 / 2.0, 3)} 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
+                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 480; loop: true"></a-box>
+            </a-entity>
+        </a-entity>"""
+
     escena_bruta = f"""
     <!-- MODELO 3D + 3 MÓDULOS TEMÁTICOS DIRECTOS DE LA IDEA PRINCIPAL ({hero['nombre']}) -->
     <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-main-idea"
@@ -3341,6 +3565,7 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_p
         animation__rot="property: rotation; from: 0 -10 0; to: 0 10 0; dir: alternate; dur: 2800; loop: true; easing: easeInOutSine">
         {hero_geom}
         {modulos_html}
+        {conectores_escena_html}
     </a-entity>"""
 
     return calibrar_materiales_pbr_realistas(escena_bruta)
