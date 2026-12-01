@@ -3039,6 +3039,8 @@ def generar_texturas_pbr_realistas_python() -> dict:
         return res
 
     try:
+        import io
+        import math
         os.makedirs(PYTHON_ASSETS_DIR, exist_ok=True)
         # 1. Aluminio / Acero Cepillado Realista (96x96)
         w, h = 96, 96
