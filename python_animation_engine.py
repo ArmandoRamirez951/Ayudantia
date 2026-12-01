@@ -3769,43 +3769,99 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_p
     java_cinematica = java_data.get("cinematicaExacta") if j_ok else None
 
     hx = 0.0
-    hy = -0.34 if es_portada else 0.06
+    hy = -0.30 if es_portada else 0.04
     hz = 0.35
-    escala_modelo = "1.28 1.28 1.28" if es_portada else "1.48 1.48 1.48"
+    escala_modelo = "1.28 1.28 1.28" if es_portada else "1.46 1.46 1.46"
 
     uid_hero = f"py_hero_{hero['id']}_{(semantica['seed'] % 9000) + 1000}"
-    hero_geom = construir_geometria_hero_object(hero["id"], pal, patron, semantica["valoresNumericos"], java_cinematica)
 
-    # 3 Módulos temáticos complementarios derivados 100% de la Idea Principal
+    # Cinemática multi-articulada y luces de estudio PBR calculadas en Java 21
+    j_pulse = int(java_cinematica.get("pulseDurMs", 1120)) if isinstance(java_cinematica, dict) else 1120
+    j_sweep = int(java_cinematica.get("sweepDurMs", 1780)) if isinstance(java_cinematica, dict) else 1780
+    j_swing = float(java_cinematica.get("pendulumSwingDeg", 11.0)) if isinstance(java_cinematica, dict) else 11.0
+    j_lift = float(java_cinematica.get("verticalLiftAmp", 0.09)) if isinstance(java_cinematica, dict) else 0.09
+    j_lights = (java_cinematica.get("studioLights") or {}) if isinstance(java_cinematica, dict) else {}
+    key_pos = j_lights.get("keyPos", "3.2 5.4 5.2")
+    rim_pos = j_lights.get("rimPos", "-3.2 3.8 -3.4")
+    fill_pos = j_lights.get("fillPos", "-2.4 2.4 4.8")
+
+    # 1. PROTAGONISTA REALISTA 3D MULTICAPA (PYTHON RGBA SOMBREADO + PEDESTAL DE ESTUDIO)
+    hero_real_url = ""
+    try:
+        import realistic_3d_props_generator as rgen
+        hero_real_url = rgen.generar_objeto_realista_png(hero["id"], pal, PYTHON_ASSETS_DIR)
+    except Exception:
+        rgen = None
+
+    if hero_real_url:
+        hero_geom = f"""
+        <!-- PROTAGONISTA REALISTA 3D MULTICAPA CON PARALAJE ({hero['nombre']}) -->
+        <!-- Pedestal Sólido Central de Estudio -->
+        <a-cylinder radius="1.18" height="0.14" segments-radial="12" position="0 -0.72 0"
+            material="color: #1e293b; metalness: 0.85"></a-cylinder>
+        <a-cylinder radius="1.04" height="0.06" segments-radial="12" position="0 -0.62 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.9"></a-cylinder>
+        <!-- Escultura Realista Multicapa 3D (Sombra de Profundidad + Capa Principal Alta Definición + Haz Frontal) -->
+        <a-entity position="0 0.14 0.12"
+            animation="property: position; from: 0 0.06 0.12; to: 0 0.24 0.12; dir: alternate; dur: {j_pulse + 320}; loop: true; easing: easeInOutSine"
+            animation__tilt="property: rotation; from: 0 -10 -2; to: 0 10 2; dir: alternate; dur: {j_sweep + 420}; loop: true; easing: easeInOutSine">
+            <!-- Capa trasera de profundidad/volumen 3D -->
+            <a-plane width="1.78" height="1.78" position="0 0 -0.07"
+                material="src: url({hero_real_url}); transparent: true; alphaTest: 0.08; opacity: 0.34; shader: flat; side: double"></a-plane>
+            <!-- Capa principal realista de alta definición -->
+            <a-plane width="1.78" height="1.78" position="0 0 0"
+                material="src: url({hero_real_url}); transparent: true; alphaTest: 0.08; shader: flat; side: double"></a-plane>
+            <!-- Capa frontal sutil de paralaje 3D -->
+            <a-plane width="1.80" height="1.80" position="0 0 0.05"
+                material="src: url({hero_real_url}); transparent: true; alphaTest: 0.08; opacity: 0.24; shader: flat; side: double"></a-plane>
+        </a-entity>"""
+    else:
+        hero_geom = construir_geometria_hero_object(hero["id"], pal, patron, semantica["valoresNumericos"], java_cinematica)
+
+    # 2. MÓDULOS LATERALES REALISTAS APOYADOS SOBRE PEDESTALES CONECTADOS (CERO ENCIMAMIENTOS CON EL MONITOR)
     modulos = combinacion.get("modulosIdeaPrincipal") or seleccionar_modulos_idea_principal(
         semantica.get("ideaPrincipal", ""), hero["id"], semantica.get("categoriaId", ""), semantica.get("seed", 0)
     )
     slots_modulos = [
-        {"pos": (-1.78, -0.16, 0.24), "rot": (0, 24, 0), "scale": "0.70 0.70 0.70"},
-        {"pos": (1.78, -0.16, 0.24), "rot": (0, -24, 0), "scale": "0.70 0.70 0.70"},
-        {"pos": (0.0, (-0.72 if es_portada else 1.06), (0.88 if es_portada else -0.32)), "rot": (6, 0, 0), "scale": "0.62 0.62 0.62"},
+        {"pos": (-1.78, -0.06, 0.24), "ped": (-1.78, -0.72, 0.24), "rot": (0, 22, 0)},
+        {"pos": (1.78, -0.06, 0.24), "ped": (1.78, -0.72, 0.24), "rot": (0, -22, 0)},
     ]
 
     modulos_html_list = []
-    for idx, mod in enumerate(modulos[:3]):
+    for idx, mod in enumerate(modulos[:2]):
         sl = slots_modulos[idx]
         mx, my, mz = sl["pos"]
+        px, py, pz = sl["ped"]
         rx, ry, rz = sl["rot"]
-        mod_geom = construir_geometria_modulo_idea_principal(mod["id"], pal, patron, idx)
+        mod_real_url = rgen.generar_modulo_realista_png(mod["id"], pal, PYTHON_ASSETS_DIR) if rgen else ""
+        if mod_real_url:
+            mod_geom = f"""
+            <a-plane width="1.12" height="1.12" position="0 0 -0.04"
+                material="src: url({mod_real_url}); transparent: true; alphaTest: 0.08; opacity: 0.32; shader: flat; side: double"></a-plane>
+            <a-plane width="1.12" height="1.12" position="0 0 0"
+                material="src: url({mod_real_url}); transparent: true; alphaTest: 0.08; shader: flat; side: double"></a-plane>"""
+        else:
+            mod_geom = construir_geometria_modulo_idea_principal(mod["id"], pal, patron, idx)
+
         modulos_html_list.append(f"""
-        <!-- MÓDULO COMPLEMENTARIO DE IDEA PRINCIPAL #{idx + 1}: {mod['nombre']} -->
+        <!-- PEDESTAL LATERAL CONECTADO #{idx + 1} (SIN FLOTACIÓN) -->
+        <a-cylinder radius="0.54" height="0.12" segments-radial="10" position="{px} {py} {pz}"
+            material="color: #1e293b; metalness: 0.85"></a-cylinder>
+        <a-cylinder radius="0.46" height="0.045" segments-radial="10" position="{px} {round(py + 0.08, 3)} {pz}"
+            material="color: {pal['secundario'] if idx == 0 else pal['acento']}; emissive: {pal['secundario'] if idx == 0 else pal['acento']}; emissiveIntensity: 0.9"></a-cylinder>
+        <!-- MÓDULO REALISTA DE IDEA PRINCIPAL #{idx + 1}: {mod['nombre']} -->
         <a-entity class="ar-idea-principal-module"
             data-module-id="{mod['id']}"
             position="{mx} {my} {mz}"
             rotation="{rx} {ry} {rz}"
-            scale="{sl['scale']}"
-            animation="property: position; from: {mx} {round(my - 0.10, 3)} {mz}; to: {mx} {round(my + 0.12, 3)} {mz}; dir: alternate; dur: {1250 + idx * 180}; delay: {idx * 200}; loop: true; easing: easeInOutSine">
+            animation="property: position; from: {mx} {round(my - 0.08, 3)} {mz}; to: {mx} {round(my + 0.10, 3)} {mz}; dir: alternate; dur: {j_pulse + 180 + idx * 220}; delay: {idx * 240}; loop: true; easing: easeInOutSine"
+            animation__sway="property: rotation; from: {rx} {ry - 8} {rz}; to: {rx} {ry + 8} {rz}; dir: alternate; dur: {j_sweep + idx * 260}; loop: true; easing: easeInOutSine">
             {mod_geom}
         </a-entity>""")
 
     modulos_html = "\n".join(modulos_html_list)
 
-    # Conectores Arquitectónicos y Micro-Detalles de Escena Unificada (Cero anillos/esferas)
+    # 3. CONECTORES ARQUITECTÓNICOS SOLIDAMENTE UNIDOS A LOS PEDESTALES LATERALES Y ATRILES FRONTALES
     vals = semantica.get("valoresNumericos") or [48.0, 64.0, 78.0, 90.0]
     h_ind_1 = round(0.14 + (vals[0] / 100.0) * 0.18, 3)
     h_ind_2 = round(0.14 + (vals[1] / 100.0) * 0.18, 3)
@@ -3813,85 +3869,76 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_p
     h_ind_4 = round(0.14 + (vals[3] / 100.0) * 0.18, 3)
 
     conectores_escena_html = f"""
-        <!-- CONECTORES ARQUITECTÓNICOS DEL DIORAMA Y MICRO-DETALLES TEMÁTICOS -->
+        <!-- CONECTORES ARQUITECTÓNICOS UNIDOS A LOS PEDESTALES LATERALES Y ATRILES FRONTALES -->
         <a-entity class="ar-diorama-stage-connectors" position="0 -0.74 0">
-            <!-- Rieles luminosos enlazando el Modelo Principal con los Módulos de la Idea Principal -->
-            <a-box width="1.62" height="0.045" depth="0.09" position="-0.92 0 0.14" rotation="0 -8 0"
+            <!-- Rieles sólidos conectando el Pedestal Central con los Pedestales Izquierdo y Derecho -->
+            <a-box width="1.26" height="0.06" depth="0.12" position="-1.16 0.02 0.14" rotation="0 -10 0"
                 material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.95"></a-box>
-            <a-box width="1.62" height="0.045" depth="0.09" position="0.92 0 0.14" rotation="0 8 0"
+            <a-box width="1.26" height="0.06" depth="0.12" position="1.16 0.02 0.14" rotation="0 10 0"
                 material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"></a-box>
             <!-- Flechas de Flujo Direccional Animadas sobre los Rieles -->
-            <a-cone radius-bottom="0.075" radius-top="0" height="0.16" position="-1.18 0.08 0.18" rotation="0 0 90"
+            <a-cone radius-bottom="0.065" radius-top="0" height="0.15" position="-1.12 0.10 0.15" rotation="0 0 90"
                 material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
-                animation="property: position; from: -0.78 0.08 0.12; to: -1.42 0.08 0.22; dir: alternate; dur: 1150; loop: true; easing: easeInOutSine"></a-cone>
-            <a-cone radius-bottom="0.075" radius-top="0" height="0.16" position="1.18 0.08 0.18" rotation="0 0 -90"
+                animation="property: position; from: -0.86 0.10 0.10; to: -1.36 0.10 0.20; dir: alternate; dur: 1150; loop: true; easing: easeInOutSine"></a-cone>
+            <a-cone radius-bottom="0.065" radius-top="0" height="0.15" position="1.12 0.10 0.15" rotation="0 0 -90"
                 material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"
-                animation="property: position; from: 0.78 0.08 0.12; to: 1.42 0.08 0.22; dir: alternate; dur: 1150; loop: true; easing: easeInOutSine"></a-cone>
-            <!-- Atriles Frontales con Micro-Indicadores Dinámicos de la Idea Principal -->
-            <a-entity position="-0.88 0.06 0.68" rotation="0 16 0">
-                <a-box width="0.46" height="0.05" depth="0.22" position="0 -0.02 0" material="color: #1e293b; metalness: 0.88"></a-box>
-                <a-box width="0.08" height="{h_ind_1}" depth="0.08" position="-0.12 {round(h_ind_1 / 2.0, 3)} 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
-                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 0; loop: true"></a-box>
-                <a-box width="0.08" height="{h_ind_2}" depth="0.08" position="0.0 {round(h_ind_2 / 2.0, 3)} 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.05"
-                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 180; loop: true"></a-box>
-                <a-box width="0.08" height="{h_ind_3}" depth="0.08" position="0.12 {round(h_ind_3 / 2.0, 3)} 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
-                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 360; loop: true"></a-box>
+                animation="property: position; from: 0.86 0.10 0.10; to: 1.36 0.10 0.20; dir: alternate; dur: 1150; loop: true; easing: easeInOutSine"></a-cone>
+            <!-- Atriles Frontales Apoyados sobre la Base Central -->
+            <a-entity position="-0.74 0.08 0.68" rotation="0 18 0">
+                <a-box width="0.44" height="0.05" depth="0.20" position="0 -0.02 0" material="color: #1e293b; metalness: 0.88"></a-box>
+                <a-box width="0.075" height="{h_ind_1}" depth="0.075" position="-0.11 {round(h_ind_1 / 2.0, 3)} 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
+                    animation="property: scale; from: 1 0.72 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 0; loop: true"></a-box>
+                <a-box width="0.075" height="{h_ind_2}" depth="0.075" position="0.0 {round(h_ind_2 / 2.0, 3)} 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.05"
+                    animation="property: scale; from: 1 0.72 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 180; loop: true"></a-box>
+                <a-box width="0.075" height="{h_ind_3}" depth="0.075" position="0.11 {round(h_ind_3 / 2.0, 3)} 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
+                    animation="property: scale; from: 1 0.72 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 360; loop: true"></a-box>
             </a-entity>
-            <a-entity position="0.88 0.06 0.68" rotation="0 -16 0">
-                <a-box width="0.46" height="0.05" depth="0.22" position="0 -0.02 0" material="color: #1e293b; metalness: 0.88"></a-box>
-                <a-box width="0.08" height="{h_ind_2}" depth="0.08" position="-0.12 {round(h_ind_2 / 2.0, 3)} 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.05"
-                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 120; loop: true"></a-box>
-                <a-box width="0.08" height="{h_ind_3}" depth="0.08" position="0.0 {round(h_ind_3 / 2.0, 3)} 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
-                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 300; loop: true"></a-box>
-                <a-box width="0.08" height="{h_ind_4}" depth="0.08" position="0.12 {round(h_ind_4 / 2.0, 3)} 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
-                    animation="property: scale; from: 1 0.7 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 480; loop: true"></a-box>
+            <a-entity position="0.74 0.08 0.68" rotation="0 -18 0">
+                <a-box width="0.44" height="0.05" depth="0.20" position="0 -0.02 0" material="color: #1e293b; metalness: 0.88"></a-box>
+                <a-box width="0.075" height="{h_ind_2}" depth="0.075" position="-0.11 {round(h_ind_2 / 2.0, 3)} 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.05"
+                    animation="property: scale; from: 1 0.72 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 120; loop: true"></a-box>
+                <a-box width="0.075" height="{h_ind_3}" depth="0.075" position="0.0 {round(h_ind_3 / 2.0, 3)} 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
+                    animation="property: scale; from: 1 0.72 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 300; loop: true"></a-box>
+                <a-box width="0.075" height="{h_ind_4}" depth="0.075" position="0.11 {round(h_ind_4 / 2.0, 3)} 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
+                    animation="property: scale; from: 1 0.72 1; to: 1 1.28 1; dir: alternate; dur: 980; delay: 480; loop: true"></a-box>
             </a-entity>
         </a-entity>"""
 
-    # Cinemática multi-articulada y luces de estudio PBR calculadas en Java 21
-    j_pulse = int(java_cinematica.get("pulseDurMs", 1120)) if isinstance(java_cinematica, dict) else 1120
-    j_sweep = int(java_cinematica.get("sweepDurMs", 1780)) if isinstance(java_cinematica, dict) else 1780
-    j_swing = float(java_cinematica.get("pendulumSwingDeg", 12.0)) if isinstance(java_cinematica, dict) else 12.0
-    j_lift = float(java_cinematica.get("verticalLiftAmp", 0.12)) if isinstance(java_cinematica, dict) else 0.12
-    j_lights = (java_cinematica.get("studioLights") or {}) if isinstance(java_cinematica, dict) else {}
-    key_pos = j_lights.get("keyPos", "3.2 5.4 4.8")
-    rim_pos = j_lights.get("rimPos", "-3.2 3.8 -3.4")
-    fill_pos = j_lights.get("fillPos", "-2.8 1.9 4.2")
-
-    # Placa visual científica/conceptual 100% Cero Texto generada en Python (Matplotlib + Pillow)
+    # 4. MONITOR DE CRISTAL DE ESTUDIO AL FONDO (100% DESPEJADO, SIN ENCIMAMIENTOS)
     plate_url = generar_placa_conceptual_matplotlib_python(
         hero["id"], pal, semantica.get("valoresNumericos", [55, 70, 82, 92]), semantica.get("seed", 0)
     )
     monitor_conceptual_html = ""
     if plate_url and not es_portada:
         monitor_conceptual_html = f"""
-        <!-- MONITOR DE CRISTAL DE ESTUDIO 3D CON ESQUEMA VISUAL PYTHON (MATPLOTLIB, CERO TEXTO) -->
-        <a-entity class="ar-python-studio-display" position="0 0.54 -0.92"
-            animation="property: position; from: 0 0.48 -0.92; to: 0 0.62 -0.92; dir: alternate; dur: {j_sweep}; loop: true; easing: easeInOutSine">
+        <!-- MONITOR DE CRISTAL DE ESTUDIO 3D DESPEJADO CON ESQUEMA VISUAL PYTHON (MATPLOTLIB, CERO TEXTO) -->
+        <a-entity class="ar-python-studio-display" position="0 0.72 -1.24"
+            animation="property: position; from: 0 0.68 -1.24; to: 0 0.78 -1.24; dir: alternate; dur: {j_sweep + 300}; loop: true; easing: easeInOutSine">
             <!-- Soporte Metálico Cepillado Doble -->
-            <a-box width="2.36" height="0.08" depth="0.22" position="0 -1.24 0" material="color: #1e293b; metalness: 0.88"></a-box>
-            <a-cylinder radius="0.045" height="0.62" position="-0.78 -0.92 0" material="color: #cbd5e1; metalness: 0.9"></a-cylinder>
-            <a-cylinder radius="0.045" height="0.62" position="0.78 -0.92 0" material="color: #cbd5e1; metalness: 0.9"></a-cylinder>
+            <a-box width="2.52" height="0.09" depth="0.24" position="0 -1.42 0" material="color: #1e293b; metalness: 0.88"></a-box>
+            <a-cylinder radius="0.048" height="0.72" position="-0.82 -1.04 0" material="color: #cbd5e1; metalness: 0.9"></a-cylinder>
+            <a-cylinder radius="0.048" height="0.72" position="0.82 -1.04 0" material="color: #cbd5e1; metalness: 0.9"></a-cylinder>
             <!-- Chasis Biselado del Monitor -->
-            <a-box width="2.48" height="1.46" depth="0.10" position="0 0 -0.04" material="color: #0f172a; metalness: 0.88"></a-box>
-            <a-box width="2.52" height="0.055" depth="0.12" position="0 0.75 -0.02" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"></a-box>
-            <a-box width="2.52" height="0.055" depth="0.12" position="0 -0.75 -0.02" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.0"></a-box>
+            <a-box width="2.66" height="1.54" depth="0.10" position="0 0 -0.04" material="color: #0f172a; metalness: 0.88"></a-box>
+            <a-box width="2.70" height="0.055" depth="0.12" position="0 0.79 -0.02" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"></a-box>
+            <a-box width="2.70" height="0.055" depth="0.12" position="0 -0.79 -0.02" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.0"></a-box>
             <!-- Pantalla con Gráfica Conceptual Específica de Python -->
-            <a-plane width="2.34" height="1.34" position="0 0 0.025"
+            <a-plane width="2.52" height="1.42" position="0 0 0.025"
                 material="src: url({plate_url}); shader: flat; side: double"></a-plane>
             <!-- Barra Escáner Láser Recorriendo el Esquema Conceptual -->
-            <a-box width="2.32" height="0.028" depth="0.02" position="0 0.56 0.045"
+            <a-box width="2.48" height="0.028" depth="0.02" position="0 0.60 0.045"
                 material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4; opacity: 0.82; transparent: true"
-                animation="property: position; from: 0 0.60 0.045; to: 0 -0.60 0.045; dir: alternate; dur: {j_sweep}; loop: true; easing: easeInOutSine"></a-box>
+                animation="property: position; from: 0 0.64 0.045; to: 0 -0.64 0.045; dir: alternate; dur: {j_sweep}; loop: true; easing: easeInOutSine"></a-box>
         </a-entity>"""
 
     escena_bruta = f"""
-    <!-- ILUMINACIÓN PBR DE ESTUDIO CALCULADA EN JAVA 21 (REFLEJOS ESPECULARES REALISTAS) -->
-    <a-light type="directional" color="#ffffff" intensity="1.35" position="{key_pos}"></a-light>
-    <a-light type="point" color="{pal['primario']}" intensity="0.95" distance="12" position="{rim_pos}"></a-light>
-    <a-light type="point" color="{pal['acento']}" intensity="0.70" distance="10" position="{fill_pos}"></a-light>
+    <!-- ILUMINACIÓN PBR DE ESTUDIO BRILLANTE CALCULADA EN JAVA 21 (FRENTE NÍTIDO + REFLEJOS) -->
+    <a-light type="ambient" color="#e2e8f0" intensity="0.95"></a-light>
+    <a-light type="directional" color="#ffffff" intensity="1.65" position="{key_pos}"></a-light>
+    <a-light type="point" color="{pal['primario']}" intensity="1.05" distance="14" position="{rim_pos}"></a-light>
+    <a-light type="point" color="#ffffff" intensity="0.95" distance="12" position="{fill_pos}"></a-light>
 
-    <!-- DIORAMA 3D REALISTA PBR (PYTHON + JAVA 21) BASADO EN LA IDEA PRINCIPAL ({hero['nombre']}) -->
+    <!-- DIORAMA 3D REALISTA MULTICAPA (PYTHON RGBA + MATPLOTLIB + JAVA 21) ({hero['nombre']}) -->
     <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-main-idea"
         data-python-generated="true"
         data-java-calibrated="{str(bool(j_ok)).lower()}"
