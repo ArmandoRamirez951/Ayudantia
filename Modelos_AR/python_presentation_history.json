@@ -30,6 +30,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796107009178",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 13",
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "Unidad I_Fundamentos de Metodología_Actualizada__diapositiva 4",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 4",
@@ -348,5 +363,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
     "timestamp": 1796107001
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 14",
+    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
+    "nombreDiapositiva": "diapositiva 14",
+    "targetIndex": 13,
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_0_lab|conceptos_definiciones|eje_z_profundidad|escalera_diagonal_3d|easeInOutSine|pal_indigo_aurora|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796107436
   }
 ]

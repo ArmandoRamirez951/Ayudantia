@@ -2973,6 +2973,206 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "30/11/26, 10:36 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796107447075",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 14",
+      "codigoAnimacion": "<a-entity id=\"arq_0_lab_45124\" data-anim-signature=\"arq_0_lab|conceptos_definiciones|eje_z_profundidad|escalera_diagonal_3d|easeInOutSine|pal_indigo_aurora|hero_libro_academico_abierto|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"hero_libro_academico_abierto\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- MODELO 3D BASADO EXCLUSIVAMENTE EN LA IDEA PRINCIPAL (Libro Acad�mico Abierto 3D sobre Atril de Conocimiento) - CERO ELEMENTOS DE RELLENO -->\r\n    <a-entity id=\"py_hero_hero_libro_academico_abierto_4027\" class=\"ar-thematic-visual-element ar-hero-main-idea\"\r\n        data-python-generated=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"hero_libro_academico_abierto\"\r\n        data-visual-category=\"estrategia_educacion\"\r\n        data-visual-zone=\"escalera_diagonal_3d\"\r\n        position=\"0.0 0.08 0.35\"\r\n        scale=\"1.58 1.58 1.58\"\r\n        animation=\"property: position; from: 0.0 -0.04 0.35; to: 0.0 0.22 0.35; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine\"\r\n        animation__rot=\"property: rotation; from: 0 -12 0; to: 0 12 0; dir: alternate; dur: 2600; loop: true; easing: easeInOutSine\">\r\n        \r\n        <!-- MODELO PRINCIPAL: LIBRO ACAD�MICO ABIERTO SOBRE ATRIL CON P�GINA M�VIL Y ACCESORIOS -->\r\n        <a-box width=\"2.35\" height=\"0.11\" depth=\"1.02\" position=\"0 -0.68 0\" material=\"color: #1e1b4b; metalness: 0.88\"></a-box>\r\n        <a-cylinder radius=\"0.11\" height=\"0.48\" position=\"0 -0.40 -0.06\" material=\"color: #334155; metalness: 0.88\"></a-cylinder>\r\n        <!-- Libro Abierto Inclinado con Oscilaci�n Din�mica -->\r\n        <a-entity position=\"0 0.08 0.04\" rotation=\"24 0 0\"\r\n            animation=\"property: rotation; from: 19 -12 0; to: 27 12 0; dir: alternate; dur: 1650; loop: true; easing: easeInOutSine\">\r\n            <a-cylinder radius=\"0.08\" height=\"1.06\" rotation=\"90 0 0\" position=\"0 -0.04 0\"\r\n                material=\"color: #6366f1; emissive: #6366f1; emissiveIntensity: 0.06; metalness: 0.74; roughness: 0.22\"></a-cylinder>\r\n            <!-- P�gina Izquierda con Renglones en Relieve 3D -->\r\n            <a-entity position=\"-0.46 0.02 0\" rotation=\"0 0 -14\">\r\n                <a-box width=\"0.90\" height=\"0.06\" depth=\"1.06\" position=\"0 -0.04 0\"\r\n                    material=\"color: #6366f1; emissive: #6366f1; emissiveIntensity: 0.06; metalness: 0.74; roughness: 0.22\"></a-box>\r\n                <a-box width=\"0.84\" height=\"0.10\" depth=\"0.98\" position=\"0.02 0.04 0\"\r\n                    material=\"color: #f8fafc; emissive: #e2e8f0; emissiveIntensity: 0.03; metalness: 0.74; roughness: 0.22\"></a-box>\r\n                <a-box width=\"0.58\" height=\"0.018\" depth=\"0.07\" position=\"0.02 0.10 -0.26\" material=\"color: #6366f1; metalness: 0.74; roughness: 0.22\"></a-box>\r\n                <a-box width=\"0.64\" height=\"0.015\" depth=\"0.05\" position=\"0.02 0.10 -0.08\" material=\"color: #64748b; metalness: 0.74; roughness: 0.22\"></a-box>\r\n                <a-box width=\"0.52\" height=\"0.015\" depth=\"0.05\" position=\"-0.04 0.10 0.08\" material=\"color: #64748b; metalness: 0.74; roughness: 0.22\"></a-box>\r\n                <a-box width=\"0.60\" height=\"0.015\" depth=\"0.05\" position=\"0.00 0.10 0.24\" material=\"color: #64748b; metalness: 0.74; roughness: 0.22\"></a-box>\r\n            </a-entity>\r\n            <!-- Hoja Central Animada Pasando de Derecha a Izquierda -->\r\n            <a-entity position=\"0 0.08 0\"\r\n                animation=\"property: rotation; from: 0 0 14; to: 0 0 166; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine\">\r\n                <a-box width=\"0.78\" height=\"0.02\" depth=\"0.92\" position=\"0.39 0.02 0\" material=\"color: #ffffff; metalness: 0.74; roughness: 0.22\"></a-box>\r\n            </a-entity>\r\n            <!-- P�gina Derecha con Barras Animadas en Relieve 3D -->\r\n            <a-entity position=\"0.46 0.02 0\" rotation=\"0 0 14\">\r\n                <a-box width=\"0.90\" height=\"0.06\" depth=\"1.06\" position=\"0 -0.04 0\"\r\n                    material=\"color: #6366f1; emissive: #6366f1; emissiveIntensity: 0.06; metalness: 0.74; roughness: 0.22\"></a-box>\r\n                <a-box width=\"0.84\" height=\"0.10\" depth=\"0.98\" position=\"-0.02 0.04 0\"\r\n                    material=\"color: #f8fafc; emissive: #e2e8f0; emissiveIntensity: 0.03; metalness: 0.74; roughness: 0.22\"></a-box>\r\n                <a-box width=\"0.12\" height=\"0.035\" depth=\"0.22\" position=\"-0.18 0.11 0.10\" material=\"color: #2dd4bf; metalness: 0.74; roughness: 0.22\"\r\n                    animation=\"property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; loop: true\"></a-box>\r\n                <a-box width=\"0.12\" height=\"0.035\" depth=\"0.34\" position=\"0.00 0.11 0.04\" material=\"color: #6366f1; metalness: 0.74; roughness: 0.22\"\r\n                    animation=\"property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; delay: 200; loop: true\"></a-box>\r\n                <a-box width=\"0.12\" height=\"0.035\" depth=\"0.46\" position=\"0.18 0.11 -0.02\" material=\"color: #fde047; metalness: 0.74; roughness: 0.22\"\r\n                    animation=\"property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; delay: 400; loop: true\"></a-box>\r\n            </a-entity>\r\n            <!-- Marcador Acad�mico Central -->\r\n            <a-box width=\"0.07\" height=\"0.04\" depth=\"1.14\" position=\"0 0.11 0.04\"\r\n                material=\"color: #fde047; emissive: #fde047; emissiveIntensity: 0.07; metalness: 0.74; roughness: 0.22\"></a-box>\r\n        </a-entity>\r\n        <!-- Pila de Libros Izquierda con Libro Superior Desliz�ndose -->\r\n        <a-entity position=\"-0.88 -0.52 0.14\" rotation=\"0 14 0\">\r\n            <a-box width=\"0.46\" height=\"0.10\" depth=\"0.58\" position=\"0 0 0\" material=\"color: #2dd4bf; emissive: #2dd4bf; emissiveIntensity: 0.06; metalness: 0.74; roughness: 0.22\"></a-box>\r\n            <a-box width=\"0.42\" height=\"0.09\" depth=\"0.52\" position=\"0.02 0.10 0\" rotation=\"0 -8 0\"\r\n                material=\"color: #fde047; emissive: #fde047; emissiveIntensity: 0.06; metalness: 0.74; roughness: 0.22\"\r\n                animation=\"property: position; from: -0.02 0.10 0; to: 0.06 0.14 0; dir: alternate; dur: 1200; loop: true\"></a-box>\r\n        </a-entity>\r\n        <!-- Portal�pices y Pluma de Estudio Oscilante Derecha -->\r\n        <a-entity position=\"0.88 -0.46 0.14\">\r\n            <a-cylinder radius=\"0.12\" height=\"0.32\" position=\"0 0 0\" material=\"color: #334155; metalness: 0.85\"></a-cylinder>\r\n            <a-cylinder radius=\"0.028\" height=\"0.48\" position=\"-0.03 0.14 0\" rotation=\"0 0 12\" material=\"color: #fde047; emissive: #fde047; emissiveIntensity: 0.06; metalness: 0.74; roughness: 0.22\"\r\n                animation=\"property: rotation; from: 0 0 6; to: 0 0 20; dir: alternate; dur: 900; loop: true\"></a-cylinder>\r\n            <a-cylinder radius=\"0.028\" height=\"0.44\" position=\"0.04 0.12 0.03\" rotation=\"0 0 -10\" material=\"color: #6366f1; emissive: #6366f1; emissiveIntensity: 0.06; metalness: 0.74; roughness: 0.22\"\r\n                animation=\"property: rotation; from: 0 0 -16; to: 0 0 -4; dir: alternate; dur: 1100; loop: true\"></a-cylinder>\r\n        </a-entity>\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 10 línea(s):\r\n     [1] \"Métodos Cognitivos\"\r\n     [2] \"Método Analítico Método Sintético\"\r\n     [3] \"Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\r\n     [4] \"problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad\"\r\n     [5] \"examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.\"\r\n     [6] \"Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco\"\r\n     [7] \"operativos y de clima laboral para diagnosticar a teórico complejo o redactar la conclusión integradora\"\r\n     [8] \"profundidad una crisis empresarial. final de un reporte.\"\r\n     [9] \"Complementariedad: El análisis disgrega para entender; la síntesis\"\r\n     [10] \"reúne para concluir.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Métodos Cognitivos\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Métodos Cognitivos\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Métodos Cognitivos Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Metodos • Cognitivos • Metodo • Analitico • Sintetico • Concepto\r\n   1. Métodos Cognitivos\r\n   2. Método Analítico Método Sintético\r\n   3. Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\r\n   4. problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad\r\n   5. examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.\r\n   6. Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Metodos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 712 × 399 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 48, Bordes FREAK: 13897)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (70%), Azul Marino Institucional (19%), Azul Celeste / Cian (3%), Gris Plata (3%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 10 línea(s):\r\n     [1] \"Métodos Cognitivos\"\r\n     [2] \"Método Analítico Método Sintético\"\r\n     [3] \"Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\r\n     [4] \"problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad\"\r\n     [5] \"examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.\"\r\n     [6] \"Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco\"\r\n     [7] \"operativos y de clima laboral para diagnosticar a teórico complejo o redactar la conclusión integradora\"\r\n     [8] \"profundidad una crisis empresarial. final de un reporte.\"\r\n     [9] \"Complementariedad: El análisis disgrega para entender; la síntesis\"\r\n     [10] \"reúne para concluir.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Métodos Cognitivos\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Métodos Cognitivos\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Métodos Cognitivos Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Metodos • Cognitivos • Metodo • Analitico • Sintetico • Concepto\r\n   1. Métodos Cognitivos\r\n   2. Método Analítico Método Sintético\r\n   3. Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\r\n   4. problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad\r\n   5. examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.\r\n   6. Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Metodos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 712 × 399 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 48, Bordes FREAK: 13897)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (70%), Azul Marino Institucional (19%), Azul Celeste / Cian (3%), Gris Plata (3%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "Java21_Python311_MainIdea_Clean3D_v5",
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.783,
+            0.893,
+            1.029,
+            1.191
+          ],
+          "barCenterY": [
+            -0.129,
+            -0.074,
+            -0.006,
+            0.075
+          ],
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ]
+        },
+        "ideaPrincipal": "Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes",
+        "targetIndex": 13,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 10 línea(s):\n[1] \"Métodos Cognitivos\"\n[2] \"Método Analítico Método Sintético\"\n[3] \"Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\n[4] \"problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad\"\n[5] \"examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.\"\n[6] \"Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco\"\n[7] \"operativos y de clima laboral para diagnosticar a teórico complejo o redactar la conclusión integradora\"\n[8] \"profundidad una crisis empresarial. final de un reporte.\"\n[9] \"Complementariedad: El análisis disgrega para entender; la síntesis\"\n[10] \"reúne para concluir.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Métodos Cognitivos\"\n• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 14\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Métodos Cognitivos\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Métodos Cognitivos Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Metodos • Cognitivos • Metodo • Analitico • Sintetico • Concepto\n1. Métodos Cognitivos\n2. Método Analítico Método Sintético\n3. Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\n4. problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad\n5. examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.\n6. Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Metodos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 712 × 399 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 48, Bordes FREAK: 13897)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (70%), Azul Marino Institucional (19%), Azul Celeste / Cian (3%), Gris Plata (3%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Métodos Cognitivos\", [2] \"Método Analítico Método Sintético\", [10] \"reúne para concluir.\", 1. Métodos Cognitivos. Desarrolla 22 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"; • Total de líneas de texto leídas en la imagen: 10 línea(s):; [3] \"Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [4] \"problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad\"",
+          "Explicaci�n central: [5] \"examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.\"",
+          "Explicaci�n central: [7] \"operativos y de clima laboral para diagnosticar a teórico complejo o redactar la conclusión integradora\"",
+          "Explicaci�n central: [8] \"profundidad una crisis empresarial. final de un reporte.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 4. problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad",
+          "Explicaci�n central: 5. examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"",
+          "• Total de líneas de texto leídas en la imagen: 10 línea(s):",
+          "[3] \"Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"",
+          "[6] \"Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco\"",
+          "[9] \"Complementariedad: El análisis disgrega para entender; la síntesis\"",
+          "• Título / Tema central detectado: \"Métodos Cognitivos\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 14\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Métodos Cognitivos\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Métodos Cognitivos Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes",
+          "• Conceptos nucleares identificados en el texto: Metodos • Cognitivos • Metodo • Analitico • Sintetico • Concepto",
+          "3. Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes",
+          "6. Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco",
+          "• Base única de generación: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Metodos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 712 × 399 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 48, Bordes FREAK: 13897)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (70%), Azul Marino Institucional (19%), Azul Celeste / Cian (3%), Gris Plata (3%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Métodos Cognitivos\"",
+          "Secci�n / Eje tem�tico: [2] \"Método Analítico Método Sintético\"",
+          "Secci�n / Eje tem�tico: [10] \"reúne para concluir.\"",
+          "Secci�n / Eje tem�tico: 1. Métodos Cognitivos",
+          "Secci�n / Eje tem�tico: 2. Método Analítico Método Sintético"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"",
+          "• Total de líneas de texto leídas en la imagen: 10 línea(s):",
+          "[3] \"Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes\"",
+          "[6] \"Ejemplo: Desglosar los indicadores financieros, Ejemplo: Elaborar el resumen general de un marco\"",
+          "[9] \"Complementariedad: El análisis disgrega para entender; la síntesis\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [4] \"problema en sus partes o elementos constitutivos para aislados previamente para formar una totalidad\"",
+          "Explicaci�n central: [5] \"examinar sus causas, variables y relaciones internas. unificada y comprensiva del fenómeno estudiado.\"",
+          "Explicaci�n central: [7] \"operativos y de clima laboral para diagnosticar a teórico complejo o redactar la conclusión integradora\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Todos",
+          "Cognitivos",
+          "Todo",
+          "Anal"
+        ],
+        "cifrasDetectadas": [
+          "45%",
+          "58%",
+          "74%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          45,
+          58,
+          74,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes",
+          "heroObject": {
+            "id": "hero_libro_academico_abierto",
+            "nombre": "Libro Acad�mico Abierto 3D sobre Atril de Conocimiento",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Métodos Cognitivos: Método Analítico Método Sintético Concepto: Descomposición de un objeto de estudio o Concepto: Reintegración de las partes o componentes",
+            "sustantivosClave": [
+              "Todos",
+              "Cognitivos",
+              "Todo",
+              "Anal"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Principal Centrado (Sin Relleno)",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_0_lab",
+        "arquetipoIndice": 0,
+        "arquetipoNombre": "Libro Acad�mico Abierto 3D sobre Atril de Conocimiento",
+        "elementoVisualId": "hero_libro_academico_abierto",
+        "elementoVisualNombre": "Libro Acad�mico Abierto 3D sobre Atril de Conocimiento",
+        "secundariosIds": [],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Modelo Principal Directo (Cero Elementos de Relleno)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "�ndigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_0_lab|conceptos_definiciones|eje_z_profundidad|escalera_diagonal_3d|easeInOutSine|pal_indigo_aurora|hero_libro_academico_abierto|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- MODELO 3D BASADO EXCLUSIVAMENTE EN LA IDEA PRINCIPAL (Libro Acad�mico Abierto 3D sobre Atril de Conocimiento) - CERO ELEMENTOS DE RELLENO -->\n    <a-entity id=\"py_hero_hero_libro_academico_abierto_4027\" class=\"ar-thematic-visual-element ar-hero-main-idea\"\n        data-python-generated=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"hero_libro_academico_abierto\"\n        data-visual-category=\"estrategia_educacion\"\n        data-visual-zone=\"escalera_diagonal_3d\"\n        position=\"0.0 0.08 0.35\"\n        scale=\"1.58 1.58 1.58\"\n        animation=\"property: position; from: 0.0 -0.04 0.35; to: 0.0 0.22 0.35; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine\"\n        animation__rot=\"property: rotation; from: 0 -12 0; to: 0 12 0; dir: alternate; dur: 2600; loop: true; easing: easeInOutSine\">\n        \n        <!-- MODELO PRINCIPAL: LIBRO ACAD�MICO ABIERTO SOBRE ATRIL CON P�GINA M�VIL Y ACCESORIOS -->\n        <a-box width=\"2.35\" height=\"0.11\" depth=\"1.02\" position=\"0 -0.68 0\" material=\"color: #1e1b4b; metalness: 0.88\"></a-box>\n        <a-cylinder radius=\"0.11\" height=\"0.48\" position=\"0 -0.40 -0.06\" material=\"color: #334155; metalness: 0.88\"></a-cylinder>\n        <!-- Libro Abierto Inclinado con Oscilaci�n Din�mica -->\n        <a-entity position=\"0 0.08 0.04\" rotation=\"24 0 0\"\n            animation=\"property: rotation; from: 19 -12 0; to: 27 12 0; dir: alternate; dur: 1650; loop: true; easing: easeInOutSine\">\n            <a-cylinder radius=\"0.08\" height=\"1.06\" rotation=\"90 0 0\" position=\"0 -0.04 0\"\n                material=\"color: #6366f1; emissive: #6366f1; emissiveIntensity: 0.24; metalness: 0.74; roughness: 0.22\"></a-cylinder>\n            <!-- P�gina Izquierda con Renglones en Relieve 3D -->\n            <a-entity position=\"-0.46 0.02 0\" rotation=\"0 0 -14\">\n                <a-box width=\"0.90\" height=\"0.06\" depth=\"1.06\" position=\"0 -0.04 0\"\n                    material=\"color: #6366f1; emissive: #6366f1; emissiveIntensity: 0.22; metalness: 0.74; roughness: 0.22\"></a-box>\n                <a-box width=\"0.84\" height=\"0.10\" depth=\"0.98\" position=\"0.02 0.04 0\"\n                    material=\"color: #f8fafc; emissive: #e2e8f0; emissiveIntensity: 0.13; metalness: 0.74; roughness: 0.22\"></a-box>\n                <a-box width=\"0.58\" height=\"0.018\" depth=\"0.07\" position=\"0.02 0.10 -0.26\" material=\"color: #6366f1; metalness: 0.74; roughness: 0.22\"></a-box>\n                <a-box width=\"0.64\" height=\"0.015\" depth=\"0.05\" position=\"0.02 0.10 -0.08\" material=\"color: #64748b; metalness: 0.74; roughness: 0.22\"></a-box>\n                <a-box width=\"0.52\" height=\"0.015\" depth=\"0.05\" position=\"-0.04 0.10 0.08\" material=\"color: #64748b; metalness: 0.74; roughness: 0.22\"></a-box>\n                <a-box width=\"0.60\" height=\"0.015\" depth=\"0.05\" position=\"0.00 0.10 0.24\" material=\"color: #64748b; metalness: 0.74; roughness: 0.22\"></a-box>\n            </a-entity>\n            <!-- Hoja Central Animada Pasando de Derecha a Izquierda -->\n            <a-entity position=\"0 0.08 0\"\n                animation=\"property: rotation; from: 0 0 14; to: 0 0 166; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine\">\n                <a-box width=\"0.78\" height=\"0.02\" depth=\"0.92\" position=\"0.39 0.02 0\" material=\"color: #ffffff; metalness: 0.74; roughness: 0.22\"></a-box>\n            </a-entity>\n            <!-- P�gina Derecha con Barras Animadas en Relieve 3D -->\n            <a-entity position=\"0.46 0.02 0\" rotation=\"0 0 14\">\n                <a-box width=\"0.90\" height=\"0.06\" depth=\"1.06\" position=\"0 -0.04 0\"\n                    material=\"color: #6366f1; emissive: #6366f1; emissiveIntensity: 0.22; metalness: 0.74; roughness: 0.22\"></a-box>\n                <a-box width=\"0.84\" height=\"0.10\" depth=\"0.98\" position=\"-0.02 0.04 0\"\n                    material=\"color: #f8fafc; emissive: #e2e8f0; emissiveIntensity: 0.13; metalness: 0.74; roughness: 0.22\"></a-box>\n                <a-box width=\"0.12\" height=\"0.035\" depth=\"0.22\" position=\"-0.18 0.11 0.10\" material=\"color: #2dd4bf; metalness: 0.74; roughness: 0.22\"\n                    animation=\"property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; loop: true\"></a-box>\n                <a-box width=\"0.12\" height=\"0.035\" depth=\"0.34\" position=\"0.00 0.11 0.04\" material=\"color: #6366f1; metalness: 0.74; roughness: 0.22\"\n                    animation=\"property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; delay: 200; loop: true\"></a-box>\n                <a-box width=\"0.12\" height=\"0.035\" depth=\"0.46\" position=\"0.18 0.11 -0.02\" material=\"color: #fde047; metalness: 0.74; roughness: 0.22\"\n                    animation=\"property: scale; from: 1 1 0.6; to: 1 1 1.3; dir: alternate; dur: 900; delay: 400; loop: true\"></a-box>\n            </a-entity>\n            <!-- Marcador Acad�mico Central -->\n            <a-box width=\"0.07\" height=\"0.04\" depth=\"1.14\" position=\"0 0.11 0.04\"\n                material=\"color: #fde047; emissive: #fde047; emissiveIntensity: 0.29; metalness: 0.74; roughness: 0.22\"></a-box>\n        </a-entity>\n        <!-- Pila de Libros Izquierda con Libro Superior Desliz�ndose -->\n        <a-entity position=\"-0.88 -0.52 0.14\" rotation=\"0 14 0\">\n            <a-box width=\"0.46\" height=\"0.10\" depth=\"0.58\" position=\"0 0 0\" material=\"color: #2dd4bf; emissive: #2dd4bf; emissiveIntensity: 0.22; metalness: 0.74; roughness: 0.22\"></a-box>\n            <a-box width=\"0.42\" height=\"0.09\" depth=\"0.52\" position=\"0.02 0.10 0\" rotation=\"0 -8 0\"\n                material=\"color: #fde047; emissive: #fde047; emissiveIntensity: 0.23; metalness: 0.74; roughness: 0.22\"\n                animation=\"property: position; from: -0.02 0.10 0; to: 0.06 0.14 0; dir: alternate; dur: 1200; loop: true\"></a-box>\n        </a-entity>\n        <!-- Portal�pices y Pluma de Estudio Oscilante Derecha -->\n        <a-entity position=\"0.88 -0.46 0.14\">\n            <a-cylinder radius=\"0.12\" height=\"0.32\" position=\"0 0 0\" material=\"color: #334155; metalness: 0.85\"></a-cylinder>\n            <a-cylinder radius=\"0.028\" height=\"0.48\" position=\"-0.03 0.14 0\" rotation=\"0 0 12\" material=\"color: #fde047; emissive: #fde047; emissiveIntensity: 0.24; metalness: 0.74; roughness: 0.22\"\n                animation=\"property: rotation; from: 0 0 6; to: 0 0 20; dir: alternate; dur: 900; loop: true\"></a-cylinder>\n            <a-cylinder radius=\"0.028\" height=\"0.44\" position=\"0.04 0.12 0.03\" rotation=\"0 0 -10\" material=\"color: #6366f1; emissive: #6366f1; emissiveIntensity: 0.24; metalness: 0.74; roughness: 0.22\"\n                animation=\"property: rotation; from: 0 0 -16; to: 0 0 -4; dir: alternate; dur: 1100; loop: true\"></a-cylinder>\n        </a-entity>\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_14.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_14.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "30/11/26, 10:44 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "30/11/26, 10:44 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
