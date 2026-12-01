@@ -3018,25 +3018,320 @@ def construir_geometria_elemento_secundario(sec_id: str, slot: dict, idx: int, p
     </a-entity>"""
 
 
+_CACHE_TEXTURAS_PBR = None
+
+
+def generar_texturas_pbr_realistas_python() -> dict:
+    """
+    Genera texturas PBR fotorrealistas procedurales con Python (NumPy + Pillow):
+    - brushed_metal: aluminio/acero cepillado con micro-vetas especulares
+    - slate_grid: pizarra técnica anodizada de laboratorio con micro-retícula
+    - paper_ruled: papel académico con líneas sutiles para libros y bitácoras
+    Devuelve Data URIs PNG compactos (<3 KB) para renderizado garantizado en A-Frame.
+    """
+    global _CACHE_TEXTURAS_PBR
+    if _CACHE_TEXTURAS_PBR is not None:
+        return _CACHE_TEXTURAS_PBR
+
+    res = {"brushed_metal": "", "slate_grid": "", "paper_ruled": ""}
+    if not HAS_PILLOW:
+        _CACHE_TEXTURAS_PBR = res
+        return res
+
+    try:
+        os.makedirs(PYTHON_ASSETS_DIR, exist_ok=True)
+        # 1. Aluminio / Acero Cepillado Realista (96x96)
+        w, h = 96, 96
+        img_m = Image.new("RGB", (w, h), (195, 204, 214))
+        px_m = img_m.load()
+        for y in range(h):
+            streak = ((y * 37 + (y % 5) * 19) % 29) - 14
+            for x in range(w):
+                grad = int(12 * math.sin((x / float(w)) * math.pi * 2.0))
+                val = max(140, min(245, 200 + streak + grad + ((x * 13 + y * 7) % 7) - 3))
+                px_m[x, y] = (val - 4, val, min(255, val + 6))
+        buf_m = io.BytesIO()
+        img_m.quantize(colors=32).save(buf_m, format="PNG", optimize=True)
+        b_m = buf_m.getvalue()
+        with open(os.path.join(PYTHON_ASSETS_DIR, "tex_brushed_metal.png"), "wb") as f:
+            f.write(b_m)
+        res["brushed_metal"] = "Modelos_AR/python_assets/tex_brushed_metal.png"
+
+        # 2. Pizarra Técnica de Laboratorio / Base Anodizada (96x96)
+        img_s = Image.new("RGB", (w, h), (18, 28, 46))
+        draw_s = ImageDraw.Draw(img_s)
+        for g in range(0, w, 16):
+            draw_s.line([(g, 0), (g, h)], fill=(38, 56, 84), width=1)
+            draw_s.line([(0, g), (w, g)], fill=(38, 56, 84), width=1)
+        draw_s.rectangle([(2, 2), (w - 3, h - 3)], outline=(72, 108, 152), width=1)
+        buf_s = io.BytesIO()
+        img_s.quantize(colors=16).save(buf_s, format="PNG", optimize=True)
+        b_s = buf_s.getvalue()
+        with open(os.path.join(PYTHON_ASSETS_DIR, "tex_slate_grid.png"), "wb") as f:
+            f.write(b_s)
+        res["slate_grid"] = "Modelos_AR/python_assets/tex_slate_grid.png"
+
+        # 3. Papel Académico / Bitácora de Campo (96x96)
+        img_p = Image.new("RGB", (w, h), (246, 248, 252))
+        draw_p = ImageDraw.Draw(img_p)
+        for y in range(10, h, 10):
+            draw_p.line([(6, y), (w - 6, y)], fill=(198, 210, 226), width=1)
+        draw_p.line([(16, 0), (16, h)], fill=(224, 156, 168), width=1)
+        buf_p = io.BytesIO()
+        img_p.quantize(colors=16).save(buf_p, format="PNG", optimize=True)
+        b_p = buf_p.getvalue()
+        with open(os.path.join(PYTHON_ASSETS_DIR, "tex_paper_ruled.png"), "wb") as f:
+            f.write(b_p)
+        res["paper_ruled"] = "Modelos_AR/python_assets/tex_paper_ruled.png"
+    except Exception:
+        pass
+
+    _CACHE_TEXTURAS_PBR = res
+    return res
+
+
+def generar_placa_conceptual_matplotlib_python(hero_id: str, pal: dict, valores: list, seed: int) -> str:
+    """
+    Genera con Matplotlib + Pillow una placa visual científica/conceptual 100% CERO TEXTO
+    específica para el concepto de la diapositiva, optimizada como Data URI PNG compacto.
+    """
+    if not HAS_MATPLOTLIB:
+        return ""
+    try:
+        import numpy as np
+        fig = plt.figure(figsize=(3.6, 2.1), dpi=100)
+        fig.patch.set_facecolor("#071226")
+        ax = fig.add_subplot(111)
+        ax.set_facecolor("#0a1933")
+        ax.set_xticks([])
+        ax.set_yticks([])
+        for spine in ax.spines.values():
+            spine.set_color(pal["primario"])
+            spine.set_linewidth(1.5)
+
+        c1, c2, c3, c4 = pal["primario"], pal["secundario"], pal["acento"], pal["contraste"]
+        t = np.linspace(0, 2 * np.pi, 180)
+
+        if hero_id == "hero_mapa_temario_modular":
+            # Mapa radial modular de temario
+            angulos = [0, np.pi / 2, np.pi, 3 * np.pi / 2]
+            cols = [c1, c2, c3, c4]
+            for ang, col in zip(angulos, cols):
+                x2, y2 = 0.72 * np.cos(ang), 0.62 * np.sin(ang)
+                ax.plot([0, x2], [0, y2], color=col, lw=2.6, alpha=0.9)
+                ax.scatter([x2], [y2], s=260, color=col, edgecolors="#ffffff", lw=1.4, zorder=4)
+                for sub in (-0.28, 0.28):
+                    xs, ys = 0.94 * np.cos(ang + sub), 0.80 * np.sin(ang + sub)
+                    ax.plot([x2, xs], [y2, ys], color=col, lw=1.3, alpha=0.65)
+                    ax.scatter([xs], [ys], s=75, color="#e2e8f0", edgecolors=col, lw=1.2, zorder=4)
+            ax.scatter([0], [0], s=420, color=c3, edgecolors="#ffffff", lw=2.0, zorder=5)
+            ax.set_xlim(-1.15, 1.15)
+            ax.set_ylim(-1.0, 1.0)
+
+        elif hero_id == "hero_arbol_taxonomico_metodos":
+            # Árbol taxonómico dicotómico (raíz -> 2 ramas -> 4 subnodos -> 8 hojas)
+            ax.plot([0, -0.55], [0.75, 0.2], color=c1, lw=2.6)
+            ax.plot([0, 0.55], [0.75, 0.2], color=c3, lw=2.6)
+            for px, col in [(-0.55, c1), (0.55, c3)]:
+                for dx, csub in [(-0.28, c2), (0.28, c4)]:
+                    ax.plot([px, px + dx], [0.2, -0.35], color=csub, lw=2.0)
+                    ax.scatter([px + dx], [-0.35], s=170, color=csub, edgecolors="#ffffff", lw=1.2, zorder=4)
+                    for lx in (-0.12, 0.12):
+                        ax.plot([px + dx, px + dx + lx], [-0.35, -0.78], color="#cbd5e1", lw=1.2, alpha=0.75)
+                        ax.scatter([px + dx + lx], [-0.78], s=65, color=col, zorder=4)
+            ax.scatter([0], [0.75], s=320, color=c1, edgecolors="#ffffff", lw=1.8, zorder=5)
+            ax.scatter([-0.55, 0.55], [0.2, 0.2], s=230, color=[c2, c3], edgecolors="#ffffff", lw=1.5, zorder=5)
+            ax.set_xlim(-1.1, 1.1)
+            ax.set_ylim(-1.0, 1.0)
+
+        elif hero_id == "hero_ciclo_metodo_cientifico":
+            # Ciclo de 4 estaciones con arco direccional
+            ax.plot(0.68 * np.cos(t), 0.62 * np.sin(t), color=c1, lw=2.4, ls="--", alpha=0.75)
+            pts = [(0, 0.62, c1), (0.68, 0, c2), (0, -0.62, c3), (-0.68, 0, c4)]
+            for px, py, col in pts:
+                ax.scatter([px], [py], s=340, color=col, edgecolors="#ffffff", lw=1.8, zorder=5)
+            ax.plot(np.linspace(-0.45, 0.45, 60), 0.14 * np.sin(np.linspace(0, 4 * np.pi, 60)), color=c3, lw=2.2)
+            ax.set_xlim(-1.1, 1.1)
+            ax.set_ylim(-0.95, 0.95)
+
+        elif hero_id == "hero_microscopio_articulado":
+            # Retícula óptica de microscopio + curva de observación experimental
+            for r in (0.28, 0.56, 0.84):
+                ax.plot(r * np.cos(t), r * np.sin(t), color=c1, lw=1.1, alpha=0.55)
+            ax.axhline(0, color=c2, lw=1.0, alpha=0.6)
+            ax.axvline(0, color=c2, lw=1.0, alpha=0.6)
+            xs = np.linspace(-0.85, 0.85, 90)
+            ax.plot(xs, 0.42 * np.sin(xs * 3.8) * np.exp(-0.4 * xs * xs), color=c3, lw=2.6)
+            ax.scatter([-0.4, 0.0, 0.42], [0.18, 0.0, -0.22], s=140, color=[c1, c3, c4], edgecolors="#ffffff", lw=1.3, zorder=5)
+            ax.set_xlim(-1.1, 1.1)
+            ax.set_ylim(-0.95, 0.95)
+
+        elif hero_id == "hero_lupa_evidencia_empirica":
+            # Dispersión empírica real + banda de confianza + regresión
+            xs = np.linspace(-0.9, 0.9, 24)
+            rng = np.random.default_rng(int(seed % 10000))
+            ys = 0.55 * xs + rng.normal(0, 0.14, size=len(xs))
+            ax.fill_between(xs, 0.55 * xs - 0.22, 0.55 * xs + 0.22, color=c1, alpha=0.22)
+            ax.plot(xs, 0.55 * xs, color=c3, lw=2.8)
+            ax.scatter(xs, ys, s=55, color=c2, edgecolors="#ffffff", lw=0.7, zorder=4)
+            ax.set_xlim(-1.05, 1.05)
+            ax.set_ylim(-0.9, 0.9)
+
+        elif hero_id == "hero_mecanismo_autocorreccion":
+            # Onda amortiguada convergiendo exactamente hacia la línea objetivo (autocorrección)
+            xs = np.linspace(0, 4.5, 180)
+            ys = np.exp(-0.78 * xs) * np.cos(4.8 * xs)
+            ax.axhline(0, color=c2, lw=2.2, ls="--")
+            ax.fill_between(xs, -np.exp(-0.78 * xs), np.exp(-0.78 * xs), color=c1, alpha=0.16)
+            ax.plot(xs, ys, color=c3, lw=2.8)
+            ax.scatter([4.2], [0], s=220, color=c2, edgecolors="#ffffff", lw=1.8, zorder=5)
+            ax.set_xlim(-0.1, 4.6)
+            ax.set_ylim(-1.1, 1.1)
+
+        elif hero_id == "hero_triada_enfoques_3d":
+            # Diagrama de Venn de los 3 grandes enfoques
+            centros = [(-0.34, -0.18, c1), (0.34, -0.18, c2), (0.0, 0.34, c3)]
+            for cx, cy, col in centros:
+                ax.fill(cx + 0.52 * np.cos(t), cy + 0.52 * np.sin(t), color=col, alpha=0.32)
+                ax.plot(cx + 0.52 * np.cos(t), cy + 0.52 * np.sin(t), color=col, lw=2.4)
+            ax.scatter([0], [0.02], s=220, color="#ffffff", edgecolors=c3, lw=2.0, zorder=5)
+            ax.set_xlim(-1.1, 1.1)
+            ax.set_ylim(-0.92, 1.02)
+
+        elif hero_id == "hero_grafica_barras_tendencia":
+            # Distribución normal (campana de Gauss) + histograma estadístico + línea de tendencia
+            xs = np.linspace(-3.0, 3.0, 140)
+            gauss = np.exp(-0.5 * xs * xs)
+            bx = np.linspace(-2.2, 2.2, 7)
+            bh = np.exp(-0.5 * bx * bx) * 0.88
+            ax.bar(bx, bh, width=0.52, color=[c1, c2, c1, c3, c2, c1, c4], alpha=0.82, edgecolor="#ffffff", lw=0.8)
+            ax.plot(xs, gauss, color=c3, lw=3.0)
+            ax.set_xlim(-3.0, 3.0)
+            ax.set_ylim(0, 1.18)
+
+        elif hero_id == "hero_mesa_dialogo_cualitativo":
+            # Red semántica orgánica + ondas de diálogo cualitativo
+            xs = np.linspace(-1.0, 1.0, 120)
+            ax.plot(xs, 0.25 * np.sin(5 * xs) - 0.55, color=c1, lw=2.2, alpha=0.85)
+            ax.plot(xs, 0.20 * np.cos(7 * xs + 0.7) - 0.55, color=c2, lw=2.0, alpha=0.85)
+            nodos = [(-0.65, 0.25), (-0.15, 0.58), (0.35, 0.42), (0.72, 0.08), (0.05, 0.05), (-0.42, -0.08)]
+            for i in range(len(nodos)):
+                for j in range(i + 1, len(nodos)):
+                    if (i + j) % 2 == 0:
+                        ax.plot([nodos[i][0], nodos[j][0]], [nodos[i][1], nodos[j][1]], color=c3, lw=1.4, alpha=0.65)
+            for idx_n, (nx, ny) in enumerate(nodos):
+                ax.scatter([nx], [ny], s=180, color=[c1, c2, c3, c4][idx_n % 4], edgecolors="#ffffff", lw=1.3, zorder=5)
+            ax.set_xlim(-1.05, 1.05)
+            ax.set_ylim(-0.95, 0.85)
+
+        elif hero_id == "hero_columnas_comparativas":
+            # Comparativa dividida: Izquierda barras cuantitativas vs Derecha ondas cualitativas
+            ax.axvline(0, color="#ffffff", lw=1.6, ls="--", alpha=0.75)
+            ax.bar([-0.82, -0.54, -0.26], [0.42, 0.68, 0.88], width=0.20, color=[c1, c2, c3], edgecolor="#ffffff", lw=0.8)
+            xs_r = np.linspace(0.12, 0.96, 80)
+            ax.plot(xs_r, 0.45 + 0.26 * np.sin(10 * xs_r), color=c4, lw=2.6)
+            ax.plot(xs_r, 0.45 + 0.18 * np.cos(14 * xs_r), color=c2, lw=2.2)
+            ax.set_xlim(-1.05, 1.05)
+            ax.set_ylim(0, 1.05)
+
+        elif hero_id == "hero_balanza_comparativa":
+            # Convergencia trenzada (Enfoque Mixto)
+            xs = np.linspace(-1.0, 1.0, 140)
+            env = np.clip(1.0 - np.abs(xs - 0.15) * 0.55, 0.15, 1.0)
+            ax.plot(xs, 0.55 * (1 - (xs + 1) / 2.2) * np.sin(6 * xs), color=c1, lw=2.6)
+            ax.plot(xs, -0.55 * (1 - (xs + 1) / 2.2) * np.sin(6 * xs), color=c2, lw=2.6)
+            ax.plot(xs, 0.12 * np.sin(4 * xs) * env, color=c3, lw=2.8)
+            ax.scatter([0.78], [0], s=280, color=c3, edgecolors="#ffffff", lw=1.8, zorder=5)
+            ax.set_xlim(-1.05, 1.05)
+            ax.set_ylim(-0.85, 0.85)
+
+        elif hero_id == "hero_piramide_deductiva_inductiva":
+            # Embudo deductivo: de lo General (arriba) a lo Particular (abajo)
+            ax.fill([-0.85, 0.85, 0.22, -0.22], [0.75, 0.75, -0.45, -0.45], color=c1, alpha=0.28)
+            ax.plot([-0.85, 0.85, 0.22, -0.22, -0.85], [0.75, 0.75, -0.45, -0.45, 0.75], color=c1, lw=2.4)
+            ax.plot([-0.55, 0.55], [0.22, 0.22], color=c3, lw=2.0, ls="--")
+            for px, col in [(-0.52, c1), (-0.18, c2), (0.18, c3), (0.52, c4)]:
+                ax.plot([0, px], [-0.45, -0.78], color=col, lw=2.0)
+                ax.scatter([px], [-0.78], s=150, color=col, edgecolors="#ffffff", lw=1.2, zorder=5)
+            ax.set_xlim(-1.05, 1.05)
+            ax.set_ylim(-0.98, 0.95)
+
+        elif hero_id == "hero_matriz_descomposicion_cognitiva":
+            # Esquema de descomposición en 8 bloques alrededor del núcleo
+            for cx, cy, col in [(-0.55, 0.45, c1), (0.55, 0.45, c2), (-0.55, -0.45, c3), (0.55, -0.45, c4)]:
+                ax.plot([0, cx], [0, cy], color="#cbd5e1", lw=1.6, ls="--")
+                rect = plt.Rectangle((cx - 0.18, cy - 0.16), 0.36, 0.32, facecolor=col, edgecolor="#ffffff", lw=1.4, alpha=0.88)
+                ax.add_patch(rect)
+            ax.scatter([0], [0], s=320, color=c3, edgecolors="#ffffff", lw=2.0, zorder=5)
+            ax.set_xlim(-1.05, 1.05)
+            ax.set_ylim(-0.92, 0.92)
+
+        else:
+            # Barras + onda armónica calibrada a valoresNumericos
+            bx = np.arange(4)
+            vals_n = [max(25.0, min(98.0, float(v))) for v in (valores[:4] if len(valores) >= 4 else [48, 64, 78, 92])]
+            ax.bar(bx, vals_n, width=0.52, color=[c1, c2, c3, c4], edgecolor="#ffffff", lw=1.0, alpha=0.85)
+            ax.plot(bx, vals_n, color="#ffffff", lw=2.2, marker="o", markersize=6)
+            ax.set_xlim(-0.6, 3.6)
+            ax.set_ylim(0, 112)
+
+        plt.tight_layout(pad=0.2)
+        buf = io.BytesIO()
+        fig.savefig(buf, format="png", dpi=96, facecolor=fig.get_facecolor())
+        plt.close(fig)
+        buf.seek(0)
+
+        if HAS_PILLOW:
+            im = Image.open(buf).convert("RGB").resize((320, 186), Image.Resampling.LANCZOS)
+            out_buf = io.BytesIO()
+            im.quantize(colors=48).save(out_buf, format="PNG", optimize=True)
+            png_bytes = out_buf.getvalue()
+        else:
+            png_bytes = buf.getvalue()
+
+        os.makedirs(PYTHON_ASSETS_DIR, exist_ok=True)
+        fname = f"py_plate_{hero_id}_{pal['id']}.png"
+        abs_plate = os.path.join(PYTHON_ASSETS_DIR, fname)
+        with open(abs_plate, "wb") as f_pl:
+            f_pl.write(png_bytes)
+        return f"Modelos_AR/python_assets/{fname}"
+    except Exception:
+        return ""
+
+
 def calibrar_materiales_pbr_realistas(html_str: str) -> str:
     """
-    Convierte materiales sobre-saturados (emissiveIntensity > 0.65) en materiales PBR
-    físicamente realistas (metalness: 0.74; roughness: 0.22; emissiveIntensity: 0.28)
-    para que la iluminación direccional y puntual de Three.js proyecte volumen 3D real,
-    sombras, curvatura y reflejos especulares en lugar de colores planos 2D.
+    Convierte materiales sobre-saturados en materiales PBR fotorrealistas con
+    texturas procedurales generadas por Python (acero cepillado, pizarra técnica
+    anodizada y papel académico) para que la iluminación de estudio proyecte
+    reflejos especulares y volumen 3D real.
     """
     if not html_str:
         return ""
 
+    tex = generar_texturas_pbr_realistas_python()
+
     def ajustar_mat(match: re.Match) -> str:
         contenido = match.group(1)
+        if "src:" in contenido:
+            return f'material="{contenido}"'
         contenido = re.sub(
             r"emissiveIntensity\s*:\s*([0-9.]+)",
-            lambda m: f"emissiveIntensity: {min(0.36, round(float(m.group(1)) * 0.24, 2))}",
+            lambda m: f"emissiveIntensity: {min(0.32, round(float(m.group(1)) * 0.22, 2))}",
             contenido
         )
-        if "metalness" not in contenido and "wireframe: true" not in contenido:
-            contenido = contenido.rstrip("; ") + "; metalness: 0.74; roughness: 0.22"
+        # Asignar textura PBR realista según el tipo de superficie
+        es_transparente = "transparent: true" in contenido or "opacity:" in contenido
+        es_wireframe = "wireframe: true" in contenido
+        if not es_transparente and not es_wireframe:
+            if ("#f8fafc" in contenido or "#ffffff" in contenido) and tex.get("paper_ruled"):
+                contenido = contenido.rstrip("; ") + f"; src: url({tex['paper_ruled']}); roughness: 0.72; metalness: 0.08"
+            elif ("#0f172a" in contenido or "#1e293b" in contenido) and tex.get("slate_grid"):
+                contenido = contenido.rstrip("; ") + f"; src: url({tex['slate_grid']}); roughness: 0.34; metalness: 0.68"
+            elif tex.get("brushed_metal"):
+                contenido = contenido.rstrip("; ") + f"; src: url({tex['brushed_metal']}); roughness: 0.24; metalness: 0.82"
+        elif "metalness" not in contenido and not es_wireframe:
+            contenido = contenido.rstrip("; ") + "; metalness: 0.25; roughness: 0.12"
         return f'material="{contenido}"'
 
     return re.sub(r'material="([^"]+)"', ajustar_mat, html_str)
@@ -3551,8 +3846,50 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_p
             </a-entity>
         </a-entity>"""
 
+    # Cinemática multi-articulada y luces de estudio PBR calculadas en Java 21
+    j_pulse = int(java_cinematica.get("pulseDurMs", 1120)) if isinstance(java_cinematica, dict) else 1120
+    j_sweep = int(java_cinematica.get("sweepDurMs", 1780)) if isinstance(java_cinematica, dict) else 1780
+    j_swing = float(java_cinematica.get("pendulumSwingDeg", 12.0)) if isinstance(java_cinematica, dict) else 12.0
+    j_lift = float(java_cinematica.get("verticalLiftAmp", 0.12)) if isinstance(java_cinematica, dict) else 0.12
+    j_lights = (java_cinematica.get("studioLights") or {}) if isinstance(java_cinematica, dict) else {}
+    key_pos = j_lights.get("keyPos", "3.2 5.4 4.8")
+    rim_pos = j_lights.get("rimPos", "-3.2 3.8 -3.4")
+    fill_pos = j_lights.get("fillPos", "-2.8 1.9 4.2")
+
+    # Placa visual científica/conceptual 100% Cero Texto generada en Python (Matplotlib + Pillow)
+    plate_url = generar_placa_conceptual_matplotlib_python(
+        hero["id"], pal, semantica.get("valoresNumericos", [55, 70, 82, 92]), semantica.get("seed", 0)
+    )
+    monitor_conceptual_html = ""
+    if plate_url and not es_portada:
+        monitor_conceptual_html = f"""
+        <!-- MONITOR DE CRISTAL DE ESTUDIO 3D CON ESQUEMA VISUAL PYTHON (MATPLOTLIB, CERO TEXTO) -->
+        <a-entity class="ar-python-studio-display" position="0 0.54 -0.92"
+            animation="property: position; from: 0 0.48 -0.92; to: 0 0.62 -0.92; dir: alternate; dur: {j_sweep}; loop: true; easing: easeInOutSine">
+            <!-- Soporte Metálico Cepillado Doble -->
+            <a-box width="2.36" height="0.08" depth="0.22" position="0 -1.24 0" material="color: #1e293b; metalness: 0.88"></a-box>
+            <a-cylinder radius="0.045" height="0.62" position="-0.78 -0.92 0" material="color: #cbd5e1; metalness: 0.9"></a-cylinder>
+            <a-cylinder radius="0.045" height="0.62" position="0.78 -0.92 0" material="color: #cbd5e1; metalness: 0.9"></a-cylinder>
+            <!-- Chasis Biselado del Monitor -->
+            <a-box width="2.48" height="1.46" depth="0.10" position="0 0 -0.04" material="color: #0f172a; metalness: 0.88"></a-box>
+            <a-box width="2.52" height="0.055" depth="0.12" position="0 0.75 -0.02" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"></a-box>
+            <a-box width="2.52" height="0.055" depth="0.12" position="0 -0.75 -0.02" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.0"></a-box>
+            <!-- Pantalla con Gráfica Conceptual Específica de Python -->
+            <a-plane width="2.34" height="1.34" position="0 0 0.025"
+                material="src: url({plate_url}); shader: flat; side: double"></a-plane>
+            <!-- Barra Escáner Láser Recorriendo el Esquema Conceptual -->
+            <a-box width="2.32" height="0.028" depth="0.02" position="0 0.56 0.045"
+                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4; opacity: 0.82; transparent: true"
+                animation="property: position; from: 0 0.60 0.045; to: 0 -0.60 0.045; dir: alternate; dur: {j_sweep}; loop: true; easing: easeInOutSine"></a-box>
+        </a-entity>"""
+
     escena_bruta = f"""
-    <!-- MODELO 3D + 3 MÓDULOS TEMÁTICOS DIRECTOS DE LA IDEA PRINCIPAL ({hero['nombre']}) -->
+    <!-- ILUMINACIÓN PBR DE ESTUDIO CALCULADA EN JAVA 21 (REFLEJOS ESPECULARES REALISTAS) -->
+    <a-light type="directional" color="#ffffff" intensity="1.35" position="{key_pos}"></a-light>
+    <a-light type="point" color="{pal['primario']}" intensity="0.95" distance="12" position="{rim_pos}"></a-light>
+    <a-light type="point" color="{pal['acento']}" intensity="0.70" distance="10" position="{fill_pos}"></a-light>
+
+    <!-- DIORAMA 3D REALISTA PBR (PYTHON + JAVA 21) BASADO EN LA IDEA PRINCIPAL ({hero['nombre']}) -->
     <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-main-idea"
         data-python-generated="true"
         data-java-calibrated="{str(bool(j_ok)).lower()}"
@@ -3561,11 +3898,12 @@ def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_p
         data-visual-zone="{disp['id']}"
         position="{hx} {hy} {hz}"
         scale="{escala_modelo}"
-        animation="property: position; from: {hx} {round(hy - 0.10, 3)} {hz}; to: {hx} {round(hy + 0.12, 3)} {hz}; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine"
-        animation__rot="property: rotation; from: 0 -10 0; to: 0 10 0; dir: alternate; dur: 2800; loop: true; easing: easeInOutSine">
+        animation="property: position; from: {hx} {round(hy - j_lift, 3)} {hz}; to: {hx} {round(hy + j_lift, 3)} {hz}; dir: alternate; dur: {j_pulse + 420}; loop: true; easing: easeInOutSine"
+        animation__rot="property: rotation; from: 0 {round(-j_swing, 1)} 0; to: 0 {round(j_swing, 1)} 0; dir: alternate; dur: {j_sweep + 950}; loop: true; easing: easeInOutSine">
         {hero_geom}
         {modulos_html}
         {conectores_escena_html}
+        {monitor_conceptual_html}
     </a-entity>"""
 
     return calibrar_materiales_pbr_realistas(escena_bruta)

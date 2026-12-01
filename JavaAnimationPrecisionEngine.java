@@ -158,6 +158,31 @@ public class JavaAnimationPrecisionEngine {
             int orbit2DurMs = (int) Math.round(orbit1DurMs * Math.pow(1.18, 1.5));
             int orbit3DurMs = (int) Math.round(orbit1DurMs * Math.pow(1.36, 1.5));
 
+            // 3. CINEMÁTICA MULTI-ARTICULADA ARMÓNICA E ILUMINACIÓN PBR DE ESTUDIO (JAVA 21)
+            double goldenPhase = 1.61803398875;
+            int pulseDurMs = 920 + (int) (Math.abs(seed) % 340);
+            int sweepDurMs = 1580 + (int) (Math.abs(seed / 7L) % 480);
+            int[] phaseDelaysMs = new int[]{
+                0,
+                (int) Math.round(160 * goldenPhase),
+                (int) Math.round(320 * goldenPhase),
+                (int) Math.round(480 * goldenPhase)
+            };
+            double pendulumSwingDeg = 11.5 + (Math.abs(seed % 7L) * 1.1);
+            double verticalLiftAmp = 0.11 + ((Math.abs(seed % 5L)) * 0.014);
+
+            // Posiciones óptimas de iluminación de estudio PBR a 3 puntos + luz de contorno (Rim)
+            double azimRad = Math.toRadians(28.0 + (Math.abs(seed) % 34));
+            double keyX = 3.8 * Math.cos(azimRad);
+            double keyY = 5.4;
+            double keyZ = 4.6 * Math.sin(azimRad) + 2.2;
+            double rimX = -3.6 * Math.cos(azimRad);
+            double rimY = 3.8;
+            double rimZ = -3.4;
+            double fillX = -2.8;
+            double fillY = 1.9;
+            double fillZ = 4.2;
+
             // Sin anillos, esferas ni objetos decorativos de relleno: únicamente cinemática exacta para la idea principal
             String escapedHtml = "";
 
@@ -185,7 +210,17 @@ public class JavaAnimationPrecisionEngine {
             out.append("\"trendAngleDeg\":").append(fmt(trendAngleDeg)).append(",");
             out.append("\"trendLength\":").append(fmt(trendLength)).append(",");
             out.append("\"gearDurationsMs\":[").append(gear1DurMs).append(",").append(gear2DurMs).append(",").append(gear3DurMs).append("],");
-            out.append("\"keplerOrbitDurationsMs\":[").append(orbit1DurMs).append(",").append(orbit2DurMs).append(",").append(orbit3DurMs).append("]");
+            out.append("\"keplerOrbitDurationsMs\":[").append(orbit1DurMs).append(",").append(orbit2DurMs).append(",").append(orbit3DurMs).append("],");
+            out.append("\"pulseDurMs\":").append(pulseDurMs).append(",");
+            out.append("\"sweepDurMs\":").append(sweepDurMs).append(",");
+            out.append("\"phaseDelaysMs\":[").append(phaseDelaysMs[0]).append(",").append(phaseDelaysMs[1]).append(",").append(phaseDelaysMs[2]).append(",").append(phaseDelaysMs[3]).append("],");
+            out.append("\"pendulumSwingDeg\":").append(fmt(pendulumSwingDeg)).append(",");
+            out.append("\"verticalLiftAmp\":").append(fmt(verticalLiftAmp)).append(",");
+            out.append("\"studioLights\":{");
+            out.append("\"keyPos\":\"").append(fmt(keyX)).append(" ").append(fmt(keyY)).append(" ").append(fmt(keyZ)).append("\",");
+            out.append("\"rimPos\":\"").append(fmt(rimX)).append(" ").append(fmt(rimY)).append(" ").append(fmt(rimZ)).append("\",");
+            out.append("\"fillPos\":\"").append(fmt(fillX)).append(" ").append(fmt(fillY)).append(" ").append(fmt(fillZ)).append("\"");
+            out.append("}");
             out.append("},");
             out.append("\"rigTelemetriaJavaHtml\":\"").append(escapedHtml).append("\"");
             out.append("}");
