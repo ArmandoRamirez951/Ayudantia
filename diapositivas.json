@@ -4249,6 +4249,244 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "01/12/26, 3:57 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796169566651",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 18",
+      "codigoAnimacion": "<a-entity id=\"arq_1_cyber_50471\" data-anim-signature=\"arq_1_cyber|procesos_secuencias|cascada_lateral_stagger|constelacion_multicapa_z|easeOutBack|pal_oro_azul_uabc|hero_piramide_deductiva_inductiva|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"hero_piramide_deductiva_inductiva\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ILUMINACI�N PBR DE ESTUDIO BRILLANTE CALCULADA EN JAVA 21 -->\r\n    <a-light type=\"ambient\" color=\"#e2e8f0\" intensity=\"0.95\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.65\" position=\"2.687 5.400 5.453\"></a-light>\r\n    <a-light type=\"point\" color=\"#f5b316\" intensity=\"1.05\" distance=\"14\" position=\"-2.546 3.800 -3.400\"></a-light>\r\n    <a-light type=\"point\" color=\"#ffffff\" intensity=\"0.95\" distance=\"12\" position=\"-2.800 1.900 4.200\"></a-light>\r\n\r\n    <!-- DIORAMA 3D REALISTA MULTICAPA � ARQUETIPO ESC�NICO #1 (Pir�mide L�gica Deductiva 3D (De lo General a lo Particular)) -->\r\n    <a-entity id=\"py_hero_hero_piramide_deductiva_inductiva_3913\" class=\"ar-thematic-visual-element ar-hero-main-idea\"\r\n        data-python-generated=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"hero_piramide_deductiva_inductiva\"\r\n        data-visual-category=\"estructura_pasos\"\r\n        data-stage-layout=\"escenario_1\"\r\n        data-visual-zone=\"constelacion_multicapa_z\"\r\n        position=\"0.0 0.04 0.35\"\r\n        scale=\"1.46 1.46 1.46\"\r\n        animation=\"property: position; from: 0.0 -0.112 0.35; to: 0.0 0.192 0.35; dir: alternate; dur: 1493; loop: true; easing: easeInOutSine\"\r\n        animation__rot=\"property: rotation; from: 0 -16 0; to: 0 10 0; dir: alternate; dur: 2993; loop: true; easing: easeInOutSine\">\r\n        \r\n        <!-- ESCENARIO 1: ESCALINATA ASCENDENTE DIAGONAL EN 3 NIVELES -->\r\n        <!-- Escal�n 1 (Izquierda Bajo) -->\r\n        <a-box width=\"1.15\" height=\"0.16\" depth=\"0.92\" position=\"-1.64 -0.68 0.34\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\r\n        <a-box width=\"1.05\" height=\"0.05\" depth=\"0.82\" position=\"-1.64 -0.58 0.34\" material=\"color: #f5b316; emissive: #f5b316; emissiveIntensity: 0.05; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n        <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_reloj_ciclo_circular\" position=\"-1.64 0.02 0.34\" rotation=\"0 18 0\"\r\n            animation=\"property: position; from: -1.64 -0.08 0.34; to: -1.64 0.16 0.34; dir: alternate; dur: 1073; delay: 0; loop: true; easing: easeInOutCubic\">\r\n            \r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_ciclo_metodo_cientifico_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_ciclo_metodo_cientifico_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_ciclo_metodo_cientifico_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        </a-entity>\r\n        <!-- Rampa Luminosa 1 -> 2 -->\r\n        <a-box width=\"0.92\" height=\"0.06\" depth=\"0.18\" position=\"-0.86 -0.44 0.16\" rotation=\"0 0 26\" material=\"color: #22c55e; emissive: #22c55e; emissiveIntensity: 0.06; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n        <a-cone radius-bottom=\"0.08\" radius-top=\"0\" height=\"0.18\" position=\"-0.86 -0.32 0.16\" rotation=\"0 0 -64\" material=\"color: #ffffff; src: url(Modelos_AR/python_assets/tex_paper_ruled.png); roughness: 0.72; metalness: 0.08\"\r\n            animation=\"property: position; from: -1.10 -0.44 0.22; to: -0.62 -0.20 0.10; dir: alternate; dur: 980; loop: true\"></a-cone>\r\n        <!-- Escal�n 2 (Centro Elevado � Protagonista Realista) -->\r\n        <a-box width=\"1.56\" height=\"0.18\" depth=\"1.06\" position=\"0 -0.22 0.02\" material=\"color: #0f172a; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\r\n        <a-box width=\"1.44\" height=\"0.06\" depth=\"0.96\" position=\"0 -0.11 0.02\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 0.05; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n        <a-entity position=\"0 0.72 0.06\"\r\n            animation=\"property: position; from: 0 0.62 0.06; to: 0 0.88 0.06; dir: alternate; dur: 1073; delay: 240; loop: true; easing: easeInOutCubic\">\r\n            \r\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.74\" height=\"1.74\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        </a-entity>\r\n        <!-- Rampa Luminosa 2 -> 3 -->\r\n        <a-box width=\"0.92\" height=\"0.06\" depth=\"0.18\" position=\"0.88 0.04 -0.14\" rotation=\"0 0 26\" material=\"color: #22c55e; emissive: #22c55e; emissiveIntensity: 0.06; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n        <!-- Escal�n 3 (Derecha Cima) -->\r\n        <a-box width=\"1.15\" height=\"0.16\" depth=\"0.92\" position=\"1.66 0.26 -0.30\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\r\n        <a-box width=\"1.05\" height=\"0.05\" depth=\"0.82\" position=\"1.66 0.36 -0.30\" material=\"color: #a855f7; emissive: #a855f7; emissiveIntensity: 0.05; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n        <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_flujo_deductivo_inductivo\" position=\"1.66 0.94 -0.30\" rotation=\"0 -18 0\"\r\n            animation=\"property: position; from: 1.66 0.84 -0.30; to: 1.66 1.10 -0.30; dir: alternate; dur: 1073; delay: 480; loop: true; easing: easeInOutCubic\">\r\n            \r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        </a-entity>\r\n        <!-- Atril Frontal Inclinado con Esquema Python -->\r\n        <a-entity position=\"-0.38 -0.62 0.92\" rotation=\"-34 10 0\">\r\n            <a-box width=\"1.52\" height=\"0.92\" depth=\"0.07\" position=\"0 0 -0.04\" material=\"color: #0f172a; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\r\n            <a-plane width=\"1.40\" height=\"0.80\" position=\"0 0 0.01\" material=\"src: url(Modelos_AR/python_assets/py_plate_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        </a-entity>\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Alcance Correlacional\"\r\n     [2] \"Propósito Principal\"\r\n     [3] \"Evaluar rlcón rad d sain\"\r\n     [4] \"estadistica/conceptual entre dos o más variables en un vw,\"\r\n     [5] \"Contrt deteminado [a\"\r\n     [6] \"Objetivos e\"\r\n     [7] \"= Predecir el comportamiento aproximado de una variable BD\"\r\n     [8] \"con base en los valores observados de otra. A\"\r\n     [9] \"Identificar patrones de asociación (positiva, negativa o e\"\r\n     [10] \"nula). [\"\r\n     [11] \"Ejemplo: Análisis de la relación entre el número de horas\"\r\n     [12] \"de estudio semanal y el desempeño académico en\"\r\n     [13] \"universitarios.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Alcance Correlacional\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\r\n   1. Alcance Correlacional\r\n   2. Propósito Principal\r\n   3. Evaluar rlcón rad d sain\r\n   4. estadistica/conceptual entre dos o más variables en un vw,\r\n   5. Contrt deteminado [a\r\n   6. Objetivos e\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Alcance Correlacional\"\r\n     [2] \"Propósito Principal\"\r\n     [3] \"Evaluar rlcón rad d sain\"\r\n     [4] \"estadistica/conceptual entre dos o más variables en un vw,\"\r\n     [5] \"Contrt deteminado [a\"\r\n     [6] \"Objetivos e\"\r\n     [7] \"= Predecir el comportamiento aproximado de una variable BD\"\r\n     [8] \"con base en los valores observados de otra. A\"\r\n     [9] \"Identificar patrones de asociación (positiva, negativa o e\"\r\n     [10] \"nula). [\"\r\n     [11] \"Ejemplo: Análisis de la relación entre el número de horas\"\r\n     [12] \"de estudio semanal y el desempeño académico en\"\r\n     [13] \"universitarios.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Alcance Correlacional\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\r\n   1. Alcance Correlacional\r\n   2. Propósito Principal\r\n   3. Evaluar rlcón rad d sain\r\n   4. estadistica/conceptual entre dos o más variables en un vw,\r\n   5. Contrt deteminado [a\r\n   6. Objetivos e\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "Java21_Python311_MainIdea_Clean3D_v5",
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.91,
+            1.063,
+            1.182
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.065,
+            0.012,
+            0.071
+          ],
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1073,
+          "sweepDurMs": 1893,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.687 5.400 5.453",
+            "rimPos": "-2.546 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
+        "targetIndex": 17,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"Alcance Correlacional\"\n[2] \"Propósito Principal\"\n[3] \"Evaluar rlcón rad d sain\"\n[4] \"estadistica/conceptual entre dos o más variables en un vw,\"\n[5] \"Contrt deteminado [a\"\n[6] \"Objetivos e\"\n[7] \"= Predecir el comportamiento aproximado de una variable BD\"\n[8] \"con base en los valores observados de otra. A\"\n[9] \"Identificar patrones de asociación (positiva, negativa o e\"\n[10] \"nula). [\"\n[11] \"Ejemplo: Análisis de la relación entre el número de horas\"\n[12] \"de estudio semanal y el desempeño académico en\"\n[13] \"universitarios.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Alcance Correlacional\"\n• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\n1. Alcance Correlacional\n2. Propósito Principal\n3. Evaluar rlcón rad d sain\n4. estadistica/conceptual entre dos o más variables en un vw,\n5. Contrt deteminado [a\n6. Objetivos e\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\n• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Alcance Correlacional\", [2] \"Propósito Principal\", [5] \"Contrt deteminado [a\", [6] \"Objetivos e\". Desarrolla 18 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [11] \"Ejemplo: Análisis de la relación entre el número de horas\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Evaluar rlcón rad d sain\"",
+          "Explicaci�n central: [4] \"estadistica/conceptual entre dos o más variables en un vw,\"",
+          "Explicaci�n central: [7] \"= Predecir el comportamiento aproximado de una variable BD\"",
+          "Explicaci�n central: [8] \"con base en los valores observados de otra. A\"",
+          "Explicaci�n central: [9] \"Identificar patrones de asociación (positiva, negativa o e\"",
+          "Explicaci�n central: [12] \"de estudio semanal y el desempeño académico en\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 3. Evaluar rlcón rad d sain",
+          "Explicaci�n central: 4. estadistica/conceptual entre dos o más variables en un vw,",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[11] \"Ejemplo: Análisis de la relación entre el número de horas\"",
+          "• Título / Tema central detectado: \"Alcance Correlacional\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain",
+          "• Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon",
+          "• Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado",
+          "• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Alcance Correlacional\"",
+          "Secci�n / Eje tem�tico: [2] \"Propósito Principal\"",
+          "Secci�n / Eje tem�tico: [5] \"Contrt deteminado [a\"",
+          "Secci�n / Eje tem�tico: [6] \"Objetivos e\"",
+          "Secci�n / Eje tem�tico: [10] \"nula). [\"",
+          "Secci�n / Eje tem�tico: [13] \"universitarios.\"",
+          "Secci�n / Eje tem�tico: 1. Alcance Correlacional",
+          "Secci�n / Eje tem�tico: 2. Propósito Principal",
+          "Secci�n / Eje tem�tico: 5. Contrt deteminado [a",
+          "Secci�n / Eje tem�tico: 6. Objetivos e"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[11] \"Ejemplo: Análisis de la relación entre el número de horas\"",
+          "• Título / Tema central detectado: \"Alcance Correlacional\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Evaluar rlcón rad d sain\"",
+          "Explicaci�n central: [4] \"estadistica/conceptual entre dos o más variables en un vw,\"",
+          "Explicaci�n central: [7] \"= Predecir el comportamiento aproximado de una variable BD\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Alcance",
+          "Correlacional",
+          "Prop",
+          "Sito"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "60%",
+          "78%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          44,
+          60,
+          78,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
+          "heroObject": {
+            "id": "hero_piramide_deductiva_inductiva",
+            "nombre": "Pir�mide L�gica Deductiva 3D (De lo General a lo Particular)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_reloj_ciclo_circular",
+              "nombre": "Dial Din�mico de Ciclo y Fases Continuas",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada L�gica Deductiva (General a Particular)",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
+            "sustantivosClave": [
+              "Alcance",
+              "Correlacional",
+              "Prop",
+              "Sito"
+            ],
+            "accionesDetectadas": [
+              "evaluar"
+            ],
+            "herramientasDetectadas": [
+              "estructura_pasos"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_1_cyber",
+        "arquetipoIndice": 1,
+        "arquetipoNombre": "Pir�mide L�gica Deductiva 3D (De lo General a lo Particular)",
+        "elementoVisualId": "hero_piramide_deductiva_inductiva",
+        "elementoVisualNombre": "Pir�mide L�gica Deductiva 3D (De lo General a lo Particular)",
+        "secundariosIds": [
+          "mod_reloj_ciclo_circular",
+          "mod_flujo_deductivo_inductivo",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Dial Din�mico de Ciclo y Fases Continuas, Cascada L�gica Deductiva (General a Particular), Br�jula Se�alizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_1_cyber|procesos_secuencias|cascada_lateral_stagger|constelacion_multicapa_z|easeOutBack|pal_oro_azul_uabc|hero_piramide_deductiva_inductiva|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ILUMINACI�N PBR DE ESTUDIO BRILLANTE CALCULADA EN JAVA 21 -->\n    <a-light type=\"ambient\" color=\"#e2e8f0\" intensity=\"0.95\"></a-light>\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.65\" position=\"2.687 5.400 5.453\"></a-light>\n    <a-light type=\"point\" color=\"#f5b316\" intensity=\"1.05\" distance=\"14\" position=\"-2.546 3.800 -3.400\"></a-light>\n    <a-light type=\"point\" color=\"#ffffff\" intensity=\"0.95\" distance=\"12\" position=\"-2.800 1.900 4.200\"></a-light>\n\n    <!-- DIORAMA 3D REALISTA MULTICAPA � ARQUETIPO ESC�NICO #1 (Pir�mide L�gica Deductiva 3D (De lo General a lo Particular)) -->\n    <a-entity id=\"py_hero_hero_piramide_deductiva_inductiva_3913\" class=\"ar-thematic-visual-element ar-hero-main-idea\"\n        data-python-generated=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"hero_piramide_deductiva_inductiva\"\n        data-visual-category=\"estructura_pasos\"\n        data-stage-layout=\"escenario_1\"\n        data-visual-zone=\"constelacion_multicapa_z\"\n        position=\"0.0 0.04 0.35\"\n        scale=\"1.46 1.46 1.46\"\n        animation=\"property: position; from: 0.0 -0.112 0.35; to: 0.0 0.192 0.35; dir: alternate; dur: 1493; loop: true; easing: easeInOutSine\"\n        animation__rot=\"property: rotation; from: 0 -16 0; to: 0 10 0; dir: alternate; dur: 2993; loop: true; easing: easeInOutSine\">\n        \n        <!-- ESCENARIO 1: ESCALINATA ASCENDENTE DIAGONAL EN 3 NIVELES -->\n        <!-- Escal�n 1 (Izquierda Bajo) -->\n        <a-box width=\"1.15\" height=\"0.16\" depth=\"0.92\" position=\"-1.64 -0.68 0.34\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\n        <a-box width=\"1.05\" height=\"0.05\" depth=\"0.82\" position=\"-1.64 -0.58 0.34\" material=\"color: #f5b316; emissive: #f5b316; emissiveIntensity: 0.2; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n        <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_reloj_ciclo_circular\" position=\"-1.64 0.02 0.34\" rotation=\"0 18 0\"\n            animation=\"property: position; from: -1.64 -0.08 0.34; to: -1.64 0.16 0.34; dir: alternate; dur: 1073; delay: 0; loop: true; easing: easeInOutCubic\">\n            \n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_ciclo_metodo_cientifico_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_ciclo_metodo_cientifico_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_ciclo_metodo_cientifico_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n        </a-entity>\n        <!-- Rampa Luminosa 1 -> 2 -->\n        <a-box width=\"0.92\" height=\"0.06\" depth=\"0.18\" position=\"-0.86 -0.44 0.16\" rotation=\"0 0 26\" material=\"color: #22c55e; emissive: #22c55e; emissiveIntensity: 0.22; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n        <a-cone radius-bottom=\"0.08\" radius-top=\"0\" height=\"0.18\" position=\"-0.86 -0.32 0.16\" rotation=\"0 0 -64\" material=\"color: #ffffff; src: url(Modelos_AR/python_assets/tex_paper_ruled.png); roughness: 0.72; metalness: 0.08\"\n            animation=\"property: position; from: -1.10 -0.44 0.22; to: -0.62 -0.20 0.10; dir: alternate; dur: 980; loop: true\"></a-cone>\n        <!-- Escal�n 2 (Centro Elevado � Protagonista Realista) -->\n        <a-box width=\"1.56\" height=\"0.18\" depth=\"1.06\" position=\"0 -0.22 0.02\" material=\"color: #0f172a; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\n        <a-box width=\"1.44\" height=\"0.06\" depth=\"0.96\" position=\"0 -0.11 0.02\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 0.21; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n        <a-entity position=\"0 0.72 0.06\"\n            animation=\"property: position; from: 0 0.62 0.06; to: 0 0.88 0.06; dir: alternate; dur: 1073; delay: 240; loop: true; easing: easeInOutCubic\">\n            \n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.74\" height=\"1.74\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n        </a-entity>\n        <!-- Rampa Luminosa 2 -> 3 -->\n        <a-box width=\"0.92\" height=\"0.06\" depth=\"0.18\" position=\"0.88 0.04 -0.14\" rotation=\"0 0 26\" material=\"color: #22c55e; emissive: #22c55e; emissiveIntensity: 0.22; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n        <!-- Escal�n 3 (Derecha Cima) -->\n        <a-box width=\"1.15\" height=\"0.16\" depth=\"0.92\" position=\"1.66 0.26 -0.30\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\n        <a-box width=\"1.05\" height=\"0.05\" depth=\"0.82\" position=\"1.66 0.36 -0.30\" material=\"color: #a855f7; emissive: #a855f7; emissiveIntensity: 0.21; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n        <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_flujo_deductivo_inductivo\" position=\"1.66 0.94 -0.30\" rotation=\"0 -18 0\"\n            animation=\"property: position; from: 1.66 0.84 -0.30; to: 1.66 1.10 -0.30; dir: alternate; dur: 1073; delay: 480; loop: true; easing: easeInOutCubic\">\n            \n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n        </a-entity>\n        <!-- Atril Frontal Inclinado con Esquema Python -->\n        <a-entity position=\"-0.38 -0.62 0.92\" rotation=\"-34 10 0\">\n            <a-box width=\"1.52\" height=\"0.92\" depth=\"0.07\" position=\"0 0 -0.04\" material=\"color: #0f172a; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\n            <a-plane width=\"1.40\" height=\"0.80\" position=\"0 0 0.01\" material=\"src: url(Modelos_AR/python_assets/py_plate_hero_piramide_deductiva_inductiva_pal_oro_azul_uabc.png); shader: flat; side: double\"></a-plane>\n        </a-entity>\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_18.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_18.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "01/12/26, 3:59 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "01/12/26, 3:59 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
