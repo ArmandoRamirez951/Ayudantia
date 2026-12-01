@@ -10,7 +10,7 @@
     <!-- Compilador nativo CPU para generar el archivo .mind en ~3 segundos sin bloqueos de WebGL -->
     <script src="mind-compiler.js?v=20261130_v6"></script>
     <!-- Motor de Lógica de Negocio: Máquina de Estados, Analizador Local de Diapositiva y Generador 3D A-Frame -->
-    <script src="slide-creator-engine.js?v=20261130_v6"></script>
+    <script src="slide-creator-engine.js?v=20261130_v7"></script>
     <style>
         :root {
             --uabc-blue: #092468;
@@ -1678,7 +1678,10 @@
                 </div>
 
                 <div class="modal-buttons" style="justify-content: space-between;">
-                    <button type="button" class="btn" onclick="solicitarCancelacionFlujoCreacion('auto')">Cancelar</button>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <button type="button" class="btn" onclick="regresarPasoAnteriorFlujoCreacion()">⬅ Regresar</button>
+                        <button type="button" class="btn btn-danger" onclick="solicitarCancelacionFlujoCreacion('auto')">Cancelar</button>
+                    </div>
                     <button type="button" class="btn btn-primary" id="flow-btn-confirmar-form" onclick="confirmarFormularioEIniciarMind()" disabled style="opacity: 0.5; cursor: not-allowed;">
                         Confirmar y Generar Archivo .mind ➜
                     </button>
@@ -1700,7 +1703,10 @@
                     <div id="flow-mind-progress-bar" style="width: 5%; height: 100%; background: linear-gradient(90deg, var(--uabc-blue), var(--uabc-green)); transition: width 0.18s ease;"></div>
                 </div>
                 <div id="flow-mind-progress-pct" style="font-family: 'Montserrat', sans-serif; font-size: 1.25rem; font-weight: 800; color: var(--uabc-green);">5%</div>
-                <button type="button" class="btn" onclick="solicitarCancelacionFlujoCreacion(true)" style="margin-top: 8px;">Cancelar</button>
+                <div style="display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; justify-content: center;">
+                    <button type="button" class="btn" onclick="regresarPasoAnteriorFlujoCreacion()">⬅ Regresar</button>
+                    <button type="button" class="btn btn-danger" onclick="solicitarCancelacionFlujoCreacion(true)">Cancelar</button>
+                </div>
             </div>
 
             <!-- ==============================================================
@@ -1737,10 +1743,10 @@
                                 </span>
                             </div>
                             <span id="flow-hint-sistema" style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 4px;">
-                                Tema principal, subtemas, datos clave, elementos visuales y propósito detectados en la diapositiva:
+                                Idea principal de la diapositiva, texto extraído, síntesis temática e información detectada:
                             </span>
                             <textarea id="flow-textarea-sistema" readonly
-                                style="flex: 1; min-height: 255px; background: #ffffff; color: #0f172a; border: 2px solid var(--uabc-blue); border-radius: 12px; padding: 14px; font-family: 'Inter', sans-serif; font-size: 0.85rem; line-height: 1.55; resize: vertical; transition: all 0.22s ease;"></textarea>
+                                style="flex: 1; height: 255px; max-height: 255px; min-height: 220px; overflow-y: auto; overflow-x: hidden; background: #ffffff; color: #0f172a; border: 2px solid var(--uabc-blue); border-radius: 12px; padding: 14px; font-family: 'Inter', sans-serif; font-size: 0.85rem; line-height: 1.55; resize: none; transition: all 0.22s ease;"></textarea>
                         </div>
 
                         <!-- Cuadro 2: Cuadro editable controlado por casilla (checkbox) -->
@@ -1759,7 +1765,7 @@
                             </span>
                             <textarea id="flow-textarea-programador" disabled readonly
                                 placeholder="Marca la casilla superior 'Ingresar información manual (ignorar análisis del sistema)' para habilitar este cuadro y escribir el contenido personalizado de la diapositiva..."
-                                style="flex: 1; min-height: 255px; background: #f1f5f9; color: #94a3b8; border: 2px solid #cbd5e1; border-radius: 12px; padding: 14px; font-family: 'Inter', sans-serif; font-size: 0.88rem; line-height: 1.55; resize: vertical; cursor: not-allowed; transition: all 0.22s ease;"></textarea>
+                                style="flex: 1; height: 255px; max-height: 255px; min-height: 220px; overflow-y: auto; overflow-x: hidden; background: #f1f5f9; color: #94a3b8; border: 2px solid #cbd5e1; border-radius: 12px; padding: 14px; font-family: 'Inter', sans-serif; font-size: 0.88rem; line-height: 1.55; resize: none; cursor: not-allowed; transition: all 0.22s ease;"></textarea>
                         </div>
                     </div>
 
@@ -1776,9 +1782,12 @@
                 </div>
 
                 <div class="modal-buttons" style="justify-content: space-between;">
-                    <button type="button" class="btn btn-danger" onclick="solicitarCancelacionFlujoCreacion(true)">
-                        Cancelar
-                    </button>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <button type="button" class="btn" onclick="regresarPasoAnteriorFlujoCreacion()">⬅ Regresar</button>
+                        <button type="button" class="btn btn-danger" onclick="solicitarCancelacionFlujoCreacion(true)">
+                            Cancelar
+                        </button>
+                    </div>
                     <button type="button" class="btn btn-primary" onclick="confirmarContenidoYGenerarAnimacion()">
                         Confirmar ➜
                     </button>
@@ -1794,13 +1803,16 @@
                     Creando animación 3D para la diapositiva...
                 </h3>
                 <p id="flow-anim-loading-subtitle" style="margin: 0; max-width: 580px; font-size: 0.94rem; color: var(--text-secondary); line-height: 1.55;">
-                    Construyendo modelos 3D, paneles holográficos y diagramas dinámicos en A-Frame a partir del contenido confirmado...
+                    Construyendo el modelo 3D directamente a partir de la idea principal de la diapositiva...
                 </p>
                 <div style="width: 100%; max-width: 520px; height: 14px; background: #e2e8f0; border-radius: 999px; overflow: hidden;">
                     <div id="flow-anim-progress-bar" style="width: 15%; height: 100%; background: linear-gradient(90deg, var(--uabc-blue), var(--uabc-gold), var(--uabc-green)); transition: width 0.18s ease;"></div>
                 </div>
                 <div id="flow-anim-progress-pct" style="font-family: 'Montserrat', sans-serif; font-size: 1.2rem; font-weight: 800; color: var(--uabc-blue);">15%</div>
-                <button type="button" class="btn" onclick="solicitarCancelacionFlujoCreacion(true)" style="margin-top: 8px;">Cancelar</button>
+                <div style="display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; justify-content: center;">
+                    <button type="button" class="btn" onclick="regresarPasoAnteriorFlujoCreacion()">⬅ Regresar</button>
+                    <button type="button" class="btn btn-danger" onclick="solicitarCancelacionFlujoCreacion(true)">Cancelar</button>
+                </div>
             </div>
 
             <!-- ==============================================================
@@ -1848,9 +1860,12 @@
                 </div>
 
                 <div class="modal-buttons" style="justify-content: space-between;">
-                    <button type="button" class="btn btn-danger" onclick="solicitarCancelacionFlujoCreacion(true)">
-                        Cancelar
-                    </button>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <button type="button" class="btn" onclick="regresarPasoAnteriorFlujoCreacion()">⬅ Regresar</button>
+                        <button type="button" class="btn btn-danger" onclick="solicitarCancelacionFlujoCreacion(true)">
+                            Cancelar
+                        </button>
+                    </div>
                     <div style="display: flex; gap: 10px;">
                         <button type="button" class="btn btn-primary" onclick="confirmarSeleccionAnimacionEImplementar()">
                             Confirmar ➜
@@ -1874,6 +1889,9 @@
                     <div id="flow-impl-step-1" style="color: var(--uabc-green); font-weight: 700;">⏳ 1. Almacenando captura y archivo .mind en Modelos_AR/...</div>
                     <div id="flow-impl-step-2" style="color: var(--text-muted); font-weight: 600;">⏳ 2. Vinculando descripción confirmada y animación 3D en diapositivas.json...</div>
                     <div id="flow-impl-step-3" style="color: var(--text-muted); font-weight: 600;">⏳ 3. Activando target de reconocimiento en tiempo real para el módulo de cámara...</div>
+                </div>
+                <div style="display: flex; gap: 10px; margin-top: 6px; justify-content: center;">
+                    <button type="button" class="btn" onclick="regresarPasoAnteriorFlujoCreacion()">⬅ Regresar</button>
                 </div>
             </div>
 
@@ -1967,6 +1985,13 @@
                 </div>
             </div>
 
+            <div class="form-group" id="edit-descripcion-confirmada-group" style="display: none;">
+                <label for="input-descripcion-confirmada">Descripción confirmada de la diapositiva</label>
+                <textarea id="input-descripcion-confirmada"
+                    placeholder="Descripción confirmada de la diapositiva..."
+                    style="height: 170px; max-height: 170px; min-height: 120px; overflow-y: auto; overflow-x: hidden; resize: none; background: #f8fafc; color: var(--text-main); border: 1px solid var(--border-strong); border-radius: 8px; padding: 10px 12px; font-family: 'Inter', sans-serif; font-size: 0.85rem; line-height: 1.55; white-space: pre-wrap; word-break: break-word;"></textarea>
+            </div>
+
             <div class="form-group">
                 <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 4px;">
                     <label style="margin: 0;">Código de animación (A-Frame)</label>
@@ -1993,7 +2018,7 @@
             <button type="button" class="btn-close-modal" onclick="cancelarSelectorNuevaAnimacionEdicion()" title="Cancelar y volver a Editar">X</button>
             <h2 style="color: var(--uabc-blue); margin-bottom: 2px;">Crear y Seleccionar Nueva Animación 3D</h2>
             <p style="margin: 0 0 8px 0; text-align: center; font-size: 0.88rem; color: var(--text-secondary);">
-                Visualiza la nueva animación generada para esta diapositiva. Puedes generar otra variante, seleccionarla para reemplazar el código actual, o cancelar para volver a Editar sin cambios.
+                Visualiza la nueva animación generada para esta diapositiva. Puedes generar otra variante, seleccionarla para reemplazar el código actual, o regresar a Editar sin cambios.
             </p>
 
             <!-- Vista de carga breve al generar otra animación en Edición -->
@@ -2003,8 +2028,11 @@
                     Generando nueva animación 3D para la diapositiva...
                 </h3>
                 <p style="margin: 0; font-size: 0.9rem; color: var(--text-secondary);">
-                    Construyendo escena holográfica, tarjetas de subtemas y modelos 3D vinculados a la diapositiva...
+                    Construyendo el modelo 3D directamente a partir de la idea principal de la diapositiva...
                 </p>
+                <div style="display: flex; gap: 10px; margin-top: 6px;">
+                    <button type="button" class="btn" onclick="cancelarSelectorNuevaAnimacionEdicion()">⬅ Regresar</button>
+                </div>
             </div>
 
             <!-- Vista de previsualización y selección de la nueva animación en Edición -->
@@ -2043,9 +2071,12 @@
                 </div>
 
                 <div class="modal-buttons" style="justify-content: space-between;">
-                    <button type="button" class="btn btn-danger" onclick="cancelarSelectorNuevaAnimacionEdicion()">
-                        Cancelar y Volver a Editar
-                    </button>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <button type="button" class="btn" onclick="cancelarSelectorNuevaAnimacionEdicion()">⬅ Regresar</button>
+                        <button type="button" class="btn btn-danger" onclick="cancelarSelectorNuevaAnimacionEdicion()">
+                            Cancelar
+                        </button>
+                    </div>
                     <div style="display: flex; gap: 10px;">
                         <button type="button" class="btn btn-primary" onclick="aplicarNuevaAnimacionEnEdicion()">
                             ✅ Seleccionar esta Animación
@@ -3088,7 +3119,7 @@
             const bloqueDescripcionDetalle = descConfirmadaSafe
                 ? `<div class="file-info-group" style="margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--border-color);">
                        <span class="meta-label">Descripción Confirmada de la Diapositiva</span>
-                       <div style="font-size: 0.86rem; color: var(--text-secondary); background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 10px 12px; line-height: 1.5; white-space: pre-wrap;">${descConfirmadaSafe}</div>
+                       <div style="max-height: 195px; overflow-y: auto; overflow-x: hidden; font-size: 0.86rem; color: var(--text-secondary); background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 10px 12px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; overflow-wrap: anywhere;">${descConfirmadaSafe}</div>
                    </div>`
                 : '';
 
@@ -3198,6 +3229,9 @@
             const noticeDraft = document.getElementById('edit-draft-anim-notice');
             if (noticeDraft) noticeDraft.style.display = 'none';
             
+            const descGroupEdicion = document.getElementById('edit-descripcion-confirmada-group');
+            const descInputEdicion = document.getElementById('input-descripcion-confirmada');
+
             if (editMode && currentItem) {
                 // Guardar copia intacta del estado original antes de editar
                 respaldoOriginalItemEdicion = JSON.parse(JSON.stringify(currentItem));
@@ -3207,6 +3241,11 @@
                 document.getElementById('input-presentacion').value = respaldoOriginalItemEdicion.nombrePresentacion;
                 document.getElementById('input-diapositiva').value = respaldoOriginalItemEdicion.nombreDiapositiva;
                 document.getElementById('input-codigo').value = respaldoOriginalItemEdicion.codigoAnimacion;
+                if (descGroupEdicion) descGroupEdicion.style.display = 'flex';
+                if (descInputEdicion) {
+                    descInputEdicion.value = respaldoOriginalItemEdicion.descripcionDiapositiva || respaldoOriginalItemEdicion.analisisSistema || '';
+                    descInputEdicion.scrollTop = 0;
+                }
                 
                 // Mostrar foto actual en vista previa
                 const previewImg = document.getElementById('preview-img');
@@ -3222,6 +3261,8 @@
                 document.getElementById('input-presentacion').value = "";
                 document.getElementById('input-diapositiva').value = "";
                 document.getElementById('input-codigo').value = "";
+                if (descGroupEdicion) descGroupEdicion.style.display = 'none';
+                if (descInputEdicion) descInputEdicion.value = "";
                 quitarFoto();
                 quitarMind();
             }
@@ -3243,6 +3284,7 @@
             const inpPres = document.getElementById('input-presentacion');
             const inpDiap = document.getElementById('input-diapositiva');
             const inpCod = document.getElementById('input-codigo');
+            const inpDesc = document.getElementById('input-descripcion-confirmada');
             const prevImg = document.getElementById('preview-img');
             const inpFoto = document.getElementById('input-foto');
             const noticeDraft = document.getElementById('edit-draft-anim-notice');
@@ -3250,6 +3292,7 @@
             if (inpPres) inpPres.value = respaldoOriginalItemEdicion.nombrePresentacion || '';
             if (inpDiap) inpDiap.value = respaldoOriginalItemEdicion.nombreDiapositiva || '';
             if (inpCod) inpCod.value = respaldoOriginalItemEdicion.codigoAnimacion || '';
+            if (inpDesc) inpDesc.value = respaldoOriginalItemEdicion.descripcionDiapositiva || respaldoOriginalItemEdicion.analisisSistema || '';
             if (prevImg) prevImg.src = respaldoOriginalItemEdicion.foto || '';
             if (inpFoto) inpFoto.value = '';
             if (noticeDraft) noticeDraft.style.display = 'none';
@@ -3335,9 +3378,10 @@
 
             const nombrePres = (document.getElementById('input-presentacion')?.value || (currentItem && currentItem.nombrePresentacion) || 'Presentacion').trim();
             const nombreDiap = (document.getElementById('input-diapositiva')?.value || (currentItem && currentItem.nombreDiapositiva) || 'Diapositiva').trim();
-            const descripcionRef = (currentItem && (currentItem.descripcionDiapositiva || currentItem.analisisSistema))
+            const descEditadaEnFormulario = (document.getElementById('input-descripcion-confirmada')?.value || '').trim();
+            const descripcionRef = descEditadaEnFormulario || ((currentItem && (currentItem.descripcionDiapositiva || currentItem.analisisSistema))
                 ? (currentItem.descripcionDiapositiva || currentItem.analisisSistema)
-                : `${nombreDiap} - ${nombrePres}`;
+                : `${nombreDiap} - ${nombrePres}`);
 
             timerGeneracionEdicionId = setTimeout(async () => {
                 timerGeneracionEdicionId = null;
@@ -3570,6 +3614,8 @@
             
             const nombrePres = document.getElementById('input-presentacion').value;
             const nombreDiap = document.getElementById('input-diapositiva').value;
+            const descConfirmadaInput = document.getElementById('input-descripcion-confirmada');
+            const descConfirmadaEdicion = descConfirmadaInput ? descConfirmadaInput.value.trim() : '';
             const fotoInputEl = document.getElementById('input-foto');
             const foto = (fotoInputEl && fotoInputEl.files && fotoInputEl.files.length > 0) ? fotoInputEl.files[0] : null;
             const subioNuevaImagen = Boolean(foto && foto.size > 0);
@@ -3578,10 +3624,12 @@
 
             // --- REGLA: Si es edición y no modificó NADA, bloqueamos el guardado ---
             if (esEdicion && currentItem) {
+                const descOriginal = String(currentItem.descripcionDiapositiva || currentItem.analisisSistema || '').trim();
                 const sinCambiosTexto = (
                     nombrePres === currentItem.nombrePresentacion &&
                     nombreDiap === currentItem.nombreDiapositiva &&
-                    codigo === currentItem.codigoAnimacion
+                    codigo === currentItem.codigoAnimacion &&
+                    descConfirmadaEdicion === descOriginal
                 );
                 const sinArchivosNuevos = !subioNuevaImagen;
 
@@ -3644,6 +3692,8 @@
             if (nuevoAnalisisEdicion && nuevoAnalisisEdicion.analisisSistema) {
                 formData.append('analisisSistema', nuevoAnalisisEdicion.analisisSistema);
                 formData.append('descripcionDiapositiva', nuevoAnalisisEdicion.analisisSistema);
+            } else if (esEdicion) {
+                formData.append('descripcionDiapositiva', descConfirmadaEdicion);
             }
             formData.append('codigoAnimacion', codigo);
             formData.append('usuarioAutor', sesionAutor ? sesionAutor.usuario : 'admin');
@@ -3896,6 +3946,8 @@
             validarFormularioFlujoCreacion();
         }
 
+        let abortControllerImplementacion = null;
+
         // Cancelación segura desde cualquier vista del flujo: pide confirmación, limpia temporales y vuelve a la pantalla principal
         function solicitarCancelacionFlujoCreacion(pedirConfirmacion = true) {
             let requiereConfirmar = pedirConfirmacion === true;
@@ -3913,9 +3965,55 @@
                 );
                 if (!confirmar) return;
             }
+            if (abortControllerImplementacion) {
+                try { abortControllerImplementacion.abort(); } catch (eAb) {}
+                abortControllerImplementacion = null;
+            }
             detenerTimersFlujoCreacion();
             flujoCreacionSM.reset();
             limpiarCamposDOMFlujoCreacion();
+        }
+
+        // Regresa limpiamente al paso anterior en cada interfaz del flujo de creación de animaciones sin romper estados
+        function regresarPasoAnteriorFlujoCreacion() {
+            const estadoActual = flujoCreacionSM.getState();
+            detenerTimersFlujoCreacion();
+
+            if (abortControllerImplementacion) {
+                try { abortControllerImplementacion.abort(); } catch (eAb) {}
+                abortControllerImplementacion = null;
+            }
+
+            // Invalidar promesas en vuelo para evitar transiciones tardías o pantallas bloqueadas
+            const ctx = flujoCreacionSM.getContext();
+            const nuevoRunId = (ctx.runId || 0) + 1;
+            flujoCreacionSM.updateContext({ runId: nuevoRunId });
+
+            if (estadoActual === 'implementing') {
+                const iframe = document.getElementById('flow-anim-preview-iframe');
+                if (iframe && !iframe.srcdoc && ctx.codigoAnimacionGenerado) {
+                    iframe.srcdoc = construirHtmlEscenaPrueba(ctx.codigoAnimacionGenerado);
+                }
+                flujoCreacionSM.transitionTo('select_animation');
+                return;
+            }
+
+            if (estadoActual === 'select_animation' || estadoActual === 'loading_animation') {
+                const iframe = document.getElementById('flow-anim-preview-iframe');
+                if (iframe) iframe.srcdoc = '';
+                flujoCreacionSM.transitionTo('review_mind');
+                return;
+            }
+
+            if (estadoActual === 'review_mind' || estadoActual === 'loading_mind') {
+                validarFormularioFlujoCreacion();
+                flujoCreacionSM.transitionTo('form');
+                return;
+            }
+
+            if (estadoActual === 'form') {
+                solicitarCancelacionFlujoCreacion('auto');
+            }
         }
 
         // Control por casilla (checkbox) para habilitar la información manual y atenuar en gris el análisis del sistema
@@ -4200,6 +4298,7 @@
                     flujoCreacionSM.transitionTo('review_mind', {
                         mindFile: mindFileGenerado,
                         fotoDataUrl: resultadoAnalisis.fotoDataUrl,
+                        ideaPrincipal: resultadoAnalisis.ideaPrincipal || '',
                         analisisSistema: resultadoAnalisis.analisisSistema,
                         descripcionEditableSugerida: resultadoAnalisis.descripcionEditableSugerida,
                         textoExtraidoOCR: resultadoAnalisis.textoExtraidoOCR || '',
@@ -4414,12 +4513,18 @@
             formData.append('nombreAutor', sesionAutor ? sesionAutor.nombre : 'Administrador General');
             formData.append('fechaHora', new Date().toLocaleString('es-MX', { dateStyle: 'short', timeStyle: 'short' }));
 
+            abortControllerImplementacion = typeof AbortController !== 'undefined' ? new AbortController() : null;
+
             try {
                 const response = await fetch('/api/upload-animacion', {
                     method: 'POST',
                     headers: construirHeadersAuth(),
-                    body: formData
+                    body: formData,
+                    signal: abortControllerImplementacion ? abortControllerImplementacion.signal : undefined
                 });
+                abortControllerImplementacion = null;
+
+                if (flujoCreacionSM.getState() !== 'implementing') return;
 
                 if (!response.ok) {
                     const errTxt = await response.text().catch(() => 'Error en el servidor');
@@ -4451,6 +4556,9 @@
                     flujoCreacionSM.transitionTo('completed');
                 }, 420);
             } catch (err) {
+                abortControllerImplementacion = null;
+                if (err && err.name === 'AbortError') return;
+                if (flujoCreacionSM.getState() !== 'implementing') return;
                 console.error("Error implementando la diapositiva:", err);
                 alert("No se pudo implementar la diapositiva en el servidor: " + (err.message || "Verifica que node server.js esté activo."));
                 flujoCreacionSM.transitionTo('select_animation');

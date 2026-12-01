@@ -702,98 +702,103 @@ ARQUETIPOS_ESCENA = [
     }
 ]
 
-# 14 Objetos Protagonistas (Hero Objects) agrupados en las 7 familias temáticas
+# Objetos 3D concretos vinculados directamente a la Idea Principal de la diapositiva (cero elementos de relleno)
 CATALOGO_HERO_OBJECTS = [
-    # 1. Ciencia, investigación o método científico
     {
         "id": "hero_microscopio_articulado",
         "categoriaId": "ciencia_investigacion",
-        "nombre": "Microscopio Óptico Articulado 3D con Platina Móvil y Lente Láser",
-        "secundariosCompatibles": ["sec_matraces_burbujas", "sec_molecula_enlazada", "sec_anillos_atomicos"]
+        "nombre": "Microscopio Óptico Articulado de Investigación Científica",
+        "secundariosCompatibles": []
     },
     {
-        "id": "hero_acelerador_atomico_lab",
+        "id": "hero_estacion_matraces_lab",
         "categoriaId": "ciencia_investigacion",
-        "nombre": "Reactor Orbital de Método Científico con Cámara de Partículas",
-        "secundariosCompatibles": ["sec_anillos_atomicos", "sec_matraces_burbujas", "sec_ondas_armonicas"]
-    },
-    # 2. Tecnología, software, IA o redes
-    {
-        "id": "hero_nucleo_procesador_ia",
-        "categoriaId": "tecnologia_redes_ia",
-        "nombre": "Núcleo Procesador Cuántico de IA con Haces de Luz Pulsantes",
-        "secundariosCompatibles": ["sec_paquetes_datos_rutas", "sec_nodos_satelite_red", "sec_ondas_escaneo_radar"]
+        "nombre": "Estación de Laboratorio Experimental con Matraz y Gradilla",
+        "secundariosCompatibles": []
     },
     {
-        "id": "hero_servidor_holografico_cloud",
-        "categoriaId": "tecnologia_redes_ia",
-        "nombre": "Torre Servidor Cloud Multicapa con Buses de Telemetría",
-        "secundariosCompatibles": ["sec_nodos_satelite_red", "sec_paquetes_datos_rutas", "sec_ondas_escaneo_radar"]
+        "id": "hero_balanza_comparativa",
+        "categoriaId": "clasificacion_comparativa",
+        "nombre": "Balanza Analítica 3D de Clasificación y Contraste de Enfoques",
+        "secundariosCompatibles": []
     },
-    # 3. Ingeniería, manufactura, logística o procesos
+    {
+        "id": "hero_columnas_comparativas",
+        "categoriaId": "clasificacion_comparativa",
+        "nombre": "Columnas Comparativas Duales 3D de Clasificación Metodológica",
+        "secundariosCompatibles": []
+    },
+    {
+        "id": "hero_escalera_etapas",
+        "categoriaId": "estructura_pasos",
+        "nombre": "Escalera Progresiva 3D de Fases, Pasos y Estructura Temática",
+        "secundariosCompatibles": []
+    },
     {
         "id": "hero_tren_engranajes_industriales",
         "categoriaId": "ingenieria_procesos",
-        "nombre": "Sistema de 3 Engranajes Dentados Interconectados en Rotación Opuesta",
-        "secundariosCompatibles": ["sec_brazo_articulado", "sec_linea_flujo_bloques", "sec_turbina_sincronica"]
+        "nombre": "Sistema Mecánico de 3 Engranajes Dentados Sincronizados",
+        "secundariosCompatibles": []
     },
     {
         "id": "hero_celda_manufactura_robotica",
         "categoriaId": "ingenieria_procesos",
-        "nombre": "Estación de Ensamblaje Automatizado con Prensa y Riel Secuencial",
-        "secundariosCompatibles": ["sec_linea_flujo_bloques", "sec_brazo_articulado", "sec_turbina_sincronica"]
+        "nombre": "Brazo Articulado de Precisión para Procesos Operativos",
+        "secundariosCompatibles": []
     },
-    # 4. Finanzas, ventas, métricas o crecimiento
+    {
+        "id": "hero_servidor_holografico_cloud",
+        "categoriaId": "tecnologia_redes_ia",
+        "nombre": "Torre Servidor y Unidad de Procesamiento Digital 3D",
+        "secundariosCompatibles": []
+    },
+    {
+        "id": "hero_nucleo_procesador_ia",
+        "categoriaId": "tecnologia_redes_ia",
+        "nombre": "Microprocesador Multicapa de Cómputo y Arquitectura de Datos",
+        "secundariosCompatibles": []
+    },
     {
         "id": "hero_grafica_barras_tendencia",
         "categoriaId": "finanzas_metricas",
-        "nombre": "Gráfica de Barras 3D Escalonadas con Línea de Tendencia Luminosa",
-        "secundariosCompatibles": ["sec_flecha_impulso_particulas", "sec_anillos_kpi_progreso", "sec_balanza_activos"]
+        "nombre": "Gráfica de Barras 3D Escalonadas con Flecha de Tendencia",
+        "secundariosCompatibles": []
     },
     {
         "id": "hero_torre_financiera_kpi",
         "categoriaId": "finanzas_metricas",
-        "nombre": " Giroscopio Financiero de Rentabilidad con Columnas Ascendentes",
-        "secundariosCompatibles": ["sec_anillos_kpi_progreso", "sec_flecha_impulso_particulas", "sec_balanza_activos"]
+        "nombre": "Columnas Comparativas de Indicadores y Métricas 3D",
+        "secundariosCompatibles": []
     },
-    # 5. Seguridad, auditoría, leyes o protección
     {
         "id": "hero_escudo_multicapa_laser",
         "categoriaId": "seguridad_normas",
-        "nombre": "Escudo Holográfico Multicapa con Anillo de Escaneo Láser Vertical",
-        "secundariosCompatibles": ["sec_candado_nodo_protegido", "sec_barreras_concentricas", "sec_ondas_escaneo_radar"]
+        "nombre": "Escudo Hexagonal 3D con Candado de Seguridad y Escáner",
+        "secundariosCompatibles": []
     },
     {
         "id": "hero_boveda_auditoria_normativa",
         "categoriaId": "seguridad_normas",
-        "nombre": "Bóveda Criptográfica de Auditoría con Sello de Verificación 3D",
-        "secundariosCompatibles": ["sec_barreras_concentricas", "sec_candado_nodo_protegido", "sec_balanza_activos"]
+        "nombre": "Candado Blindado 3D de Control, Normatividad y Auditoría",
+        "secundariosCompatibles": []
     },
-    # 6. Salud, biología o medio ambiente
     {
         "id": "hero_doble_helice_adn",
         "categoriaId": "salud_biologia",
-        "nombre": "Doble Hélice de ADN Articulada con Pulsos de Energía Genómica",
-        "secundariosCompatibles": ["sec_celula_organica", "sec_ecosistema_particulas", "sec_molecula_enlazada"]
+        "nombre": "Doble Hélice de ADN 3D sobre Soporte de Laboratorio",
+        "secundariosCompatibles": []
     },
     {
-        "id": "hero_estructura_celular_biosfera",
-        "categoriaId": "salud_biologia",
-        "nombre": "Biosfera Celular Translúcida con Núcleo Mitocondrial Activo",
-        "secundariosCompatibles": ["sec_ecosistema_particulas", "sec_celula_organica", "sec_matraces_burbujas"]
+        "id": "hero_libro_academico_abierto",
+        "categoriaId": "estrategia_educacion",
+        "nombre": "Libro Académico Abierto 3D sobre Atril de Conocimiento",
+        "secundariosCompatibles": []
     },
-    # 7. Estrategia, negocios, educación o temas personalizados
     {
         "id": "hero_arquitectura_estrategica",
         "categoriaId": "estrategia_educacion",
-        "nombre": "Composición Arquitectónica Escalonada con Brújula Orbital",
-        "secundariosCompatibles": ["sec_plataformas_escalonadas", "sec_nodos_conectores_orbitales", "sec_ondas_armonicas"]
-    },
-    {
-        "id": "hero_planetario_conocimiento",
-        "categoriaId": "estrategia_educacion",
-        "nombre": "Planetario Conceptual de Síntesis con Libro Holográfico y Cristales",
-        "secundariosCompatibles": ["sec_nodos_conectores_orbitales", "sec_plataformas_escalonadas", "sec_anillos_atomicos"]
+        "nombre": "Podio Escalonado de Marco Conceptual y Síntesis Académica",
+        "secundariosCompatibles": []
     }
 ]
 
@@ -810,8 +815,8 @@ def limpiar_plantilla_reporte(texto: str) -> str:
         return ""
     lineas_utiles = []
     patrones_ignorar = [
-        r"^[📝📖💡🎬🖼️📌📑📊🎯]+\s*\d*\.",
-        r"^(Dimensiones y formato|Contraste y calidad|Paleta crom[aá]tica dominante|Estructura visual|Motor de generaci[oó]n|Objeto Protagonista 3D|Elementos Secundarios 3D|Coreograf[ií]a y movimiento|Calibraci[oó]n Java 21)\s*:",
+        r"^[⭐📝📖💡🎬🖼️📌📑📊🎯]+\s*\d*\.?",
+        r"^(Dimensiones y formato|Contraste y calidad|Paleta crom[aá]tica dominante|Estructura visual|Motor de generaci[oó]n|Objeto Protagonista 3D|Elementos Secundarios 3D|Modelo 3D principal|Coreograf[ií]a y movimiento|Calibraci[oó]n Java 21)\s*:",
         r"^\d+\s*[x×]\s*\d+\s*px",
     ]
     for lin in str(texto).splitlines():
@@ -822,7 +827,7 @@ def limpiar_plantilla_reporte(texto: str) -> str:
         if any(re.search(pat, l_sin_bullet, flags=re.I) for pat in patrones_ignorar):
             continue
         l_limpia = re.sub(
-            r"^(T[ií]tulo\s*/?\s*Tema central detectado|T[ií]tulo\s*/?\s*Tema central|Presentaci[oó]n\s*/?\s*Unidad|[ÁA]rea\s*/?\s*Clasificaci[oó]n disciplinar|Clasificaci[oó]n disciplinar|Coreograf[ií]a visual recomendada|Conceptos nucleares|S[ií]ntesis tem[aá]tica|Informaci[oó]n principal que proporciona|Dato detectado #\d+ en l[aá]mina)\s*:\s*",
+            r"^(Idea principal de la diapositiva|T[ií]tulo\s*/?\s*Tema central detectado|T[ií]tulo\s*/?\s*Tema central|Presentaci[oó]n\s*/?\s*Unidad|[ÁA]rea\s*/?\s*Clasificaci[oó]n disciplinar|Clasificaci[oó]n disciplinar|Coreograf[ií]a visual recomendada|Conceptos nucleares|S[ií]ntesis tem[aá]tica|Informaci[oó]n principal que proporciona|Dato detectado #\d+ en l[aá]mina)\s*:\s*",
             "",
             l_sin_bullet,
             flags=re.I
@@ -1012,7 +1017,34 @@ def sintetizar_informacion_diapositiva_python(
     datos_clave = informacion_proporcionada[:5]
     texto_completo = "\n".join(bloques) if bloques else f"{nombre_diap} - {nombre_pres}"
 
+    # Construir la "Idea principal de la diapositiva" de manera clara, directa y sintética
+    if bloques:
+        es_lamina_portada = (
+            any(any(b.lower().startswith(inst) for inst in instituciones_prefijo) for b in bloques[:2])
+            or any("profesor:" in b.lower() or "asignatura:" in b.lower() for b in bloques)
+        )
+        if es_lamina_portada:
+            unidad_txt = next((b for b in bloques if "unidad" in b.lower()), subtitulo_detectado)
+            idea_principal = f"Introducción académica a {titulo_detectado}" + (f" ({unidad_txt})" if unidad_txt and unidad_txt != titulo_detectado else "") + "."
+        elif parrafos_explicativos and definiciones_y_puntos:
+            terminos_def = [
+                re.sub(r"^\d+(\.\d+)*\s*", "", d.split(":", 1)[0]).strip()
+                for d in definiciones_y_puntos[:4]
+                if ":" in d
+            ]
+            resumen_terminos = f" ({', '.join(terminos_def)})" if terminos_def else ""
+            idea_principal = f"{titulo_detectado}: {parrafos_explicativos[0].rstrip('.')}{resumen_terminos}."
+        elif parrafos_explicativos:
+            idea_principal = f"{titulo_detectado}: {parrafos_explicativos[0]}"
+        elif definiciones_y_puntos:
+            idea_principal = f"{titulo_detectado}: {'; '.join(definiciones_y_puntos[:3])}."
+        else:
+            idea_principal = f"{titulo_detectado}: {' — '.join(bloques[:2])}."
+    else:
+        idea_principal = f"{nombre_diap}: desarrollo conceptual dentro de {nombre_pres}."
+
     return {
+        "ideaPrincipal": idea_principal,
         "tituloDetectadoEnImagen": titulo_detectado,
         "subtituloDetectado": subtitulo_detectado,
         "textoExtraidoCompleto": texto_completo,
@@ -1026,14 +1058,46 @@ def sintetizar_informacion_diapositiva_python(
     }
 
 
-def clasificar_semantica_diapositiva(payload: dict) -> dict:
+def extraer_idea_principal_activa(payload: dict, sintesis_fallback: dict = None) -> str:
+    """
+    Obtiene ÚNICAMENTE la 'Idea principal de la diapositiva' para usarla como única
+    base al construir la animación 3D.
+    """
+    idea_explicita = str(payload.get("ideaPrincipal") or "").strip()
+    if idea_explicita and not payload.get("modoInformacionManual"):
+        return idea_explicita
+
+    descripcion_raw = str(payload.get("descripcionConfirmada") or payload.get("analisisSistema") or "").strip()
+    if descripcion_raw:
+        m_idea = re.search(
+            r"Idea principal de la diapositiva\s*:\s*\"?([^\n\"]+)\"?",
+            descripcion_raw,
+            flags=re.I
+        )
+        if m_idea and m_idea.group(1).strip():
+            return m_idea.group(1).strip()
+
+        if payload.get("modoInformacionManual"):
+            limpia_manual = limpiar_plantilla_reporte(descripcion_raw).strip()
+            if limpia_manual:
+                primera = [l.strip() for l in limpia_manual.splitlines() if l.strip()]
+                return " ".join(primera[:2])[:260]
+
+    if isinstance(sintesis_fallback, dict) and sintesis_fallback.get("ideaPrincipal"):
+        return str(sintesis_fallback["ideaPrincipal"]).strip()
+
+    nombre_diap = str(payload.get("nombreDiapositiva") or "Diapositiva").strip()
+    nombre_pres = str(payload.get("nombrePresentacion") or "Presentacion").strip()
+    return f"{nombre_diap} ({nombre_pres})"
+
+
+def clasificar_semantica_diapositiva(payload: dict, solo_idea_principal: bool = False) -> dict:
     nombre_pres = str(payload.get("nombrePresentacion") or "Presentacion").strip()
     nombre_diap = str(payload.get("nombreDiapositiva") or "Diapositiva").strip()
 
-    # Si no viene textoExtraidoOCR pero hay imagen disponible, extraer el texto real de la diapositiva
     texto_ocr_directo = str(payload.get("textoExtraidoOCR") or payload.get("textoExtraido") or "").strip()
     bloques_ocr = payload.get("bloquesInformacion") if isinstance(payload.get("bloquesInformacion"), list) else []
-    if not texto_ocr_directo:
+    if not texto_ocr_directo and not solo_idea_principal:
         ruta_foto = resolver_ruta_foto_diapositiva(payload)
         foto_b64 = str(payload.get("fotoDataUrl") or "").strip()
         if ruta_foto or foto_b64:
@@ -1044,9 +1108,6 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
 
     descripcion_raw = str(payload.get("descripcionConfirmada") or payload.get("analisisSistema") or "").strip()
     descripcion_limpia = limpiar_plantilla_reporte(descripcion_raw)
-    de_que_trata = str(payload.get("deQueTrataLaDiapositiva") or "").strip()
-    info_proporciona = payload.get("informacionQueProporciona")
-    info_str = " ".join(str(x) for x in info_proporciona) if isinstance(info_proporciona, list) else str(info_proporciona or "")
 
     sintesis_info = sintetizar_informacion_diapositiva_python(
         {"lineas": bloques_ocr, "bloques": bloques_ocr or ([l for l in texto_ocr_directo.splitlines() if l.strip()])},
@@ -1054,50 +1115,53 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
         nombre_diap,
         texto_ocr_directo or descripcion_limpia
     )
-    if not de_que_trata:
-        de_que_trata = sintesis_info["deQueTrataLaDiapositiva"]
-    if not info_str:
-        info_str = " ".join(sintesis_info["informacionQueProporciona"])
 
-    texto_total = f"{nombre_pres} {nombre_diap} {texto_ocr_directo} {de_que_trata} {info_str} {descripcion_limpia}".strip()
-    clean = normalizar_minusculas(texto_total)
+    idea_principal = extraer_idea_principal_activa(payload, sintesis_info)
+    sintesis_info["ideaPrincipal"] = idea_principal
 
-    texto_sin_res = re.sub(r"\b\d+\s*[x×]\s*\d+\s*px\b", "", texto_total, flags=re.I)
+    # REGLA ESTRICTA: Para elegir la animación se usa ÚNICAMENTE la Idea Principal de la diapositiva
+    texto_base_clasificacion = idea_principal
+    clean = normalizar_minusculas(texto_base_clasificacion)
+
+    texto_sin_res = re.sub(r"\b\d+\s*[x×]\s*\d+\s*px\b", "", texto_base_clasificacion, flags=re.I)
     texto_sin_res = re.sub(r"\(\d+%\)", "", texto_sin_res)
     hallazgos = re.findall(r"\b\d+(?:[.,]\d+)?%?", texto_sin_res)
     cifras = [c for c in hallazgos if c not in ("1", "2", "3", "4", "5", "21", "311", "60", "360", "2016", "2026")][:4]
 
-    # Extracción NLP de sustantivos clave, verbos/acciones, herramientas y metáforas del texto real
     diccionario_herramientas = [
         "microscopio", "matraz", "laboratorio", "experimento", "instrumento", "hipotesis",
-        "metodo", "metodologia", "tecnica", "encuesta", "indagacion", "empiricos", "deduccion",
-        "servidor", "procesador", "algoritmo", "red", "nube", "base de datos", "sensor",
-        "engranaje", "turbina", "linea", "cadena", "planta", "robot", "bloque",
-        "grafica", "balance", "indicador", "kpi", "presupuesto", "tasa", "capital",
-        "escudo", "auditoria", "norma", "ley", "candado", "protocolo", "control",
-        "adn", "celula", "molecula", "ecosistema", "organismo", "salud", "biologia",
-        "estrategia", "arquitectura", "modelo", "mapa", "sistema", "temario", "alcances"
+        "balanza", "clasificacion", "tipos", "comparacion", "empiricos", "teorico",
+        "escalera", "temario", "estructura", "fases", "pasos", "etapas", "alcances",
+        "servidor", "procesador", "algoritmo", "red", "nube", "base de datos",
+        "engranaje", "planta", "robot", "manufactura", "grafica", "balance", "indicador",
+        "kpi", "presupuesto", "escudo", "auditoria", "norma", "ley", "candado",
+        "adn", "celula", "salud", "biologia", "libro", "conocimiento", "fundamentos"
     ]
     diccionario_acciones = [
         "observar", "analizar", "experimentar", "validar", "medir", "comprobar",
-        "comprender", "indagar", "deducir", "inducir", "clasificar", "orientar",
-        "procesar", "conectar", "transmitir", "automatizar", "entrenar", "programar",
-        "ensamblar", "producir", "operar", "distribuir", "transformar", "optimizar",
-        "crecer", "invertir", "proyectar", "evaluar", "proteger", "auditar",
-        "verificar", "cumplir", "evolucionar", "sintetizar", "planear", "organizar"
+        "comprender", "indagar", "deducir", "inducir", "clasificar", "comparar",
+        "procesar", "conectar", "automatizar", "programar", "ensamblar", "producir",
+        "crecer", "invertir", "proyectar", "evaluar", "proteger", "auditar", "estudiar"
     ]
 
     herramientas_detectadas = [h for h in diccionario_herramientas if h in clean][:6]
     acciones_detectadas = [a for a in diccionario_acciones if a in clean][:6]
 
-    conceptos_entrada = payload.get("conceptosClave")
-    if isinstance(conceptos_entrada, list) and len(conceptos_entrada) >= 2 and not texto_ocr_directo:
-        conceptos = [normalizar_ascii(c)[:18] for c in conceptos_entrada if str(c).strip()][:6]
-    else:
-        conceptos = [normalizar_ascii(c)[:18] for c in sintesis_info["conceptosClaveExtraidos"] if str(c).strip()][:6]
+    stopwords_idea = {
+        "para", "como", "este", "esta", "estos", "estas", "sobre", "entre",
+        "desde", "hasta", "donde", "cuando", "porque", "con", "del", "las",
+        "los", "una", "uno", "por", "que", "introduccion", "academica"
+    }
+    conceptos = []
+    for w in re.findall(r"[a-zA-ZáéíóúÁÉÍÓÚñÑ]{4,}", idea_principal):
+        w_asc = normalizar_ascii(w).capitalize()[:18]
+        if w_asc.lower() not in stopwords_idea and w_asc.lower() not in [x.lower() for x in conceptos]:
+            conceptos.append(w_asc)
+        if len(conceptos) >= 6:
+            break
 
     while len(conceptos) < 4:
-        defaults = ["Fundamentos", "Analisis", "Evidencia", "Sintesis"]
+        defaults = ["Concepto", "Analisis", "Metodo", "Sintesis"]
         cand = defaults[len(conceptos) % len(defaults)]
         if cand not in conceptos:
             conceptos.append(cand)
@@ -1106,98 +1170,112 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
 
     reglas_categorias = [
         {
-            "id": "ciencia_investigacion",
-            "etiqueta": "Ciencia, Investigación y Método Científico",
+            "id": "salud_biologia",
+            "etiqueta": "Salud, Biología y Genética",
             "modoCoreografia": "conceptos_definiciones",
-            "etiquetaCoreografia": "Microscopio Articulado, Matraces con Burbujas y Enlaces Moleculares",
-            "metaforaVisual": "Laboratorio Experimental Articulado",
+            "etiquetaCoreografia": "Doble Hélice de ADN 3D",
+            "metaforaVisual": "Estructura Genómica 3D",
             "keywords": [
-                "metodo cientifico", "metodologia", "investigacion", "cientifico", "cientifica",
-                "ciencia", "hipotesis", "experimento", "experimentacion", "observacion",
-                "laboratorio", "microscopio", "matraz", "muestra", "evidencia", "empírica",
-                "empirica", "teoria", "variables", "descubrimiento", "validacion cientifica",
-                "epistemologia", "fisica", "quimica", "instrumento"
-            ]
-        },
-        {
-            "id": "tecnologia_redes_ia",
-            "etiqueta": "Tecnología, Software, IA y Redes",
-            "modoCoreografia": "procesos_secuencias",
-            "etiquetaCoreografia": "Núcleo Procesador Cuántico, Paquetes de Datos y Nodos Satélite",
-            "metaforaVisual": "Centro de Procesamiento Neuronal y Flujo de Red",
-            "keywords": [
-                "tecnologia", "redes", "nube", "cloud", "software", "inteligencia",
-                "artificial", "programacion", "codigo", "algoritmo", "computacion",
-                "informatica", "digital", "servidor", "procesador", "hardware",
-                "base de datos", "automatizacion", "virtual", "cibernetico", "telecomunicaciones"
-            ]
-        },
-        {
-            "id": "ingenieria_procesos",
-            "etiqueta": "Ingeniería, Manufactura, Logística y Procesos",
-            "modoCoreografia": "procesos_secuencias",
-            "etiquetaCoreografia": "Engranajes Dentados Sincronizados, Brazo Articulado y Línea de Flujo",
-            "metaforaVisual": "Mecanismo Industrial Sincronizado",
-            "keywords": [
-                "ingenieria", "manufactura", "logistica", "proceso", "procesos",
-                "operacion", "operaciones", "industria", "industrial", "produccion",
-                "cadena", "suministro", "flujo", "etapa", "etapas", "paso", "pasos",
-                "ciclo", "procedimiento", "implementacion", "ejecucion", "ensamblaje",
-                "maquinaria", "engranaje", "planta"
+                "salud", "biologia", "biologico", "medicina", "medico", "clinico",
+                "adn", "genetica", "genoma", "celula", "celular", "anatomia"
             ]
         },
         {
             "id": "finanzas_metricas",
-            "etiqueta": "Finanzas, Ventas, Métricas y Crecimiento",
+            "etiqueta": "Finanzas, Métricas y Estadística",
             "modoCoreografia": "metricas_datos",
-            "etiquetaCoreografia": "Barras 3D Escalonadas, Línea de Tendencia Luminosa y Partículas de Impulso",
-            "metaforaVisual": "Observatorio de Crecimiento Cuantitativo",
+            "etiquetaCoreografia": "Gráfica de Barras 3D en Crecimiento y Flecha de Tendencia",
+            "metaforaVisual": "Gráfica Cuantitativa 3D",
             "keywords": [
                 "finanzas", "financiero", "ventas", "metrica", "metricas", "crecimiento",
-                "contabilidad", "contaduria", "costo", "costos", "presupuesto", "balance",
+                "contabilidad", "contaduria", "costo", "costos", "presupuesto", "balance general",
                 "activo", "pasivo", "capital", "inversion", "rentabilidad", "ingresos",
-                "utilidad", "liquidez", "mercado", "economia", "estadistica", "kpi",
-                "porcentaje", "tasa", "grafica", "proyeccion"
+                "utilidad", "liquidez", "economia", "estadistica", "kpi", "porcentaje", "tasa", "grafica"
             ]
         },
         {
             "id": "seguridad_normas",
-            "etiqueta": "Seguridad, Auditoría, Leyes y Protección",
+            "etiqueta": "Seguridad, Normatividad y Auditoría",
             "modoCoreografia": "comparativas_listas",
-            "etiquetaCoreografia": "Escudo Multicapa con Escáner Láser, Candado 3D y Barreras Concéntricas",
-            "metaforaVisual": "Bóveda de Protección y Cumplimiento Normativo",
+            "etiquetaCoreografia": "Escudo Protector 3D y Candado de Seguridad",
+            "metaforaVisual": "Escudo de Protección Normativa",
             "keywords": [
                 "seguridad", "norma", "normas", "normatividad", "auditoria", "proteccion",
-                "control", "calidad", "riesgo", "riesgos", "cumplimiento", "legal",
-                "ley", "leyes", "juridico", "fiscal", "impuesto", "regulacion",
-                "privacidad", "cifrado", "defensa", "verificacion", "certificacion",
-                "estandar", "iso", "protocolo", "integridad", "etica"
+                "riesgo", "riesgos", "cumplimiento", "legal", "ley", "leyes", "juridico",
+                "fiscal", "impuesto", "regulacion", "privacidad", "cifrado", "defensa", "candado"
             ]
         },
         {
-            "id": "salud_biologia",
-            "etiqueta": "Salud, Biología y Medio Ambiente",
-            "modoCoreografia": "conceptos_definiciones",
-            "etiquetaCoreografia": "Doble Hélice de ADN Pulsante, Estructura Celular y Ecosistema Orbital",
-            "metaforaVisual": "Biosfera Genómica y Celular",
+            "id": "tecnologia_redes_ia",
+            "etiqueta": "Tecnología, Software, Sistemas e IA",
+            "modoCoreografia": "procesos_secuencias",
+            "etiquetaCoreografia": "Torre Servidor y Unidad de Procesamiento Digital 3D",
+            "metaforaVisual": "Servidor y Procesador Digital",
             "keywords": [
-                "salud", "biologia", "biologico", "medicina", "medico", "clinico",
-                "adn", "genetica", "genoma", "celula", "celular", "organico",
-                "medio ambiente", "ambiental", "ecologia", "ecosistema", "sustentable",
-                "sostenible", "naturaleza", "biodiversidad", "vida", "anatomia"
+                "tecnologia", "redes", "nube", "cloud", "software", "inteligencia artificial",
+                "programacion", "codigo", "algoritmo", "computacion", "informatica",
+                "servidor", "procesador", "hardware", "base de datos", "automatizacion", "cibernetico"
+            ]
+        },
+        {
+            "id": "ingenieria_procesos",
+            "etiqueta": "Ingeniería, Manufactura y Operación Industrial",
+            "modoCoreografia": "procesos_secuencias",
+            "etiquetaCoreografia": "Engranajes Dentados Sincronizados 3D",
+            "metaforaVisual": "Mecanismo de Engranajes Sincronizados",
+            "keywords": [
+                "ingenieria", "manufactura", "logistica", "operacion", "operaciones",
+                "industria", "industrial", "produccion", "cadena de suministro",
+                "ensamblaje", "maquinaria", "engranaje", "engranajes", "planta"
+            ]
+        },
+        {
+            "id": "clasificacion_comparativa",
+            "etiqueta": "Clasificación, Tipologías y Comparación de Enfoques",
+            "modoCoreografia": "comparativas_listas",
+            "etiquetaCoreografia": "Balanza Analítica 3D de Clasificación y Contraste",
+            "metaforaVisual": "Balanza de Clasificación Comparativa",
+            "keywords": [
+                "tipos de", "clasificacion", "comparacion", "comparativa", "diferencia",
+                "empiricos", "empirico", "teorico-logicos", "cualitativo", "cuantitativo",
+                "ventajas", "desventajas", "versus", "contraste", "enfoques"
+            ]
+        },
+        {
+            "id": "estructura_pasos",
+            "etiqueta": "Estructura, Temario, Fases y Pasos Secuenciales",
+            "modoCoreografia": "procesos_secuencias",
+            "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+            "metaforaVisual": "Escalera Secuencial de Etapas",
+            "keywords": [
+                "estructura", "temario", "fases", "pasos", "etapas", "alcances",
+                "secuencia", "procedimiento", "ruta", "ordenados", "deductivo",
+                "inductivo", "exploratorio", "descriptivo", "correlacional", "explicativo"
+            ]
+        },
+        {
+            "id": "ciencia_investigacion",
+            "etiqueta": "Ciencia, Experimentación y Método Científico",
+            "modoCoreografia": "conceptos_definiciones",
+            "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+            "metaforaVisual": "Microscopio de Investigación Científica",
+            "keywords": [
+                "metodo cientifico", "experimento", "experimentacion", "observacion",
+                "laboratorio", "microscopio", "matraz", "muestra", "hipotesis",
+                "evidencia", "indagacion", "quimica", "fisica", "instrumento",
+                "investigacion cientifica", "investigaciones cientificas"
             ]
         },
         {
             "id": "estrategia_educacion",
-            "etiqueta": "Estrategia, Negocios, Educación y Síntesis Conceptual",
+            "etiqueta": "Fundamentos Académicos, Marco Conceptual y Educación",
             "modoCoreografia": "conceptos_definiciones",
-            "etiquetaCoreografia": "Arquitectura Escalonada, Brújula Estratégica y Nodos Conectores",
-            "metaforaVisual": "Arquitectura Estratégica y Planetario Conceptual",
+            "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+            "metaforaVisual": "Libro Académico de Conocimiento",
             "keywords": [
-                "estrategia", "estrategico", "negocios", "educacion", "planeacion",
-                "organizacion", "direccion", "administracion", "liderazgo", "gestion",
-                "universidad", "aprendizaje", "conocimiento", "conceptual", "fundamento",
-                "fundamentos", "marco", "sintesis", "objetivos", "metas", "cultura"
+                "introduccion", "fundamentos", "metodologia", "asignatura", "educacion",
+                "universidad", "aprendizaje", "conocimiento", "conceptual", "marco",
+                "teoria", "estudio", "estrategia", "administracion", "planeacion", "objetivo"
             ]
         }
     ]
@@ -1207,16 +1285,15 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
         score = 0
         for kw in r["keywords"]:
             if kw in clean:
-                score += 5 if len(kw) >= 8 else 3
+                score += 7 if len(kw) >= 9 else 4
         if r["id"] == "finanzas_metricas" and len(cifras) >= 2:
-            score += 6
+            score += 8
         ranking.append({**r, "score": score})
 
     ranking.sort(key=lambda x: x["score"], reverse=True)
     ganador = ranking[0] if ranking[0]["score"] > 0 else reglas_categorias[-1]
 
-    seed = hash_deterministico(texto_total)
-    info_blocks = sintesis_info.get("informacionQueProporciona") or []
+    seed = hash_deterministico(idea_principal)
     valores_numericos = []
     for idx in range(4):
         if idx < len(cifras):
@@ -1225,13 +1302,10 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
                 val = float(num_str)
                 val_norm = max(24.0, min(98.0, val if val <= 100 else (val % 82) + 18))
             except Exception:
-                val_norm = float(65 + ((seed >> (idx * 3)) % 30))
-        elif idx < len(info_blocks):
-            # Ponderar el peso informativo de cada bloque extraído del texto real de la diapositiva
-            peso_texto = len(info_blocks[idx]) * 1.15 + (idx * 7)
-            val_norm = max(42.0, min(96.0, 48.0 + (peso_texto % 47.0)))
+                val_norm = float(45 + idx * 14)
         else:
-            val_norm = float(58 + (((seed >> idx) * 11 + idx * 13) % 38))
+            # Escalonamiento limpio y determinístico basado únicamente en la idea principal
+            val_norm = float(42 + idx * 16 + ((seed >> (idx * 2)) % 7))
         valores_numericos.append(round(val_norm, 1))
 
     etiquetas_cifras = [
@@ -1240,6 +1314,7 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
     ]
 
     return {
+        "ideaPrincipal": idea_principal,
         "categoriaId": ganador["id"],
         "etiquetaTema": ganador["etiqueta"],
         "modoCoreografia": ganador["modoCoreografia"],
@@ -1247,7 +1322,7 @@ def clasificar_semantica_diapositiva(payload: dict) -> dict:
         "metaforaVisual": ganador["metaforaVisual"],
         "rankingCategorias": [r["id"] for r in ranking],
         "sustantivosClave": conceptos[:4],
-        "accionesDetectadas": acciones_detectadas or ["analizar", "proyectar", "integrar"],
+        "accionesDetectadas": acciones_detectadas or ["analizar"],
         "herramientasDetectadas": herramientas_detectadas or [ganador["id"]],
         "conceptosClave": conceptos[:4],
         "cifrasDetectadas": etiquetas_cifras,
@@ -1344,33 +1419,25 @@ def seleccionar_combinacion_unica_python(payload: dict, semantica: dict, offset_
     usados_arq = {h.get("arquetipoId") for h in hist_global}
     usados_sec = {h.get("secundariosClave") for h in hist_global}
 
-    # 1. Seleccionar Hero Object (Objeto Protagonista articulado) evitando cualquiera ya usado en la presentación o catálogo
+    # 1. Seleccionar Hero Object estrictamente perteneciente a la categoría de la Idea Principal (cero modelos sin relación)
+    objetos_categoria = [h for h in CATALOGO_HERO_OBJECTS if h["categoriaId"] == cat_id] or CATALOGO_HERO_OBJECTS
     cand_hero = []
-    for idx, h_obj in enumerate(CATALOGO_HERO_OBJECTS):
-        sc = 0
-        if h_obj["categoriaId"] == cat_id:
-            sc += 85
-        elif len(semantica["rankingCategorias"]) > 1 and h_obj["categoriaId"] == semantica["rankingCategorias"][1]:
-            sc += 35
+    for idx, h_obj in enumerate(objetos_categoria):
+        sc = 1000
         if h_obj["id"] not in usados_hero:
             sc += 95
         else:
-            sc -= 260
+            sc -= 180
         if ultima and ultima.get("elementoVisualId") == h_obj["id"]:
-            sc -= 400
+            sc -= 300
         sc += ((seed >> 3) + idx * 17) % 19
         cand_hero.append((sc, h_obj))
     cand_hero.sort(key=lambda x: x[0], reverse=True)
     hero_elegido = cand_hero[offset_variante % len(cand_hero)][1]
 
-    # 2. Seleccionar los 3 Elementos Secundarios complementarios rotando su orden jerárquico para no repetir combinación
-    compatibles = list(hero_elegido["secundariosCompatibles"])
-    rot_sec = (offset_variante + (seed % 3)) % len(compatibles)
-    secundarios_ordenados = compatibles[rot_sec:] + compatibles[:rot_sec]
-    clave_sec = "+".join(secundarios_ordenados)
-    if clave_sec in usados_sec and len(compatibles) >= 2:
-        secundarios_ordenados = list(reversed(secundarios_ordenados))
-        clave_sec = "+".join(secundarios_ordenados)
+    # 2. Cero elementos secundarios decorativos o de relleno: solo el modelo 3D directo de la Idea Principal
+    secundarios_ordenados = []
+    clave_sec = "solo_idea_principal"
 
     # 3. Seleccionar Arquetipo Escénico 3D
     cand_arq = []
@@ -1626,18 +1693,19 @@ def generar_textura_holografica_python(payload: dict, semantica: dict, combinaci
 
 
 # ==============================================================================
-# 4. BIBLIOTECA PROCEDURAL DE MICRO-ESCENAS COMPUESTAS (HERO + 2-3 SECUNDARIOS)
+# 4. BIBLIOTECA PROCEDURAL DE MODELOS 3D PUROS BASADOS EN LA IDEA PRINCIPAL
+#    (CERO ANILLOS, CERO ESFERAS FLOTANTES Y CERO RELLENO DECORATIVO)
 # ==============================================================================
 def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valores: list, java_cinematica: dict = None) -> str:
     """
-    Construye el Objeto Protagonista (Hero Object) altamente detallado y articulado,
-    utilizando los parámetros cinemáticos exactos calculados por Java (OpenJDK 21).
+    Construye exclusivamente el modelo 3D concreto que representa la Idea Principal
+    de la diapositiva, calibrado con cinemática exacta de Java 21 y sin ningún
+    elemento aleatorio o decorativo de relleno (sin anillos ni esferas sueltas).
     """
     dur = patron["durBase"]
     easing = patron["id"]
     j_cin = java_cinematica if isinstance(java_cinematica, dict) else {}
     gear_durs = j_cin.get("gearDurationsMs") or [5200, 4018, 2954]
-    kepler_durs = j_cin.get("keplerOrbitDurationsMs") or [3600, 4615, 5710]
     bar_heights = j_cin.get("barHeights") or [
         round(0.42 + (valores[0] / 100.0) * 0.55, 3),
         round(0.55 + (valores[1] / 100.0) * 0.62, 3),
@@ -1653,220 +1721,330 @@ def construir_geometria_hero_object(hero_id: str, pal: dict, patron: dict, valor
     trend_angle = j_cin.get("trendAngleDeg", 24.5)
     trend_len = j_cin.get("trendLength", 1.75)
 
-    # 1. CIENCIA / MÉTODO CIENTÍFICO: Microscopio Articulado con lente, revólver y platina móvil
-    if hero_id in ("hero_microscopio_articulado", "hero_acelerador_atomico_lab"):
+    # 1A. CIENCIA E INVESTIGACIÓN: Microscopio Óptico Articulado 3D
+    if hero_id == "hero_microscopio_articulado":
         return f"""
-        <!-- HERO OBJECT: MICROSCOPIO ÓPTICO ARTICULADO EN MOVIMIENTO -->
-        <a-cylinder radius="0.62" height="0.12" position="0 -0.68 0" material="color: {pal['badgeBg']}; metalness: 0.85; roughness: 0.2"></a-cylinder>
-        <a-ring radius-inner="0.48" radius-outer="0.64" position="0 -0.61 0" rotation="-90 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2; side: double"></a-ring>
-        <!-- Columna y Brazo Curvo Articulado -->
+        <!-- MODELO PRINCIPAL: MICROSCOPIO ÓPTICO ARTICULADO DE INVESTIGACIÓN -->
+        <a-box width="1.15" height="0.12" depth="0.82" position="0 -0.68 0" material="color: {pal['badgeBg']}; metalness: 0.85; roughness: 0.2"></a-box>
         <a-box width="0.18" height="1.28" depth="0.22" position="-0.34 -0.02 -0.08" rotation="0 0 -12" material="color: #334155; metalness: 0.85"></a-box>
-        <a-cylinder radius="0.1" height="0.42" position="-0.38 0.22 -0.08" rotation="90 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 0.9"
+        <a-cylinder radius="0.095" height="0.38" position="-0.38 0.22 -0.08" rotation="90 0 0"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 0.85"
             animation="property: rotation; from: 90 0 0; to: 90 360 0; dur: 3600; loop: true; easing: linear"></a-cylinder>
-        <!-- Platina Móvil que sube y baja enfocando la muestra -->
+        <!-- Platina portaobjetos articulada -->
         <a-entity position="0.06 -0.12 0.04"
-            animation="property: position; from: 0.06 -0.22 0.04; to: 0.06 0.04 0.04; dir: alternate; dur: {dur}; loop: true; easing: {easing}">
-            <a-box width="0.82" height="0.055" depth="0.68" material="color: #0f172a; metalness: 0.9"></a-box>
-            <a-plane width="0.48" height="0.22" position="0 0.035 0" rotation="-90 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.3; opacity: 0.85; transparent: true; side: double"></a-plane>
-            <a-ring radius-inner="0.06" radius-outer="0.22" position="0 0.045 0" rotation="-90 0 0"
-                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5; side: double"
-                animation="property: scale; from: 0.75 0.75 0.75; to: 1.35 1.35 1.35; dir: alternate; dur: 1100; loop: true"></a-ring>
+            animation="property: position; from: 0.06 -0.20 0.04; to: 0.06 0.02 0.04; dir: alternate; dur: {dur}; loop: true; easing: {easing}">
+            <a-box width="0.80" height="0.055" depth="0.64" material="color: #0f172a; metalness: 0.9"></a-box>
+            <a-box width="0.48" height="0.022" depth="0.22" position="0 0.04 0"
+                material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1; opacity: 0.9; transparent: true"></a-box>
         </a-entity>
-        <!-- Cabezal Óptico, Revólver Giratorio de 3 Lentes y Haz Láser de Observación -->
+        <!-- Cabezal óptico y revólver de 3 objetivos -->
         <a-entity position="0.08 0.56 0.04"
-            animation="property: position; from: 0.08 0.62 0.04; to: 0.08 0.46 0.04; dir: alternate; dur: {dur}; loop: true; easing: {easing}">
+            animation="property: position; from: 0.08 0.62 0.04; to: 0.08 0.48 0.04; dir: alternate; dur: {dur}; loop: true; easing: {easing}">
             <a-cylinder radius="0.14" height="0.62" rotation="0 0 -18" position="-0.06 0.25 0" material="color: #1e293b; metalness: 0.85"></a-cylinder>
             <a-cylinder radius="0.09" height="0.28" rotation="0 0 -18" position="0.04 0.62 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 0.8"></a-cylinder>
-            <!-- Revólver de objetivos girando -->
             <a-entity position="0.02 -0.08 0" animation="property: rotation; to: 0 360 0; dur: 5200; loop: true; easing: linear">
-                <a-cylinder radius="0.22" height="0.07" material="color: #475569; metalness: 0.9"></a-cylinder>
-                <a-cylinder radius="0.05" height="0.26" position="0.12 -0.14 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-cylinder>
-                <a-cylinder radius="0.05" height="0.3" position="-0.08 -0.16 0.1" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-cylinder>
-                <a-cylinder radius="0.05" height="0.32" position="-0.08 -0.17 -0.1" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.1"></a-cylinder>
+                <a-cylinder radius="0.21" height="0.07" material="color: #475569; metalness: 0.9"></a-cylinder>
+                <a-cylinder radius="0.048" height="0.25" position="0.12 -0.14 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"></a-cylinder>
+                <a-cylinder radius="0.048" height="0.29" position="-0.08 -0.16 0.1" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.0"></a-cylinder>
+                <a-cylinder radius="0.048" height="0.31" position="-0.08 -0.17 -0.1" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.0"></a-cylinder>
             </a-entity>
-            <!-- Haz Láser de Enfoque Vertical -->
-            <a-cone radius-bottom="0.24" radius-top="0.03" height="0.58" position="0.02 -0.38 0"
-                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4; opacity: 0.35; transparent: true; side: double"></a-cone>
+            <a-cone radius-bottom="0.18" radius-top="0.03" height="0.52" position="0.02 -0.36 0"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1; opacity: 0.30; transparent: true; side: double"></a-cone>
         </a-entity>"""
 
-    # 2. TECNOLOGÍA / IA / REDES: Núcleo Procesador Cuántico o Servidor Cloud Multicapa
+    # 1B. CIENCIA E INVESTIGACIÓN: Estación Experimental con Matraz Erlenmeyer y Gradilla de Tubos de Ensayo
+    if hero_id in ("hero_estacion_matraces_lab", "hero_acelerador_atomico_lab"):
+        return f"""
+        <!-- MODELO PRINCIPAL: ESTACIÓN DE LABORATORIO CON MATRAZ Y GRADILLA EXPERIMENTAL -->
+        <a-box width="1.95" height="0.11" depth="0.78" position="0 -0.66 0" material="color: {pal['badgeBg']}; metalness: 0.85"></a-box>
+        <!-- Matraz Erlenmeyer Izquierdo -->
+        <a-entity position="-0.48 -0.08 0">
+            <a-cone radius-bottom="0.44" radius-top="0.13" height="0.68" position="0 -0.22 0"
+                material="color: #cbd5e1; opacity: 0.42; transparent: true; side: double"></a-cone>
+            <a-cylinder radius="0.13" height="0.34" position="0 0.28 0"
+                material="color: #e2e8f0; opacity: 0.48; transparent: true"></a-cylinder>
+            <a-cylinder radius="0.155" height="0.045" position="0 0.46 0"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.9"></a-cylinder>
+            <a-cone radius-bottom="0.39" radius-top="0.21" height="0.34" position="0 -0.36 0"
+                material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.15; opacity: 0.88; transparent: true"
+                animation="property: scale; from: 0.95 0.82 0.95; to: 1.03 1.18 1.03; dir: alternate; dur: {dur}; loop: true; easing: {easing}"></a-cone>
+        </a-entity>
+        <!-- Gradilla con 3 Tubos de Ensayo Derechos -->
+        <a-entity position="0.46 -0.14 0">
+            <a-box width="0.86" height="0.06" depth="0.34" position="0 -0.44 0" material="color: #334155; metalness: 0.85"></a-box>
+            <a-box width="0.86" height="0.05" depth="0.34" position="0 0.08 0" material="color: #475569; metalness: 0.85"></a-box>
+            <a-box width="0.05" height="0.56" depth="0.30" position="-0.40 -0.18 0" material="color: #334155"></a-box>
+            <a-box width="0.05" height="0.56" depth="0.30" position="0.40 -0.18 0" material="color: #334155"></a-box>
+            <a-cylinder radius="0.075" height="0.76" position="-0.24 -0.02 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0; opacity: 0.86; transparent: true"
+                animation="property: position; from: -0.24 -0.04 0; to: -0.24 0.12 0; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-cylinder>
+            <a-cylinder radius="0.075" height="0.76" position="0 -0.02 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.0; opacity: 0.86; transparent: true"
+                animation="property: position; from: 0 -0.04 0; to: 0 0.16 0; dir: alternate; dur: {dur}; delay: 260; loop: true; easing: {easing}"></a-cylinder>
+            <a-cylinder radius="0.075" height="0.76" position="0.24 -0.02 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.0; opacity: 0.86; transparent: true"
+                animation="property: position; from: 0.24 -0.04 0; to: 0.24 0.10 0; dir: alternate; dur: {dur}; delay: 520; loop: true; easing: {easing}"></a-cylinder>
+        </a-entity>"""
+
+    # 2A. CLASIFICACIÓN Y COMPARATIVA: Balanza Analítica 3D de Contraste de Enfoques
+    if hero_id == "hero_balanza_comparativa":
+        return f"""
+        <!-- MODELO PRINCIPAL: BALANZA ANALÍTICA 3D DE CLASIFICACIÓN Y COMPARACIÓN -->
+        <a-box width="1.45" height="0.12" depth="0.68" position="0 -0.68 0" material="color: {pal['badgeBg']}; metalness: 0.88"></a-box>
+        <a-cylinder radius="0.09" height="1.32" position="0 -0.01 0" material="color: #475569; metalness: 0.9"></a-cylinder>
+        <a-cone radius-bottom="0.16" radius-top="0.04" height="0.22" position="0 0.72 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.0"></a-cone>
+        <!-- Brazo transversal oscilante con dos platillos y bloques conceptuales -->
+        <a-entity position="0 0.58 0"
+            animation="property: rotation; from: 0 0 -8; to: 0 0 8; dir: alternate; dur: {dur + 400}; loop: true; easing: easeInOutSine">
+            <a-box width="1.92" height="0.075" depth="0.11" position="0 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.95"></a-box>
+            <!-- Platillo Izquierdo (Enfoque A) -->
+            <a-cylinder radius="0.02" height="0.54" position="-0.82 -0.27 0" material="color: #cbd5e1"></a-cylinder>
+            <a-cylinder radius="0.34" height="0.05" position="-0.82 -0.55 0" material="color: #334155; metalness: 0.9"></a-cylinder>
+            <a-box width="0.36" height="0.32" depth="0.32" position="-0.82 -0.37 0"
+                material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.05"></a-box>
+            <!-- Platillo Derecho (Enfoque B) -->
+            <a-cylinder radius="0.02" height="0.54" position="0.82 -0.27 0" material="color: #cbd5e1"></a-cylinder>
+            <a-cylinder radius="0.34" height="0.05" position="0.82 -0.55 0" material="color: #334155; metalness: 0.9"></a-cylinder>
+            <a-box width="0.36" height="0.32" depth="0.32" position="0.82 -0.37 0"
+                material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.05"></a-box>
+        </a-entity>"""
+
+    # 2B. CLASIFICACIÓN Y COMPARATIVA: Columnas Comparativas Duales 3D
+    if hero_id == "hero_columnas_comparativas":
+        return f"""
+        <!-- MODELO PRINCIPAL: COLUMNAS COMPARATIVAS DUALES 3D DE TIPOLOGÍAS -->
+        <a-box width="2.05" height="0.12" depth="0.76" position="0 -0.66 0" material="color: {pal['badgeBg']}; metalness: 0.88"></a-box>
+        <!-- Columna Metodológica Izquierda -->
+        <a-box width="0.58" height="1.16" depth="0.46" position="-0.56 -0.02 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"
+            animation="property: scale; from: 1 0.86 1; to: 1 1.14 1; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-box>
+        <!-- Puente Conector Comparativo Central -->
+        <a-box width="0.54" height="0.14" depth="0.22" position="0 0.16 0"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+        <!-- Columna Metodológica Derecha -->
+        <a-box width="0.58" height="1.16" depth="0.46" position="0.56 -0.02 0"
+            material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.0"
+            animation="property: scale; from: 1 1.14 1; to: 1 0.86 1; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-box>"""
+
+    # 3. ESTRUCTURA, TEMARIO, FASES Y PASOS: Escalera Progresiva de 5 Peldaños + Flecha de Avance
+    if hero_id == "hero_escalera_etapas":
+        return f"""
+        <!-- MODELO PRINCIPAL: ESCALERA PROGRESIVA 3D DE FASES, ETAPAS Y ESTRUCTURA -->
+        <a-box width="2.35" height="0.11" depth="0.74" position="0 -0.66 0" material="color: {pal['badgeBg']}; metalness: 0.88"></a-box>
+        <a-box width="0.34" height="0.34" depth="0.48" position="-0.88 -0.43 0"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.9"
+            animation="property: scale; from: 1 0.78 1; to: 1 1.12 1; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.34" height="0.56" depth="0.48" position="-0.44 -0.32 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.95"
+            animation="property: scale; from: 1 0.80 1; to: 1 1.14 1; dir: alternate; dur: {dur}; delay: 180; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.34" height="0.78" depth="0.48" position="0.0 -0.21 0"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.0"
+            animation="property: scale; from: 1 0.82 1; to: 1 1.16 1; dir: alternate; dur: {dur}; delay: 360; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.34" height="1.02" depth="0.48" position="0.44 -0.09 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
+            animation="property: scale; from: 1 0.84 1; to: 1 1.18 1; dir: alternate; dur: {dur}; delay: 540; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.34" height="1.26" depth="0.48" position="0.88 0.03 0"
+            material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.15"
+            animation="property: scale; from: 1 0.86 1; to: 1 1.20 1; dir: alternate; dur: {dur}; delay: 720; loop: true; easing: {easing}"></a-box>
+        <!-- Flecha Recta 3D de Avance Secuencial -->
+        <a-entity position="0 0.48 0.28" rotation="0 0 24"
+            animation="property: position; from: -0.08 0.42 0.28; to: 0.12 0.56 0.28; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine">
+            <a-cylinder radius="0.042" height="1.95" rotation="0 0 -90" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.3"></a-cylinder>
+            <a-cone radius-bottom="0.14" radius-top="0" height="0.32" position="1.04 0 0" rotation="0 0 -90"
+                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-cone>
+        </a-entity>"""
+
+    # 4. TECNOLOGÍA / IA / REDES: Servidor Multicapa o Microprocesador de Cómputo (sin anillos ni esferas)
     if hero_id in ("hero_nucleo_procesador_ia", "hero_servidor_holografico_cloud"):
         return f"""
-        <!-- HERO OBJECT: NÚCLEO PROCESADOR CUÁNTICO DE IA Y SERVIDOR CENTRAL -->
-        <a-box width="1.15" height="0.14" depth="1.15" position="0 -0.58 0" material="color: {pal['hudBg']}; metalness: 0.9"></a-box>
-        <!-- Pines de Circuito Luminosos -->
-        <a-box width="1.32" height="0.04" depth="0.08" position="0 -0.56 0.35" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"></a-box>
-        <a-box width="1.32" height="0.04" depth="0.08" position="0 -0.56 -0.35" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"></a-box>
-        <a-box width="0.08" height="0.04" depth="1.32" position="0.35 -0.56 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.3"></a-box>
-        <a-box width="0.08" height="0.04" depth="1.32" position="-0.35 -0.56 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.3"></a-box>
-        <!-- Capas de Servidor Flotantes que respiran verticalmente -->
-        <a-box width="0.92" height="0.16" depth="0.92" position="0 -0.25 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.7"
-            animation="property: position; from: 0 -0.3 0; to: 0 -0.18 0; dir: alternate; dur: 1400; loop: true; easing: easeInOutSine"></a-box>
-        <a-box width="0.82" height="0.16" depth="0.82" position="0 0.06 0" material="color: {pal['badgeBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.85"
-            animation="property: position; from: 0 0.0 0; to: 0 0.14 0; dir: alternate; dur: 1400; delay: 250; loop: true; easing: easeInOutSine"></a-box>
-        <!-- Núcleo Icosaédrico de IA en levitación superior con giroscopios -->
-        <a-entity position="0 0.56 0">
-            <a-icosahedron radius="0.34" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.45; metalness: 0.8"
-                animation="property: rotation; to: 360 360 0; dur: 4800; loop: true; easing: linear"></a-icosahedron>
-            <a-torus radius="0.54" radius-tubular="0.022" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.35"
-                animation="property: rotation; to: 360 -360 0; dur: 3800; loop: true; easing: linear"></a-torus>
-            <a-torus radius="0.68" radius-tubular="0.018" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.25"
-                animation="property: rotation; to: -360 180 360; dur: 5400; loop: true; easing: linear"></a-torus>
-        </a-entity>
-        <!-- Columna de Haz de Luz Pulsante -->
-        <a-cylinder radius="0.22" height="1.25" position="0 0.05 0"
-            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5; opacity: 0.25; transparent: true"
-            animation="property: scale; from: 0.8 1 0.8; to: 1.35 1 1.35; dir: alternate; dur: 950; loop: true"></a-cylinder>"""
+        <!-- MODELO PRINCIPAL: ARQUITECTURA DE SERVIDOR Y MICROPROCESADOR DIGITAL 3D -->
+        <a-box width="1.35" height="0.14" depth="1.15" position="0 -0.62 0" material="color: {pal['hudBg']}; metalness: 0.9"></a-box>
+        <!-- Buses de Circuito Rectilíneos -->
+        <a-box width="1.56" height="0.045" depth="0.08" position="0 -0.56 0.34" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-box>
+        <a-box width="1.56" height="0.045" depth="0.08" position="0 -0.56 -0.34" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-box>
+        <a-box width="0.08" height="0.045" depth="1.36" position="0.38 -0.56 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-box>
+        <a-box width="0.08" height="0.045" depth="1.36" position="-0.38 -0.56 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.2"></a-box>
+        <!-- 3 Módulos Blade de Procesamiento Apilados -->
+        <a-box width="1.06" height="0.22" depth="0.88" position="0 -0.30 0"
+            material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.85"
+            animation="property: position; from: 0 -0.33 0; to: 0 -0.25 0; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.96" height="0.22" depth="0.80" position="0 0.04 0"
+            material="color: {pal['badgeBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"
+            animation="property: position; from: 0 0.0 0; to: 0 0.10 0; dir: alternate; dur: {dur}; delay: 220; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.86" height="0.22" depth="0.72" position="0 0.38 0"
+            material="color: {pal['hudBg']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"
+            animation="property: position; from: 0 0.34 0; to: 0 0.45 0; dir: alternate; dur: {dur}; delay: 440; loop: true; easing: {easing}"></a-box>"""
 
-    # 3. INGENIERÍA / MANUFACTURA / PROCESOS: Tren de 3 Engranajes Dentados Sincronizados con relación angular exacta de Java
-    if hero_id in ("hero_tren_engranajes_industriales", "hero_celda_manufactura_robotica"):
+    # 5A. INGENIERÍA / PROCESOS: Sistema de 3 Engranajes Sólidos Dentados con Cinemática Exacta Java
+    if hero_id == "hero_tren_engranajes_industriales":
         g1, g2, g3 = gear_durs[0], gear_durs[1], gear_durs[2]
         return f"""
-        <!-- HERO OBJECT: SISTEMA DE 3 ENGRANAJES DENTADOS CON RELACIÓN ANGULAR EXACTA JAVA ({g1}ms / {g2}ms / {g3}ms) -->
-        <a-box width="1.85" height="0.1" depth="0.45" position="0 -0.68 -0.1" material="color: {pal['hudBg']}; metalness: 0.9"></a-box>
-        <!-- Engranaje Principal Central R1=0.44 (Giro Horario) -->
+        <!-- MODELO PRINCIPAL: SISTEMA MECÁNICO DE 3 ENGRANAJES SÓLIDOS DENTADOS ({g1}ms / {g2}ms / {g3}ms) -->
+        <a-box width="1.92" height="0.11" depth="0.48" position="0 -0.68 -0.10" material="color: {pal['hudBg']}; metalness: 0.9"></a-box>
+        <!-- Engranaje Sólido Principal Izquierdo -->
         <a-entity position="-0.42 0.08 0" animation="property: rotation; to: 0 0 -360; dur: {g1}; loop: true; easing: linear">
-            <a-torus radius="0.44" radius-tubular="0.08" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; metalness: 0.85"></a-torus>
-            <a-box width="1.12" height="0.14" depth="0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.14" height="1.12" depth="0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="1.12" height="0.14" depth="0.12" rotation="0 0 45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="1.12" height="0.14" depth="0.12" rotation="0 0 -45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.1"></a-box>
-            <a-cylinder radius="0.18" height="0.18" rotation="90 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-cylinder>
+            <a-cylinder radius="0.44" height="0.14" rotation="90 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0; metalness: 0.88"></a-cylinder>
+            <a-box width="1.12" height="0.14" depth="0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="0.14" height="1.12" depth="0.12" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="1.12" height="0.14" depth="0.12" rotation="0 0 45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="1.12" height="0.14" depth="0.12" rotation="0 0 -45" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"></a-box>
+            <a-cylinder radius="0.16" height="0.20" rotation="90 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"></a-cylinder>
         </a-entity>
-        <!-- Engranaje Secundario Derecho R2=0.34 (Giro Antihorario Exacto Java) -->
+        <!-- Engranaje Sólido Secundario Derecho -->
         <a-entity position="0.36 -0.08 0" animation="property: rotation; to: 0 0 360; dur: {g2}; loop: true; easing: linear">
-            <a-torus radius="0.34" radius-tubular="0.068" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2; metalness: 0.85"></a-torus>
-            <a-box width="0.88" height="0.12" depth="0.11" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.12" height="0.88" depth="0.11" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.88" height="0.12" depth="0.11" rotation="0 0 45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.88" height="0.12" depth="0.11" rotation="0 0 -45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
-            <a-cylinder radius="0.13" height="0.16" rotation="90 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.2"></a-cylinder>
+            <a-cylinder radius="0.34" height="0.13" rotation="90 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.05; metalness: 0.88"></a-cylinder>
+            <a-box width="0.88" height="0.12" depth="0.11" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="0.12" height="0.88" depth="0.11" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="0.88" height="0.12" depth="0.11" rotation="0 0 45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="0.88" height="0.12" depth="0.11" rotation="0 0 -45" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.05"></a-box>
+            <a-cylinder radius="0.12" height="0.18" rotation="90 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.15"></a-cylinder>
         </a-entity>
-        <!-- Tercer Engranaje Superior de Transmisión R3=0.25 (Giro Horario Exacto Java) -->
+        <!-- Tercer Engranaje Sólido Superior -->
         <a-entity position="0.22 0.52 0" animation="property: rotation; to: 0 0 -360; dur: {g3}; loop: true; easing: linear">
-            <a-torus radius="0.25" radius-tubular="0.052" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.25"></a-torus>
-            <a-box width="0.66" height="0.09" depth="0.1" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.09" height="0.66" depth="0.1" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.66" height="0.09" depth="0.1" rotation="0 0 45" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
-            <a-box width="0.66" height="0.09" depth="0.1" rotation="0 0 -45" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1"></a-box>
+            <a-cylinder radius="0.25" height="0.12" rotation="90 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.1; metalness: 0.88"></a-cylinder>
+            <a-box width="0.66" height="0.09" depth="0.10" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="0.09" height="0.66" depth="0.10" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="0.66" height="0.09" depth="0.10" rotation="0 0 45" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.05"></a-box>
+            <a-box width="0.66" height="0.09" depth="0.10" rotation="0 0 -45" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.05"></a-box>
         </a-entity>"""
 
-    # 4. FINANZAS / VENTAS / MÉTRICAS: Gráfica de Barras 3D Escalonadas + Línea de Tendencia con pendiente atan2 exacta de Java
+    # 5B. INGENIERÍA / PROCESOS: Brazo Robótico Articulado de Precisión Industrial
+    if hero_id == "hero_celda_manufactura_robotica":
+        return f"""
+        <!-- MODELO PRINCIPAL: BRAZO ROBÓTICO ARTICULADO DE PRECISIÓN INDUSTRIAL -->
+        <a-box width="1.55" height="0.12" depth="0.78" position="0 -0.68 0" material="color: {pal['hudBg']}; metalness: 0.9"></a-box>
+        <a-cylinder radius="0.34" height="0.18" position="-0.28 -0.54 0" material="color: #334155; metalness: 0.9"></a-cylinder>
+        <a-entity position="-0.28 -0.44 0"
+            animation="property: rotation; from: 0 -18 0; to: 0 18 0; dir: alternate; dur: {dur + 600}; loop: true; easing: easeInOutSine">
+            <a-box width="0.18" height="0.78" depth="0.18" position="0 0.36 0" rotation="0 0 -18"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.95"></a-box>
+            <a-entity position="0.16 0.72 0"
+                animation="property: rotation; from: 0 0 -10; to: 0 0 14; dir: alternate; dur: {dur}; loop: true; easing: {easing}">
+                <a-box width="0.74" height="0.14" depth="0.15" position="0.32 0 0"
+                    material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.05"></a-box>
+                <a-box width="0.06" height="0.22" depth="0.14" position="0.68 -0.10 0.06" material="color: #e2e8f0"></a-box>
+                <a-box width="0.06" height="0.22" depth="0.14" position="0.68 -0.10 -0.06" material="color: #e2e8f0"></a-box>
+            </a-entity>
+        </a-entity>
+        <a-box width="0.34" height="0.30" depth="0.34" position="0.46 -0.46 0"
+            material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.0"></a-box>"""
+
+    # 6. FINANZAS / VENTAS / MÉTRICAS: Gráfica de Barras 3D Escalonadas + Recta de Tendencia Java (sin esferas)
     if hero_id in ("hero_grafica_barras_tendencia", "hero_torre_financiera_kpi"):
         h1, h2, h3, h4 = bar_heights[0], bar_heights[1], bar_heights[2], bar_heights[3]
         cy1, cy2, cy3, cy4 = bar_centers[0], bar_centers[1], bar_centers[2], bar_centers[3]
         return f"""
-        <!-- HERO OBJECT: GRÁFICA DE BARRAS 3D CALIBRADA POR JAVA Y RECTA DE TENDENCIA ATAN2 ({trend_angle}°) -->
-        <a-box width="2.25" height="0.1" depth="0.68" position="0 -0.58 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.65; metalness: 0.85"></a-box>
-        <!-- 4 Torres 3D con centro de masa exacto calculado por Java -->
-        <a-box width="0.3" height="{h1}" depth="0.28" position="-0.72 {cy1} 0"
+        <!-- MODELO PRINCIPAL: GRÁFICA DE BARRAS 3D Y FLECHA DE TENDENCIA CALIBRADA POR JAVA ({trend_angle}°) -->
+        <a-box width="2.25" height="0.11" depth="0.68" position="0 -0.58 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.65; metalness: 0.85"></a-box>
+        <a-box width="0.32" height="{h1}" depth="0.30" position="-0.72 {cy1} 0"
             material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95"
-            animation="property: scale; from: 1 0.25 1; to: 1 1.18 1; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-box>
-        <a-box width="0.3" height="{h2}" depth="0.28" position="-0.24 {cy2} 0"
+            animation="property: scale; from: 1 0.35 1; to: 1 1.16 1; dir: alternate; dur: {dur}; delay: 0; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.32" height="{h2}" depth="0.30" position="-0.24 {cy2} 0"
             material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.05"
-            animation="property: scale; from: 1 0.3 1; to: 1 1.24 1; dir: alternate; dur: {dur}; delay: 260; loop: true; easing: {easing}"></a-box>
-        <a-box width="0.3" height="{h3}" depth="0.28" position="0.24 {cy3} 0"
+            animation="property: scale; from: 1 0.40 1; to: 1 1.20 1; dir: alternate; dur: {dur}; delay: 240; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.32" height="{h3}" depth="0.30" position="0.24 {cy3} 0"
             material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"
-            animation="property: scale; from: 1 0.35 1; to: 1 1.28 1; dir: alternate; dur: {dur}; delay: 520; loop: true; easing: {easing}"></a-box>
-        <a-box width="0.3" height="{h4}" depth="0.28" position="0.72 {cy4} 0"
+            animation="property: scale; from: 1 0.45 1; to: 1 1.24 1; dir: alternate; dur: {dur}; delay: 480; loop: true; easing: {easing}"></a-box>
+        <a-box width="0.32" height="{h4}" depth="0.30" position="0.72 {cy4} 0"
             material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.25"
-            animation="property: scale; from: 1 0.4 1; to: 1 1.35 1; dir: alternate; dur: {dur}; delay: 780; loop: true; easing: {easing}"></a-box>
-        <!-- Línea de Tendencia Luminosa 3D con pendiente atan2 exacta de Java -->
+            animation="property: scale; from: 1 0.50 1; to: 1 1.28 1; dir: alternate; dur: {dur}; delay: 720; loop: true; easing: {easing}"></a-box>
+        <!-- Flecha Recta de Tendencia Ascendente -->
         <a-entity position="0 0.42 0.24" rotation="0 0 {trend_angle}"
-            animation="property: position; from: -0.1 0.34 0.24; to: 0.14 0.52 0.3; dir: alternate; dur: 1650; loop: true; easing: easeInOutSine">
-            <a-cylinder radius="0.045" height="{trend_len}" rotation="0 0 -90" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.6"></a-cylinder>
-            <a-cone radius-bottom="0.15" radius-top="0" height="0.32" position="{round(trend_len * 0.52, 2)} 0 0" rotation="0 0 -90" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.7"></a-cone>
-            <a-sphere radius="0.085" position="-0.65 0 0.04" material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.8"></a-sphere>
-            <a-sphere radius="0.085" position="-0.15 0 0.04" material="color: #ffffff; emissive: {pal['secundario']}; emissiveIntensity: 1.8"></a-sphere>
-            <a-sphere radius="0.085" position="0.35 0 0.04" material="color: #ffffff; emissive: {pal['contraste']}; emissiveIntensity: 1.8"></a-sphere>
+            animation="property: position; from: -0.08 0.36 0.24; to: 0.12 0.50 0.28; dir: alternate; dur: 1650; loop: true; easing: easeInOutSine">
+            <a-cylinder radius="0.045" height="{trend_len}" rotation="0 0 -90" material="color: #ffffff; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-cylinder>
+            <a-cone radius-bottom="0.15" radius-top="0" height="0.32" position="{round(trend_len * 0.52, 2)} 0 0" rotation="0 0 -90"
+                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.5"></a-cone>
         </a-entity>"""
 
-    # 5. SEGURIDAD / AUDITORÍA / LEYES: Escudo Multicapa Translúcido con Escáner Láser Vertical
+    # 7. SEGURIDAD / AUDITORÍA / NORMATIVIDAD: Escudo Hexagonal y Candado Blindado 3D (sin anillos)
     if hero_id in ("hero_escudo_multicapa_laser", "hero_boveda_auditoria_normativa"):
         return f"""
-        <!-- HERO OBJECT: ESCUDO MULTICAPA TRANSLÚCIDO CON ANILLO DE ESCANEO LÁSER VERTICAL -->
-        <!-- Capa 1 Trasera Hexagonal -->
-        <a-cylinder radius="0.72" height="0.07" segments-radial="6" position="0 0 -0.1" rotation="90 0 0"
-            material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.75; opacity: 0.72; transparent: true"></a-cylinder>
-        <!-- Capa 2 Intermedia Blindada -->
-        <a-cylinder radius="0.56" height="0.08" segments-radial="6" position="0 0 0.02" rotation="90 0 0"
-            material="color: {pal['hudBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95; opacity: 0.86; transparent: true"
-            animation="property: scale; from: 0.94 0.94 0.94; to: 1.06 1.06 1.06; dir: alternate; dur: 1700; loop: true"></a-cylinder>
-        <a-torus radius="0.74" radius-tubular="0.036" segments-tubular="6"
-            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.45"></a-torus>
-        <!-- Nodo Central Protegido -->
-        <a-octahedron radius="0.25" position="0 0 0.14" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"
-            animation="property: rotation; to: 0 360 0; dur: 4200; loop: true; easing: linear"></a-octahedron>
-        <!-- Anillo y Haz de Escaneo Láser Vertical -->
-        <a-entity position="0 0.52 0.16"
-            animation="property: position; from: 0 -0.58 0.16; to: 0 0.58 0.16; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine">
-            <a-box width="1.52" height="0.055" depth="0.22"
-                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.9; opacity: 0.92; transparent: true"></a-box>
-            <a-ring radius-inner="0.74" radius-outer="0.82" rotation="90 0 0"
-                material="color: #ffffff; emissive: {pal['primario']}; emissiveIntensity: 1.7; side: double"></a-ring>
-        </a-entity>"""
+        <!-- MODELO PRINCIPAL: ESCUDO HEXAGONAL Y CANDADO BLINDADO DE SEGURIDAD Y NORMATIVIDAD -->
+        <a-cylinder radius="0.74" height="0.08" segments-radial="6" position="0 0 -0.10" rotation="90 0 0"
+            material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.8; opacity: 0.82; transparent: true"></a-cylinder>
+        <a-cylinder radius="0.58" height="0.09" segments-radial="6" position="0 0 0.02" rotation="90 0 0"
+            material="color: {pal['hudBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.95; opacity: 0.9; transparent: true"></a-cylinder>
+        <!-- Candado Sólido Central -->
+        <a-box width="0.52" height="0.44" depth="0.16" position="0 -0.10 0.14"
+            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.1"></a-box>
+        <a-box width="0.07" height="0.28" depth="0.10" position="-0.15 0.22 0.14" material="color: #e2e8f0; metalness: 0.9"></a-box>
+        <a-box width="0.07" height="0.28" depth="0.10" position="0.15 0.22 0.14" material="color: #e2e8f0; metalness: 0.9"></a-box>
+        <a-box width="0.37" height="0.07" depth="0.10" position="0 0.35 0.14" material="color: #e2e8f0; metalness: 0.9"></a-box>
+        <!-- Haz Recto de Escaneo Vertical -->
+        <a-box width="1.48" height="0.05" depth="0.22" position="0 0.48 0.20"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.5; opacity: 0.88; transparent: true"
+            animation="property: position; from: 0 -0.54 0.20; to: 0 0.54 0.20; dir: alternate; dur: 1550; loop: true; easing: easeInOutSine"></a-box>"""
 
-    # 6. SALUD / BIOLOGÍA / MEDIO AMBIENTE: Doble Hélice de ADN Articulada con 6 peldaños y pulsos
+    # 8. SALUD / BIOLOGÍA / GENÉTICA: Doble Hélice de ADN sobre Soporte de Laboratorio (sin esferas flotantes)
     if hero_id in ("hero_doble_helice_adn", "hero_estructura_celular_biosfera"):
         return f"""
-        <!-- HERO OBJECT: DOBLE HÉLICE DE ADN ROTANDO CON PULSOS DE ENERGÍA GENÓMICA -->
+        <!-- MODELO PRINCIPAL: DOBLE HÉLICE DE ADN 3D SOBRE SOPORTE DE LABORATORIO -->
+        <a-cylinder radius="0.58" height="0.10" position="0 -0.72 0" material="color: {pal['badgeBg']}; metalness: 0.88"></a-cylinder>
         <a-entity animation="property: rotation; to: 0 360 0; dur: 6400; loop: true; easing: linear">
-            <!-- Peldaño 1 -->
-            <a-entity position="0 0.62 0" rotation="0 0 0">
-                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
-                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
-                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
+            <a-entity position="0 0.56 0" rotation="0 0 0">
+                <a-cylinder radius="0.028" height="0.90" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="-0.45 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="0.45 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.15"></a-cylinder>
             </a-entity>
-            <!-- Peldaño 2 -->
-            <a-entity position="0 0.37 0" rotation="0 36 0">
-                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
-                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
-                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
+            <a-entity position="0 0.32 0" rotation="0 36 0">
+                <a-cylinder radius="0.028" height="0.90" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="-0.45 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="0.45 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.15"></a-cylinder>
             </a-entity>
-            <!-- Peldaño 3 -->
-            <a-entity position="0 0.12 0" rotation="0 72 0">
-                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
-                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
-                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
+            <a-entity position="0 0.08 0" rotation="0 72 0">
+                <a-cylinder radius="0.028" height="0.90" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="-0.45 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.15"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="0.45 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15"></a-cylinder>
             </a-entity>
-            <!-- Peldaño 4 -->
-            <a-entity position="0 -0.13 0" rotation="0 108 0">
-                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
-                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
-                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
+            <a-entity position="0 -0.16 0" rotation="0 108 0">
+                <a-cylinder radius="0.028" height="0.90" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="-0.45 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.15"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="0.45 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.15"></a-cylinder>
             </a-entity>
-            <!-- Peldaño 5 -->
-            <a-entity position="0 -0.38 0" rotation="0 144 0">
-                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
-                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.4"></a-sphere>
-                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.4"></a-sphere>
+            <a-entity position="0 -0.40 0" rotation="0 144 0">
+                <a-cylinder radius="0.028" height="0.90" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="-0.45 0 0" material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15"></a-cylinder>
+                <a-cylinder radius="0.095" height="0.14" segments-radial="8" position="0.45 0 0" material="color: {pal['secundario']}; emissive: {pal['secundario']}; emissiveIntensity: 1.15"></a-cylinder>
             </a-entity>
-            <!-- Peldaño 6 -->
-            <a-entity position="0 -0.63 0" rotation="0 180 0">
-                <a-cylinder radius="0.028" height="0.92" rotation="0 0 90" material="color: #cbd5e1"></a-cylinder>
-                <a-sphere radius="0.12" position="-0.46 0 0" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.4"></a-sphere>
-                <a-sphere radius="0.12" position="0.46 0 0" material="color: {pal['contraste']}; emissive: {pal['contraste']}; emissiveIntensity: 1.4"></a-sphere>
-            </a-entity>
-            <!-- Pulso de Energía Viajero por la Hélice -->
-            <a-sphere radius="0.09" position="0 0 0" material="color: #ffffff; emissive: #ffffff; emissiveIntensity: 2.0"
-                animation="property: position; from: 0 -0.62 0; to: 0 0.62 0; dir: alternate; dur: 1200; loop: true; easing: easeInOutSine"></a-sphere>
         </a-entity>"""
 
-    # 7. ESTRATEGIA / NEGOCIOS / EDUCACIÓN / PERSONALIZADO: Arquitectura Escalonada + Brújula Orbital
-    return f"""
-        <!-- HERO OBJECT: COMPOSICIÓN ARQUITECTÓNICA ESCALONADA Y BRÚJULA ESTRATÉGICA 3D -->
-        <a-cylinder radius="0.72" height="0.12" position="0 -0.58 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.7; metalness: 0.85"></a-cylinder>
-        <a-cylinder radius="0.52" height="0.14" position="0 -0.4 0" material="color: {pal['hudBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.85; metalness: 0.85"
-            animation="property: scale; from: 0.94 1 0.94; to: 1.08 1 1.08; dir: alternate; dur: 1600; loop: true"></a-cylinder>
-        <a-cylinder radius="0.34" height="0.16" position="0 -0.2 0" material="color: {pal['badgeBg']}; emissive: {pal['acento']}; emissiveIntensity: 0.95"></a-cylinder>
-        <!-- Giroscopio / Brújula Estratégica Central -->
-        <a-entity position="0 0.35 0">
-            <a-torus-knot radius="0.32" radius-tubular="0.048" p="2" q="3"
-                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35; metalness: 0.85"
-                animation="property: rotation; to: 360 360 0; dur: 5800; loop: true; easing: linear"></a-torus-knot>
-            <a-torus radius="0.58" radius-tubular="0.022" material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.3"
-                animation="property: rotation; to: 0 360 360; dur: 4600; loop: true; easing: linear"></a-torus>
+    # 9A. EDUCACIÓN / FUNDAMENTOS / METODOLOGÍA: Libro Académico Abierto 3D sobre Atril
+    if hero_id == "hero_libro_academico_abierto":
+        return f"""
+        <!-- MODELO PRINCIPAL: LIBRO ACADÉMICO ABIERTO 3D SOBRE ATRIL DE CONOCIMIENTO -->
+        <a-box width="1.42" height="0.11" depth="0.82" position="0 -0.68 0" material="color: {pal['badgeBg']}; metalness: 0.88"></a-box>
+        <a-cylinder radius="0.12" height="0.48" position="0 -0.40 -0.06" material="color: #334155; metalness: 0.88"></a-cylinder>
+        <!-- Libro Abierto Inclinado hacia el Espectador -->
+        <a-entity position="0 0.04 0.04" rotation="24 0 0"
+            animation="property: rotation; from: 22 -5 0; to: 26 5 0; dir: alternate; dur: {dur + 500}; loop: true; easing: easeInOutSine">
+            <!-- Lomo Central -->
+            <a-cylinder radius="0.08" height="1.06" rotation="90 0 0" position="0 -0.04 0"
+                material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.0"></a-cylinder>
+            <!-- Cubierta y Páginas Izquierdas -->
+            <a-entity position="-0.46 0.02 0" rotation="0 0 -14">
+                <a-box width="0.90" height="0.06" depth="1.06" position="0 -0.04 0"
+                    material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.9"></a-box>
+                <a-box width="0.84" height="0.10" depth="0.98" position="0.02 0.04 0"
+                    material="color: #f8fafc; emissive: #e2e8f0; emissiveIntensity: 0.55"></a-box>
+            </a-entity>
+            <!-- Cubierta y Páginas Derechas -->
+            <a-entity position="0.46 0.02 0" rotation="0 0 14">
+                <a-box width="0.90" height="0.06" depth="1.06" position="0 -0.04 0"
+                    material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 0.9"></a-box>
+                <a-box width="0.84" height="0.10" depth="0.98" position="-0.02 0.04 0"
+                    material="color: #f8fafc; emissive: #e2e8f0; emissiveIntensity: 0.55"></a-box>
+            </a-entity>
+            <!-- Separador / Marcador Académico Central -->
+            <a-box width="0.07" height="0.04" depth="1.14" position="0 0.11 0.04"
+                material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-box>
         </a-entity>"""
+
+    # 9B. ESTRATEGIA / MARCO CONCEPTUAL: Podio Escalonado y Prisma Conceptual (sin torus-knot ni anillos)
+    return f"""
+        <!-- MODELO PRINCIPAL: PODIO ESCALONADO DE MARCO CONCEPTUAL Y SÍNTESIS -->
+        <a-box width="1.62" height="0.14" depth="0.96" position="0 -0.60 0" material="color: {pal['badgeBg']}; emissive: {pal['primario']}; emissiveIntensity: 0.7; metalness: 0.88"></a-box>
+        <a-box width="1.18" height="0.18" depth="0.74" position="0 -0.42 0" material="color: {pal['hudBg']}; emissive: {pal['secundario']}; emissiveIntensity: 0.85; metalness: 0.88"></a-box>
+        <a-box width="0.78" height="0.20" depth="0.54" position="0 -0.22 0" material="color: {pal['badgeBg']}; emissive: {pal['acento']}; emissiveIntensity: 0.95"></a-box>
+        <a-cone radius-bottom="0.34" radius-top="0" segments-radial="4" height="0.64" position="0 0.24 0"
+            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.15; metalness: 0.85"
+            animation="property: rotation; to: 0 360 0; dur: 5800; loop: true; easing: linear"></a-cone>"""
 
 
 def construir_geometria_elemento_secundario(sec_id: str, slot: dict, idx: int, pal: dict, patron: dict) -> str:
@@ -2107,82 +2285,50 @@ def calibrar_materiales_pbr_realistas(html_str: str) -> str:
 
 def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool, java_data: dict = None) -> str:
     """
-    Ensambla la Micro-Escena 3D Compuesta Completa calibrada por Java + Python:
-    1 Objeto Protagonista (Hero Object) + 3 Elementos Secundarios complementarios
-    + Ensamblaje Mecánico/Científico Trigonométrico y Telemetría Vernier de Java 21.
+    Ensambla exclusivamente el modelo 3D directo correspondiente a la Idea Principal
+    de la diapositiva (cero anillos, cero esferas sueltas y cero objetos de relleno).
     """
     pal = combinacion["paleta"]
     patron = combinacion["patron"]
     hero = combinacion["heroObject"]
     disp = combinacion["disposicion"]
     j_ok = isinstance(java_data, dict) and java_data.get("ok")
-
-    hx, hy, hz = java_data["heroPos"] if j_ok and "heroPos" in java_data else disp["heroPos"]
-    sec_slots = java_data["secSlots"] if j_ok and "secSlots" in java_data else disp["secSlots"]
     java_cinematica = java_data.get("cinematicaExacta") if j_ok else None
-    java_rig_html = java_data.get("rigTelemetriaJavaHtml", "") if j_ok else ""
 
-    fx, fy, fz = combinacion["direccion"]["fromOffset"]
-    tx, ty, tz = combinacion["direccion"]["toOffset"]
+    hx = 0.0
+    hy = -0.32 if es_portada else 0.08
+    hz = 0.35
+    escala_modelo = "1.34 1.34 1.34" if es_portada else "1.58 1.58 1.58"
+
     uid_hero = f"py_hero_{hero['id']}_{(semantica['seed'] % 9000) + 1000}"
-
     hero_geom = construir_geometria_hero_object(hero["id"], pal, patron, semantica["valoresNumericos"], java_cinematica)
 
-    secundarios_html = []
-    for idx, sec_id in enumerate(combinacion["secundariosIds"][:3]):
-        slot = sec_slots[idx % len(sec_slots)]
-        secundarios_html.append(construir_geometria_elemento_secundario(sec_id, slot, idx, pal, patron))
-
     escena_bruta = f"""
-    <!-- MICRO-ESCENA 3D COMPUESTA (JAVA 21 + PYTHON 3.11): HERO OBJECT ({hero['nombre']}) + {len(secundarios_html)} ELEMENTOS SECUNDARIOS -->
-    <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-composite-scene"
+    <!-- MODELO 3D BASADO EXCLUSIVAMENTE EN LA IDEA PRINCIPAL ({hero['nombre']}) - CERO ELEMENTOS DE RELLENO -->
+    <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-main-idea"
         data-python-generated="true"
         data-java-calibrated="{str(bool(j_ok)).lower()}"
         data-visual-element="{hero['id']}"
         data-visual-category="{hero['categoriaId']}"
         data-visual-zone="{disp['id']}"
         position="{hx} {hy} {hz}"
-        scale="1.26 1.26 1.26"
-        animation="property: position; from: {round(hx + fx, 3)} {round(hy + fy, 3)} {round(hz + fz, 3)}; to: {round(hx + tx, 3)} {round(hy + ty, 3)} {round(hz + tz, 3)}; dir: alternate; dur: {patron['durBase']}; loop: true; easing: {patron['id']}">
+        scale="{escala_modelo}"
+        animation="property: position; from: {hx} {round(hy - 0.06, 3)} {hz}; to: {hx} {round(hy + 0.08, 3)} {hz}; dir: alternate; dur: {patron['durBase']}; loop: true; easing: {patron['id']}">
         {hero_geom}
-    </a-entity>
-    {"".join(secundarios_html)}
-    {java_rig_html}"""
+    </a-entity>"""
 
     return calibrar_materiales_pbr_realistas(escena_bruta)
 
 
 def construir_panel_holografico_python_html(recurso_python: dict, combinacion: dict, semantica: dict, es_portada: bool) -> str:
-    src_img = recurso_python.get("archivoRelativo") or recurso_python.get("dataUri") or ""
-    if not src_img:
-        return ""
-    pal = combinacion["paleta"]
-    zona = combinacion["zona"]
-    px, py, pz = zona["panelPythonPos"]
-    prx, pry, prz = zona["panelPythonRot"]
-
-    return f"""
-    <!-- HOLOGRAMA VISUAL CIENTÍFICO PURO RENDERIZADO POR PYTHON (Cero Texto) -->
-    <a-entity id="python_holo_chart_{semantica['seed'] % 9999}" class="ar-python-hologram-panel"
-        position="{px} {py} {pz}" rotation="{prx} {pry} {prz}"
-        animation="property: position; from: {px} {round(py - 0.08, 2)} {pz}; to: {px} {round(py + 0.12, 2)} {round(pz + 0.06, 2)}; dir: alternate; dur: 2450; loop: true; easing: easeInOutSine">
-        <a-plane width="2.24" height="1.38" position="0 0 -0.02"
-            material="color: {pal['hudBg']}; opacity: 0.9; transparent: true; side: double"></a-plane>
-        <a-box width="2.28" height="0.038" depth="0.03" position="0 0.69 0"
-            material="color: {pal['primario']}; emissive: {pal['primario']}; emissiveIntensity: 1.35"></a-box>
-        <a-box width="2.28" height="0.038" depth="0.03" position="0 -0.69 0"
-            material="color: {pal['acento']}; emissive: {pal['acento']}; emissiveIntensity: 1.2"></a-box>
-        <a-image src="{src_img}" width="2.14" height="1.24" position="0 0 0.015"></a-image>
-    </a-entity>"""
+    # Eliminado cualquier panel u objeto decorativo secundario para mostrar únicamente la animación de la idea principal
+    return ""
 
 
 def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
     """
-    Ejecuta el análisis integral de la diapositiva:
-    1. Extrae todo el texto literal de la captura de la diapositiva (OCR multi-pase es-MX).
-    2. Analiza y explica de qué trata la diapositiva y qué información proporciona.
-    3. Determina la propuesta de micro-escena 3D (Hero Object + 3 Elementos Secundarios +
-       Calibración Java 21 + Python 3.11) basada directamente en ese texto e información.
+    Ejecuta el análisis integral de la diapositiva conservando todos los datos actuales
+    y extrayendo explícitamente la 'Idea principal de la diapositiva'.
     """
     nombre_pres = str(payload.get("nombrePresentacion") or "Presentacion").strip()
     nombre_diap = str(payload.get("nombreDiapositiva") or "Diapositiva").strip()
@@ -2207,13 +2353,14 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
     sintesis = sintetizar_informacion_diapositiva_python(ocr_res, nombre_pres, nombre_diap)
 
     payload_enriquecido = dict(payload)
+    payload_enriquecido["ideaPrincipal"] = sintesis["ideaPrincipal"]
     payload_enriquecido["textoExtraidoOCR"] = sintesis["textoExtraidoCompleto"]
     payload_enriquecido["bloquesInformacion"] = sintesis["bloquesInformacion"]
     payload_enriquecido["deQueTrataLaDiapositiva"] = sintesis["deQueTrataLaDiapositiva"]
     payload_enriquecido["informacionQueProporciona"] = sintesis["informacionQueProporciona"]
     payload_enriquecido["conceptosClave"] = sintesis["conceptosClaveExtraidos"]
 
-    semantica = clasificar_semantica_diapositiva(payload_enriquecido)
+    semantica = clasificar_semantica_diapositiva(payload_enriquecido, solo_idea_principal=True)
     combinacion = seleccionar_combinacion_unica_python(payload_enriquecido, semantica, 0, registrar_historial=False)
 
     metricas_vis = payload.get("metricasVisuales") if isinstance(payload.get("metricasVisuales"), dict) else {}
@@ -2237,9 +2384,11 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
         ]
 
     hero_nombre = combinacion["heroObject"]["nombre"]
-    secs_nombres = ", ".join(combinacion["secundariosIds"][:3])
 
     lineas_reporte = [
+        "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        f"   • Idea principal de la diapositiva: \"{sintesis['ideaPrincipal']}\"",
+        "",
         "📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
         *seccion_texto_literal,
         "",
@@ -2253,11 +2402,10 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
         f"   • Conceptos nucleares identificados en el texto: {' • '.join(semantica['conceptosClave'])}",
         *[f"   {idx + 1}. {info}" for idx, info in enumerate(sintesis["informacionQueProporciona"][:7])],
         "",
-        "🎬 4. ANIMACIÓN 3D (JAVA 21 + PYTHON 3.11) BASADA EN ESTE TEXTO E INFORMACIÓN",
-        f"   • Objeto Protagonista 3D (Hero Object): {hero_nombre} ({combinacion['heroObject']['id']})",
-        f"   • Elementos Secundarios 3D vinculados al tema: {secs_nombres}",
-        f"   • Coreografía y movimiento: {semantica['etiquetaCoreografia']} ({combinacion['disposicion']['etiqueta']})",
-        f"   • Calibración Java 21 + Python 3.11: Cinemática de 64 bits libre de colisiones basada en los {len(sintesis['informacionQueProporciona'])} bloques informativos extraídos del texto.",
+        "🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        f"   • Base única de generación: \"{sintesis['ideaPrincipal']}\"",
+        f"   • Modelo 3D principal seleccionado: {hero_nombre} ({combinacion['heroObject']['id']})",
+        f"   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
         "",
         "🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
         f"   • Dimensiones y formato: {ancho} × {alto} px (Relación {aspect}:1) sobre {fondo_tipo}",
@@ -2268,6 +2416,7 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
 
     return {
         "ok": True,
+        "ideaPrincipal": sintesis["ideaPrincipal"],
         "analisisSistema": analisis_sistema_str,
         "descripcionEditableSugerida": analisis_sistema_str,
         "textoExtraidoOCR": sintesis["textoExtraidoCompleto"],
@@ -2293,68 +2442,55 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     es_portada = determinar_es_portada(payload)
     target_index = int(payload.get("targetIndex") or 0)
 
-    semantica = clasificar_semantica_diapositiva(payload)
+    # REGLA ESTRICTA: Construir la animación tomando ÚNICAMENTE la Idea principal de la diapositiva
+    semantica = clasificar_semantica_diapositiva(payload, solo_idea_principal=True)
+    idea_principal = semantica["ideaPrincipal"]
     sintesis_info = semantica.get("sintesisInfo") or {}
     combinacion = seleccionar_combinacion_unica_python(payload, semantica, offset)
     java_precision = invocar_motor_precision_java(semantica, combinacion, target_index)
-    if java_precision.get("ok"):
-        if "panelPythonPos" in java_precision:
-            combinacion["zona"]["panelPythonPos"] = java_precision["panelPythonPos"]
-        if "panelPythonRot" in java_precision:
-            combinacion["zona"]["panelPythonRot"] = java_precision["panelPythonRot"]
-
-    recurso_python = generar_textura_holografica_python(payload, semantica, combinacion, es_portada)
 
     elemento_3d_html = construir_elemento_3d_tematico_html(semantica, combinacion, es_portada, java_precision)
-    panel_python_html = construir_panel_holografico_python_html(recurso_python, combinacion, semantica, es_portada)
+    panel_python_html = ""
 
     if es_portada:
         nombre_pres = normalizar_ascii(payload.get("nombrePresentacion") or "Presentacion Interactiva")
         nombre_diap = normalizar_ascii(payload.get("nombreDiapositiva") or "Portada")
-        titulo_real = normalizar_ascii(sintesis_info.get("tituloDetectadoEnImagen") or nombre_pres)
-        subtitulo_real = normalizar_ascii(sintesis_info.get("subtituloDetectado") or "  |  ".join(semantica["conceptosClave"][:4]))
+        titulo_base = idea_principal.split(":", 1)[0].strip() if ":" in idea_principal else (sintesis_info.get("tituloDetectadoEnImagen") or nombre_pres)
+        titulo_real = normalizar_ascii(titulo_base)[:54]
+        subtitulo_idea = normalizar_ascii(idea_principal)[:68]
         texto_animado = {
-            "tituloPrincipal": f"Bienvenidos a {titulo_real}",
-            "subtituloBienvenida": subtitulo_real if len(subtitulo_real) <= 64 else "  |  ".join(semantica["conceptosClave"][:4]),
-            "insigniaPortada": f"{nombre_diap.upper()} - {titulo_real.upper()}"[:36]
+            "tituloPrincipal": titulo_real,
+            "subtituloBienvenida": subtitulo_idea,
+            "insigniaPortada": f"{nombre_diap.upper()} - PORTADA"[:36]
         }
     else:
         texto_animado = None
 
     descriptor_escena_compuesta = {
+        "ideaPrincipalBase": idea_principal,
         "heroObject": {
             "id": combinacion["heroObject"]["id"],
             "nombre": combinacion["heroObject"]["nombre"],
             "categoriaId": combinacion["heroObject"]["categoriaId"],
-            "posicion": combinacion["disposicion"]["heroPos"]
+            "posicion": [0.0, (-0.32 if es_portada else 0.08), 0.35]
         },
-        "secondaryElements": [
-            {
-                "id": sec_id,
-                "orden": idx + 1,
-                "posicion": combinacion["disposicion"]["secSlots"][idx % len(combinacion["disposicion"]["secSlots"])]["pos"],
-                "staggerMs": idx * combinacion["patron"]["staggerMs"]
-            }
-            for idx, sec_id in enumerate(combinacion["secundariosIds"][:3])
-        ],
+        "secondaryElements": [],
         "extraccionSemantica": {
+            "ideaPrincipal": idea_principal,
             "sustantivosClave": semantica["sustantivosClave"],
             "accionesDetectadas": semantica["accionesDetectadas"],
             "herramientasDetectadas": semantica["herramientasDetectadas"],
-            "metaforaVisual": semantica["metaforaVisual"],
-            "tituloDetectadoEnImagen": sintesis_info.get("tituloDetectadoEnImagen", ""),
-            "deQueTrataLaDiapositiva": sintesis_info.get("deQueTrataLaDiapositiva", ""),
-            "informacionQueProporciona": sintesis_info.get("informacionQueProporciona", []),
-            "textoExtraidoCompleto": sintesis_info.get("textoExtraidoCompleto", "")
+            "metaforaVisual": semantica["metaforaVisual"]
         },
-        "jerarquiaEspacial": combinacion["disposicion"]["etiqueta"],
+        "jerarquiaEspacial": "Modelo Principal Centrado (Sin Relleno)",
         "anguloEntrada": combinacion["direccion"]["etiqueta"]
     }
 
     coreografia_json = {
-        "motor": "Java21_Python311_HybridWebAR_v4",
+        "motor": "Java21_Python311_MainIdea_Clean3D_v5",
         "motorJavaActivo": bool(java_precision.get("ok")),
         "cinematicaJava": java_precision.get("cinematicaExacta") if java_precision.get("ok") else None,
+        "ideaPrincipal": idea_principal,
         "targetIndex": target_index,
         "es_portada": es_portada,
         "esPortada": es_portada,
@@ -2376,24 +2512,24 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
         "descriptorEscenaCompuesta": descriptor_escena_compuesta,
         "arquetipoId": combinacion["arquetipo"]["id"],
         "arquetipoIndice": combinacion["arquetipo"]["indice"],
-        "arquetipoNombre": combinacion["arquetipo"]["nombre"],
+        "arquetipoNombre": combinacion["heroObject"]["nombre"],
         "elementoVisualId": combinacion["heroObject"]["id"],
         "elementoVisualNombre": combinacion["heroObject"]["nombre"],
-        "secundariosIds": combinacion["secundariosIds"][:3],
-        "zonaElementoId": combinacion["disposicion"]["id"],
-        "zonaElementoEtiqueta": combinacion["disposicion"]["etiqueta"],
+        "secundariosIds": [],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Modelo Principal Directo (Cero Elementos de Relleno)",
         "paleta": combinacion["paleta"],
         "direccionEntrada": combinacion["direccion"]["id"],
         "direccionEtiqueta": combinacion["direccion"]["etiqueta"],
-        "disposicionEspacial": combinacion["disposicion"]["id"],
-        "disposicionEtiqueta": combinacion["disposicion"]["etiqueta"],
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
         "patronMovimiento": combinacion["patron"]["id"],
         "staggerMs": combinacion["patron"]["staggerMs"],
         "durBase": combinacion["patron"]["durBase"],
         "firma": combinacion["firma"],
         "recursoVisualPython": {
-            "generadoCon": recurso_python["generadoCon"],
-            "archivoRelativo": recurso_python["archivoRelativo"]
+            "generadoCon": "procedural_3d_puro",
+            "archivoRelativo": ""
         },
         "fragmentosAFrame": {
             "elemento3DTematicoHtml": elemento_3d_html,
