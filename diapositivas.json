@@ -3760,6 +3760,246 @@
       "fechaActualizacion": "30/11/26, 10:44 p.m.",
       "ultimoEstado": "Creado",
       "ideaPrincipal": "Métodos Cognitivos: problema en sus partes o elementos constitutivos para (Concepto, Concepto, Ejemplo, Ejemplo)."
+    },
+    {
+      "id": "1796169192892",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 15",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_97546\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeOutBack|pal_cian_esmeralda|hero_arquitectura_estrategica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"hero_arquitectura_estrategica\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ILUMINACI�N PBR DE ESTUDIO BRILLANTE CALCULADA EN JAVA 21 -->\r\n    <a-light type=\"ambient\" color=\"#e2e8f0\" intensity=\"0.95\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.65\" position=\"2.014 5.400 6.101\"></a-light>\r\n    <a-light type=\"point\" color=\"#00f0ff\" intensity=\"1.05\" distance=\"14\" position=\"-1.908 3.800 -3.400\"></a-light>\r\n    <a-light type=\"point\" color=\"#ffffff\" intensity=\"0.95\" distance=\"12\" position=\"-2.800 1.900 4.200\"></a-light>\r\n\r\n    <!-- DIORAMA 3D REALISTA MULTICAPA � ARQUETIPO ESC�NICO #0 (Templete Conceptual 3D de 4 Pilares y S�ntesis) -->\r\n    <a-entity id=\"py_hero_hero_arquitectura_estrategica_4576\" class=\"ar-thematic-visual-element ar-hero-main-idea\"\r\n        data-python-generated=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"hero_arquitectura_estrategica\"\r\n        data-visual-category=\"estrategia_educacion\"\r\n        data-stage-layout=\"escenario_0\"\r\n        data-visual-zone=\"columnas_opuestas_duales\"\r\n        position=\"0.0 0.04 0.35\"\r\n        scale=\"1.46 1.46 1.46\"\r\n        animation=\"property: position; from: 0.0 -0.084 0.35; to: 0.0 0.164 0.35; dir: alternate; dur: 1676; loop: true; easing: easeInOutSine\"\r\n        animation__rot=\"property: rotation; from: 0 -14.8 0; to: 0 14.8 0; dir: alternate; dur: 2869; loop: true; easing: easeInOutSine\">\r\n        \r\n        <!-- ESCENARIO 0: ESTACI�N PANOR�MICA DE ESTUDIO CON MONITOR DESPEJADO -->\r\n        <a-cylinder radius=\"1.18\" height=\"0.14\" segments-radial=\"12\" position=\"0 -0.72 0\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-cylinder>\r\n        <a-cylinder radius=\"1.04\" height=\"0.06\" segments-radial=\"12\" position=\"0 -0.62 0\" material=\"color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 0.05; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\r\n        <a-entity position=\"0 0.14 0.14\"\r\n            animation=\"property: position; from: 0 0.06 0.14; to: 0 0.24 0.14; dir: alternate; dur: 1576; loop: true; easing: easeInOutSine\"\r\n            animation__tilt=\"property: rotation; from: 0 -10 -2; to: 0 10 2; dir: alternate; dur: 2339; loop: true; easing: easeInOutSine\">\r\n            \r\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_arquitectura_estrategica_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_arquitectura_estrategica_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.74\" height=\"1.74\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_arquitectura_estrategica_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        </a-entity>\r\n        <!-- Pedestales Laterales Conectados -->\r\n        <a-box width=\"1.26\" height=\"0.06\" depth=\"0.12\" position=\"-1.16 -0.72 0.14\" rotation=\"0 -10 0\" material=\"color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 0.05; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n        <a-box width=\"1.26\" height=\"0.06\" depth=\"0.12\" position=\"1.16 -0.72 0.14\" rotation=\"0 10 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 0.05; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n        <a-cylinder radius=\"0.54\" height=\"0.12\" segments-radial=\"10\" position=\"-1.78 -0.72 0.24\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-cylinder>\r\n        <a-cylinder radius=\"0.54\" height=\"0.12\" segments-radial=\"10\" position=\"1.78 -0.72 0.24\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-cylinder>\r\n        <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_prisma_sintesis_objetivo\" position=\"-1.78 -0.06 0.24\" rotation=\"0 22 0\"\r\n            animation=\"property: position; from: -1.78 -0.14 0.24; to: -1.78 0.06 0.24; dir: alternate; dur: 1436; loop: true; easing: easeInOutSine\">\r\n            \r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_triada_enfoques_3d_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_triada_enfoques_3d_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_triada_enfoques_3d_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        </a-entity>\r\n        <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_pila_libros_fundamentos\" position=\"1.78 -0.06 0.24\" rotation=\"0 -22 0\"\r\n            animation=\"property: position; from: 1.78 0.06 0.24; to: 1.78 -0.14 0.24; dir: alternate; dur: 1516; loop: true; easing: easeInOutSine\">\r\n            \r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        </a-entity>\r\n        <!-- Monitor Trasero de Estudio Despejado -->\r\n        <a-entity class=\"ar-python-studio-display\" position=\"0 0.72 -1.24\"\r\n            animation=\"property: position; from: 0 0.68 -1.24; to: 0 0.78 -1.24; dir: alternate; dur: 2219; loop: true; easing: easeInOutSine\">\r\n            <a-box width=\"2.52\" height=\"0.09\" depth=\"0.24\" position=\"0 -1.42 0\" material=\"color: #1e293b; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\r\n            <a-cylinder radius=\"0.048\" height=\"0.72\" position=\"-0.82 -1.04 0\" material=\"color: #cbd5e1; metalness: 0.9; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\r\n            <a-cylinder radius=\"0.048\" height=\"0.72\" position=\"0.82 -1.04 0\" material=\"color: #cbd5e1; metalness: 0.9; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\r\n            <a-box width=\"2.66\" height=\"1.54\" depth=\"0.10\" position=\"0 0 -0.04\" material=\"color: #0f172a; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\r\n            <a-box width=\"2.70\" height=\"0.055\" depth=\"0.12\" position=\"0 0.79 -0.02\" material=\"color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 0.06; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n            <a-box width=\"2.70\" height=\"0.055\" depth=\"0.12\" position=\"0 -0.79 -0.02\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 0.06; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n            <a-plane width=\"2.52\" height=\"1.42\" position=\"0 0 0.025\" material=\"src: url(Modelos_AR/python_assets/py_plate_hero_arquitectura_estrategica_pal_cian_esmeralda.png); shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-box width=\"2.48\" height=\"0.028\" depth=\"0.02\" position=\"0 0.60 0.045\"\r\n                material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 0.08; opacity: 0.82; transparent: true; metalness: 0.25; roughness: 0.12\"\r\n                animation=\"property: position; from: 0 0.64 0.045; to: 0 -0.64 0.045; dir: alternate; dur: 1919; loop: true; easing: easeInOutSine\"></a-box>\r\n        </a-entity>\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Alcance de la Investigación\"\r\n     [2] \"¿Qué es el alcance?\"\r\n     [3] \"Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\r\n     [4] \"empírica (Hemández-Sampieri & Mendoza, 2018).\"\r\n     [5] \"Determinantes del Alcance:\"\r\n     [6] \"El estado actual del conocimiento sobre el problema (literatura).\"\r\n     [7] \"La perspectiva o enfoque que el investigador pretenda otorgar.\"\r\n     [8] \"Explorato Descriptiy Correlacio Explicati\"\r\n     [9] \"Investigate Detalla las Mide la relació Busca las caus\"\r\n     [10] \"desconocidos caracteristicas grado deasod directas de un\"\r\n     [11] \"poco estudiada perfiles dei entre dos fenómeno\"\r\n     [12] \"un primer fenómeng variables: responde alió\"\r\n     [13] \"acercamiento) responde alg qué ocurreja\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Alcance de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 15\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Alcance de la Investigación\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance de la Investigación ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Alcance • Investigacion • Define • Nivel • Profundidad • Estrategia\r\n   1. Alcance de la Investigación\r\n   2. ¿Qué es el alcance?\r\n   3. Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\r\n   4. empírica (Hemández-Sampieri & Mendoza, 2018).\r\n   5. Determinantes del Alcance:\r\n   6. El estado actual del conocimiento sobre el problema (literatura).\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 397 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 50, Bordes FREAK: 13653)\r\n   • Paleta cromática dominante: Azul Marino Institucional (42%), Negro / Azul Noche Profundo (40%), Azul Celeste / Cian (12%), Azul Corporativo (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Alcance de la Investigación\"\r\n     [2] \"¿Qué es el alcance?\"\r\n     [3] \"Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\r\n     [4] \"empírica (Hemández-Sampieri & Mendoza, 2018).\"\r\n     [5] \"Determinantes del Alcance:\"\r\n     [6] \"El estado actual del conocimiento sobre el problema (literatura).\"\r\n     [7] \"La perspectiva o enfoque que el investigador pretenda otorgar.\"\r\n     [8] \"Explorato Descriptiy Correlacio Explicati\"\r\n     [9] \"Investigate Detalla las Mide la relació Busca las caus\"\r\n     [10] \"desconocidos caracteristicas grado deasod directas de un\"\r\n     [11] \"poco estudiada perfiles dei entre dos fenómeno\"\r\n     [12] \"un primer fenómeng variables: responde alió\"\r\n     [13] \"acercamiento) responde alg qué ocurreja\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Alcance de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 15\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Alcance de la Investigación\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance de la Investigación ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Alcance • Investigacion • Define • Nivel • Profundidad • Estrategia\r\n   1. Alcance de la Investigación\r\n   2. ¿Qué es el alcance?\r\n   3. Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\r\n   4. empírica (Hemández-Sampieri & Mendoza, 2018).\r\n   5. Determinantes del Alcance:\r\n   6. El estado actual del conocimiento sobre el problema (literatura).\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 397 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 50, Bordes FREAK: 13653)\r\n   • Paleta cromática dominante: Azul Marino Institucional (42%), Negro / Azul Noche Profundo (40%), Azul Celeste / Cian (12%), Azul Corporativo (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "Java21_Python311_MainIdea_Clean3D_v5",
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.783,
+            0.944,
+            1.038,
+            1.208
+          ],
+          "barCenterY": [
+            -0.129,
+            -0.048,
+            -0.001,
+            0.084
+          ],
+          "trendAngleDeg": 16.443,
+          "trendLength": 1.741,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1256,
+          "sweepDurMs": 1919,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.014 5.400 6.101",
+            "rimPos": "-1.908 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación",
+        "targetIndex": 14,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"Alcance de la Investigación\"\n[2] \"¿Qué es el alcance?\"\n[3] \"Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\n[4] \"empírica (Hemández-Sampieri & Mendoza, 2018).\"\n[5] \"Determinantes del Alcance:\"\n[6] \"El estado actual del conocimiento sobre el problema (literatura).\"\n[7] \"La perspectiva o enfoque que el investigador pretenda otorgar.\"\n[8] \"Explorato Descriptiy Correlacio Explicati\"\n[9] \"Investigate Detalla las Mide la relació Busca las caus\"\n[10] \"desconocidos caracteristicas grado deasod directas de un\"\n[11] \"poco estudiada perfiles dei entre dos fenómeno\"\n[12] \"un primer fenómeng variables: responde alió\"\n[13] \"acercamiento) responde alg qué ocurreja\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Alcance de la Investigación\"\n• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 15\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Alcance de la Investigación\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance de la Investigación ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Alcance • Investigacion • Define • Nivel • Profundidad • Estrategia\n1. Alcance de la Investigación\n2. ¿Qué es el alcance?\n3. Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\n4. empírica (Hemández-Sampieri & Mendoza, 2018).\n5. Determinantes del Alcance:\n6. El estado actual del conocimiento sobre el problema (literatura).\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 710 × 397 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 50, Bordes FREAK: 13653)\n• Paleta cromática dominante: Azul Marino Institucional (42%), Negro / Azul Noche Profundo (40%), Azul Celeste / Cian (12%), Azul Corporativo (2%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Alcance de la Investigación\", [2] \"¿Qué es el alcance?\", [8] \"Explorato Descriptiy Correlacio Explicati\", 1. Alcance de la Investigación. Desarrolla 20 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [5] \"Determinantes del Alcance:\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"",
+          "Explicaci�n central: [4] \"empírica (Hemández-Sampieri & Mendoza, 2018).\"",
+          "Explicaci�n central: [6] \"El estado actual del conocimiento sobre el problema (literatura).\"",
+          "Explicaci�n central: [7] \"La perspectiva o enfoque que el investigador pretenda otorgar.\"",
+          "Explicaci�n central: [9] \"Investigate Detalla las Mide la relació Busca las caus\"",
+          "Explicaci�n central: [10] \"desconocidos caracteristicas grado deasod directas de un\"",
+          "Explicaci�n central: [11] \"poco estudiada perfiles dei entre dos fenómeno\"",
+          "Explicaci�n central: [13] \"acercamiento) responde alg qué ocurreja\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 3. Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación",
+          "Explicaci�n central: 4. empírica (Hemández-Sampieri & Mendoza, 2018).",
+          "Explicaci�n central: 6. El estado actual del conocimiento sobre el problema (literatura).",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[5] \"Determinantes del Alcance:\"",
+          "[12] \"un primer fenómeng variables: responde alió\"",
+          "• Título / Tema central detectado: \"Alcance de la Investigación\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 15\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Alcance de la Investigación\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance de la Investigación ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación",
+          "• Conceptos nucleares identificados en el texto: Alcance • Investigacion • Define • Nivel • Profundidad • Estrategia",
+          "5. Determinantes del Alcance:",
+          "• Base única de generación: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 710 × 397 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 50, Bordes FREAK: 13653)",
+          "• Paleta cromática dominante: Azul Marino Institucional (42%), Negro / Azul Noche Profundo (40%), Azul Celeste / Cian (12%), Azul Corporativo (2%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Alcance de la Investigación\"",
+          "Secci�n / Eje tem�tico: [2] \"¿Qué es el alcance?\"",
+          "Secci�n / Eje tem�tico: [8] \"Explorato Descriptiy Correlacio Explicati\"",
+          "Secci�n / Eje tem�tico: 1. Alcance de la Investigación",
+          "Secci�n / Eje tem�tico: 2. ¿Qué es el alcance?"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[5] \"Determinantes del Alcance:\"",
+          "[12] \"un primer fenómeng variables: responde alió\"",
+          "• Título / Tema central detectado: \"Alcance de la Investigación\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación\"",
+          "Explicaci�n central: [4] \"empírica (Hemández-Sampieri & Mendoza, 2018).\"",
+          "Explicaci�n central: [6] \"El estado actual del conocimiento sobre el problema (literatura).\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Alcance",
+          "Investigaci",
+          "Define",
+          "Nivel"
+        ],
+        "cifrasDetectadas": [
+          "45%",
+          "64%",
+          "75%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          45,
+          64,
+          75,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación",
+          "heroObject": {
+            "id": "hero_arquitectura_estrategica",
+            "nombre": "Templete Conceptual 3D de 4 Pilares y S�ntesis",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Alcance de la Investigación: ¿Qué es el alcance? Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación",
+            "sustantivosClave": [
+              "Alcance",
+              "Investigaci",
+              "Define",
+              "Nivel"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Templete Conceptual 3D de 4 Pilares y S�ntesis",
+        "elementoVisualId": "hero_arquitectura_estrategica",
+        "elementoVisualNombre": "Templete Conceptual 3D de 4 Pilares y S�ntesis",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico, Cubos de Descomposici�n Anal�tica en Partes)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cu�ntico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeOutBack|pal_cian_esmeralda|hero_arquitectura_estrategica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ILUMINACI�N PBR DE ESTUDIO BRILLANTE CALCULADA EN JAVA 21 -->\n    <a-light type=\"ambient\" color=\"#e2e8f0\" intensity=\"0.95\"></a-light>\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.65\" position=\"2.014 5.400 6.101\"></a-light>\n    <a-light type=\"point\" color=\"#00f0ff\" intensity=\"1.05\" distance=\"14\" position=\"-1.908 3.800 -3.400\"></a-light>\n    <a-light type=\"point\" color=\"#ffffff\" intensity=\"0.95\" distance=\"12\" position=\"-2.800 1.900 4.200\"></a-light>\n\n    <!-- DIORAMA 3D REALISTA MULTICAPA � ARQUETIPO ESC�NICO #0 (Templete Conceptual 3D de 4 Pilares y S�ntesis) -->\n    <a-entity id=\"py_hero_hero_arquitectura_estrategica_4576\" class=\"ar-thematic-visual-element ar-hero-main-idea\"\n        data-python-generated=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"hero_arquitectura_estrategica\"\n        data-visual-category=\"estrategia_educacion\"\n        data-stage-layout=\"escenario_0\"\n        data-visual-zone=\"columnas_opuestas_duales\"\n        position=\"0.0 0.04 0.35\"\n        scale=\"1.46 1.46 1.46\"\n        animation=\"property: position; from: 0.0 -0.084 0.35; to: 0.0 0.164 0.35; dir: alternate; dur: 1676; loop: true; easing: easeInOutSine\"\n        animation__rot=\"property: rotation; from: 0 -14.8 0; to: 0 14.8 0; dir: alternate; dur: 2869; loop: true; easing: easeInOutSine\">\n        \n        <!-- ESCENARIO 0: ESTACI�N PANOR�MICA DE ESTUDIO CON MONITOR DESPEJADO -->\n        <a-cylinder radius=\"1.18\" height=\"0.14\" segments-radial=\"12\" position=\"0 -0.72 0\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-cylinder>\n        <a-cylinder radius=\"1.04\" height=\"0.06\" segments-radial=\"12\" position=\"0 -0.62 0\" material=\"color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 0.2; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\n        <a-entity position=\"0 0.14 0.14\"\n            animation=\"property: position; from: 0 0.06 0.14; to: 0 0.24 0.14; dir: alternate; dur: 1576; loop: true; easing: easeInOutSine\"\n            animation__tilt=\"property: rotation; from: 0 -10 -2; to: 0 10 2; dir: alternate; dur: 2339; loop: true; easing: easeInOutSine\">\n            \n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_arquitectura_estrategica_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_arquitectura_estrategica_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.74\" height=\"1.74\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_arquitectura_estrategica_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n        </a-entity>\n        <!-- Pedestales Laterales Conectados -->\n        <a-box width=\"1.26\" height=\"0.06\" depth=\"0.12\" position=\"-1.16 -0.72 0.14\" rotation=\"0 -10 0\" material=\"color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 0.21; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n        <a-box width=\"1.26\" height=\"0.06\" depth=\"0.12\" position=\"1.16 -0.72 0.14\" rotation=\"0 10 0\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 0.21; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n        <a-cylinder radius=\"0.54\" height=\"0.12\" segments-radial=\"10\" position=\"-1.78 -0.72 0.24\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-cylinder>\n        <a-cylinder radius=\"0.54\" height=\"0.12\" segments-radial=\"10\" position=\"1.78 -0.72 0.24\" material=\"color: #1e293b; metalness: 0.85; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-cylinder>\n        <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_prisma_sintesis_objetivo\" position=\"-1.78 -0.06 0.24\" rotation=\"0 22 0\"\n            animation=\"property: position; from: -1.78 -0.14 0.24; to: -1.78 0.06 0.24; dir: alternate; dur: 1436; loop: true; easing: easeInOutSine\">\n            \n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_triada_enfoques_3d_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_triada_enfoques_3d_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_triada_enfoques_3d_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n        </a-entity>\n        <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_pila_libros_fundamentos\" position=\"1.78 -0.06 0.24\" rotation=\"0 -22 0\"\n            animation=\"property: position; from: 1.78 0.06 0.24; to: 1.78 -0.14 0.24; dir: alternate; dur: 1516; loop: true; easing: easeInOutSine\">\n            \n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_cian_esmeralda.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n        </a-entity>\n        <!-- Monitor Trasero de Estudio Despejado -->\n        <a-entity class=\"ar-python-studio-display\" position=\"0 0.72 -1.24\"\n            animation=\"property: position; from: 0 0.68 -1.24; to: 0 0.78 -1.24; dir: alternate; dur: 2219; loop: true; easing: easeInOutSine\">\n            <a-box width=\"2.52\" height=\"0.09\" depth=\"0.24\" position=\"0 -1.42 0\" material=\"color: #1e293b; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\n            <a-cylinder radius=\"0.048\" height=\"0.72\" position=\"-0.82 -1.04 0\" material=\"color: #cbd5e1; metalness: 0.9; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\n            <a-cylinder radius=\"0.048\" height=\"0.72\" position=\"0.82 -1.04 0\" material=\"color: #cbd5e1; metalness: 0.9; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\n            <a-box width=\"2.66\" height=\"1.54\" depth=\"0.10\" position=\"0 0 -0.04\" material=\"color: #0f172a; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-box>\n            <a-box width=\"2.70\" height=\"0.055\" depth=\"0.12\" position=\"0 0.79 -0.02\" material=\"color: #00f0ff; emissive: #00f0ff; emissiveIntensity: 0.22; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n            <a-box width=\"2.70\" height=\"0.055\" depth=\"0.12\" position=\"0 -0.79 -0.02\" material=\"color: #10b981; emissive: #10b981; emissiveIntensity: 0.22; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n            <a-plane width=\"2.52\" height=\"1.42\" position=\"0 0 0.025\" material=\"src: url(Modelos_AR/python_assets/py_plate_hero_arquitectura_estrategica_pal_cian_esmeralda.png); shader: flat; side: double\"></a-plane>\n            <a-box width=\"2.48\" height=\"0.028\" depth=\"0.02\" position=\"0 0.60 0.045\"\n                material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 0.31; opacity: 0.82; transparent: true; metalness: 0.25; roughness: 0.12\"\n                animation=\"property: position; from: 0 0.64 0.045; to: 0 -0.64 0.045; dir: alternate; dur: 1919; loop: true; easing: easeInOutSine\"></a-box>\n        </a-entity>\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_15.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_15.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "01/12/26, 3:53 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "01/12/26, 3:53 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
