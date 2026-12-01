@@ -30,6 +30,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796084352028",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 6",
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_planetario_conocimiento",
+    "secundariosClave": "sec_anillos_atomicos+sec_nodos_conectores_orbitales+sec_plataformas_escalonadas",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|linear|pal_coral_cobalto|hero_planetario_conocimiento|sec_anillos_atomicos+sec_nodos_conectores_orbitales+sec_plataformas_escalonadas",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología",
     "nombreDiapositiva": "diapositiva1",
@@ -124,5 +139,21 @@
     "secundariosClave": "sec_anillos_atomicos+sec_nodos_conectores_orbitales+sec_plataformas_escalonadas",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|linear|pal_coral_cobalto|hero_planetario_conocimiento|sec_anillos_atomicos+sec_nodos_conectores_orbitales+sec_plataformas_escalonadas",
     "timestamp": 1796084323
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de Metodología_Actualizada__diapositiva 7",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 7",
+    "targetIndex": 6,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_acelerador_atomico_lab",
+    "secundariosClave": "sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
+    "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|arco_panoramico|easeInOutCubic|pal_purpura_neon|hero_acelerador_atomico_lab|sec_matraces_burbujas+sec_ondas_armonicas+sec_anillos_atomicos",
+    "timestamp": 1796084472
   }
 ]
