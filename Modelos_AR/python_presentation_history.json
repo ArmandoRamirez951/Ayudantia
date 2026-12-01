@@ -15,6 +15,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796169347288",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 16",
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "metricas_datos",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "elem_ciencia_atomo_orbital",
+    "secundariosClave": "zona_flanco_izquierdo_alto",
+    "firma": "arq_4_observatorio|metricas_datos|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_purpura_neon|elem_ciencia_atomo_orbital|zona_flanco_izquierdo_alto",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología",
     "nombreDiapositiva": "diapositiva1",
@@ -269,5 +284,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutQuad|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
     "timestamp": 1796169319
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 17",
+    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
+    "nombreDiapositiva": "diapositiva 17",
+    "targetIndex": 16,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeInOutCubic|pal_coral_cobalto|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796169433
   }
 ]

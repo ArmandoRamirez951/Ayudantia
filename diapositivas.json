@@ -4018,6 +4018,237 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "01/12/26, 3:55 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796169441885",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 17",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_60812\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeInOutCubic|pal_coral_cobalto|hero_libro_academico_abierto|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"hero_libro_academico_abierto\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ILUMINACI�N PBR DE ESTUDIO BRILLANTE CALCULADA EN JAVA 21 -->\r\n    <a-light type=\"ambient\" color=\"#e2e8f0\" intensity=\"0.95\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.65\" position=\"3.074 5.400 4.904\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"1.05\" distance=\"14\" position=\"-2.912 3.800 -3.400\"></a-light>\r\n    <a-light type=\"point\" color=\"#ffffff\" intensity=\"0.95\" distance=\"12\" position=\"-2.800 1.900 4.200\"></a-light>\r\n\r\n    <!-- DIORAMA 3D REALISTA MULTICAPA � ARQUETIPO ESC�NICO #2 (Libro Acad�mico Abierto 3D con P�gina M�vil y Accesorios) -->\r\n    <a-entity id=\"py_hero_hero_libro_academico_abierto_1890\" class=\"ar-thematic-visual-element ar-hero-main-idea\"\r\n        data-python-generated=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"hero_libro_academico_abierto\"\r\n        data-visual-category=\"estrategia_educacion\"\r\n        data-stage-layout=\"escenario_2\"\r\n        data-visual-zone=\"diamante_orbital\"\r\n        position=\"0.0 0.04 0.35\"\r\n        scale=\"1.46 1.46 1.46\"\r\n        animation=\"property: position; from: 0.0 -0.07 0.35; to: 0.0 0.15 0.35; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine\"\r\n        >\r\n        \r\n        <!-- ESCENARIO 2: CARRUSEL ORBITAL GIRATORIO 360� -->\r\n        <!-- Base Mesa Hologr�fica con Placa Conceptual Horizontal -->\r\n        <a-cylinder radius=\"1.65\" height=\"0.14\" segments-radial=\"12\" position=\"0 -0.74 0\" material=\"color: #1e293b; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-cylinder>\r\n        <a-plane width=\"1.86\" height=\"1.10\" position=\"0 -0.65 0\" rotation=\"-90 0 0\"\r\n            material=\"src: url(Modelos_AR/python_assets/py_plate_hero_libro_academico_abierto_pal_coral_cobalto.png); shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        <!-- Protagonista Elevado al Centro Contra-Oscilando -->\r\n        <a-entity position=\"0 0.24 0\"\r\n            animation=\"property: position; from: 0 0.14 0; to: 0 0.36 0; dir: alternate; dur: 1210; loop: true; easing: easeInOutSine\">\r\n            \r\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.74\" height=\"1.74\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n        </a-entity>\r\n        <!-- Brazo Giratorio 360� con los 2 M�dulos Orbitando en Carrusel -->\r\n        <a-entity position=\"0 -0.12 0\" animation=\"property: rotation; to: 0 360 0; dur: 8400; loop: true; easing: linear\">\r\n            <a-box width=\"3.30\" height=\"0.06\" depth=\"0.10\" position=\"0 -0.44 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 0.06; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\r\n            <a-cylinder radius=\"0.44\" height=\"0.10\" segments-radial=\"8\" position=\"-1.65 -0.40 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 0.05; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\r\n            <a-cylinder radius=\"0.44\" height=\"0.10\" segments-radial=\"8\" position=\"1.65 -0.40 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 0.05; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\r\n            <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_pila_libros_fundamentos\" position=\"-1.65 0.22 0\"\r\n                animation=\"property: rotation; to: 0 -360 0; dur: 8400; loop: true; easing: linear\">\r\n                \r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            </a-entity>\r\n            <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_telescopio_observacion\" position=\"1.65 0.22 0\"\r\n                animation=\"property: rotation; to: 0 -360 0; dur: 8400; loop: true; easing: linear\">\r\n                \r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_microscopio_articulado_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_microscopio_articulado_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\r\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_microscopio_articulado_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double; metalness: 0.74; roughness: 0.22\"></a-plane>\r\n            </a-entity>\r\n        </a-entity>\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\r\n   1. Planteamiento del problema y delimitación del objeto de estudio\r\n   2. Formulación de hipótesis y definición de variables de investigación\r\n   3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\r\n   4. Recolección de datos, validación empírica y conclusiones científicas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 714 × 398 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 76, Bordes FREAK: 13874)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Marino Institucional (29%), Gris Plata (12%), Blanco / Gris Muy Claro (7%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\r\n   1. Planteamiento del problema y delimitación del objeto de estudio\r\n   2. Formulación de hipótesis y definición de variables de investigación\r\n   3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\r\n   4. Recolección de datos, validación empírica y conclusiones científicas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 714 × 398 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 76, Bordes FREAK: 13874)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Marino Institucional (29%), Gris Plata (12%), Blanco / Gris Muy Claro (7%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "Java21_Python311_MainIdea_Clean3D_v5",
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.944,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.048,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 21.285,
+          "trendLength": 1.785,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1030,
+          "sweepDurMs": 1775,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 17,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "3.074 5.400 4.904",
+            "rimPos": "-2.912 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.",
+        "targetIndex": 16,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Título y contexto identificados: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"\n• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"\n• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 17\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\n1. Planteamiento del problema y delimitación del objeto de estudio\n2. Formulación de hipótesis y definición de variables de investigación\n3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\n4. Recolección de datos, validación empírica y conclusiones científicas\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 714 × 398 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 76, Bordes FREAK: 13874)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Marino Institucional (29%), Gris Plata (12%), Blanco / Gris Muy Claro (7%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"; • Título y contexto identificados: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"; • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis).",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Planteamiento del problema y delimitación del objeto de estudio",
+          "Explicaci�n central: 2. Formulación de hipótesis y definición de variables de investigación",
+          "Explicaci�n central: 4. Recolección de datos, validación empírica y conclusiones científicas",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Título y contexto identificados: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis",
+          "• Título / Tema central detectado: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 17\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.",
+          "• Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis",
+          "3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto",
+          "• Base única de generación: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 714 × 398 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 76, Bordes FREAK: 13874)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Marino Institucional (29%), Gris Plata (12%), Blanco / Gris Muy Claro (7%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Título y contexto identificados: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis",
+          "• Título / Tema central detectado: \"diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 17\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Planteamiento del problema y delimitación del objeto de estudio"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Diapositiva",
+          "Unidad",
+          "Fundamentos",
+          "Metodolog"
+        ],
+        "cifrasDetectadas": [
+          "17",
+          "64%",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          24,
+          64,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.",
+          "heroObject": {
+            "id": "hero_libro_academico_abierto",
+            "nombre": "Libro Acad�mico Abierto 3D con P�gina M�vil y Accesorios",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": [
+                "fundamentos",
+                "metodologia"
+              ]
+            },
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor �ptico de Observaci�n y Exploraci�n",
+              "palabrasClave": [
+                "observacion"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "unidad"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "diapositiva 17 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.",
+            "sustantivosClave": [
+              "Diapositiva",
+              "Unidad",
+              "Fundamentos",
+              "Metodolog"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "fundamentos"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Libro Acad�mico Abierto 3D con P�gina M�vil y Accesorios",
+        "elementoVisualId": "hero_libro_academico_abierto",
+        "elementoVisualNombre": "Libro Acad�mico Abierto 3D con P�gina M�vil y Accesorios",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_telescopio_observacion",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Te�rico, Visor �ptico de Observaci�n y Exploraci�n, Br�jula Se�alizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energ�tico & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeInOutCubic|pal_coral_cobalto|hero_libro_academico_abierto|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ILUMINACI�N PBR DE ESTUDIO BRILLANTE CALCULADA EN JAVA 21 -->\n    <a-light type=\"ambient\" color=\"#e2e8f0\" intensity=\"0.95\"></a-light>\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.65\" position=\"3.074 5.400 4.904\"></a-light>\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"1.05\" distance=\"14\" position=\"-2.912 3.800 -3.400\"></a-light>\n    <a-light type=\"point\" color=\"#ffffff\" intensity=\"0.95\" distance=\"12\" position=\"-2.800 1.900 4.200\"></a-light>\n\n    <!-- DIORAMA 3D REALISTA MULTICAPA � ARQUETIPO ESC�NICO #2 (Libro Acad�mico Abierto 3D con P�gina M�vil y Accesorios) -->\n    <a-entity id=\"py_hero_hero_libro_academico_abierto_1890\" class=\"ar-thematic-visual-element ar-hero-main-idea\"\n        data-python-generated=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"hero_libro_academico_abierto\"\n        data-visual-category=\"estrategia_educacion\"\n        data-stage-layout=\"escenario_2\"\n        data-visual-zone=\"diamante_orbital\"\n        position=\"0.0 0.04 0.35\"\n        scale=\"1.46 1.46 1.46\"\n        animation=\"property: position; from: 0.0 -0.07 0.35; to: 0.0 0.15 0.35; dir: alternate; dur: 1450; loop: true; easing: easeInOutSine\"\n        >\n        \n        <!-- ESCENARIO 2: CARRUSEL ORBITAL GIRATORIO 360� -->\n        <!-- Base Mesa Hologr�fica con Placa Conceptual Horizontal -->\n        <a-cylinder radius=\"1.65\" height=\"0.14\" segments-radial=\"12\" position=\"0 -0.74 0\" material=\"color: #1e293b; metalness: 0.88; src: url(Modelos_AR/python_assets/tex_slate_grid.png); roughness: 0.34; metalness: 0.68\"></a-cylinder>\n        <a-plane width=\"1.86\" height=\"1.10\" position=\"0 -0.65 0\" rotation=\"-90 0 0\"\n            material=\"src: url(Modelos_AR/python_assets/py_plate_hero_libro_academico_abierto_pal_coral_cobalto.png); shader: flat; side: double\"></a-plane>\n        <!-- Protagonista Elevado al Centro Contra-Oscilando -->\n        <a-entity position=\"0 0.24 0\"\n            animation=\"property: position; from: 0 0.14 0; to: 0 0.36 0; dir: alternate; dur: 1210; loop: true; easing: easeInOutSine\">\n            \n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.72\" height=\"1.72\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.74\" height=\"1.74\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n        </a-entity>\n        <!-- Brazo Giratorio 360� con los 2 M�dulos Orbitando en Carrusel -->\n        <a-entity position=\"0 -0.12 0\" animation=\"property: rotation; to: 0 360 0; dur: 8400; loop: true; easing: linear\">\n            <a-box width=\"3.30\" height=\"0.06\" depth=\"0.10\" position=\"0 -0.44 0\" material=\"color: #f43f5e; emissive: #f43f5e; emissiveIntensity: 0.22; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-box>\n            <a-cylinder radius=\"0.44\" height=\"0.10\" segments-radial=\"8\" position=\"-1.65 -0.40 0\" material=\"color: #38bdf8; emissive: #38bdf8; emissiveIntensity: 0.2; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\n            <a-cylinder radius=\"0.44\" height=\"0.10\" segments-radial=\"8\" position=\"1.65 -0.40 0\" material=\"color: #fbbf24; emissive: #fbbf24; emissiveIntensity: 0.2; src: url(Modelos_AR/python_assets/tex_brushed_metal.png); roughness: 0.24; metalness: 0.82\"></a-cylinder>\n            <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_pila_libros_fundamentos\" position=\"-1.65 0.22 0\"\n                animation=\"property: rotation; to: 0 -360 0; dur: 8400; loop: true; easing: linear\">\n                \n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_libro_academico_abierto_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n            </a-entity>\n            <a-entity class=\"ar-idea-principal-module\" data-module-id=\"mod_telescopio_observacion\" position=\"1.65 0.22 0\"\n                animation=\"property: rotation; to: 0 -360 0; dur: 8400; loop: true; easing: linear\">\n                \n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 -0.06\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_microscopio_articulado_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.30; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.06\" height=\"1.06\" position=\"0 0 0\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_microscopio_articulado_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; shader: flat; side: double\"></a-plane>\n            <a-plane width=\"1.08\" height=\"1.08\" position=\"0 0 0.045\"\n                material=\"src: url(Modelos_AR/python_assets/py_real_hero_microscopio_articulado_pal_coral_cobalto.png); transparent: true; alphaTest: 0.08; opacity: 0.22; shader: flat; side: double\"></a-plane>\n            </a-entity>\n        </a-entity>\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_17.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_17.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "01/12/26, 3:57 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "01/12/26, 3:57 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
