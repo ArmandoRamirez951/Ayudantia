@@ -15,6 +15,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796106919209",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 12",
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeOutBack|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "Unidad I_Fundamentos de Metodología_Actualizada__diapositiva 4",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 4",
@@ -317,5 +332,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeOutBack|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal",
     "timestamp": 1796106896
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 13",
+    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
+    "nombreDiapositiva": "diapositiva 13",
+    "targetIndex": 12,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796107001
   }
 ]
