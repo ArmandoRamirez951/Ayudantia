@@ -1,5 +1,20 @@
 [
   {
+    "idDiapositiva": "1796169192892",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 15",
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeOutBack|pal_cian_esmeralda|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología",
     "nombreDiapositiva": "diapositiva1",
@@ -238,5 +253,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeOutBack|pal_cian_esmeralda|hero_arquitectura_estrategica|solo_idea_principal",
     "timestamp": 1796169173
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 16",
+    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
+    "nombreDiapositiva": "diapositiva 16",
+    "targetIndex": 15,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_doble_helice_adn",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutQuad|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
+    "timestamp": 1796169319
   }
 ]
