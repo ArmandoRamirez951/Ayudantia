@@ -2373,7 +2373,11 @@
         // 1. FINANZAS, VENTAS, MÉTRICAS O CRECIMIENTO
         if (elem.subtipo === 'barras_flecha' || elem.subtipo === 'anillos_porcentaje') {
             geometriaTematicaHtml = `
-        <a-box width="2.15" height="0.10" depth="0.62" position="0 -0.56 0" material="color: ${pal.badgeBg}; metalness: 0.85"></a-box>
+        <a-box width="2.30" height="0.10" depth="0.72" position="0 -0.56 0" material="color: ${pal.badgeBg}; metalness: 0.85"></a-box>
+        <a-box width="0.06" height="1.32" depth="0.06" position="-1.02 0.12 -0.18" material="color: #cbd5e1; metalness: 0.9"></a-box>
+        <a-box width="0.16" height="0.025" depth="0.06" position="-0.95 -0.22 -0.18" material="color: #94a3b8"></a-box>
+        <a-box width="0.16" height="0.025" depth="0.06" position="-0.95 0.12 -0.18" material="color: #94a3b8"></a-box>
+        <a-box width="0.16" height="0.025" depth="0.06" position="-0.95 0.46 -0.18" material="color: #94a3b8"></a-box>
         <a-box width="0.30" height="0.46" depth="0.28" position="-0.68 -0.28 0" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 0.95"
             animation="property: scale; from: 1 0.35 1; to: 1 1.15 1; dir: alternate; dur: ${ritmo.durBase}; delay: 0; loop: true; easing: ${ritmo.id}"></a-box>
         <a-box width="0.30" height="0.68" depth="0.28" position="-0.22 -0.17 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.05"
@@ -2382,8 +2386,8 @@
             animation="property: scale; from: 1 0.45 1; to: 1 1.25 1; dir: alternate; dur: ${ritmo.durBase}; delay: 480; loop: true; easing: ${ritmo.id}"></a-box>
         <a-box width="0.30" height="1.14" depth="0.28" position="0.68 0.06 0" material="color: ${pal.contraste}; emissive: ${pal.contraste}; emissiveIntensity: 1.25"
             animation="property: scale; from: 1 0.50 1; to: 1 1.30 1; dir: alternate; dur: ${ritmo.durBase}; delay: 720; loop: true; easing: ${ritmo.id}"></a-box>
-        <a-entity position="0 0.36 0.22" rotation="0 0 25"
-            animation="property: position; from: -0.08 0.30 0.22; to: 0.12 0.44 0.26; dir: alternate; dur: 1550; loop: true; easing: easeInOutSine">
+        <a-entity position="0 0.42 0.22" rotation="0 0 25"
+            animation="property: position; from: -0.08 0.36 0.22; to: 0.12 0.50 0.26; dir: alternate; dur: 1550; loop: true; easing: easeInOutSine">
             <a-cylinder radius="0.042" height="1.65" rotation="0 0 -90" material="color: #ffffff; emissive: ${pal.acento}; emissiveIntensity: 1.4"></a-cylinder>
             <a-cone radius-bottom="0.14" radius-top="0" height="0.30" position="0.88 0 0" rotation="0 0 -90" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.5"></a-cone>
         </a-entity>`;
@@ -2391,26 +2395,35 @@
         // 2. TECNOLOGÍA, REDES, NUBE, SOFTWARE O IA
         else if (elem.subtipo === 'nodos_energia' || elem.subtipo === 'esfera_flujo_datos') {
             geometriaTematicaHtml = `
-        <a-box width="1.35" height="0.14" depth="1.15" position="0 -0.60 0" material="color: ${pal.hudBg}; metalness: 0.9"></a-box>
-        <a-box width="1.54" height="0.045" depth="0.08" position="0 -0.54 0.34" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"></a-box>
-        <a-box width="1.54" height="0.045" depth="0.08" position="0 -0.54 -0.34" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"></a-box>
-        <a-box width="1.04" height="0.22" depth="0.86" position="0 -0.28 0" material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.85"
-            animation="property: position; from: 0 -0.32 0; to: 0 -0.24 0; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: ${ritmo.id}"></a-box>
-        <a-box width="0.94" height="0.22" depth="0.78" position="0 0.06 0" material="color: ${pal.badgeBg}; emissive: ${pal.secundario}; emissiveIntensity: 0.95"
+        <a-box width="1.45" height="0.14" depth="1.20" position="0 -0.60 0" material="color: ${pal.hudBg}; metalness: 0.9"></a-box>
+        <a-box width="1.64" height="0.045" depth="0.08" position="0 -0.54 0.34" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"></a-box>
+        <a-box width="1.64" height="0.045" depth="0.08" position="0 -0.54 -0.34" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"></a-box>
+        <a-entity position="0 -0.28 0" animation="property: position; from: 0 -0.32 0; to: 0 -0.24 0; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: ${ritmo.id}">
+            <a-box width="1.06" height="0.22" depth="0.86" material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.85"></a-box>
+            <a-box width="0.16" height="0.04" depth="0.04" position="-0.30 0 0.44" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.3"></a-box>
+            <a-box width="0.16" height="0.04" depth="0.04" position="0.30 0 0.44" material="color: ${pal.secundario}; emissive: ${pal.secundario}; emissiveIntensity: 1.3"></a-box>
+        </a-entity>
+        <a-box width="0.96" height="0.22" depth="0.78" position="0 0.06 0" material="color: ${pal.badgeBg}; emissive: ${pal.secundario}; emissiveIntensity: 0.95"
             animation="property: position; from: 0 0.02 0; to: 0 0.12 0; dir: alternate; dur: ${ritmo.durBase}; delay: 220; loop: true; easing: ${ritmo.id}"></a-box>
-        <a-box width="0.84" height="0.22" depth="0.70" position="0 0.40 0" material="color: ${pal.hudBg}; emissive: ${pal.acento}; emissiveIntensity: 1.1"
-            animation="property: position; from: 0 0.36 0; to: 0 0.46 0; dir: alternate; dur: ${ritmo.durBase}; delay: 440; loop: true; easing: ${ritmo.id}"></a-box>`;
+        <a-entity position="0 0.40 0" animation="property: position; from: 0 0.36 0; to: 0 0.46 0; dir: alternate; dur: ${ritmo.durBase}; delay: 440; loop: true; easing: ${ritmo.id}">
+            <a-box width="0.86" height="0.22" depth="0.70" material="color: ${pal.hudBg}; emissive: ${pal.acento}; emissiveIntensity: 1.1"></a-box>
+            <a-box width="0.08" height="0.14" depth="0.62" position="-0.22 0.17 0" material="color: #94a3b8; metalness: 0.9"></a-box>
+            <a-box width="0.08" height="0.14" depth="0.62" position="0.22 0.17 0" material="color: #94a3b8; metalness: 0.9"></a-box>
+        </a-entity>`;
         }
         // 3. PROCESOS, OPERACIÓN, LOGÍSTICA O INDUSTRIA
         else if (elem.subtipo === 'engranajes_sincronizados' || elem.subtipo === 'bloques_ensamblaje') {
             geometriaTematicaHtml = `
-        <a-box width="1.85" height="0.11" depth="0.48" position="0 -0.66 -0.10" material="color: ${pal.hudBg}; metalness: 0.9"></a-box>
+        <a-box width="2.05" height="0.11" depth="0.54" position="0 -0.66 -0.10" material="color: ${pal.hudBg}; metalness: 0.9"></a-box>
+        <a-box width="0.24" height="0.16" depth="0.24" position="-0.65 -0.52 0.08" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.0"
+            animation="property: position; from: -0.75 -0.52 0.08; to: 0.75 -0.52 0.08; dir: alternate; dur: 2400; loop: true; easing: linear"></a-box>
         <a-entity position="-0.40 0.06 0" animation="property: rotation; to: 0 0 -360; dur: 5200; loop: true; easing: linear">
             <a-cylinder radius="0.42" height="0.14" rotation="90 0 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.0; metalness: 0.88"></a-cylinder>
             <a-box width="1.08" height="0.14" depth="0.12" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.05"></a-box>
             <a-box width="0.14" height="1.08" depth="0.12" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.05"></a-box>
             <a-box width="1.08" height="0.14" depth="0.12" rotation="0 0 45" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.05"></a-box>
             <a-box width="1.08" height="0.14" depth="0.12" rotation="0 0 -45" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.05"></a-box>
+            <a-cylinder radius="0.15" height="0.20" rotation="90 0 0" material="color: ${pal.acento}"></a-cylinder>
         </a-entity>
         <a-entity position="0.38 -0.08 0" animation="property: rotation; to: 0 0 360; dur: 4000; loop: true; easing: linear">
             <a-cylinder radius="0.32" height="0.13" rotation="90 0 0" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.05; metalness: 0.88"></a-cylinder>
@@ -2423,21 +2436,26 @@
         // 4. SEGURIDAD, NORMAS, AUDITORÍA O PROTECCIÓN
         else if (elem.subtipo === 'escudo_haz_vertical' || elem.subtipo === 'validador_auditoria') {
             geometriaTematicaHtml = `
-        <a-cylinder radius="0.72" height="0.08" segments-radial="6" position="0 0 -0.10" rotation="90 0 0"
+        <a-cylinder radius="0.74" height="0.08" segments-radial="6" position="0 0 -0.10" rotation="90 0 0"
             material="color: ${pal.badgeBg}; emissive: ${pal.primario}; emissiveIntensity: 0.8; opacity: 0.85; transparent: true"></a-cylinder>
         <a-box width="0.50" height="0.42" depth="0.16" position="0 -0.10 0.12" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.1"></a-box>
         <a-box width="0.07" height="0.26" depth="0.10" position="-0.14 0.20 0.12" material="color: #e2e8f0"></a-box>
         <a-box width="0.07" height="0.26" depth="0.10" position="0.14 0.20 0.12" material="color: #e2e8f0"></a-box>
         <a-box width="0.35" height="0.07" depth="0.10" position="0 0.33 0.12" material="color: #e2e8f0"></a-box>
+        <a-box width="0.14" height="0.05" depth="0.05" position="-0.06 -0.12 0.22" rotation="0 0 -38" material="color: #ffffff"></a-box>
+        <a-box width="0.26" height="0.05" depth="0.05" position="0.08 -0.06 0.22" rotation="0 0 46" material="color: #ffffff"></a-box>
         <a-box width="1.44" height="0.05" depth="0.20" position="0 0.46 0.18"
             material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.5; opacity: 0.88; transparent: true"
             animation="property: position; from: 0 -0.52 0.18; to: 0 0.52 0.18; dir: alternate; dur: 1500; loop: true; easing: easeInOutSine"></a-box>`;
         }
-        // 5. CIENCIA E INVESTIGACIÓN (Microscopio Óptico Articulado sin anillos ni esferas)
+        // 5. CIENCIA E INVESTIGACIÓN (Microscopio Óptico Articulado + Matraz + Tubos de Ensayo)
         else if (elem.subtipo === 'atomo_molecular') {
             geometriaTematicaHtml = `
-        <a-box width="1.12" height="0.12" depth="0.80" position="0 -0.66 0" material="color: ${pal.badgeBg}; metalness: 0.85"></a-box>
-        <a-box width="0.18" height="1.24" depth="0.22" position="-0.32 -0.02 -0.06" rotation="0 0 -12" material="color: #334155; metalness: 0.85"></a-box>
+        <a-box width="2.35" height="0.10" depth="1.10" position="0 -0.70 0" material="color: ${pal.badgeBg}; metalness: 0.85"></a-box>
+        <a-box width="0.96" height="0.10" depth="0.72" position="0 -0.58 0" material="color: #1e293b; metalness: 0.88"></a-box>
+        <a-box width="0.17" height="1.24" depth="0.20" position="-0.32 0.02 -0.06" rotation="0 0 -12" material="color: #334155; metalness: 0.85"></a-box>
+        <a-cylinder radius="0.09" height="0.38" position="-0.36 0.20 -0.06" rotation="90 0 0" material="color: ${pal.acento}"
+            animation="property: rotation; from: 90 0 0; to: 90 360 0; dur: 3600; loop: true; easing: linear"></a-cylinder>
         <a-entity position="0.06 -0.10 0.04"
             animation="property: position; from: 0.06 -0.18 0.04; to: 0.06 0.02 0.04; dir: alternate; dur: ${ritmo.durBase}; loop: true; easing: ${ritmo.id}">
             <a-box width="0.78" height="0.055" depth="0.62" material="color: #0f172a; metalness: 0.9"></a-box>
@@ -2448,19 +2466,47 @@
             <a-cylinder radius="0.13" height="0.58" rotation="0 0 -18" position="-0.05 0.22 0" material="color: #1e293b; metalness: 0.85"></a-cylinder>
             <a-cone radius-bottom="0.18" radius-top="0.03" height="0.50" position="0.02 -0.34 0"
                 material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1; opacity: 0.30; transparent: true; side: double"></a-cone>
+        </a-entity>
+        <a-entity position="-0.82 -0.36 0.14">
+            <a-cone radius-bottom="0.24" radius-top="0.07" height="0.38" position="0 -0.08 0" material="color: #cbd5e1; opacity: 0.44; transparent: true"></a-cone>
+            <a-cone radius-bottom="0.20" radius-top="0.12" height="0.18" position="0 -0.16 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.1"></a-cone>
+        </a-entity>
+        <a-entity position="0.82 -0.42 0.10">
+            <a-box width="0.52" height="0.04" depth="0.22" position="0 -0.18 0" material="color: #334155"></a-box>
+            <a-cylinder radius="0.045" height="0.44" position="-0.14 0.04 0" material="color: ${pal.primario}"></a-cylinder>
+            <a-cylinder radius="0.045" height="0.44" position="0 0.04 0" material="color: ${pal.acento}"></a-cylinder>
+            <a-cylinder radius="0.045" height="0.44" position="0.14 0.04 0" material="color: ${pal.contraste}"></a-cylinder>
         </a-entity>`;
         }
-        // 6. EDUCACIÓN, MARCO CONCEPTUAL O FUNDAMENTOS (Libro Académico Abierto 3D)
+        // 6. EDUCACIÓN, MARCO CONCEPTUAL O FUNDAMENTOS (Libro Académico Abierto con Renglones, Libros y Pluma)
         else {
             geometriaTematicaHtml = `
-        <a-box width="1.40" height="0.11" depth="0.80" position="0 -0.66 0" material="color: ${pal.badgeBg}; metalness: 0.88"></a-box>
+        <a-box width="2.20" height="0.11" depth="0.92" position="0 -0.66 0" material="color: ${pal.badgeBg}; metalness: 0.88"></a-box>
         <a-cylinder radius="0.11" height="0.46" position="0 -0.38 -0.06" material="color: #334155; metalness: 0.88"></a-cylinder>
-        <a-entity position="0 0.04 0.04" rotation="24 0 0"
+        <a-entity position="0 0.06 0.04" rotation="24 0 0"
             animation="property: rotation; from: 22 -5 0; to: 26 5 0; dir: alternate; dur: 2200; loop: true; easing: easeInOutSine">
             <a-cylinder radius="0.075" height="1.04" rotation="90 0 0" position="0 -0.04 0" material="color: ${pal.primario}; emissive: ${pal.primario}; emissiveIntensity: 1.0"></a-cylinder>
-            <a-box width="0.86" height="0.09" depth="0.96" position="-0.44 0.04 0" rotation="0 0 -14" material="color: #f8fafc"></a-box>
-            <a-box width="0.86" height="0.09" depth="0.96" position="0.44 0.04 0" rotation="0 0 14" material="color: #f8fafc"></a-box>
+            <a-entity position="-0.44 0.04 0" rotation="0 0 -14">
+                <a-box width="0.86" height="0.09" depth="0.96" material="color: #f8fafc"></a-box>
+                <a-box width="0.56" height="0.018" depth="0.07" position="0 0.06 -0.22" material="color: ${pal.primario}"></a-box>
+                <a-box width="0.62" height="0.015" depth="0.05" position="0 0.06 0" material="color: #64748b"></a-box>
+                <a-box width="0.54" height="0.015" depth="0.05" position="0 0.06 0.20" material="color: #64748b"></a-box>
+            </a-entity>
+            <a-entity position="0.44 0.04 0" rotation="0 0 14">
+                <a-box width="0.86" height="0.09" depth="0.96" material="color: #f8fafc"></a-box>
+                <a-box width="0.12" height="0.03" depth="0.22" position="-0.18 0.07 0.10" material="color: ${pal.secundario}"></a-box>
+                <a-box width="0.12" height="0.03" depth="0.34" position="0.00 0.07 0.04" material="color: ${pal.primario}"></a-box>
+                <a-box width="0.12" height="0.03" depth="0.46" position="0.18 0.07 -0.02" material="color: ${pal.acento}"></a-box>
+            </a-entity>
             <a-box width="0.07" height="0.04" depth="1.10" position="0 0.11 0.04" material="color: ${pal.acento}; emissive: ${pal.acento}; emissiveIntensity: 1.2"></a-box>
+        </a-entity>
+        <a-entity position="-0.80 -0.50 0.14" rotation="0 14 0">
+            <a-box width="0.44" height="0.10" depth="0.56" material="color: ${pal.secundario}"></a-box>
+            <a-box width="0.40" height="0.09" depth="0.50" position="0.02 0.10 0" rotation="0 -8 0" material="color: ${pal.acento}"></a-box>
+        </a-entity>
+        <a-entity position="0.80 -0.44 0.14">
+            <a-cylinder radius="0.11" height="0.30" material="color: #334155"></a-cylinder>
+            <a-cylinder radius="0.026" height="0.46" position="-0.02 0.14 0" rotation="0 0 12" material="color: ${pal.acento}"></a-cylinder>
         </a-entity>`;
         }
 
