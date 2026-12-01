@@ -1,5 +1,21 @@
 [
   {
+    "idDiapositiva": "1796107447075",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 14",
+    "targetIndex": 13,
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_0_lab|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutQuad|pal_purpura_neon|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1796155755
+  },
+  {
     "idDiapositiva": "1",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología",
     "nombreDiapositiva": "diapositiva1",
@@ -10,10 +26,10 @@
     "disposicionEspacial": "escalera_diagonal_3d",
     "patronMovimiento": "easeOutBack",
     "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_microscopio_articulado",
+    "elementoVisualId": "hero_libro_academico_abierto",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_oro_azul_uabc|hero_microscopio_articulado|solo_idea_principal",
-    "timestamp": 1796108227
+    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_oro_azul_uabc|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796155545
   },
   {
     "idDiapositiva": "1795739676516",
@@ -29,7 +45,7 @@
     "elementoVisualId": "hero_mapa_temario_modular",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_4_observatorio|procesos_secuencias|orbita_radial_expansiva|columnas_opuestas_duales|easeOutBack|pal_oro_azul_uabc|hero_mapa_temario_modular|solo_idea_principal",
-    "timestamp": 1796108236
+    "timestamp": 1796155559
   },
   {
     "idDiapositiva": "1796063362593",
@@ -45,7 +61,7 @@
     "elementoVisualId": "hero_arbol_taxonomico_metodos",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_1_cyber|comparativas_listas|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutCubic|pal_purpura_neon|hero_arbol_taxonomico_metodos|solo_idea_principal",
-    "timestamp": 1796108246
+    "timestamp": 1796155572
   },
   {
     "idDiapositiva": "1796075741827",
@@ -61,7 +77,7 @@
     "elementoVisualId": "hero_ciclo_metodo_cientifico",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|arco_panoramico|easeInOutSine|pal_cian_esmeralda|hero_ciclo_metodo_cientifico|solo_idea_principal",
-    "timestamp": 1796108256
+    "timestamp": 1796155589
   },
   {
     "idDiapositiva": "1796084069386",
@@ -77,7 +93,7 @@
     "elementoVisualId": "hero_microscopio_articulado",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_purpura_neon|hero_microscopio_articulado|solo_idea_principal",
-    "timestamp": 1796108265
+    "timestamp": 1796155605
   },
   {
     "idDiapositiva": "1796084352028",
@@ -93,7 +109,7 @@
     "elementoVisualId": "hero_lupa_evidencia_empirica",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|diamante_orbital|easeOutBack|pal_esmeralda_solar|hero_lupa_evidencia_empirica|solo_idea_principal",
-    "timestamp": 1796108272
+    "timestamp": 1796155620
   },
   {
     "idDiapositiva": "1796084488794",
@@ -109,7 +125,7 @@
     "elementoVisualId": "hero_mecanismo_autocorreccion",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_cian_esmeralda|hero_mecanismo_autocorreccion|solo_idea_principal",
-    "timestamp": 1796108280
+    "timestamp": 1796155636
   },
   {
     "idDiapositiva": "1796084743767",
@@ -125,7 +141,7 @@
     "elementoVisualId": "hero_triada_enfoques_3d",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|comparativas_listas|cascada_lateral_stagger|escalera_diagonal_3d|linear|pal_coral_cobalto|hero_triada_enfoques_3d|solo_idea_principal",
-    "timestamp": 1796108287
+    "timestamp": 1796155651
   },
   {
     "idDiapositiva": "1796084912628",
@@ -141,7 +157,7 @@
     "elementoVisualId": "hero_grafica_barras_tendencia",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_4_observatorio|metricas_datos|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutQuad|pal_oro_azul_uabc|hero_grafica_barras_tendencia|solo_idea_principal",
-    "timestamp": 1796108294
+    "timestamp": 1796155668
   },
   {
     "idDiapositiva": "1796085104551",
@@ -157,23 +173,23 @@
     "elementoVisualId": "hero_mesa_dialogo_cualitativo",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|comparativas_listas|cascada_lateral_stagger|escalera_diagonal_3d|linear|pal_coral_cobalto|hero_mesa_dialogo_cualitativo|solo_idea_principal",
-    "timestamp": 1796108301
+    "timestamp": 1796155688
   },
   {
     "idDiapositiva": "1796105575771",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 11",
     "targetIndex": 10,
-    "arquetipoId": "arq_6_comparativo",
+    "arquetipoId": "arq_4_observatorio",
     "modoCoreografia": "comparativas_listas",
-    "direccionEntrada": "ejes_opuestos_alternados",
+    "direccionEntrada": "orbita_radial_expansiva",
     "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_esmeralda_solar",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_cian_esmeralda",
     "elementoVisualId": "hero_columnas_comparativas",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|comparativas_listas|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_columnas_comparativas|solo_idea_principal",
-    "timestamp": 1796108311
+    "firma": "arq_4_observatorio|comparativas_listas|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutSine|pal_cian_esmeralda|hero_columnas_comparativas|solo_idea_principal",
+    "timestamp": 1796155707
   },
   {
     "idDiapositiva": "1796106919209",
@@ -189,54 +205,22 @@
     "elementoVisualId": "hero_balanza_comparativa",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_5_espiral|comparativas_listas|ascenso_vertical_progresivo|diamante_orbital|linear|pal_oro_azul_uabc|hero_balanza_comparativa|solo_idea_principal",
-    "timestamp": 1796108317
+    "timestamp": 1796155723
   },
   {
     "idDiapositiva": "1796107009178",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 13",
     "targetIndex": 12,
-    "arquetipoId": "arq_2_ejecutivo",
-    "modoCoreografia": "metricas_datos",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutCubic",
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeOutBack",
     "paletaId": "pal_indigo_aurora",
     "elementoVisualId": "hero_escalera_etapas",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|metricas_datos|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutCubic|pal_indigo_aurora|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1796108326
-  },
-  {
-    "idDiapositiva": "1796107447075",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 14",
-    "targetIndex": 13,
-    "arquetipoId": "arq_0_lab",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_libro_academico_abierto",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_0_lab|conceptos_definiciones|ascenso_vertical_progresivo|diamante_orbital|linear|pal_cian_esmeralda|hero_libro_academico_abierto|solo_idea_principal",
-    "timestamp": 1796108334
-  },
-  {
-    "idDiapositiva": "Test Variedad__Enfoque Cuantitativo",
-    "nombrePresentacion": "Test Variedad",
-    "nombreDiapositiva": "Enfoque Cuantitativo",
-    "targetIndex": 0,
-    "arquetipoId": "arq_1_cyber",
-    "modoCoreografia": "metricas_datos",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_estacion_matraces_lab",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_1_cyber|metricas_datos|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_oro_azul_uabc|hero_estacion_matraces_lab|solo_idea_principal",
-    "timestamp": 1796108485
+    "firma": "arq_3_aula|procesos_secuencias|orbita_radial_expansiva|arco_panoramico|easeOutBack|pal_indigo_aurora|hero_escalera_etapas|solo_idea_principal",
+    "timestamp": 1796155739
   }
 ]
