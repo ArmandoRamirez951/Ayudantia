@@ -13847,6 +13847,310 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 2:04 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796249217035",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 25",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_61670\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|escalera_diagonal_3d|easeOutBack|pal_coral_cobalto|hero_mecanismo_autocorreccion|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__microscopio_fases_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_8010\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__microscopio_fases_pbr\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZWZlcmVuY2lhcyBCaWJsaW9ncsODwqFmaWNhcyAoVW5pZGFkIElJKTogQXJ0LCAyMDAsIHJjIHRpcjogY2lvbmVzIGhtIHBvcm8gaW5pY2nDg8KzIGlsIEVyIGptIFNhbSwgQy4gQS4gKDIxIE1hdG8gZGVpIHZlZ2FzOiBBZGlvcywgY29uYywgdW1lbmlhZGVzIHkgY2lzIGFjZXMgNCBhZCwgUGVyb24gRWNjZSwiLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAibWljcm9zY29waW9fZmFzZXNfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX21lc2FfbGFiX2FjZXJvIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJtaWNyb3Njb3Bpb19mYXNlc19wYnIiLCAiYW5pbWFjaW9uIjogImVuZm9xdWVfcmV2b2x2ZXIiLCAidmVsb2NpZGFkIjogMC44OH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbWVzYV9sYWJfYWNlcm8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAibWljcm9zY29waW9fb3B0aWNvIiwgInBvcyI6IFstMC43NiwgLTAuNDYsIDAuMDRdLCAicm90WSI6IDAuMjIsICJzY2FsZSI6IDAuNzgsICJmcmVjdWVuY2lhIjogMS41MSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjB9LCB7InJvbCI6ICJjb21wbGVtZW50b18xIiwgInRpcG8iOiAibWF0cmF6X3JlYWN0aXZvIiwgInBvcyI6IFswLjg0LCAtMC40NiwgMC4wNl0sICJyb3RZIjogLTAuMjIsICJzY2FsZSI6IDAuNzgsICJmcmVjdWVuY2lhIjogMS4zMiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjF9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzA5NTIwMyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGVkZXN0YWxfZWxldmFjaW9uX2hpZHJhdWxpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvYnNpZGlhbmFfb3JvX3Jvc2EiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDI5Nzk1NX0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 10 línea(s):\r\n     [1] \"Referencias Bibliográficas (Unidad II)\"\r\n     [2] \"Art, 200, rc tir: ciones hm poro inició il Er jm\"\r\n     [3] \"Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\r\n     [4] \"ge, LOA. La crc: Su mb y uso. Ecol owl\"\r\n     [5] \"Coma E rua. ES. Arch choi: hat, grt, ad mdi moc e SAGE beatin.\"\r\n     [6] \"Oe, ico, Y.5. 202, Manuel d vstocin cules: VoL. campo del invesigcin culo Ester Geis\"\r\n     [7] \"andes Sangean CP (2D. Mello de ls enzo: Los a cnt, uy min crew 8\"\r\n     [8] \"bce, 001, Matdubol: Dla y dears dl reso de ves (2 ed) Or.\"\r\n     [9] \"Temo y Temay, (204). El recs de o esigocincentfco (4d) Limusa.\"\r\n     [10] \"Tsar, Td, (Ed. 2010) SAGE honook o mixed mets ail behavira research (2 e). SADEPubicavons.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Referencias Bibliográficas (Unidad II)\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 25\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Referencias Bibliográficas (Unidad II)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Referencias Bibliográficas (Unidad II) Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Ciones • Poro • Inicio • Mato\r\n   1. Referencias Bibliográficas (Unidad II)\r\n   2. Art, 200, rc tir: ciones hm poro inició il Er jm\r\n   3. Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\r\n   4. ge, LOA. La crc: Su mb y uso. Ecol owl\r\n   5. Coma E rua. ES. Arch choi: hat, grt, ad mdi moc e SAGE beatin.\r\n   6. Oe, ico, Y.5. 202, Manuel d vstocin cules: VoL. campo del invesigcin culo Ester Geis\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\r\n   • Modelo 3D principal seleccionado: Gráfica de Barras 3D en Crecimiento, Flechas Ascendentes y Anillo de Porcentaje (Referencias)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 409 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 11574)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (6%), Azul Celeste / Cian (2%), Azul Corporativo (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 10 línea(s):\r\n     [1] \"Referencias Bibliográficas (Unidad II)\"\r\n     [2] \"Art, 200, rc tir: ciones hm poro inició il Er jm\"\r\n     [3] \"Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\r\n     [4] \"ge, LOA. La crc: Su mb y uso. Ecol owl\"\r\n     [5] \"Coma E rua. ES. Arch choi: hat, grt, ad mdi moc e SAGE beatin.\"\r\n     [6] \"Oe, ico, Y.5. 202, Manuel d vstocin cules: VoL. campo del invesigcin culo Ester Geis\"\r\n     [7] \"andes Sangean CP (2D. Mello de ls enzo: Los a cnt, uy min crew 8\"\r\n     [8] \"bce, 001, Matdubol: Dla y dears dl reso de ves (2 ed) Or.\"\r\n     [9] \"Temo y Temay, (204). El recs de o esigocincentfco (4d) Limusa.\"\r\n     [10] \"Tsar, Td, (Ed. 2010) SAGE honook o mixed mets ail behavira research (2 e). SADEPubicavons.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Referencias Bibliográficas (Unidad II)\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 25\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Referencias Bibliográficas (Unidad II)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Referencias Bibliográficas (Unidad II) Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Ciones • Poro • Inicio • Mato\r\n   1. Referencias Bibliográficas (Unidad II)\r\n   2. Art, 200, rc tir: ciones hm poro inició il Er jm\r\n   3. Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\r\n   4. ge, LOA. La crc: Su mb y uso. Ecol owl\r\n   5. Coma E rua. ES. Arch choi: hat, grt, ad mdi moc e SAGE beatin.\r\n   6. Oe, ico, Y.5. 202, Manuel d vstocin cules: VoL. campo del invesigcin culo Ester Geis\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\r\n   • Modelo 3D principal seleccionado: Gráfica de Barras 3D en Crecimiento, Flechas Ascendentes y Anillo de Porcentaje (Referencias)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 409 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 11574)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (6%), Azul Celeste / Cian (2%), Azul Corporativo (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "microscopio_fases_pbr",
+          "base_tipo": "base_mesa_lab_acero",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "microscopio_fases_pbr",
+            "animacion": "enfoque_revolver",
+            "velocidad": 0.88
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_mesa_lab_acero",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "microscopio_optico",
+                "pos": [
+                  -0.76,
+                  -0.46,
+                  0.04
+                ],
+                "rotY": 0.22,
+                "scale": 0.78,
+                "frecuencia": 1.51,
+                "amplitud": 0.04,
+                "fase": 0
+              },
+              {
+                "rol": "complemento_1",
+                "tipo": "matraz_reactivo",
+                "pos": [
+                  0.84,
+                  -0.46,
+                  0.06
+                ],
+                "rotY": -0.22,
+                "scale": 0.78,
+                "frecuencia": 1.32,
+                "amplitud": 0.04,
+                "fase": 1.1
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_095203",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "obsidiana_oro_rosa",
+            "es_actualizacion": false,
+            "semilla_creativa": 297955
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.859,
+            0.893,
+            1.029,
+            1.165
+          ],
+          "barCenterY": [
+            -0.091,
+            -0.074,
+            -0.006,
+            0.063
+          ],
+          "trendAngleDeg": 11.997,
+          "trendLength": 1.712,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1150,
+          "sweepDurMs": 1964,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.234 5.400 5.921",
+            "rimPos": "-2.116 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,",
+        "targetIndex": 47,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 10 línea(s):\n[1] \"Referencias Bibliográficas (Unidad II)\"\n[2] \"Art, 200, rc tir: ciones hm poro inició il Er jm\"\n[3] \"Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\n[4] \"ge, LOA. La crc: Su mb y uso. Ecol owl\"\n[5] \"Coma E rua. ES. Arch choi: hat, grt, ad mdi moc e SAGE beatin.\"\n[6] \"Oe, ico, Y.5. 202, Manuel d vstocin cules: VoL. campo del invesigcin culo Ester Geis\"\n[7] \"andes Sangean CP (2D. Mello de ls enzo: Los a cnt, uy min crew 8\"\n[8] \"bce, 001, Matdubol: Dla y dears dl reso de ves (2 ed) Or.\"\n[9] \"Temo y Temay, (204). El recs de o esigocincentfco (4d) Limusa.\"\n[10] \"Tsar, Td, (Ed. 2010) SAGE honook o mixed mets ail behavira research (2 e). SADEPubicavons.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Referencias Bibliográficas (Unidad II)\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 25\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Referencias Bibliográficas (Unidad II)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Referencias Bibliográficas (Unidad II) Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Ciones • Poro • Inicio • Mato\n1. Referencias Bibliográficas (Unidad II)\n2. Art, 200, rc tir: ciones hm poro inició il Er jm\n3. Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\n4. ge, LOA. La crc: Su mb y uso. Ecol owl\n5. Coma E rua. ES. Arch choi: hat, grt, ad mdi moc e SAGE beatin.\n6. Oe, ico, Y.5. 202, Manuel d vstocin cules: VoL. campo del invesigcin culo Ester Geis\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"\n• Modelo 3D principal seleccionado: Gráfica de Barras 3D en Crecimiento, Flechas Ascendentes y Anillo de Porcentaje (Referencias)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 735 × 409 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 11574)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (6%), Azul Celeste / Cian (2%), Azul Corporativo (2%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Referencias Bibliográficas (Unidad II)\", 1. Referencias Bibliográficas (Unidad II). Desarrolla 28 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"; • Total de líneas de texto leídas en la imagen: 10 línea(s):; [2] \"Art, 200, rc tir: ciones hm poro inició il Er jm\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [9] \"Temo y Temay, (204). El recs de o esigocincentfco (4d) Limusa.\"",
+          "Explicaci�n central: [10] \"Tsar, Td, (Ed. 2010) SAGE honook o mixed mets ail behavira research (2 e). SADEPubicavons.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"",
+          "• Total de líneas de texto leídas en la imagen: 10 línea(s):",
+          "[2] \"Art, 200, rc tir: ciones hm poro inició il Er jm\"",
+          "[3] \"Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"",
+          "[4] \"ge, LOA. La crc: Su mb y uso. Ecol owl\"",
+          "[5] \"Coma E rua. ES. Arch choi: hat, grt, ad mdi moc e SAGE beatin.\"",
+          "[6] \"Oe, ico, Y.5. 202, Manuel d vstocin cules: VoL. campo del invesigcin culo Ester Geis\"",
+          "[7] \"andes Sangean CP (2D. Mello de ls enzo: Los a cnt, uy min crew 8\"",
+          "[8] \"bce, 001, Matdubol: Dla y dears dl reso de ves (2 ed) Or.\"",
+          "• Título / Tema central detectado: \"Referencias Bibliográficas (Unidad II)\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 25\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Referencias Bibliográficas (Unidad II)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Referencias Bibliográficas (Unidad II) Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,",
+          "• Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Ciones • Poro • Inicio • Mato",
+          "2. Art, 200, rc tir: ciones hm poro inició il Er jm",
+          "3. Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,",
+          "4. ge, LOA. La crc: Su mb y uso. Ecol owl",
+          "5. Coma E rua. ES. Arch choi: hat, grt, ad mdi moc e SAGE beatin.",
+          "6. Oe, ico, Y.5. 202, Manuel d vstocin cules: VoL. campo del invesigcin culo Ester Geis",
+          "• Base única de generación: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"",
+          "• Modelo 3D principal seleccionado: Gráfica de Barras 3D en Crecimiento, Flechas Ascendentes y Anillo de Porcentaje (Referencias)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 735 × 409 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 11574)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (6%), Azul Celeste / Cian (2%), Azul Corporativo (2%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "Secci�n / Eje tem�tico: [1] \"Referencias Bibliográficas (Unidad II)\"",
+          "Secci�n / Eje tem�tico: 1. Referencias Bibliográficas (Unidad II)"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"",
+          "• Total de líneas de texto leídas en la imagen: 10 línea(s):",
+          "[2] \"Art, 200, rc tir: ciones hm poro inició il Er jm\"",
+          "[3] \"Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,\"",
+          "[4] \"ge, LOA. La crc: Su mb y uso. Ecol owl\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [9] \"Temo y Temay, (204). El recs de o esigocincentfco (4d) Limusa.\"",
+          "Explicaci�n central: [10] \"Tsar, Td, (Ed. 2010) SAGE honook o mixed mets ail behavira research (2 e). SADEPubicavons.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Referencias",
+          "Bibliogr",
+          "Ficas",
+          "Unidad"
+        ],
+        "cifrasDetectadas": [
+          "200",
+          "58%",
+          "74%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          54,
+          58,
+          74,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,",
+          "heroObject": {
+            "id": "laboratorio__microscopio_fases_pbr",
+            "nombre": "Escena Modular PBR (laboratorio: microscopio_fases_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "referencia"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "�ndice Modular de Temario y Bases Epistemol�gicas",
+              "palabrasClave": [
+                "unidad"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "unidad"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Referencias Bibliográficas (Unidad II): Art, 200, rc tir: ciones hm poro inició il Er jm Sam, C. A. (21 Mato dei vegas: Adios, conc, umeniades y cis aces 4 ad, Peron Ecce,",
+            "sustantivosClave": [
+              "Referencias",
+              "Bibliogr",
+              "Ficas",
+              "Unidad"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: microscopio_fases_pbr)",
+        "elementoVisualId": "laboratorio__microscopio_fases_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: microscopio_fases_pbr)",
+        "secundariosIds": [
+          "mod_carpeta_muestreo_datos",
+          "mod_indice_temario_escalonado",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Portapapeles de Muestreo y Registro de Datos, �ndice Modular de Temario y Bases Epistemol�gicas, Br�jula Se�alizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energ�tico & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|escalera_diagonal_3d|easeOutBack|pal_coral_cobalto|hero_mecanismo_autocorreccion|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_8010\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__microscopio_fases_pbr\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZWZlcmVuY2lhcyBCaWJsaW9ncsODwqFmaWNhcyAoVW5pZGFkIElJKTogQXJ0LCAyMDAsIHJjIHRpcjogY2lvbmVzIGhtIHBvcm8gaW5pY2nDg8KzIGlsIEVyIGptIFNhbSwgQy4gQS4gKDIxIE1hdG8gZGVpIHZlZ2FzOiBBZGlvcywgY29uYywgdW1lbmlhZGVzIHkgY2lzIGFjZXMgNCBhZCwgUGVyb24gRWNjZSwiLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAibWljcm9zY29waW9fZmFzZXNfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX21lc2FfbGFiX2FjZXJvIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJtaWNyb3Njb3Bpb19mYXNlc19wYnIiLCAiYW5pbWFjaW9uIjogImVuZm9xdWVfcmV2b2x2ZXIiLCAidmVsb2NpZGFkIjogMC44OH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbWVzYV9sYWJfYWNlcm8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAibWljcm9zY29waW9fb3B0aWNvIiwgInBvcyI6IFstMC43NiwgLTAuNDYsIDAuMDRdLCAicm90WSI6IDAuMjIsICJzY2FsZSI6IDAuNzgsICJmcmVjdWVuY2lhIjogMS41MSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjB9LCB7InJvbCI6ICJjb21wbGVtZW50b18xIiwgInRpcG8iOiAibWF0cmF6X3JlYWN0aXZvIiwgInBvcyI6IFswLjg0LCAtMC40NiwgMC4wNl0sICJyb3RZIjogLTAuMjIsICJzY2FsZSI6IDAuNzgsICJmcmVjdWVuY2lhIjogMS4zMiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjF9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzA5NTIwMyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGVkZXN0YWxfZWxldmFjaW9uX2hpZHJhdWxpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvYnNpZGlhbmFfb3JvX3Jvc2EiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDI5Nzk1NX0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_25.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_25.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 2:06 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 2:06 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
