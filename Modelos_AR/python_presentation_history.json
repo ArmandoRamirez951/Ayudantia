@@ -300,6 +300,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796248325261",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 16",
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_matriz_descomposicion_cognitiva",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -970,5 +985,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
     "timestamp": 1796248318
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 17",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 17",
+    "targetIndex": 39,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_celda_manufactura_robotica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_celda_manufactura_robotica|solo_idea_principal",
+    "timestamp": 1796248392
   }
 ]

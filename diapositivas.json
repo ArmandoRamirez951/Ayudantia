@@ -11566,6 +11566,285 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 1:52 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796248401374",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 17",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_71045\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_celda_manufactura_robotica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"naturaleza__biolab_adn_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_7735\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__biolab_adn_pbr\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjQgUHJlZ3VudGFzIGRlIEludmVzdGlnYWNpw4PCs246IEFkZW3Dg8KhcyBkZSBkZWZpbmlyIGxvcyBvYmpldGl2b3MsIGVzIGNvbnZlbmllbnRlIHBsYW50ZWFyLCBwb3IgbWVkaW8gZGUgdW5hIG8gdmFyaWFzIHByZWd1bnRhcywgZWwgcHJvYmxlbWEgcXVlIHNlIGVzdHVkaWFyw4PCoS4gTGFzIiwgInRlbWFfY2F0YWxvZ28iOiAibmF0dXJhbGV6YSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiYmlvbGFiX2Fkbl9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfbGFib3JhdG9yaW9fYnVyZXRhcyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiYmlvbGFiX2Fkbl9wYnIiLCAiYW5pbWFjaW9uIjogIm9uZGFzX2RpYWxvZ28iLCAidmVsb2NpZGFkIjogMC44NH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbGFib3JhdG9yaW9fYnVyZXRhcyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImNlbHVsYV9hZG5fYmlvbGFiIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjEyLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuNTV9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzI5NTg3MiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGVkZXN0YWxfZWxldmFjaW9uX2hpZHJhdWxpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvcm9fdmVuZWNpYW5vX2Nhb2JhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA0OTg2MjV9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM0MzRhMiIsICIjMDgwODFmIiwgIiMxODE4NGYiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 4 línea(s):\r\n     [1] \"2.4 Preguntas de Investigación\"\r\n     [2] \"Además de definir los objetivos, es conveniente plantear, por medio\"\r\n     [3] \"de una o varias preguntas, el problema que se estudiará. Las\"\r\n     [4] \"preguntas minimizan la distorsión del planteamiento.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.4 Preguntas de Investigación\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.4 Preguntas de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.4 Preguntas de Investigación Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Preguntas • Investigacion • Ademas • Definir • Objetivos • Conveniente\r\n   1. 2.4 Preguntas de Investigación\r\n   2. Además de definir los objetivos, es conveniente plantear, por medio\r\n   3. de una o varias preguntas, el problema que se estudiará. Las\r\n   4. preguntas minimizan la distorsión del planteamiento.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Preguntas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 5957)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 4 línea(s):\r\n     [1] \"2.4 Preguntas de Investigación\"\r\n     [2] \"Además de definir los objetivos, es conveniente plantear, por medio\"\r\n     [3] \"de una o varias preguntas, el problema que se estudiará. Las\"\r\n     [4] \"preguntas minimizan la distorsión del planteamiento.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.4 Preguntas de Investigación\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.4 Preguntas de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.4 Preguntas de Investigación Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Preguntas • Investigacion • Ademas • Definir • Objetivos • Conveniente\r\n   1. 2.4 Preguntas de Investigación\r\n   2. Además de definir los objetivos, es conveniente plantear, por medio\r\n   3. de una o varias preguntas, el problema que se estudiará. Las\r\n   4. preguntas minimizan la distorsión del planteamiento.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Preguntas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 5957)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "biolab_adn_pbr",
+          "base_tipo": "base_laboratorio_buretas",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "biolab_adn_pbr",
+            "animacion": "ondas_dialogo",
+            "velocidad": 0.84
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_laboratorio_buretas",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "celula_adn_biolab",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.12,
+                "amplitud": 0.04,
+                "fase": 1.55
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_295872",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "oro_veneciano_caoba",
+            "es_actualizacion": false,
+            "semilla_creativa": 498625
+          },
+          "paleta_visual": [
+            "#3434a2",
+            "#08081f",
+            "#18184f"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.91,
+            1.072,
+            1.174
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.065,
+            0.016,
+            0.067
+          ],
+          "trendAngleDeg": 21.578,
+          "trendLength": 1.789,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 935,
+          "sweepDurMs": 1753,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.779 5.400 5.337",
+            "rimPos": "-2.633 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las",
+        "targetIndex": 39,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 4 línea(s):\n[1] \"2.4 Preguntas de Investigación\"\n[2] \"Además de definir los objetivos, es conveniente plantear, por medio\"\n[3] \"de una o varias preguntas, el problema que se estudiará. Las\"\n[4] \"preguntas minimizan la distorsión del planteamiento.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"2.4 Preguntas de Investigación\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 17\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"2.4 Preguntas de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.4 Preguntas de Investigación Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Preguntas • Investigacion • Ademas • Definir • Objetivos • Conveniente\n1. 2.4 Preguntas de Investigación\n2. Además de definir los objetivos, es conveniente plantear, por medio\n3. de una o varias preguntas, el problema que se estudiará. Las\n4. preguntas minimizan la distorsión del planteamiento.\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Preguntas)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 5957)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (2%), Azul Corporativo (1%)\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"2.4 Preguntas de Investigación\", 1. 2.4 Preguntas de Investigación. Desarrolla 15 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"; • Total de líneas de texto leídas en la imagen: 4 línea(s):; • Título / Tema central detectado: \"2.4 Preguntas de Investigación\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Además de definir los objetivos, es conveniente plantear, por medio\"",
+          "Explicaci�n central: [3] \"de una o varias preguntas, el problema que se estudiará. Las\"",
+          "Explicaci�n central: [4] \"preguntas minimizan la distorsión del planteamiento.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 2. Además de definir los objetivos, es conveniente plantear, por medio",
+          "Explicaci�n central: 3. de una o varias preguntas, el problema que se estudiará. Las",
+          "Explicaci�n central: 4. preguntas minimizan la distorsión del planteamiento.",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"",
+          "• Total de líneas de texto leídas en la imagen: 4 línea(s):",
+          "• Título / Tema central detectado: \"2.4 Preguntas de Investigación\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 17\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"2.4 Preguntas de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.4 Preguntas de Investigación Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las",
+          "• Conceptos nucleares identificados en el texto: Preguntas • Investigacion • Ademas • Definir • Objetivos • Conveniente",
+          "• Base única de generación: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Preguntas)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 5957)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (2%), Azul Corporativo (1%)",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "Secci�n / Eje tem�tico: [1] \"2.4 Preguntas de Investigación\"",
+          "Secci�n / Eje tem�tico: 1. 2.4 Preguntas de Investigación"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las\"",
+          "• Total de líneas de texto leídas en la imagen: 4 línea(s):",
+          "• Título / Tema central detectado: \"2.4 Preguntas de Investigación\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 17\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Además de definir los objetivos, es conveniente plantear, por medio\"",
+          "Explicaci�n central: [3] \"de una o varias preguntas, el problema que se estudiará. Las\"",
+          "Explicaci�n central: [4] \"preguntas minimizan la distorsión del planteamiento.\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Preguntas",
+          "Investigaci",
+          "Adem",
+          "Definir"
+        ],
+        "cifrasDetectadas": [
+          "2.4",
+          "60%",
+          "79%",
+          "91%"
+        ],
+        "valoresNumericos": [
+          24,
+          60,
+          79,
+          91
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las",
+          "heroObject": {
+            "id": "naturaleza__biolab_adn_pbr",
+            "nombre": "Escena Modular PBR (naturaleza: biolab_adn_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "2.4 Preguntas de Investigación: Además de definir los objetivos, es conveniente plantear, por medio de una o varias preguntas, el problema que se estudiará. Las",
+            "sustantivosClave": [
+              "Preguntas",
+              "Investigaci",
+              "Adem",
+              "Definir"
+            ],
+            "accionesDetectadas": [
+              "estudiar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: biolab_adn_pbr)",
+        "elementoVisualId": "naturaleza__biolab_adn_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: biolab_adn_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_celda_manufactura_robotica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_7735\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__biolab_adn_pbr\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjQgUHJlZ3VudGFzIGRlIEludmVzdGlnYWNpw4PCs246IEFkZW3Dg8KhcyBkZSBkZWZpbmlyIGxvcyBvYmpldGl2b3MsIGVzIGNvbnZlbmllbnRlIHBsYW50ZWFyLCBwb3IgbWVkaW8gZGUgdW5hIG8gdmFyaWFzIHByZWd1bnRhcywgZWwgcHJvYmxlbWEgcXVlIHNlIGVzdHVkaWFyw4PCoS4gTGFzIiwgInRlbWFfY2F0YWxvZ28iOiAibmF0dXJhbGV6YSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiYmlvbGFiX2Fkbl9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfbGFib3JhdG9yaW9fYnVyZXRhcyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiYmlvbGFiX2Fkbl9wYnIiLCAiYW5pbWFjaW9uIjogIm9uZGFzX2RpYWxvZ28iLCAidmVsb2NpZGFkIjogMC44NH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbGFib3JhdG9yaW9fYnVyZXRhcyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImNlbHVsYV9hZG5fYmlvbGFiIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjEyLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuNTV9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzI5NTg3MiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGVkZXN0YWxfZWxldmFjaW9uX2hpZHJhdWxpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvcm9fdmVuZWNpYW5vX2Nhb2JhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA0OTg2MjV9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM0MzRhMiIsICIjMDgwODFmIiwgIiMxODE4NGYiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_17_1796248400742.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_17.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:53 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:53 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
