@@ -404,7 +404,7 @@ def construir_json_escena_modular_estricto(
 
     # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: SOLO ACTORES EXACTOS DE LA IDEA PRINCIPAL (CERO RELLENO)
     mapa_actor_primario = {
-        "mapa_temario_pbr": ("brujula_temario", ["tableros_modulares"]),
+        "mapa_temario_pbr": ("brujula_temario", []),
         "arbol_taxonomico_pbr": ("arbol_taxonomico", []),
         "carrusel_cientifico_pbr": ("carrusel_4_estaciones", []),
         "microscopio_fases_pbr": ("microscopio_optico", ["matraz_reactivo"]),
@@ -442,15 +442,15 @@ def construir_json_escena_modular_estricto(
             {
                 "rol": "principal",
                 "tipo": prim_tipo,
-                "pos": [0.0, -0.50, 0.0],
+                "pos": [0.0, -0.46, 0.0],
                 "rotY": 0.0,
-                "scale": 1.18 if not aux_tipos else 1.06,
+                "scale": 1.15 if not aux_tipos else 1.02,
                 "frecuencia": round(1.15 + (int(target_index) % 4) * 0.16, 2),
-                "amplitud": 0.06,
+                "amplitud": 0.05,
                 "fase": 0.0
             }
         ]
-        posiciones_aux = [([-1.06, -0.50, 0.22], 0.30), ([1.06, -0.50, 0.22], -0.30)]
+        posiciones_aux = [([-1.06, -0.46, 0.22], 0.28), ([1.06, -0.46, 0.22], -0.28)]
         for i_aux, a_tipo in enumerate(aux_tipos[:2]):
             pos_a, rot_a = posiciones_aux[i_aux]
             actores_lista.append({
