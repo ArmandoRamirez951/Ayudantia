@@ -286,11 +286,11 @@
                 "rol": "principal",
                 "tipo": "carrusel_4_estaciones",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
                   0.04
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 0.94,
                 "frecuencia": 1.1,
                 "amplitud": 0.04,
@@ -398,10 +398,10 @@
           "91%"
         ],
         "valoresNumericos": [
-          43.0,
-          58.0,
-          74.0,
-          91.0
+          43,
+          58,
+          74,
+          91
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.",
@@ -410,7 +410,7 @@
             "nombre": "Escena Modular PBR (laboratorio: carrusel_cientifico_pbr)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               -0.32,
               0.35
             ]
@@ -7015,11 +7015,11 @@
                 "rol": "principal",
                 "tipo": "planteamiento_problema",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
                   0.04
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 0.94,
                 "frecuencia": 1.52,
                 "amplitud": 0.04,
@@ -7127,10 +7127,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          42.0,
-          63.0,
-          75.0,
-          93.0
+          42,
+          63,
+          75,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.",
@@ -7139,7 +7139,7 @@
             "nombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               -0.32,
               0.35
             ]
@@ -14189,15 +14189,15 @@
                 "rol": "principal",
                 "tipo": "resultados_trofeo_sintesis",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
                   0.04
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 0.94,
                 "frecuencia": 1.1,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -14301,10 +14301,10 @@
           "92%"
         ],
         "valoresNumericos": [
-          45.0,
-          64.0,
-          77.0,
-          92.0
+          45,
+          64,
+          77,
+          92
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.",
@@ -14313,7 +14313,7 @@
             "nombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               -0.32,
               0.35
             ]
@@ -14406,6 +14406,317 @@
       "fechaCreacion": "02/12/26, 2:08 p.m.",
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 2:08 p.m.",
+      "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796250699377",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 1",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_47348\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|easeInOutSine|pal_coral_cobalto|hero_libro_academico_abierto|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__planteamiento_problema_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_9275\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__planteamiento_problema_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkludHJvZHVjY2nDs24gYWNhZMOpbWljYSBhIEZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiAoVW5pZGFkIElJOiBQbGFudGVhbWllbnRvIGRlbCBQcm9ibGVtYSBBbsOhbGlzaXMgZGVsIENvbnRleHRvLCBPYmpldGl2b3MsIFByZWd1bnRhcyB5IEp1c3RpZmljYWNpw7NuKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJwbGFudGVhbWllbnRvX3Byb2JsZW1hX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX3JlZG9uZGFfbm9nYWwiLCAiaWx1bWluYWNpb24iOiAibmV1dHJhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAicGxhbnRlYW1pZW50b19wcm9ibGVtYV9wYnIiLCAiYW5pbWFjaW9uIjogImVuZ3JhbmFqZV9zaW5jcm9ubyIsICJ2ZWxvY2lkYWQiOiAwLjl9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFt7InRpcG8iOiAib3NjaWxvc2NvcGlvIiwgImFuaW1hY2lvbiI6ICJvbmRhX2NvbnRpbnVhIn0sIHsidGlwbyI6ICJicmF6b19zZW5zb3IiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJjdWJvc19hbmFsaXNpcyIsICJhbmltYWNpb24iOiAiZGVzY29tcG9zaWNpb25fcmFkaWFsIn0sIHsidGlwbyI6ICJwYW5lbF90ZWxlbWV0cmlhIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAiZW5ncmFuYWplX2F1eCIsICJhbmltYWNpb24iOiAic2VndW5kZXJvX2NvbnRpbnVvIn0sIHsidGlwbyI6ICJ0b3JyZV9zZXJ2aWRvciIsICJhbmltYWNpb24iOiAicHVsc29fZGF0b3MifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbWVzYV9yZWRvbmRhX25vZ2FsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicGxhbnRlYW1pZW50b19wcm9ibGVtYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wNF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAwLjk0LCAiZnJlY3VlbmNpYSI6IDEuNjYsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4zMX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNTkwMjgzIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwdWVudGVfY2luZXRpY28iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJwbGF0aW5vX2NyaXN0YWxfemFmaXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiZmx1aWRvX2FybW9uaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3OTQwMzF9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzBhMTkyZiIsICIjMGMxZDM0IiwgIiM0MTU0NjciXSwgInZhcmlhbnRlX2luZGV4IjogMCwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIElJSV8gTWFyY28gVGXDs3JpY28iLCAidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw61hIGRlIGxhIEludmVzdGlnYWNpw7NuIChVbmlkYWQgSUkiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiUGxhbnRlYW1pZW50byBkZWwgUHJvYmxlbWEgQW7DoWxpc2lzIGRlbCBDb250ZXh0bywgT2JqZXRpdm9zLCBQcmVndW50YXMgeSBKdXN0aWZpY2FjacOzbikuIn0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\"\r\n     [4] \": Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\r\n     [5] \"información de las organizaciones, para establecer el alcance de la investigación.\"\r\n     [6] \"Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fundamentos de Metodología de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la), enfocada en \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\", impartida por Dr. Ricardo Rosales.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\r\n   1. Explicación central: Fundamentos de Metodología de la Investigación\r\n   2. Explicación central: información de las organizaciones, para establecer el alcance de la investigación.\r\n   3. Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\r\n   4. : Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\r\n   5. Sección / Eje temático: Universidad Autónoma de Baja California\r\n   6. Sección / Eje temático: Dr. Ricardo Rosales\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"\r\n   • Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (4%), Azul Celeste / Cian (3%), Gris Plata (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\"\r\n     [4] \": Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\r\n     [5] \"información de las organizaciones, para establecer el alcance de la investigación.\"\r\n     [6] \"Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fundamentos de Metodología de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la), enfocada en \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\", impartida por Dr. Ricardo Rosales.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\r\n   1. Explicación central: Fundamentos de Metodología de la Investigación\r\n   2. Explicación central: información de las organizaciones, para establecer el alcance de la investigación.\r\n   3. Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\r\n   4. : Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\r\n   5. Sección / Eje temático: Universidad Autónoma de Baja California\r\n   6. Sección / Eje temático: Dr. Ricardo Rosales\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"\r\n   • Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (4%), Azul Celeste / Cian (3%), Gris Plata (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": true,
+          "idea_principal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "planteamiento_problema_pbr",
+          "base_tipo": "base_mesa_redonda_nogal",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "planteamiento_problema_pbr",
+            "animacion": "engranaje_sincrono",
+            "velocidad": 0.9
+          },
+          "objetos_secundarios": [
+            {
+              "tipo": "osciloscopio",
+              "animacion": "onda_continua"
+            },
+            {
+              "tipo": "brazo_sensor",
+              "animacion": "micro_balanceo"
+            },
+            {
+              "tipo": "cubos_analisis",
+              "animacion": "descomposicion_radial"
+            },
+            {
+              "tipo": "panel_telemetria",
+              "animacion": "respiracion_sutil"
+            },
+            {
+              "tipo": "engranaje_aux",
+              "animacion": "segundero_continuo"
+            },
+            {
+              "tipo": "torre_servidor",
+              "animacion": "pulso_datos"
+            }
+          ],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_mesa_redonda_nogal",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "planteamiento_problema",
+                "pos": [
+                  0,
+                  -0.46,
+                  0.04
+                ],
+                "rotY": 0,
+                "scale": 0.94,
+                "frecuencia": 1.66,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_590283",
+            "escenografia_cinetica": "puente_cinetico",
+            "acabado_material": "platino_cristal_zafiro",
+            "ritmo_cinematico": "fluido_armonico",
+            "angulo_escena": -0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 794031
+          },
+          "paleta_visual": [
+            "#0a192f",
+            "#0c1d34",
+            "#415467"
+          ],
+          "variante_index": 0,
+          "insignia_portada": "Unidad III_ Marco Teórico",
+          "titulo_portada": "Fundamentos de Metodología de la Investigación (Unidad II",
+          "subtitulo_portada": "Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación)."
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.791,
+            0.91,
+            1.063,
+            1.182
+          ],
+          "barCenterY": [
+            -0.125,
+            -0.065,
+            0.012,
+            0.071
+          ],
+          "trendAngleDeg": 15.191,
+          "trendLength": 1.732,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1035,
+          "sweepDurMs": 1733,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.868 5.400 5.218",
+            "rimPos": "-2.717 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).",
+        "targetIndex": 49,
+        "es_portada": true,
+        "esPortada": true,
+        "mostrarTextoEnAR": true,
+        "textoAnimado": {
+          "tituloPrincipal": "Introduccion academica a Fundamentos de Metodologia de",
+          "subtituloBienvenida": "Introduccion academica a Fundamentos de Metodologia de la Investigac",
+          "insigniaPortada": "DIAPOSITIVA 1 - PORTADA"
+        },
+        "tituloDetectadoEnImagen": "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"",
+        "textoExtraidoOCR": "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"\nTotal de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):\n[1] \"Universidad Autónoma de Baja California\"\n[2] \"Fundamentos de Metodología de la Investigación\"\n[3] \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\"\n[4] \": Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\n[5] \"información de las organizaciones, para establecer el alcance de la investigación.\"\n[6] \"Dr. Ricardo Rosales\"\n\"Fundamentos de Metodología de la Investigación\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 1\")\nFundamentos Académicos, Marco Conceptual y Educación\nEsta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la), enfocada en \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\", impartida por Dr. Ricardo Rosales.\nConceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\n1. Explicación central: Fundamentos de Metodología de la Investigación\n2. Explicación central: información de las organizaciones, para establecer el alcance de la investigación.\n3. Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\n4. : Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\n5. Sección / Eje temático: Universidad Autónoma de Baja California\n6. Sección / Eje temático: Dr. Ricardo Rosales\nBase única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"\nModelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [1] \"Universidad Autónoma de Baja California\" Organiza su contenido en torno a: [6] \"Dr. Ricardo Rosales\". Desarrolla 17 puntos temáticos/definiciones clave (\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"; Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):; [3] \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\").",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"Universidad Autónoma de Baja California\"",
+          "Explicación central: [2] \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: [5] \"información de las organizaciones, para establecer el alcance de la investigación.\"",
+          "Explicación central: \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):",
+          "[3] \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\"",
+          "[4] \": Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 1\")",
+          "Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la), enfocada en \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\", impartida por Dr. Ricardo Rosales.",
+          "Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad",
+          "1. Explicación central: Fundamentos de Metodología de la Investigación",
+          "2. Explicación central: información de las organizaciones, para establecer el alcance de la investigación.",
+          "3. Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación",
+          "4. : Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la",
+          "5. Sección / Eje temático: Universidad Autónoma de Baja California",
+          "6. Sección / Eje temático: Dr. Ricardo Rosales",
+          "Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"",
+          "Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)",
+          "Sección / Eje temático: [6] \"Dr. Ricardo Rosales\""
+        ],
+        "subtemasDetectados": [
+          "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):",
+          "[3] \"Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación\"",
+          "[4] \": Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 1\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"Universidad Autónoma de Baja California\"",
+          "Explicación central: [2] \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: [5] \"información de las organizaciones, para establecer el alcance de la investigación.\"",
+          "Explicación central: \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Fundamentos",
+          "Metodologia",
+          "Investigacion",
+          "Unidad"
+        ],
+        "cifrasDetectadas": [
+          "46%",
+          "60%",
+          "78%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          46,
+          60,
+          78,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).",
+          "heroObject": {
+            "id": "tecnologia__planteamiento_problema_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              -0.32,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "fundamentos",
+                "introduccion",
+                "metodologia"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad II: Planteamiento del Problema Análisis del Contexto, Objetivos, Preguntas y Justificación).",
+            "sustantivosClave": [
+              "Fundamentos",
+              "Metodologia",
+              "Investigacion",
+              "Unidad"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "fundamentos"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
+        "elementoVisualId": "tecnologia__planteamiento_problema_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Cubos de Descomposición Analítica en Partes, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energético & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|easeInOutSine|pal_coral_cobalto|hero_libro_academico_abierto|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_9275\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__planteamiento_problema_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkludHJvZHVjY2nDs24gYWNhZMOpbWljYSBhIEZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiAoVW5pZGFkIElJOiBQbGFudGVhbWllbnRvIGRlbCBQcm9ibGVtYSBBbsOhbGlzaXMgZGVsIENvbnRleHRvLCBPYmpldGl2b3MsIFByZWd1bnRhcyB5IEp1c3RpZmljYWNpw7NuKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJwbGFudGVhbWllbnRvX3Byb2JsZW1hX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX3JlZG9uZGFfbm9nYWwiLCAiaWx1bWluYWNpb24iOiAibmV1dHJhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAicGxhbnRlYW1pZW50b19wcm9ibGVtYV9wYnIiLCAiYW5pbWFjaW9uIjogImVuZ3JhbmFqZV9zaW5jcm9ubyIsICJ2ZWxvY2lkYWQiOiAwLjl9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFt7InRpcG8iOiAib3NjaWxvc2NvcGlvIiwgImFuaW1hY2lvbiI6ICJvbmRhX2NvbnRpbnVhIn0sIHsidGlwbyI6ICJicmF6b19zZW5zb3IiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJjdWJvc19hbmFsaXNpcyIsICJhbmltYWNpb24iOiAiZGVzY29tcG9zaWNpb25fcmFkaWFsIn0sIHsidGlwbyI6ICJwYW5lbF90ZWxlbWV0cmlhIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAiZW5ncmFuYWplX2F1eCIsICJhbmltYWNpb24iOiAic2VndW5kZXJvX2NvbnRpbnVvIn0sIHsidGlwbyI6ICJ0b3JyZV9zZXJ2aWRvciIsICJhbmltYWNpb24iOiAicHVsc29fZGF0b3MifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbWVzYV9yZWRvbmRhX25vZ2FsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicGxhbnRlYW1pZW50b19wcm9ibGVtYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wNF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAwLjk0LCAiZnJlY3VlbmNpYSI6IDEuNjYsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4zMX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNTkwMjgzIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwdWVudGVfY2luZXRpY28iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJwbGF0aW5vX2NyaXN0YWxfemFmaXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiZmx1aWRvX2FybW9uaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3OTQwMzF9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzBhMTkyZiIsICIjMGMxZDM0IiwgIiM0MTU0NjciXSwgInZhcmlhbnRlX2luZGV4IjogMCwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIElJSV8gTWFyY28gVGXDs3JpY28iLCAidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw61hIGRlIGxhIEludmVzdGlnYWNpw7NuIChVbmlkYWQgSUkiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiUGxhbnRlYW1pZW50byBkZWwgUHJvYmxlbWEgQW7DoWxpc2lzIGRlbCBDb250ZXh0bywgT2JqZXRpdm9zLCBQcmVndW50YXMgeSBKdXN0aWZpY2FjacOzbikuIn0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": true,
+      "esPortada": true,
+      "foto": "Diapositivas/diapositiva_1_1796250699106.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_1.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 2:31 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 2:31 p.m.",
       "ultimoEstado": "Creado"
     }
   ]
