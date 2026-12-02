@@ -331,133 +331,379 @@
             }
 
             case 'embudo_deductivo': {
-                const top = new THREE.Mesh(new THREE.BoxGeometry(1.52, 0.24, 0.52), M.p1); top.position.y = 1.26;
-                const trim = new THREE.Mesh(new THREE.BoxGeometry(1.58, 0.06, 0.56), M.brass); trim.position.y = 1.38;
-                const fnPts = [new THREE.Vector2(0.14, 0.38), new THREE.Vector2(0.16, 0.56), new THREE.Vector2(0.78, 1.10), new THREE.Vector2(0.82, 1.12)];
+                // Soporte de laboratorio con aro de latón, embudo de vidrio real (LatheGeometry), gotas doradas cayendo y 4 frascos de vidrio llenándose
+                const standRod = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.038, 1.38, 16), M.steel);
+                standRod.position.set(-0.78, 0.69, -0.14);
+                const clamp = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.12, 0.14), M.brass);
+                clamp.position.set(-0.78, 0.96, -0.14);
+                const clampArm = new THREE.Mesh(new THREE.CylinderGeometry(0.024, 0.024, 0.78, 12), M.steel);
+                clampArm.rotation.z = Math.PI / 2; clampArm.position.set(-0.39, 0.96, -0.06);
+                const supportRing = new THREE.Mesh(new THREE.TorusGeometry(0.46, 0.028, 12, 32), M.brass);
+                supportRing.rotation.x = Math.PI / 2; supportRing.position.set(0, 0.96, 0);
+
+                // Gran esfera dorada "General" arriba del embudo
+                const generalOrb = new THREE.Mesh(new THREE.SphereGeometry(0.24, 24, 20), M.brass);
+                generalOrb.position.set(0, 1.44, 0);
+
+                // Embudo de vidrio realista con borde de latón
+                const fnPts = [new THREE.Vector2(0.09, 0.44), new THREE.Vector2(0.11, 0.64), new THREE.Vector2(0.56, 1.18), new THREE.Vector2(0.60, 1.20)];
                 const funnel = new THREE.Mesh(new THREE.LatheGeometry(fnPts, 32), M.glass);
-                const rimTop = new THREE.Mesh(new THREE.TorusGeometry(0.80, 0.03, 12, 36), M.brass); rimTop.rotation.x = Math.PI / 2; rimTop.position.y = 1.10;
+                const rimTop = new THREE.Mesh(new THREE.TorusGeometry(0.58, 0.026, 12, 36), M.brass);
+                rimTop.rotation.x = Math.PI / 2; rimTop.position.y = 1.19;
+
+                // 3 Gotas doradas descendiendo por el cuello del embudo
                 const drops = [];
                 for (let d = 0; d < 3; d++) {
-                    const dr = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.20, 6), M.brass); dr.rotation.x = Math.PI;
+                    const dr = new THREE.Mesh(new THREE.SphereGeometry(0.065, 16, 14), M.p3);
                     g.add(dr); drops.push({ m: dr, off: d * 0.33 });
                 }
-                const parts = [];
-                [-0.84, -0.28, 0.28, 0.84].forEach((px, i) => {
-                    const pb = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.24, 0.28), i % 2 === 0 ? M.p2 : M.p3);
-                    pb.position.set(px, 0.14, 0.08); g.add(pb); parts.push({ m: pb, ph: i * 0.7 });
+
+                // Gradilla de madera con 4 frascos de vidrio ("Casos Particulares") llenándose
+                const rack = new THREE.Mesh(new THREE.BoxGeometry(1.76, 0.08, 0.42), M.wood);
+                rack.position.set(0, 0.04, 0.06);
+                const vials = [];
+                [-0.60, -0.20, 0.20, 0.60].forEach((vx, i) => {
+                    const vg = new THREE.Group(); vg.position.set(vx, 0.08, 0.06);
+                    const vGlass = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.34, 20), M.glass);
+                    vGlass.position.y = 0.17;
+                    const vCap = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.014, 8, 20), M.brass);
+                    vCap.rotation.x = Math.PI / 2; vCap.position.y = 0.34;
+                    const liqGeom = new THREE.CylinderGeometry(0.092, 0.092, 0.24, 18);
+                    liqGeom.translate(0, 0.12, 0);
+                    const liq = new THREE.Mesh(liqGeom, i % 2 === 0 ? M.p1 : M.p2);
+                    liq.position.y = 0.01;
+                    vg.add(vGlass, vCap, liq);
+                    g.add(vg); vials.push({ liq, ph: i * 0.75 });
                 });
-                g.add(top, trim, funnel, rimTop);
+                g.add(standRod, clamp, clampArm, supportRing, generalOrb, funnel, rimTop, rack);
                 updateFn = (t) => {
-                    drops.forEach((d) => { const ph = (t * 0.65 * freq + d.off) % 1.0; d.m.position.y = 1.08 - ph * 0.84; });
-                    top.position.y = 1.26 + Math.sin(t * 1.5) * 0.04; trim.position.y = top.position.y + 0.12;
-                    parts.forEach((p) => { p.m.position.y = 0.16 + Math.sin(t * 2.0 + p.ph) * 0.07; });
+                    generalOrb.position.y = 1.44 + Math.sin(t * 1.6) * 0.05;
+                    generalOrb.rotation.y = t * 0.9;
+                    drops.forEach((d) => { const ph = (t * 0.68 * freq + d.off) % 1.0; d.m.position.y = 1.18 - ph * 0.86; });
+                    vials.forEach((v) => { v.liq.scale.y = 0.45 + (0.5 + 0.5 * Math.sin(t * 1.9 + v.ph)) * 0.72; });
                 };
                 break;
             }
 
             case 'cubo_descomposicion': {
-                const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.26, 0), M.brass); core.position.y = 0.72;
-                const grp = new THREE.Group(); grp.position.y = 0.72;
-                const cubes = [];
-                let k = 0;
-                for (const sx of [-1, 1]) for (const sy of [-1, 1]) for (const sz of [-1, 1]) {
-                    const c = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.24, 0.24), k % 2 === 0 ? M.p1 : M.p2);
-                    grp.add(c); cubes.push({ m: c, sx, sy, sz, ph: k * 0.4 + phase }); k++;
+                // Caja mecánica de relojería / rompecabezas analítico abriéndose en vista explosionada con engranes internos y 2 lupas laterales
+                const grp = new THREE.Group(); grp.position.y = 0.76;
+                // Mecanismo interno expuesto: resorte espiral de latón + 2 engranes girando en el núcleo
+                const springPts = [];
+                for (let s = 0; s <= 40; s++) {
+                    const a = (s / 40) * Math.PI * 5;
+                    const r = 0.05 + (s / 40) * 0.18;
+                    springPts.push(new THREE.Vector3(Math.cos(a) * r, (s / 40 - 0.5) * 0.12, Math.sin(a) * r));
                 }
-                [-1.12, 1.12].forEach((px) => {
-                    const pyl = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.11, 0.62, 16), M.slate); pyl.position.set(px, 0.31, 0);
-                    const lens = new THREE.Mesh(new THREE.CylinderGeometry(0.10, 0.10, 0.08, 16), M.brass); lens.rotation.z = Math.PI / 2; lens.position.set(px * 0.90, 0.64, 0);
-                    const cone = new THREE.Mesh(new THREE.ConeGeometry(0.26, 0.56, 20, 1, true), M.glass); cone.rotation.z = px < 0 ? -Math.PI / 2 : Math.PI / 2; cone.position.set(px * 0.64, 0.64, 0);
-                    g.add(pyl, lens, cone);
+                const spring = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(springPts), 48, 0.014, 8, false), M.brass);
+                const coreGear = new THREE.Mesh(new THREE.TorusGeometry(0.20, 0.032, 12, 24), M.steel);
+                const coreHub = new THREE.Mesh(new THREE.OctahedronGeometry(0.14, 0), M.p3);
+                grp.add(spring, coreGear, coreHub);
+
+                // 6 Paneles esculpidos con marco de madera, remaches de latón y pestañas de rompecabezas separándose en vista explosionada
+                const panels = [];
+                const faces = [
+                    [1, 0, 0, 0, Math.PI / 2], [-1, 0, 0, 0, -Math.PI / 2],
+                    [0, 1, 0, -Math.PI / 2, 0], [0, -1, 0, Math.PI / 2, 0],
+                    [0, 0, 1, 0, 0], [0, 0, -1, 0, Math.PI]
+                ];
+                faces.forEach(([dx, dy, dz, rx, ry], i) => {
+                    const pg = new THREE.Group();
+                    const plate = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.46, 0.055), i % 2 === 0 ? M.wood : M.slate);
+                    const inlay = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.36, 0.068), i % 3 === 0 ? M.p1 : (i % 3 === 1 ? M.p2 : M.paper));
+                    pg.add(plate, inlay);
+                    // 4 Remaches de latón en las esquinas de cada pieza
+                    [[-0.19, 0.19], [0.19, 0.19], [-0.19, -0.19], [0.19, -0.19]].forEach(([cx, cy]) => {
+                        const rv = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.08, 10), M.brass);
+                        rv.rotation.x = Math.PI / 2; rv.position.set(cx, cy, 0); pg.add(rv);
+                    });
+                    pg.rotation.set(rx, ry, 0);
+                    grp.add(pg);
+                    panels.push({ m: pg, dx, dy, dz, ph: i * 0.55 + phase });
                 });
-                g.add(core, grp);
+
+                // 2 Lupas articuladas sobre soportes de latón inspeccionando las piezas separadas
+                const loupes = [];
+                [-1.12, 1.12].forEach((px, idx) => {
+                    const st = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.045, 0.72, 14), M.brass); st.position.set(px, 0.36, 0.10);
+                    const lp = new THREE.Group(); lp.position.set(px * 0.92, 0.74, 0.10);
+                    lp.add(new THREE.Mesh(new THREE.TorusGeometry(0.20, 0.028, 12, 24), M.brass));
+                    const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.18, 0.024, 22), M.glass); lg.rotation.x = Math.PI / 2; lp.add(lg);
+                    lp.rotation.y = px < 0 ? 0.55 : -0.55;
+                    g.add(st, lp); loupes.push({ m: lp, baseRy: lp.rotation.y, idx });
+                });
+                g.add(grp);
                 updateFn = (t) => {
-                    grp.rotation.y = t * 0.48 * freq; core.rotation.y = -t * 1.1;
-                    cubes.forEach((c) => { const d = 0.18 + (0.5 + 0.5 * Math.sin(t * 1.5 + c.ph)) * 0.28; c.m.position.set(c.sx * d, c.sy * d, c.sz * d); });
+                    grp.rotation.y = t * 0.42 * freq;
+                    coreGear.rotation.z = t * 1.6; coreGear.rotation.x = t * 0.9;
+                    spring.rotation.y = -t * 1.2; coreHub.rotation.y = -t * 1.8;
+                    panels.forEach((p) => {
+                        const dist = 0.28 + (0.5 + 0.5 * Math.sin(t * 1.35 + p.ph)) * 0.30;
+                        p.m.position.set(p.dx * dist, p.dy * dist, p.dz * dist);
+                    });
+                    loupes.forEach((l) => { l.m.rotation.y = l.baseRy + Math.sin(t * 1.5 + l.idx) * 0.22; });
                 };
                 break;
             }
 
             case 'torre_niveles': {
+                // Faro / Observatorio Arquitectónico de 4 Niveles de Profundidad con barandales de latón, escalera espiral y linterna Fresnel giratoria
                 const lvls = [];
                 for (let i = 0; i < 4; i++) {
-                    const l = new THREE.Mesh(new THREE.BoxGeometry(1.54 - i * 0.28, 0.20, 0.86 - i * 0.15), i % 2 === 0 ? M.p1 : M.p2);
-                    l.position.y = 0.12 + i * 0.28; g.add(l); lvls.push(l);
+                    const r = 0.74 - i * 0.13;
+                    const y = 0.14 + i * 0.28;
+                    const tier = new THREE.Mesh(new THREE.CylinderGeometry(r - 0.03, r, 0.24, 16), i % 2 === 0 ? M.slate : M.wood);
+                    tier.position.y = y;
+                    const balcony = new THREE.Mesh(new THREE.TorusGeometry(r + 0.04, 0.022, 10, 24), M.brass);
+                    balcony.rotation.x = Math.PI / 2; balcony.position.y = y + 0.11;
+                    g.add(tier, balcony); lvls.push(tier);
                 }
-                const railL = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.032, 1.28, 14), M.steel); railL.position.set(-1.00, 0.64, 0.14);
-                const railR = railL.clone(); railR.position.set(-1.00, 0.64, -0.14);
-                const ptr = new THREE.Mesh(new THREE.ConeGeometry(0.15, 0.30, 6), M.brass); ptr.rotation.z = -Math.PI / 2; ptr.position.set(-1.00, 0.56, 0);
-                const apex = new THREE.Mesh(new THREE.OctahedronGeometry(0.22, 0), M.p3); apex.position.y = 1.30;
-                g.add(railL, railR, ptr, apex);
+                // Escalera espiral externa de latón rodeando los 4 niveles
+                const stairPts = [];
+                for (let s = 0; s <= 32; s++) {
+                    const frac = s / 32;
+                    const a = frac * Math.PI * 2.5;
+                    const r = 0.78 - frac * 0.40;
+                    stairPts.push(new THREE.Vector3(Math.cos(a) * r, 0.08 + frac * 1.05, Math.sin(a) * r));
+                }
+                g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(stairPts), 44, 0.024, 10, false), M.brass));
+
+                // Elevador vertical con regla graduada y góndola de profundidad
+                const railL = new THREE.Mesh(new THREE.CylinderGeometry(0.024, 0.024, 1.24, 12), M.steel); railL.position.set(-0.94, 0.62, 0.10);
+                const railR = railL.clone(); railR.position.set(-0.94, 0.62, -0.10);
+                const gondola = new THREE.Group(); gondola.position.set(-0.94, 0.50, 0);
+                gondola.add(new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.20, 0.24), M.brass));
+                const ptr = new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.20, 6), M.p3); ptr.rotation.z = -Math.PI / 2; ptr.position.x = 0.16; gondola.add(ptr);
+
+                // Linterna Fresnel giratoria en la cima proyectando haz de luz
+                const lantern = new THREE.Group(); lantern.position.y = 1.24;
+                lantern.add(new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.18, 0.24, 20), M.glass));
+                const roof = new THREE.Mesh(new THREE.ConeGeometry(0.24, 0.20, 18), M.brass); roof.position.y = 0.22; lantern.add(roof);
+                const beam = new THREE.Mesh(new THREE.ConeGeometry(0.28, 0.92, 18, 1, true), M.glass);
+                beam.rotation.z = Math.PI / 2; beam.position.x = 0.56; lantern.add(beam);
+
+                g.add(railL, railR, gondola, lantern);
                 updateFn = (t) => {
-                    ptr.position.y = 0.58 + Math.sin(t * freq + phase) * 0.46;
-                    apex.rotation.y = t * 1.4;
-                    lvls.forEach((l, i) => { l.rotation.y = Math.sin(t * 0.8 + i * 0.5) * 0.08; });
+                    gondola.position.y = 0.58 + Math.sin(t * freq + phase) * 0.44;
+                    lantern.rotation.y = t * 1.4;
                 };
                 break;
             }
 
             case 'telescopio_explorador': {
-                [0, 2.09, 4.18].forEach((a) => {
-                    const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.042, 0.90, 12), M.wood);
-                    leg.position.set(-0.34 + Math.cos(a) * 0.22, 0.40, Math.sin(a) * 0.22);
-                    leg.rotation.z = Math.cos(a) * 0.24; leg.rotation.x = -Math.sin(a) * 0.24;
-                    g.add(leg);
+                // Telescopio refractor clásico de latón y caoba sobre trípode articulado + buscador óptico + cristales de descubrimiento
+                const tripodGrp = new THREE.Group();
+                tripodGrp.position.set(-0.34, 0, 0);
+                for (let l = 0; l < 3; l++) {
+                    const ang = (l / 3) * Math.PI * 2 + 0.4;
+                    const legPiv = new THREE.Group();
+                    legPiv.position.set(0, 0.78, 0);
+                    legPiv.rotation.y = ang;
+                    const legWood = new THREE.Mesh(new THREE.CylinderGeometry(0.028, 0.020, 0.84, 12), M.wood);
+                    legWood.position.set(0.20, -0.39, 0);
+                    legWood.rotation.z = 0.44;
+                    const ferrule = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.012, 0.09, 10), M.brass);
+                    ferrule.position.set(0.36, -0.74, 0);
+                    ferrule.rotation.z = 0.44;
+                    legPiv.add(legWood, ferrule);
+                    tripodGrp.add(legPiv);
+                }
+                const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 0.12, 18), M.brass);
+                hub.position.y = 0.78;
+                const yoke = new THREE.Mesh(new THREE.TorusGeometry(0.10, 0.024, 10, 20, Math.PI), M.steel);
+                yoke.rotation.z = Math.PI; yoke.position.y = 0.90;
+                tripodGrp.add(hub, yoke);
+
+                // Tubo refractor torneado (LatheGeometry) con parasol, lente objetivo, enfocador y mira buscadora
+                const scopePiv = new THREE.Group();
+                scopePiv.position.set(-0.34, 0.94, 0);
+                const tubePts = [
+                    new THREE.Vector2(0.032, -0.58), new THREE.Vector2(0.048, -0.44),
+                    new THREE.Vector2(0.068, -0.15), new THREE.Vector2(0.088, 0.28),
+                    new THREE.Vector2(0.108, 0.46), new THREE.Vector2(0.114, 0.62), new THREE.Vector2(0.096, 0.62)
+                ];
+                const tubeMesh = new THREE.Mesh(new THREE.LatheGeometry(tubePts, 28), M.brass);
+                tubeMesh.rotation.z = -Math.PI / 2;
+                const bodySleeve = new THREE.Mesh(new THREE.CylinderGeometry(0.082, 0.064, 0.56, 24), M.p1);
+                bodySleeve.rotation.z = -Math.PI / 2; bodySleeve.position.x = 0.04;
+                const objLens = new THREE.Mesh(new THREE.CylinderGeometry(0.095, 0.095, 0.03, 24), M.glass);
+                objLens.rotation.z = -Math.PI / 2; objLens.position.x = 0.58;
+                const finder = new THREE.Mesh(new THREE.CylinderGeometry(0.024, 0.018, 0.36, 14), M.brass);
+                finder.rotation.z = -Math.PI / 2; finder.position.set(0.06, 0.12, 0);
+                const focusKnob = new THREE.Mesh(new THREE.CylinderGeometry(0.036, 0.036, 0.14, 14), M.brass);
+                focusKnob.rotation.x = Math.PI / 2; focusKnob.position.set(-0.42, -0.02, 0);
+                const beamMat = new THREE.MeshStandardMaterial({
+                    color: p3Hex, emissive: p3Hex, emissiveIntensity: 0.45,
+                    transparent: true, opacity: 0.16, roughness: 0.2, side: THREE.DoubleSide, depthWrite: false
                 });
-                const piv = new THREE.Group(); piv.position.set(-0.34, 0.84, 0);
-                const tubePts = [new THREE.Vector2(0.07, -0.46), new THREE.Vector2(0.11, -0.32), new THREE.Vector2(0.14, 0.32), new THREE.Vector2(0.19, 0.48), new THREE.Vector2(0.19, 0.62)];
-                const tube = new THREE.Mesh(new THREE.LatheGeometry(tubePts, 28), M.brass); tube.rotation.z = -Math.PI / 2; tube.position.x = 0.14;
-                const finder = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.045, 0.44, 14), M.steel); finder.rotation.z = -Math.PI / 2; finder.position.set(0.10, 0.20, 0);
-                const cone = new THREE.Mesh(new THREE.ConeGeometry(0.40, 0.90, 24, 1, true), M.glass); cone.rotation.z = Math.PI / 2; cone.position.x = 1.22;
-                piv.add(tube, finder, cone);
-                const stars = [];
-                [[1.08, 0.98, 0.22, M.p3], [1.22, 0.52, -0.24, M.p1]].forEach(([sx, sy, sz, mat], i) => {
-                    const st = new THREE.Mesh(new THREE.OctahedronGeometry(0.18, 0), mat); st.position.set(sx, sy, sz); g.add(st); stars.push({ m: st, y: sy, ph: i * 1.2 });
-                });
-                g.add(piv);
+                const searchBeam = new THREE.Mesh(new THREE.ConeGeometry(0.32, 1.18, 20, 1, true), beamMat);
+                searchBeam.rotation.z = Math.PI / 2; searchBeam.position.set(1.18, 0, 0);
+                scopePiv.add(tubeMesh, bodySleeve, objLens, finder, focusKnob, searchBeam);
+
+                // 3 Cristales de descubrimiento en el horizonte que el telescopio explora
+                const crystals = [];
+                const crysPos = [[0.92, 0.34, -0.34], [1.06, 0.56, 0.02], [0.88, 0.28, 0.36]];
+                for (let c = 0; c < 3; c++) {
+                    const [cx, cy, cz] = crysPos[c];
+                    const rock = new THREE.Mesh(new THREE.DodecahedronGeometry(0.14, 0), M.slate);
+                    rock.scale.set(1.2, 0.55, 1.1); rock.position.set(cx, 0.08, cz);
+                    const crysMat = new THREE.MeshStandardMaterial({
+                        color: c === 1 ? p3Hex : p2Hex, emissive: c === 1 ? p3Hex : p2Hex,
+                        emissiveIntensity: 0.22, roughness: 0.18, metalness: 0.25
+                    });
+                    const crys = new THREE.Mesh(new THREE.OctahedronGeometry(0.13 + (c === 1 ? 0.04 : 0), 0), crysMat);
+                    crys.scale.set(0.75, 1.45, 0.75); crys.position.set(cx, cy, cz);
+                    g.add(rock, crys);
+                    crystals.push({ mesh: crys, mat: crysMat, baseY: cy });
+                }
+
+                g.add(tripodGrp, scopePiv);
                 updateFn = (t) => {
-                    piv.rotation.y = Math.sin(t * 0.9 * freq + phase) * 0.44;
-                    piv.rotation.z = Math.cos(t * 0.8) * 0.14;
-                    stars.forEach((s) => { s.m.rotation.y = t * 1.4; s.m.position.y = s.y + Math.sin(t * 2.0 + s.ph) * 0.09; });
+                    const sweep = Math.sin(t * 0.9 * freq + phase);
+                    scopePiv.rotation.y = sweep * 0.42;
+                    scopePiv.rotation.z = 0.12 + Math.cos(t * 1.15 * freq + phase) * 0.14;
+                    crystals.forEach((c, idx) => {
+                        c.mesh.rotation.y = t * (0.9 + idx * 0.25);
+                        c.mesh.position.y = c.baseY + Math.sin(t * 1.8 + idx * 1.4) * 0.045;
+                        const focus = Math.max(0, 1 - Math.abs(sweep - (idx - 1) * 0.7));
+                        c.mat.emissiveIntensity = 0.15 + focus * 0.75;
+                    });
                 };
                 break;
             }
 
             case 'escaner_perfil': {
-                // Perfil esculpido (LatheGeometry) + pórtico doble + anillo láser escaneando + 4 barras de atributos
-                const profPts = [new THREE.Vector2(0, 0), new THREE.Vector2(0.32, 0), new THREE.Vector2(0.30, 0.34), new THREE.Vector2(0.14, 0.56), new THREE.Vector2(0.24, 0.84), new THREE.Vector2(0.20, 1.06), new THREE.Vector2(0, 1.14)];
-                const col = new THREE.Mesh(new THREE.LatheGeometry(profPts, 28), M.glass);
-                const ganL = new THREE.Mesh(new THREE.CylinderGeometry(0.036, 0.036, 1.24, 14), M.steel); ganL.position.set(-0.56, 0.62, 0);
-                const ganR = ganL.clone(); ganR.position.x = 0.56;
-                const ring = new THREE.Mesh(new THREE.TorusGeometry(0.50, 0.036, 12, 32), M.brass); ring.rotation.x = Math.PI / 2;
-                const attrs = [];
-                [[-1.04, 0.88], [-1.04, 0.42], [1.04, 0.88], [1.04, 0.42]].forEach(([x, y], i) => {
-                    const a = new THREE.Mesh(new THREE.BoxGeometry(0.54, 0.14, 0.14), i % 2 === 0 ? M.p1 : M.p2);
-                    a.position.set(x, y, 0); g.add(a); attrs.push({ m: a, ph: i * 0.8 });
-                });
-                g.add(col, ganL, ganR, ring);
+                // Busto clásico de mármol/alabastro sobre tornamesa giratoria + calibrador vernier de latón midiendo + atril con diagrama
+                const turntable = new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.52, 0.10, 32), M.brass); turntable.position.y = 0.05;
+                const bustGrp = new THREE.Group(); bustGrp.position.y = 0.10;
+                const bustPts = [
+                    new THREE.Vector2(0, 0), new THREE.Vector2(0.26, 0), new THREE.Vector2(0.16, 0.14),
+                    new THREE.Vector2(0.36, 0.30), new THREE.Vector2(0.34, 0.46), new THREE.Vector2(0.13, 0.56),
+                    new THREE.Vector2(0.12, 0.68), new THREE.Vector2(0.22, 0.86), new THREE.Vector2(0.19, 1.04), new THREE.Vector2(0, 1.12)
+                ];
+                const marbleMat = new THREE.MeshStandardMaterial({ color: 0xf1f5f9, roughness: 0.32, metalness: 0.08 });
+                bustGrp.add(new THREE.Mesh(new THREE.LatheGeometry(bustPts, 32), marbleMat));
+
+                // Calibradores de latón (pinzas horizontales) midiendo el perfil
+                const calL = new THREE.Group(); calL.position.set(-0.62, 0.68, 0);
+                const armL = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.05, 0.06), M.brass);
+                const jawL = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.24, 0.06), M.p1); jawL.position.set(0.20, 0, 0);
+                calL.add(armL, jawL);
+                const calR = new THREE.Group(); calR.position.set(0.62, 0.68, 0);
+                const armR = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.05, 0.06), M.brass);
+                const jawR = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.24, 0.06), M.p2); jawR.position.set(-0.20, 0, 0);
+                calR.add(armR, jawR);
+
+                // Atril de registro descriptivo con pergamino a la derecha-frente
+                const easel = new THREE.Group(); easel.position.set(0.96, 0.36, 0.32); easel.rotation.set(-0.26, -0.45, 0);
+                easel.add(new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.72, 0.05), M.wood));
+                const sheet = new THREE.Mesh(new THREE.PlaneGeometry(0.48, 0.62), M.diag); sheet.position.z = 0.03; easel.add(sheet);
+
+                g.add(turntable, bustGrp, calL, calR, easel);
                 updateFn = (t) => {
-                    ring.position.y = 0.58 + Math.sin(t * freq + phase) * 0.48;
-                    attrs.forEach((a) => { a.m.scale.x = 0.74 + (0.5 + 0.5 * Math.sin(t * 2.2 + a.ph)) * 0.48; });
+                    bustGrp.rotation.y = t * 0.75 * freq;
+                    const sweepY = 0.56 + Math.sin(t * 1.5 + phase) * 0.34;
+                    const pinch = 0.54 + Math.cos(t * 1.5 + phase) * 0.14;
+                    calL.position.set(-pinch, sweepY, 0);
+                    calR.position.set(pinch, sweepY, 0);
                 };
                 break;
             }
 
             case 'cadena_causal': {
-                const a1 = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.36, 0.36), M.p1); a1.position.set(-0.98, 0.74, 0);
-                const a2 = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.36, 0.36), M.p2); a2.position.set(-0.98, 0.24, 0);
-                const rot = new THREE.Group(); rot.position.set(0, 0.48, 0);
-                rot.add(new THREE.Mesh(new THREE.CylinderGeometry(0.30, 0.30, 0.82, 22), M.brass));
-                const rRing = new THREE.Mesh(new THREE.TorusGeometry(0.38, 0.03, 10, 28), M.steel); rRing.rotation.x = Math.PI / 2; rot.add(rRing);
-                const arr = new THREE.Mesh(new THREE.ConeGeometry(0.15, 0.36, 6), M.p3); arr.rotation.z = -Math.PI / 2; arr.position.set(0.58, 0.48, 0);
-                const ef = new THREE.Mesh(new THREE.OctahedronGeometry(0.34, 0), M.p3); ef.position.set(1.08, 0.52, 0);
-                g.add(a1, a2, rot, arr, ef);
+                // CADENA REAL CAUSA -> EFECTO: 5 Fichas de Dominó de Marfil/Latón cayendo en secuencia -> Interruptor de palanca -> Foco Edison de cristal encendiéndose!
+                const ivoryMat = new THREE.MeshStandardMaterial({ color: 0xfaf3e0, roughness: 0.32, metalness: 0.06 });
+                const darkPip = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.5 });
+                const domTrack = new THREE.Mesh(new THREE.BoxGeometry(2.55, 0.06, 0.56), M.wood);
+                domTrack.position.set(-0.18, 0.03, 0);
+                g.add(domTrack);
+
+                const dominoes = [];
+                for (let d = 0; d < 5; d++) {
+                    const piv = new THREE.Group();
+                    piv.position.set(-1.18 + d * 0.34, 0.06, 0); // Pivote físico en la base de cada ficha
+                    const tile = new THREE.Mesh(new THREE.BoxGeometry(0.085, 0.56, 0.30), ivoryMat);
+                    tile.position.y = 0.28;
+                    const divBar = new THREE.Mesh(new THREE.BoxGeometry(0.095, 0.02, 0.26), M.brass);
+                    divBar.position.y = 0.28;
+                    // Puntos grabados en cada cara del dominó
+                    const pipTop = new THREE.Mesh(new THREE.CylinderGeometry(0.028, 0.028, 0.095, 12), darkPip);
+                    pipTop.rotation.z = Math.PI / 2; pipTop.position.set(0, 0.42, 0);
+                    const pipBot1 = pipTop.clone(); pipBot1.position.set(0, 0.16, -0.06);
+                    const pipBot2 = pipTop.clone(); pipBot2.position.set(0, 0.16, 0.06);
+                    piv.add(tile, divBar, pipTop, pipBot1, pipBot2);
+                    g.add(piv);
+                    dominoes.push(piv);
+                }
+
+                // Interruptor mecánico de palanca de latón sobre base de porcelana
+                const swBase = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.08, 0.36), ivoryMat);
+                swBase.position.set(0.48, 0.10, 0);
+                const leverPiv = new THREE.Group(); leverPiv.position.set(0.48, 0.14, 0);
+                const leverArm = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.026, 0.36, 12), M.brass);
+                leverArm.position.y = 0.18;
+                const leverKnob = new THREE.Mesh(new THREE.SphereGeometry(0.055, 14, 14), M.p1);
+                leverKnob.position.y = 0.36;
+                leverPiv.add(leverArm, leverKnob);
+                g.add(swBase, leverPiv);
+
+                // Cable de cobre conectando el interruptor al foco Edison
+                const wireCurve = new THREE.CatmullRomCurve3([
+                    new THREE.Vector3(0.60, 0.10, 0.08),
+                    new THREE.Vector3(0.84, 0.16, 0.14),
+                    new THREE.Vector3(1.06, 0.12, 0.04)
+                ]);
+                g.add(new THREE.Mesh(new THREE.TubeGeometry(wireCurve, 16, 0.018, 8, false), M.brass));
+
+                // Foco Edison esculpido (zócalo de porcelana + rosca de latón + bulbo de vidrio LatheGeometry + filamento brillante + halo)
+                const lampGrp = new THREE.Group(); lampGrp.position.set(1.14, 0.06, 0);
+                const socket = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.26, 0.12, 24), ivoryMat); socket.position.y = 0.06;
+                const screwBase = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 0.18, 22), M.brass); screwBase.position.y = 0.20;
+                const bulbPts = [
+                    new THREE.Vector2(0.13, 0.28), new THREE.Vector2(0.15, 0.40),
+                    new THREE.Vector2(0.30, 0.62), new THREE.Vector2(0.30, 0.84),
+                    new THREE.Vector2(0.18, 1.00), new THREE.Vector2(0.0, 1.05)
+                ];
+                const bulbGlass = new THREE.Mesh(new THREE.LatheGeometry(bulbPts, 28), M.glass);
+                const filMat = new THREE.MeshStandardMaterial({ color: 0xffd166, emissive: 0xffb703, emissiveIntensity: 0.4, roughness: 0.2 });
+                const filament = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.022, 10, 22), filMat);
+                filament.position.y = 0.68;
+                const bulbLight = new THREE.PointLight(0xffcf56, 0.2, 4.5);
+                bulbLight.position.y = 0.72;
+                const bulbHalo = new THREE.Sprite(new THREE.SpriteMaterial({
+                    map: tex.createSoftGlowTexture('#fff2b2', 'rgba(255,190,40,0)'),
+                    blending: THREE.AdditiveBlending, transparent: true, opacity: 0.15, depthWrite: false
+                }));
+                bulbHalo.position.y = 0.72; bulbHalo.scale.set(0.95, 0.95, 1);
+                lampGrp.add(socket, screwBase, bulbGlass, filament, bulbLight, bulbHalo);
+                g.add(lampGrp);
+
+                // Animación física secuencial: las 5 fichas caen en cadena (0..0.55), golpean la palanca (0.55..0.65), encienden el foco (0.60..0.88) y se reincorporan (0.88..1.0)
                 updateFn = (t) => {
-                    a1.position.x = -0.98 + Math.sin(t * freq + phase) * 0.12;
-                    a2.position.x = -0.98 + Math.sin(t * freq + phase + 1.0) * 0.12;
-                    rot.rotation.y = t * 1.4;
-                    arr.position.x = 0.58 + Math.sin(t * 2.4) * 0.10;
-                    ef.rotation.y = -t * 1.2; ef.scale.setScalar(0.92 + Math.sin(t * 2.2) * 0.12);
+                    const cyc = (t * 0.24 * freq) % 1.0;
+                    dominoes.forEach((dom, i) => {
+                        const start = i * 0.095;
+                        const resetStart = 0.86;
+                        let fall = 0;
+                        if (cyc >= start && cyc < resetStart) {
+                            fall = Math.min(1, (cyc - start) / 0.11);
+                        } else if (cyc >= resetStart) {
+                            fall = Math.max(0, 1 - (cyc - resetStart) / 0.14);
+                        }
+                        const maxTilt = i === 4 ? -1.18 : -1.04;
+                        dom.rotation.z = fall * maxTilt;
+                    });
+                    // Palanca activándose cuando cae la 5ta ficha
+                    let sw = 0;
+                    if (cyc >= 0.46 && cyc < 0.86) sw = Math.min(1, (cyc - 0.46) / 0.10);
+                    else if (cyc >= 0.86) sw = Math.max(0, 1 - (cyc - 0.86) / 0.14);
+                    leverPiv.rotation.z = 0.45 - sw * 1.15;
+                    // Foco Edison encendiéndose con brillo cálido al cerrar el interruptor
+                    const lit = sw > 0.5 ? Math.min(1, (sw - 0.5) * 2) : 0;
+                    filMat.emissiveIntensity = 0.25 + lit * 2.8;
+                    bulbLight.intensity = 0.15 + lit * 2.4;
+                    bulbHalo.material.opacity = 0.08 + lit * 0.82;
+                    bulbHalo.scale.setScalar(0.70 + lit * 0.55);
                 };
                 break;
             }
