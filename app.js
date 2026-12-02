@@ -6,20 +6,30 @@ document.addEventListener("DOMContentLoaded", () => {
     const finishedMsg = document.getElementById('finished-msg');
 
     // Combina múltiples archivos .mind (formato MsgPack v2 de MindAR) en un solo Blob multi-target
-    // para que la cámara detecte cualquier diapositiva registrada en diapositivas.json.
+    // devolviendo { url, listaValida } para garantizar alineación estricta 1-a-1 entre targetIndex y dataList.
     async function construirUrlMindMultiTarget(listaDiapositivas) {
+        if (!Array.isArray(listaDiapositivas) || listaDiapositivas.length === 0) {
+            return { url: '', listaValida: [] };
+        }
         if (listaDiapositivas.length === 1) {
-            return listaDiapositivas[0].mindFile + '?t=' + Date.now();
+            return {
+                url: listaDiapositivas[0].mindFile + '?t=' + Date.now(),
+                listaValida: [listaDiapositivas[0]]
+            };
         }
 
         const payloadChunks = [];
+        const listaValida = [];
         let totalTargets = 0;
 
         for (const item of listaDiapositivas) {
-            if (!item.mindFile) continue;
+            if (!item || !item.mindFile) continue;
             try {
-                const res = await fetch(item.mindFile + '?t=' + Date.now());
-                if (!res.ok) continue;
+                const res = await fetch(item.mindFile + '?t=' + Date.now(), { cache: 'no-store' });
+                if (!res.ok) {
+                    console.warn("Omitiendo target por error HTTP al cargar .mind:", item.mindFile, res.status);
+                    continue;
+                }
                 const arrayBuf = await res.arrayBuffer();
                 const bytes = new Uint8Array(arrayBuf);
 
@@ -44,10 +54,16 @@ document.addEventListener("DOMContentLoaded", () => {
                         offset = 16;
                     }
 
-                    if (countInFile > 0) {
+                    // Aceptar archivos válidos de 1 target para mantener correspondencia exacta 1-a-1 con targetIndex
+                    if (countInFile === 1) {
                         payloadChunks.push(bytes.subarray(offset));
-                        totalTargets += countInFile;
+                        listaValida.push(item);
+                        totalTargets += 1;
+                    } else {
+                        console.warn("Omitiendo .mind con cantidad inesperada de targets:", item.mindFile, countInFile);
                     }
+                } else {
+                    console.warn("Omitiendo .mind con cabecera inválida:", item.mindFile);
                 }
             } catch (e) {
                 console.warn("No se pudo cargar el archivo .mind:", item.mindFile, e);
@@ -55,7 +71,10 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         if (totalTargets === 0 || payloadChunks.length === 0) {
-            return listaDiapositivas[0].mindFile + '?t=' + Date.now();
+            return {
+                url: listaDiapositivas[0].mindFile + '?t=' + Date.now(),
+                listaValida: [listaDiapositivas[0]]
+            };
         }
 
         // Construir cabecera MsgPack para totalTargets elementos en dataList
@@ -69,7 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const combinedParts = [new Uint8Array(baseHeader), arrayHeaderBytes, ...payloadChunks];
         const blob = new Blob(combinedParts, { type: 'application/octet-stream' });
-        return URL.createObjectURL(blob);
+        return { url: URL.createObjectURL(blob), listaValida };
     }
 
     let firmaCatalogoActual = '';
@@ -330,7 +349,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         } catch (errStart) {
                             console.error("Error al iniciar MindAR:", errStart);
                         }
-                    }, 90);
+                    }, 150);
                 }
             } catch (e) {
                 console.error("Error configurando MindAR:", e);
@@ -379,18 +398,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            if (scannerText && esActualizacionEnVivo) {
-                scannerText.innerHTML = `
-                    <h2>📷 Escanea la Diapositiva</h2>
-                    <p>Catálogo actualizado (${lista.length} diapositiva(s) activas)</p>
-                `;
-            }
-
-            aplicarEntidadesTargetEnEscena(lista);
-
+            let listaActiva = lista;
             if (cambiaronTargetsMind) {
                 const prevBlobUrl = urlBlobMindActual;
-                const targetUrl = await construirUrlMindMultiTarget(lista);
+                const { url: targetUrl, listaValida } = await construirUrlMindMultiTarget(lista);
+                listaActiva = (Array.isArray(listaValida) && listaValida.length > 0) ? listaValida : lista;
+                aplicarEntidadesTargetEnEscena(listaActiva);
                 urlBlobMindActual = targetUrl;
                 iniciarMindARConTarget(targetUrl, esActualizacionEnVivo);
                 if (prevBlobUrl && prevBlobUrl.startsWith('blob:')) {
@@ -398,9 +411,18 @@ document.addEventListener("DOMContentLoaded", () => {
                         try { URL.revokeObjectURL(prevBlobUrl); } catch (e) {}
                     }, 1500);
                 }
+            } else {
+                aplicarEntidadesTargetEnEscena(listaActiva);
             }
 
-            console.log(`Animaciones 3D sincronizadas (${lista.length} diapositiva(s))`);
+            if (scannerText && esActualizacionEnVivo) {
+                scannerText.innerHTML = `
+                    <h2>📷 Escanea la Diapositiva</h2>
+                    <p>Catálogo actualizado (${listaActiva.length} diapositiva(s) activas)</p>
+                `;
+            }
+
+            console.log(`Animaciones 3D sincronizadas (${listaActiva.length} diapositiva(s))`);
         } catch (err) {
             console.error("Error sincronizando diapositivas.json:", err);
         } finally {
