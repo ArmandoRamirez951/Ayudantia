@@ -13555,6 +13555,298 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 2:03 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796249078636",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 24",
+      "codigoAnimacion": "<a-entity id=\"arq_4_observatorio_20575\" data-anim-signature=\"arq_4_observatorio|procesos_secuencias|ejes_opuestos_alternados|diamante_orbital|easeInOutQuad|pal_purpura_neon|hero_escalera_etapas|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"tecnologia__puente_ingenieria_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_4077\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__puente_ingenieria_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJUYWxsZXIgUHLDg8KhY3RpY286IFBsYW50ZWFtaWVudG8gRXN0cnVjdHVyYWRvOiBQYXNvMSBSZWRhY3RhciBlbCBlbnRvIHByYWRvIGRlIG9jcmVuYW1vIHkgcHJvIGRlIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicHVlbnRlX2luZ2VuaWVyaWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3B1ZW50ZV9pbmR1c3RyaWFsX3JpZWxlcyIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJwdWVudGVfaW5nZW5pZXJpYV9wYnIiLCAiYW5pbWFjaW9uIjogImJhcnJpZG9fbGFzZXIiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcHVlbnRlX2luZHVzdHJpYWxfcmllbGVzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImluY2xpbmFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogInB1ZW50ZV9hcnF1aXRlY3Rvbmljb19lc3RydWN0dXJhIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjM4LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuODZ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzk3NzAxMyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTc5NzY2fSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDF9\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 12 línea(s):\r\n     [1] \"Taller Práctico: Planteamiento Estructurado\"\r\n     [2] \"Paso1\"\r\n     [3] \"Redactar el ento prado de ocrenamo y pro de\"\r\n     [4] \"Dinámica de sesión oan homes\"\r\n     [5] \"Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+\"\r\n     [6] \"Unidad |, desarrollar los componentes Paso2\"\r\n     [7] \"estructurales del planteamiento. Elaborar a Pregunta Principal ie ¡nvesigacón (Clara y especfica)\"\r\n     [8] \"Paso3\"\r\n     [9] \"formato académico que incluya los pasos de la eun\"\r\n     [10] \"derecha\"\r\n     [11] \"Paso4\"\r\n     [12] \"tencia Soil\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Taller Práctico: Planteamiento Estructurado\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 24\")\r\n   • Área / Clasificación disciplinar: Sistemas de Información, Arquitectura de Software y Tecnología\r\n   • Síntesis temática: La diapositiva aborda el tema \"Taller Práctico: Planteamiento Estructurado\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Taller Práctico: Planteamiento Estructurado Paso1 Redactar el ento prado de ocrenamo y pro de\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Taller • Practico • Planteamiento • Estructurado • Paso1 • Redactar\r\n   1. Taller Práctico: Planteamiento Estructurado\r\n   2. Paso1\r\n   3. Redactar el ento prado de ocrenamo y pro de\r\n   4. Dinámica de sesión oan homes\r\n   5. Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+\r\n   6. Unidad |, desarrollar los componentes Paso2\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"\r\n   • Modelo 3D principal seleccionado: Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos (Taller)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 10527)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (60%), Azul Marino Institucional (32%), Verde Neón / Menta (3%), Azul Celeste / Cian (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 12 línea(s):\r\n     [1] \"Taller Práctico: Planteamiento Estructurado\"\r\n     [2] \"Paso1\"\r\n     [3] \"Redactar el ento prado de ocrenamo y pro de\"\r\n     [4] \"Dinámica de sesión oan homes\"\r\n     [5] \"Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+\"\r\n     [6] \"Unidad |, desarrollar los componentes Paso2\"\r\n     [7] \"estructurales del planteamiento. Elaborar a Pregunta Principal ie ¡nvesigacón (Clara y especfica)\"\r\n     [8] \"Paso3\"\r\n     [9] \"formato académico que incluya los pasos de la eun\"\r\n     [10] \"derecha\"\r\n     [11] \"Paso4\"\r\n     [12] \"tencia Soil\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Taller Práctico: Planteamiento Estructurado\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 24\")\r\n   • Área / Clasificación disciplinar: Sistemas de Información, Arquitectura de Software y Tecnología\r\n   • Síntesis temática: La diapositiva aborda el tema \"Taller Práctico: Planteamiento Estructurado\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Taller Práctico: Planteamiento Estructurado Paso1 Redactar el ento prado de ocrenamo y pro de\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Taller • Practico • Planteamiento • Estructurado • Paso1 • Redactar\r\n   1. Taller Práctico: Planteamiento Estructurado\r\n   2. Paso1\r\n   3. Redactar el ento prado de ocrenamo y pro de\r\n   4. Dinámica de sesión oan homes\r\n   5. Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+\r\n   6. Unidad |, desarrollar los componentes Paso2\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"\r\n   • Modelo 3D principal seleccionado: Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos (Taller)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 10527)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (60%), Azul Marino Institucional (32%), Verde Neón / Menta (3%), Azul Celeste / Cian (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "puente_ingenieria_pbr",
+          "base_tipo": "base_puente_industrial_rieles",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "puente_ingenieria_pbr",
+            "animacion": "barrido_laser",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_puente_industrial_rieles",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "puente_arquitectonico_estructura",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.38,
+                "amplitud": 0.04,
+                "fase": 1.86
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_977013",
+            "escenografia_cinetica": "anillos_giroscopio",
+            "acabado_material": "oro_veneciano_caoba",
+            "es_actualizacion": false,
+            "semilla_creativa": 179766
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.8,
+            0.902,
+            1.029,
+            1.165
+          ],
+          "barCenterY": [
+            -0.12,
+            -0.069,
+            -0.006,
+            0.063
+          ],
+          "trendAngleDeg": 14.242,
+          "trendLength": 1.726,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 937,
+          "sweepDurMs": 1676,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 17,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.687 5.400 5.453",
+            "rimPos": "-2.546 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de",
+        "targetIndex": 46,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 12 línea(s):\n[1] \"Taller Práctico: Planteamiento Estructurado\"\n[2] \"Paso1\"\n[3] \"Redactar el ento prado de ocrenamo y pro de\"\n[4] \"Dinámica de sesión oan homes\"\n[5] \"Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+\"\n[6] \"Unidad |, desarrollar los componentes Paso2\"\n[7] \"estructurales del planteamiento. Elaborar a Pregunta Principal ie ¡nvesigacón (Clara y especfica)\"\n[8] \"Paso3\"\n[9] \"formato académico que incluya los pasos de la eun\"\n[10] \"derecha\"\n[11] \"Paso4\"\n[12] \"tencia Soil\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Taller Práctico: Planteamiento Estructurado\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 24\")\n• Área / Clasificación disciplinar: Sistemas de Información, Arquitectura de Software y Tecnología\n• Síntesis temática: La diapositiva aborda el tema \"Taller Práctico: Planteamiento Estructurado\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Taller Práctico: Planteamiento Estructurado Paso1 Redactar el ento prado de ocrenamo y pro de\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Taller • Practico • Planteamiento • Estructurado • Paso1 • Redactar\n1. Taller Práctico: Planteamiento Estructurado\n2. Paso1\n3. Redactar el ento prado de ocrenamo y pro de\n4. Dinámica de sesión oan homes\n5. Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+\n6. Unidad |, desarrollar los componentes Paso2\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"\n• Modelo 3D principal seleccionado: Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos (Taller)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 734 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 10527)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (60%), Azul Marino Institucional (32%), Verde Neón / Menta (3%), Azul Celeste / Cian (2%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [2] \"Paso1\", [8] \"Paso3\", [10] \"derecha\", [11] \"Paso4\". Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"; • Total de líneas de texto leídas en la imagen: 12 línea(s):; [1] \"Taller Práctico: Planteamiento Estructurado\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Redactar el ento prado de ocrenamo y pro de\"",
+          "Explicaci�n central: [4] \"Dinámica de sesión oan homes\"",
+          "Explicaci�n central: [5] \"Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+\"",
+          "Explicaci�n central: [6] \"Unidad |, desarrollar los componentes Paso2\"",
+          "Explicaci�n central: [7] \"estructurales del planteamiento. Elaborar a Pregunta Principal ie ¡nvesigacón (Clara y especfica)\"",
+          "Explicaci�n central: [9] \"formato académico que incluya los pasos de la eun\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 3. Redactar el ento prado de ocrenamo y pro de",
+          "Explicaci�n central: 4. Dinámica de sesión oan homes",
+          "Explicaci�n central: 5. Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+",
+          "Explicaci�n central: 6. Unidad |, desarrollar los componentes Paso2",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"",
+          "• Total de líneas de texto leídas en la imagen: 12 línea(s):",
+          "[1] \"Taller Práctico: Planteamiento Estructurado\"",
+          "• Título / Tema central detectado: \"Taller Práctico: Planteamiento Estructurado\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 24\")",
+          "• Área / Clasificación disciplinar: Sistemas de Información, Arquitectura de Software y Tecnología",
+          "• Síntesis temática: La diapositiva aborda el tema \"Taller Práctico: Planteamiento Estructurado\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Taller Práctico: Planteamiento Estructurado Paso1 Redactar el ento prado de ocrenamo y pro de",
+          "• Conceptos nucleares identificados en el texto: Taller • Practico • Planteamiento • Estructurado • Paso1 • Redactar",
+          "1. Taller Práctico: Planteamiento Estructurado",
+          "• Base única de generación: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"",
+          "• Modelo 3D principal seleccionado: Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos (Taller)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 734 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 10527)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (60%), Azul Marino Institucional (32%), Verde Neón / Menta (3%), Azul Celeste / Cian (2%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [2] \"Paso1\"",
+          "Secci�n / Eje tem�tico: [8] \"Paso3\"",
+          "Secci�n / Eje tem�tico: [10] \"derecha\"",
+          "Secci�n / Eje tem�tico: [11] \"Paso4\"",
+          "Secci�n / Eje tem�tico: [12] \"tencia Soil\"",
+          "Secci�n / Eje tem�tico: 2. Paso1"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de\"",
+          "• Total de líneas de texto leídas en la imagen: 12 línea(s):",
+          "[1] \"Taller Práctico: Planteamiento Estructurado\"",
+          "• Título / Tema central detectado: \"Taller Práctico: Planteamiento Estructurado\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 24\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Redactar el ento prado de ocrenamo y pro de\"",
+          "Explicaci�n central: [4] \"Dinámica de sesión oan homes\"",
+          "Explicaci�n central: [5] \"Con base en el problema seleccionado en la ]]]]]]]\"Tt,EET?.+\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Taller",
+          "Ctico",
+          "Planteamiento",
+          "Estructurado"
+        ],
+        "cifrasDetectadas": [
+          "47%",
+          "59%",
+          "74%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          47,
+          59,
+          74,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de",
+          "heroObject": {
+            "id": "tecnologia__puente_ingenieria_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: puente_ingenieria_pbr)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "�ndice Modular de Temario y Bases Epistemol�gicas",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_reloj_ciclo_circular",
+              "nombre": "Dial Din�mico de Ciclo y Fases Continuas",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Taller Práctico: Planteamiento Estructurado: Paso1 Redactar el ento prado de ocrenamo y pro de",
+            "sustantivosClave": [
+              "Taller",
+              "Ctico",
+              "Planteamiento",
+              "Estructurado"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura",
+              "red"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: puente_ingenieria_pbr)",
+        "elementoVisualId": "tecnologia__puente_ingenieria_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: puente_ingenieria_pbr)",
+        "secundariosIds": [
+          "mod_indice_temario_escalonado",
+          "mod_brujula_ruta_temario",
+          "mod_reloj_ciclo_circular"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (�ndice Modular de Temario y Bases Epistemol�gicas, Br�jula Se�alizadora de Temario y Enfoques, Dial Din�mico de Ciclo y Fases Continuas)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "P�rpura Cibern�tico & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_4_observatorio|procesos_secuencias|ejes_opuestos_alternados|diamante_orbital|easeInOutQuad|pal_purpura_neon|hero_escalera_etapas|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_4077\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__puente_ingenieria_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJUYWxsZXIgUHLDg8KhY3RpY286IFBsYW50ZWFtaWVudG8gRXN0cnVjdHVyYWRvOiBQYXNvMSBSZWRhY3RhciBlbCBlbnRvIHByYWRvIGRlIG9jcmVuYW1vIHkgcHJvIGRlIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicHVlbnRlX2luZ2VuaWVyaWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3B1ZW50ZV9pbmR1c3RyaWFsX3JpZWxlcyIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJwdWVudGVfaW5nZW5pZXJpYV9wYnIiLCAiYW5pbWFjaW9uIjogImJhcnJpZG9fbGFzZXIiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcHVlbnRlX2luZHVzdHJpYWxfcmllbGVzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImluY2xpbmFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogInB1ZW50ZV9hcnF1aXRlY3Rvbmljb19lc3RydWN0dXJhIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjM4LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuODZ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzk3NzAxMyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTc5NzY2fSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDF9\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_24.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_24.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 2:04 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 2:04 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

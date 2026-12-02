@@ -405,6 +405,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796249003329",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 23",
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_arbol_taxonomico_metodos",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -1187,5 +1202,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal",
     "timestamp": 1796248995
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 24",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 24",
+    "targetIndex": 46,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_escalera_etapas",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|procesos_secuencias|ejes_opuestos_alternados|diamante_orbital|easeInOutQuad|pal_purpura_neon|hero_escalera_etapas|solo_idea_principal",
+    "timestamp": 1796249065
   }
 ]
