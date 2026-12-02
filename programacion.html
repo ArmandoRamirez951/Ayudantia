@@ -482,6 +482,88 @@
             border-color: var(--uabc-green);
         }
 
+        .anim-card.reorderable {
+            position: relative;
+        }
+
+        .anim-card.dragging {
+            opacity: 0.45;
+            transform: scale(0.97);
+            border: 2px dashed var(--uabc-blue);
+            cursor: grabbing;
+        }
+
+        .anim-card.drag-over {
+            border: 2px dashed var(--uabc-green);
+            box-shadow: 0 0 0 4px rgba(0, 114, 63, 0.22), var(--shadow-md);
+            transform: scale(1.02);
+        }
+
+        .card-reorder-bar {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            right: 8px;
+            z-index: 4;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            pointer-events: none;
+        }
+
+        .card-drag-handle {
+            pointer-events: auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(9, 36, 104, 0.86);
+            color: #ffffff;
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 4px 9px;
+            border-radius: 999px;
+            cursor: grab;
+            user-select: none;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+        }
+
+        .card-drag-handle:active {
+            cursor: grabbing;
+        }
+
+        .card-move-controls {
+            pointer-events: auto;
+            display: inline-flex;
+            gap: 4px;
+        }
+
+        .card-move-btn {
+            border: none;
+            background: rgba(9, 36, 104, 0.86);
+            color: #ffffff;
+            width: 26px;
+            height: 26px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+            transition: background 0.15s ease, transform 0.15s ease;
+        }
+
+        .card-move-btn:hover:not(:disabled) {
+            background: var(--uabc-green);
+            transform: scale(1.08);
+        }
+
+        .card-move-btn:disabled {
+            opacity: 0.35;
+            cursor: default;
+        }
+
         .card-img-container {
             width: 100%;
             height: 175px;
@@ -3086,7 +3168,8 @@
                 return creador === usuarioActual;
             });
 
-            listaMostrar.forEach(item => {
+            const puedeOrdenar = modoVistaCatalogo === 'mis';
+            listaMostrar.forEach((item, idxCard) => {
                 const creadoPor = item.creadoPor || 'Administrador General (@admin)';
                 const actualizadoPor = item.actualizadoPor || creadoPor;
                 const fechaMostrada = item.fechaActualizacion || item.fechaCreacion || '10/11/2026';
@@ -3108,14 +3191,27 @@
                        </div>`
                     : '';
 
+                const barraOrdenHtml = puedeOrdenar
+                    ? `<div class="card-reorder-bar">
+                           <span class="card-drag-handle" title="Arrastra esta diapositiva para cambiar su orden">⋮⋮ #${idxCard + 1}</span>
+                           <div class="card-move-controls">
+                               <button type="button" class="card-move-btn" title="Mover antes" ${idxCard === 0 ? 'disabled' : ''} onclick="event.stopPropagation(); moverDiapositivaPorPaso('${idSafe}', -1)">◀</button>
+                               <button type="button" class="card-move-btn" title="Mover después" ${idxCard === listaMostrar.length - 1 ? 'disabled' : ''} onclick="event.stopPropagation(); moverDiapositivaPorPaso('${idSafe}', 1)">▶</button>
+                           </div>
+                       </div>`
+                    : '';
+
                 grid.innerHTML += `
-                <div class="anim-card"
+                <div class="anim-card${puedeOrdenar ? ' reorderable' : ''}"
+                     data-id="${idSafe}"
                      data-diapositiva="${diapSafe}"
                      data-presentacion="${presSafe}"
                      data-autor="${escaparHTML(creadoPor + ' ' + actualizadoPor)}"
-                     onclick="abrirDetalle('${idSafe}')">
+                     ${puedeOrdenar ? 'draggable="true"' : ''}
+                     onclick="abrirDetalleSiNoArrastro('${idSafe}')">
+                    ${barraOrdenHtml}
                     <div class="card-img-container">
-                        <img src="${fotoSafe}" alt="${diapSafe}">
+                        <img src="${fotoSafe}" alt="${diapSafe}" draggable="false">
                     </div>
                     <div class="card-body">
                         <div class="card-subtitle">${presSafe}</div>
@@ -3125,9 +3221,116 @@
                 </div>`;
             });
 
+            if (puedeOrdenar) {
+                activarArrastreTarjetasMisAnimaciones();
+            }
+
             const inputBusqueda = document.getElementById('smart-search-input');
             if (inputBusqueda && inputBusqueda.value.trim() !== '') {
                 filtrarTarjetasCatalogo(inputBusqueda.value);
+            }
+        }
+
+        let draggedCardId = null;
+        let recienArrastrado = false;
+
+        function abrirDetalleSiNoArrastro(id) {
+            if (recienArrastrado) return;
+            abrirDetalle(id);
+        }
+
+        function activarArrastreTarjetasMisAnimaciones() {
+            const tarjetas = document.querySelectorAll('#grid-view .anim-card.reorderable');
+            tarjetas.forEach(card => {
+                card.addEventListener('dragstart', (e) => {
+                    draggedCardId = card.getAttribute('data-id');
+                    recienArrastrado = true;
+                    card.classList.add('dragging');
+                    if (e.dataTransfer) {
+                        e.dataTransfer.effectAllowed = 'move';
+                        e.dataTransfer.setData('text/plain', draggedCardId || '');
+                    }
+                });
+
+                card.addEventListener('dragover', (e) => {
+                    e.preventDefault();
+                    if (e.dataTransfer) e.dataTransfer.dropEffect = 'move';
+                    const targetId = card.getAttribute('data-id');
+                    if (draggedCardId && targetId && targetId !== draggedCardId) {
+                        card.classList.add('drag-over');
+                    }
+                });
+
+                card.addEventListener('dragleave', () => {
+                    card.classList.remove('drag-over');
+                });
+
+                card.addEventListener('drop', async (e) => {
+                    e.preventDefault();
+                    card.classList.remove('drag-over');
+                    const targetId = card.getAttribute('data-id');
+                    const sourceId = draggedCardId || (e.dataTransfer ? e.dataTransfer.getData('text/plain') : '');
+                    if (sourceId && targetId && sourceId !== targetId) {
+                        await reordenarDiapositivasMisAnimaciones(sourceId, targetId);
+                    }
+                });
+
+                card.addEventListener('dragend', () => {
+                    card.classList.remove('dragging');
+                    document.querySelectorAll('#grid-view .anim-card.drag-over').forEach(c => c.classList.remove('drag-over'));
+                    draggedCardId = null;
+                    setTimeout(() => { recienArrastrado = false; }, 120);
+                });
+            });
+        }
+
+        async function moverDiapositivaPorPaso(id, delta) {
+            const sesion = obtenerSesionActual();
+            const usuarioActual = sesion ? (sesion.usuario || 'admin').toLowerCase() : 'admin';
+            const misSlides = dbData.filter(item => String(item.usuarioCreador || 'admin').toLowerCase() === usuarioActual);
+            const posActual = misSlides.findIndex(item => String(item.id) === String(id));
+            const posDestino = posActual + delta;
+            if (posActual === -1 || posDestino < 0 || posDestino >= misSlides.length) return;
+            await reordenarDiapositivasMisAnimaciones(String(id), String(misSlides[posDestino].id));
+        }
+
+        async function reordenarDiapositivasMisAnimaciones(sourceId, targetId) {
+            const sesion = obtenerSesionActual();
+            const usuarioActual = sesion ? (sesion.usuario || 'admin').toLowerCase() : 'admin';
+            const indicesMios = [];
+            const itemsMios = [];
+
+            dbData.forEach((item, idx) => {
+                if (String(item.usuarioCreador || 'admin').toLowerCase() === usuarioActual) {
+                    indicesMios.push(idx);
+                    itemsMios.push(item);
+                }
+            });
+
+            const fromIdx = itemsMios.findIndex(item => String(item.id) === String(sourceId));
+            const toIdx = itemsMios.findIndex(item => String(item.id) === String(targetId));
+            if (fromIdx === -1 || toIdx === -1 || fromIdx === toIdx) return;
+
+            const [movida] = itemsMios.splice(fromIdx, 1);
+            itemsMios.splice(toIdx, 0, movida);
+
+            indicesMios.forEach((slotIdx, i) => {
+                dbData[slotIdx] = itemsMios[i];
+            });
+
+            renderGrid();
+
+            try {
+                const resp = await fetch('/api/reorder-animaciones', {
+                    method: 'POST',
+                    headers: construirHeadersAuth({ 'Content-Type': 'application/json' }),
+                    body: JSON.stringify({ ordenIds: itemsMios.map(item => String(item.id)) })
+                });
+                if (resp.ok) {
+                    notificarActualizacionCatalogoACamara();
+                }
+            } catch (err) {
+                console.error('Error guardando el orden de diapositivas:', err);
             }
         }
 
