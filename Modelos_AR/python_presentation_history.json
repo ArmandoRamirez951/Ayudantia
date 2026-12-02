@@ -315,6 +315,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796248401374",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 17",
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_celda_manufactura_robotica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_celda_manufactura_robotica|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -1001,5 +1016,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_celda_manufactura_robotica|solo_idea_principal",
     "timestamp": 1796248392
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 18",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 18",
+    "targetIndex": 40,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_triada_enfoques_3d",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|linear|pal_purpura_neon|hero_triada_enfoques_3d|solo_idea_principal",
+    "timestamp": 1796248530
   }
 ]

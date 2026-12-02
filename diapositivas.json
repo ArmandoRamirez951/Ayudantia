@@ -11845,6 +11845,296 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 1:53 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796248538437",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 18",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_59649\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|linear|pal_purpura_neon|hero_triada_enfoques_3d|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__timon_innovacion_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_5643\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__timon_innovacion_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGdW5jacODwrNuIGRlIGxhcyBQcmVndW50YXM6IEVsIE1vdG9yIGRlbCBFc3R1ZGlvIExhcyBwcmVndW50YXMgZGUgaW52ZXN0aWdhY2nDg8KzbiBzb24gbGFzIGludGVycm9nYW50ZXMiLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJ0aW1vbl9pbm5vdmFjaW9uX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9vYnNlcnZhdG9yaW9fZG9tbyIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJ0aW1vbl9pbm5vdmFjaW9uX3BiciIsICJhbmltYWNpb24iOiAiYmFycmlkb19sYXNlciIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9vYnNlcnZhdG9yaW9fZG9tbyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJpbmNsaW5hY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJicnVqdWxhX25hdmVnYWNpb25faW5ub3ZhY2lvbiIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS4yNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ180MzQ2MDEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm11c2VvX3ZpdHJpbmFfYWJpZXJ0YSIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYnJlX2luZHVzdHJpYWxfYWNlcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDYzNzM1NH0sICJwYWxldGFfdmlzdWFsIjogWyIjYTRkOGVhIiwgIiMwYjEwMzMiLCAiIzFhMWI1OCJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Función de las Preguntas\"\r\n     [2] \"El Motor del Estudio\"\r\n     [3] \"Las preguntas de investigación son las interrogantes\"\r\n     [4] \"fundamentales que el estudio pretende responder.\"\r\n     [5] \"Representan el qué de la investigación\"\r\n     [6] \"Ventajas de formular preguntas:\"\r\n     [7] \"= Proporcionan un marco directo y sin rodeos del\"\r\n     [8] \"problema. b\"\r\n     [9] \"Ayudan a organizar la literatura y la metodología\"\r\n     [10] \"m Establecen los límites temporales y espaciales del\"\r\n     [11] \"estudio (bounds).\"\r\n     [12] \"® Una pregunta principal se relaciona directamente con\"\r\n     [13] \"el Objetivo General.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Función de las Preguntas\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Función de las Preguntas\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Función de las Preguntas El Motor del Estudio Las preguntas de investigación son las interrogantes\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Funcion • Preguntas • Motor • Estudio • Investigacion • Interrogantes\r\n   1. Función de las Preguntas\r\n   2. El Motor del Estudio\r\n   3. Las preguntas de investigación son las interrogantes\r\n   4. fundamentales que el estudio pretende responder.\r\n   5. Representan el qué de la investigación\r\n   6. Ventajas de formular preguntas:\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Funcion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 733 × 410 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 34, Bordes FREAK: 9057)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (7%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Función de las Preguntas\"\r\n     [2] \"El Motor del Estudio\"\r\n     [3] \"Las preguntas de investigación son las interrogantes\"\r\n     [4] \"fundamentales que el estudio pretende responder.\"\r\n     [5] \"Representan el qué de la investigación\"\r\n     [6] \"Ventajas de formular preguntas:\"\r\n     [7] \"= Proporcionan un marco directo y sin rodeos del\"\r\n     [8] \"problema. b\"\r\n     [9] \"Ayudan a organizar la literatura y la metodología\"\r\n     [10] \"m Establecen los límites temporales y espaciales del\"\r\n     [11] \"estudio (bounds).\"\r\n     [12] \"® Una pregunta principal se relaciona directamente con\"\r\n     [13] \"el Objetivo General.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Función de las Preguntas\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Función de las Preguntas\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Función de las Preguntas El Motor del Estudio Las preguntas de investigación son las interrogantes\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Funcion • Preguntas • Motor • Estudio • Investigacion • Interrogantes\r\n   1. Función de las Preguntas\r\n   2. El Motor del Estudio\r\n   3. Las preguntas de investigación son las interrogantes\r\n   4. fundamentales que el estudio pretende responder.\r\n   5. Representan el qué de la investigación\r\n   6. Ventajas de formular preguntas:\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Funcion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 733 × 410 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 34, Bordes FREAK: 9057)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (7%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "timon_innovacion_pbr",
+          "base_tipo": "base_observatorio_domo",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "timon_innovacion_pbr",
+            "animacion": "barrido_laser",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_observatorio_domo",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "brujula_navegacion_innovacion",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.25,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_434601",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "cobre_industrial_acero",
+            "es_actualizacion": false,
+            "semilla_creativa": 637354
+          },
+          "paleta_visual": [
+            "#a4d8ea",
+            "#0b1033",
+            "#1a1b58"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.791,
+            0.91,
+            1.063,
+            1.174
+          ],
+          "barCenterY": [
+            -0.125,
+            -0.065,
+            0.012,
+            0.067
+          ],
+          "trendAngleDeg": 14.876,
+          "trendLength": 1.73,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1163,
+          "sweepDurMs": 2037,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "3.187 5.400 4.705",
+            "rimPos": "-3.019 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes",
+        "targetIndex": 40,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"Función de las Preguntas\"\n[2] \"El Motor del Estudio\"\n[3] \"Las preguntas de investigación son las interrogantes\"\n[4] \"fundamentales que el estudio pretende responder.\"\n[5] \"Representan el qué de la investigación\"\n[6] \"Ventajas de formular preguntas:\"\n[7] \"= Proporcionan un marco directo y sin rodeos del\"\n[8] \"problema. b\"\n[9] \"Ayudan a organizar la literatura y la metodología\"\n[10] \"m Establecen los límites temporales y espaciales del\"\n[11] \"estudio (bounds).\"\n[12] \"® Una pregunta principal se relaciona directamente con\"\n[13] \"el Objetivo General.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Función de las Preguntas\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 18\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Función de las Preguntas\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Función de las Preguntas El Motor del Estudio Las preguntas de investigación son las interrogantes\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Funcion • Preguntas • Motor • Estudio • Investigacion • Interrogantes\n1. Función de las Preguntas\n2. El Motor del Estudio\n3. Las preguntas de investigación son las interrogantes\n4. fundamentales que el estudio pretende responder.\n5. Representan el qué de la investigación\n6. Ventajas de formular preguntas:\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Funcion)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 733 × 410 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 34, Bordes FREAK: 9057)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (7%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Función de las Preguntas\", [2] \"El Motor del Estudio\", [8] \"problema. b\", [11] \"estudio (bounds).\". Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [6] \"Ventajas de formular preguntas:\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Las preguntas de investigación son las interrogantes\"",
+          "Explicaci�n central: [4] \"fundamentales que el estudio pretende responder.\"",
+          "Explicaci�n central: [5] \"Representan el qué de la investigación\"",
+          "Explicaci�n central: [7] \"= Proporcionan un marco directo y sin rodeos del\"",
+          "Explicaci�n central: [9] \"Ayudan a organizar la literatura y la metodología\"",
+          "Explicaci�n central: [10] \"m Establecen los límites temporales y espaciales del\"",
+          "Explicaci�n central: [12] \"® Una pregunta principal se relaciona directamente con\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 3. Las preguntas de investigación son las interrogantes",
+          "Explicaci�n central: 4. fundamentales que el estudio pretende responder.",
+          "Explicaci�n central: 5. Representan el qué de la investigación",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[6] \"Ventajas de formular preguntas:\"",
+          "• Título / Tema central detectado: \"Función de las Preguntas\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 18\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Función de las Preguntas\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Función de las Preguntas El Motor del Estudio Las preguntas de investigación son las interrogantes",
+          "• Conceptos nucleares identificados en el texto: Funcion • Preguntas • Motor • Estudio • Investigacion • Interrogantes",
+          "6. Ventajas de formular preguntas:",
+          "• Base única de generación: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Funcion)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 733 × 410 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 34, Bordes FREAK: 9057)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (7%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Función de las Preguntas\"",
+          "Secci�n / Eje tem�tico: [2] \"El Motor del Estudio\"",
+          "Secci�n / Eje tem�tico: [8] \"problema. b\"",
+          "Secci�n / Eje tem�tico: [11] \"estudio (bounds).\"",
+          "Secci�n / Eje tem�tico: [13] \"el Objetivo General.\"",
+          "Secci�n / Eje tem�tico: 1. Función de las Preguntas",
+          "Secci�n / Eje tem�tico: 2. El Motor del Estudio"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[6] \"Ventajas de formular preguntas:\"",
+          "• Título / Tema central detectado: \"Función de las Preguntas\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 18\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Las preguntas de investigación son las interrogantes\"",
+          "Explicaci�n central: [4] \"fundamentales que el estudio pretende responder.\"",
+          "Explicaci�n central: [5] \"Representan el qué de la investigación\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Funci",
+          "Preguntas",
+          "Motor",
+          "Estudio"
+        ],
+        "cifrasDetectadas": [
+          "46%",
+          "60%",
+          "78%",
+          "91%"
+        ],
+        "valoresNumericos": [
+          46,
+          60,
+          78,
+          91
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes",
+          "heroObject": {
+            "id": "tecnologia__timon_innovacion_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: timon_innovacion_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": [
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Función de las Preguntas: El Motor del Estudio Las preguntas de investigación son las interrogantes",
+            "sustantivosClave": [
+              "Funci",
+              "Preguntas",
+              "Motor",
+              "Estudio"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansi�n Radial desde el N�cleo del Marcador"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: timon_innovacion_pbr)",
+        "elementoVisualId": "tecnologia__timon_innovacion_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: timon_innovacion_pbr)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_prisma_sintesis_objetivo",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Te�rico, Prisma de S�ntesis y Objetivo Conceptual, Cubos de Descomposici�n Anal�tica en Partes)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "P�rpura Cibern�tico & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansi�n Radial desde el N�cleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|linear|pal_purpura_neon|hero_triada_enfoques_3d|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_5643\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__timon_innovacion_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGdW5jacODwrNuIGRlIGxhcyBQcmVndW50YXM6IEVsIE1vdG9yIGRlbCBFc3R1ZGlvIExhcyBwcmVndW50YXMgZGUgaW52ZXN0aWdhY2nDg8KzbiBzb24gbGFzIGludGVycm9nYW50ZXMiLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJ0aW1vbl9pbm5vdmFjaW9uX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9vYnNlcnZhdG9yaW9fZG9tbyIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJ0aW1vbl9pbm5vdmFjaW9uX3BiciIsICJhbmltYWNpb24iOiAiYmFycmlkb19sYXNlciIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9vYnNlcnZhdG9yaW9fZG9tbyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJpbmNsaW5hY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJicnVqdWxhX25hdmVnYWNpb25faW5ub3ZhY2lvbiIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS4yNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ180MzQ2MDEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm11c2VvX3ZpdHJpbmFfYWJpZXJ0YSIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYnJlX2luZHVzdHJpYWxfYWNlcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDYzNzM1NH0sICJwYWxldGFfdmlzdWFsIjogWyIjYTRkOGVhIiwgIiMwYjEwMzMiLCAiIzFhMWI1OCJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_18_1796248538032.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_18.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:55 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:55 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
