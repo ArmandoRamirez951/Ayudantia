@@ -9266,6 +9266,287 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:35 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796243900750",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 9",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_97120\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|easeInOutQuad|pal_oro_azul_uabc|hero_escalera_etapas|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"finanzas__globo_economia_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_finanzas_2353\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"finanzas__globo_economia_pbr\"\r\n        data-tema-catalogo=\"finanzas\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjIgQ29udGV4dG8gZGVsIFByb2JsZW1hOiBVbiBwcm9ibGVtYSBkZSBpbnZlc3RpZ2FjacODwrNuIG5vIG9jdXJyZSBlbiBlbCB2YWPDg8Ktby4gRXhpc3RlIGVuIHVuIGVudG9ybm8gZsODwq1zaWNvLCBoaXN0w4PCs3JpY28sIHNvY2lhbCB1IG9yZ2FuaXphY2lvbmFsIHF1ZSBsbyBjb25kaWNpb25hIHkgbGUiLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZ2xvYm9fZWNvbm9taWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX2FzdHJvbGFiaW9fZmluYWwiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZ2xvYm9fZWNvbm9taWFfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wb2Rpb19hc3Ryb2xhYmlvX2ZpbmFsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZ2xvYm9fZWNvbm9taWNvX21lcmNhZGVvIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjI1LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuNzl9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzc0ODg4NCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA5NTI2Mzl9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzBiMGIyOCIsICIjMjkzMzYyIiwgIiMxZjIwNjYiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 4 línea(s):\r\n     [1] \"2.2 Contexto del Problema\"\r\n     [2] \"Un problema de investigación no ocurre en el vacío. Existe en un\"\r\n     [3] \"entorno físico, histórico, social u organizacional que lo condiciona y le\"\r\n     [4] \"da significado.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.2 Contexto del Problema\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 9\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.2 Contexto del Problema\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.2 Contexto del Problema Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Contexto • Problema • Investigacion • Ocurre • Vacio • Existe\r\n   1. 2.2 Contexto del Problema\r\n   2. Un problema de investigación no ocurre en el vacío. Existe en un\r\n   3. entorno físico, histórico, social u organizacional que lo condiciona y le\r\n   4. da significado.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Contexto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 4944)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 4 línea(s):\r\n     [1] \"2.2 Contexto del Problema\"\r\n     [2] \"Un problema de investigación no ocurre en el vacío. Existe en un\"\r\n     [3] \"entorno físico, histórico, social u organizacional que lo condiciona y le\"\r\n     [4] \"da significado.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.2 Contexto del Problema\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 9\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.2 Contexto del Problema\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.2 Contexto del Problema Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Contexto • Problema • Investigacion • Ocurre • Vacio • Existe\r\n   1. 2.2 Contexto del Problema\r\n   2. Un problema de investigación no ocurre en el vacío. Existe en un\r\n   3. entorno físico, histórico, social u organizacional que lo condiciona y le\r\n   4. da significado.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Contexto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 4944)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le",
+          "tema_catalogo": "finanzas",
+          "escena_unica_id": "globo_economia_pbr",
+          "base_tipo": "base_podio_astrolabio_final",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "globo_economia_pbr",
+            "animacion": "oscilacion_balanza",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_podio_astrolabio_final",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "globo_economico_mercadeo",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.25,
+                "amplitud": 0.04,
+                "fase": 2.79
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_748884",
+            "escenografia_cinetica": "anillos_giroscopio",
+            "acabado_material": "obsidiana_oro_rosa",
+            "es_actualizacion": false,
+            "semilla_creativa": 952639
+          },
+          "paleta_visual": [
+            "#0b0b28",
+            "#293362",
+            "#1f2066"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.893,
+            1.029,
+            1.208
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.074,
+            -0.006,
+            0.084
+          ],
+          "trendAngleDeg": 22.738,
+          "trendLength": 1.801,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1033,
+          "sweepDurMs": 1756,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.953 5.400 5.095",
+            "rimPos": "-2.798 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le",
+        "targetIndex": 31,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 4 línea(s):\n[1] \"2.2 Contexto del Problema\"\n[2] \"Un problema de investigación no ocurre en el vacío. Existe en un\"\n[3] \"entorno físico, histórico, social u organizacional que lo condiciona y le\"\n[4] \"da significado.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"2.2 Contexto del Problema\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 9\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"2.2 Contexto del Problema\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.2 Contexto del Problema Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Contexto • Problema • Investigacion • Ocurre • Vacio • Existe\n1. 2.2 Contexto del Problema\n2. Un problema de investigación no ocurre en el vacío. Existe en un\n3. entorno físico, histórico, social u organizacional que lo condiciona y le\n4. da significado.\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Contexto)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 734 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 4944)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"2.2 Contexto del Problema\", [4] \"da significado.\", 1. 2.2 Contexto del Problema, 4. da significado.. Desarrolla 15 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"; • Total de líneas de texto leídas en la imagen: 4 línea(s):; • Título / Tema central detectado: \"2.2 Contexto del Problema\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Un problema de investigación no ocurre en el vacío. Existe en un\"",
+          "Explicaci�n central: [3] \"entorno físico, histórico, social u organizacional que lo condiciona y le\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 2. Un problema de investigación no ocurre en el vacío. Existe en un",
+          "Explicaci�n central: 3. entorno físico, histórico, social u organizacional que lo condiciona y le",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"",
+          "• Total de líneas de texto leídas en la imagen: 4 línea(s):",
+          "• Título / Tema central detectado: \"2.2 Contexto del Problema\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 9\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"2.2 Contexto del Problema\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.2 Contexto del Problema Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le",
+          "• Conceptos nucleares identificados en el texto: Contexto • Problema • Investigacion • Ocurre • Vacio • Existe",
+          "• Base única de generación: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Contexto)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 734 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 4944)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "Secci�n / Eje tem�tico: [1] \"2.2 Contexto del Problema\"",
+          "Secci�n / Eje tem�tico: [4] \"da significado.\"",
+          "Secci�n / Eje tem�tico: 1. 2.2 Contexto del Problema",
+          "Secci�n / Eje tem�tico: 4. da significado."
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le\"",
+          "• Total de líneas de texto leídas en la imagen: 4 línea(s):",
+          "• Título / Tema central detectado: \"2.2 Contexto del Problema\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 9\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Un problema de investigación no ocurre en el vacío. Existe en un\"",
+          "Explicaci�n central: [3] \"entorno físico, histórico, social u organizacional que lo condiciona y le\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Contexto",
+          "Problema",
+          "Investigaci",
+          "Ocurre"
+        ],
+        "cifrasDetectadas": [
+          "2.2",
+          "58%",
+          "74%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          24,
+          58,
+          74,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le",
+          "heroObject": {
+            "id": "finanzas__globo_economia_pbr",
+            "nombre": "Escena Modular PBR (finanzas: globo_economia_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "organiza"
+              ]
+            },
+            {
+              "id": "mod_tarjetas_dialogo_cualitativo",
+              "nombre": "Paneles de Di�logo, Significados y Perspectivas",
+              "palabrasClave": [
+                "social"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "2.2 Contexto del Problema: Un problema de investigación no ocurre en el vacío. Existe en un entorno físico, histórico, social u organizacional que lo condiciona y le",
+            "sustantivosClave": [
+              "Contexto",
+              "Problema",
+              "Investigaci",
+              "Ocurre"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (finanzas: globo_economia_pbr)",
+        "elementoVisualId": "finanzas__globo_economia_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (finanzas: globo_economia_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_brujula_ruta_temario",
+          "mod_tarjetas_dialogo_cualitativo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, Br�jula Se�alizadora de Temario y Enfoques, Paneles de Di�logo, Significados y Perspectivas)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|easeInOutQuad|pal_oro_azul_uabc|hero_escalera_etapas|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_finanzas_2353\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"finanzas__globo_economia_pbr\"\n        data-tema-catalogo=\"finanzas\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjIgQ29udGV4dG8gZGVsIFByb2JsZW1hOiBVbiBwcm9ibGVtYSBkZSBpbnZlc3RpZ2FjacODwrNuIG5vIG9jdXJyZSBlbiBlbCB2YWPDg8Ktby4gRXhpc3RlIGVuIHVuIGVudG9ybm8gZsODwq1zaWNvLCBoaXN0w4PCs3JpY28sIHNvY2lhbCB1IG9yZ2FuaXphY2lvbmFsIHF1ZSBsbyBjb25kaWNpb25hIHkgbGUiLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZ2xvYm9fZWNvbm9taWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX2FzdHJvbGFiaW9fZmluYWwiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZ2xvYm9fZWNvbm9taWFfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wb2Rpb19hc3Ryb2xhYmlvX2ZpbmFsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZ2xvYm9fZWNvbm9taWNvX21lcmNhZGVvIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjI1LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuNzl9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzc0ODg4NCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA5NTI2Mzl9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzBiMGIyOCIsICIjMjkzMzYyIiwgIiMxZjIwNjYiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_9_1796243900686.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_9.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:38 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:38 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

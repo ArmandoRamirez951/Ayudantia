@@ -180,6 +180,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796243741058",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 8",
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_piramide_deductiva_inductiva",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|linear|pal_esmeralda_solar|hero_piramide_deductiva_inductiva|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -722,5 +737,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|linear|pal_esmeralda_solar|hero_piramide_deductiva_inductiva|solo_idea_principal",
     "timestamp": 1796243728
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 9",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 9",
+    "targetIndex": 31,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_escalera_etapas",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|easeInOutQuad|pal_oro_azul_uabc|hero_escalera_etapas|solo_idea_principal",
+    "timestamp": 1796243842
   }
 ]
