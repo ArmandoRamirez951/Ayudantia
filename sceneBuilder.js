@@ -183,7 +183,7 @@
         };
     }
 
-    // Configurar renderer de A-Frame/Three.js con ACESFilmicToneMapping + PCFSoftShadowMap preservando alpha: true
+    // Configurar renderer de A-Frame/Three.js con ACESFilmicToneMapping + PCFSoftShadowMap + PMREM Studio EnvMap
     function configureRendererPBR(sceneEl) {
         const THREE = getTHREE();
         if (!THREE || !sceneEl || !sceneEl.renderer) return;
@@ -191,11 +191,38 @@
             const renderer = sceneEl.renderer;
             if (typeof THREE.ACESFilmicToneMapping !== 'undefined') {
                 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-                renderer.toneMappingExposure = 1.15;
+                renderer.toneMappingExposure = 1.18;
             }
             if (renderer.shadowMap && typeof THREE.PCFSoftShadowMap !== 'undefined') {
                 renderer.shadowMap.enabled = true;
                 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+            }
+            // Mapa de entorno procedural tipo estudio fotográfico (PMREMGenerator) para reflejos reales en metal y vidrio
+            if (sceneEl.object3D && !sceneEl.object3D.environment && typeof THREE.PMREMGenerator === 'function') {
+                const pmrem = new THREE.PMREMGenerator(renderer);
+                const envScene = new THREE.Scene();
+                envScene.background = new THREE.Color(0x1e293b);
+                const topPanel = new THREE.Mesh(
+                    new THREE.PlaneGeometry(14, 14),
+                    new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide })
+                );
+                topPanel.position.set(0, 6, 0);
+                topPanel.rotation.x = Math.PI / 2;
+                const warmStrip = new THREE.Mesh(
+                    new THREE.PlaneGeometry(10, 4),
+                    new THREE.MeshBasicMaterial({ color: 0xffe4b5, side: THREE.DoubleSide })
+                );
+                warmStrip.position.set(6, 2, 4);
+                warmStrip.lookAt(0, 0, 0);
+                const coolStrip = new THREE.Mesh(
+                    new THREE.PlaneGeometry(10, 4),
+                    new THREE.MeshBasicMaterial({ color: 0xbae6fd, side: THREE.DoubleSide })
+                );
+                coolStrip.position.set(-6, 2, -4);
+                coolStrip.lookAt(0, 0, 0);
+                envScene.add(topPanel, warmStrip, coolStrip);
+                sceneEl.object3D.environment = pmrem.fromScene(envScene, 0.04).texture;
+                pmrem.dispose();
             }
         } catch (e) {}
     }

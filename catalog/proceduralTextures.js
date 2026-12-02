@@ -236,12 +236,51 @@
         return cache[key];
     }
 
+    function createCompassRoseTexture() {
+        const key = 'compass_rose';
+        if (cache[key]) return cache[key];
+        const c = makeCanvas(256, 256);
+        const ctx = c.getContext('2d');
+        const g = ctx.createRadialGradient(128, 128, 12, 128, 128, 124);
+        g.addColorStop(0, '#fffdf5');
+        g.addColorStop(0.80, '#f3e5c3');
+        g.addColorStop(1, '#c5a059');
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.arc(128, 128, 124, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = '#3b2c1a'; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.arc(128, 128, 114, 0, Math.PI * 2); ctx.stroke();
+        ctx.beginPath(); ctx.arc(128, 128, 92, 0, Math.PI * 2); ctx.stroke();
+        for (let i = 0; i < 36; i++) {
+            const a = (i / 36) * Math.PI * 2;
+            const r0 = i % 9 === 0 ? 86 : (i % 3 === 0 ? 96 : 104);
+            ctx.lineWidth = i % 9 === 0 ? 3.5 : 1.5;
+            ctx.beginPath();
+            ctx.moveTo(128 + Math.cos(a) * r0, 128 + Math.sin(a) * r0);
+            ctx.lineTo(128 + Math.cos(a) * 112, 128 + Math.sin(a) * 112);
+            ctx.stroke();
+        }
+        // Estrella de 8 puntas de la rosa de los vientos
+        for (let k = 0; k < 8; k++) {
+            const a = (k / 8) * Math.PI * 2;
+            const rTip = k % 2 === 0 ? 78 : 52;
+            ctx.fillStyle = k % 2 === 0 ? '#1e3a8a' : '#b45309';
+            ctx.beginPath();
+            ctx.moveTo(128, 128);
+            ctx.lineTo(128 + Math.cos(a - 0.16) * 20, 128 + Math.sin(a - 0.16) * 20);
+            ctx.lineTo(128 + Math.cos(a) * rTip, 128 + Math.sin(a) * rTip);
+            ctx.closePath(); ctx.fill();
+        }
+        cache[key] = wrapTexture(c, 1, 1);
+        return cache[key];
+    }
+
     global.ModularProceduralTextures = {
         createWoodTexture,
         createParchmentTexture,
         createLeatherTexture,
         createBrushedMetalTexture,
         createClockFaceTexture,
+        createCompassRoseTexture,
         createOscilloscopeTexture,
         createSoftGlowTexture,
         createSteamPuffTexture
