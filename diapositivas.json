@@ -7539,6 +7539,287 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:18 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796242791431",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 3",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_43966\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_indigo_aurora|hero_mecanismo_autocorreccion|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__imprenta_editorial_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_1767\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__imprenta_editorial_pbr\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjEgUHJvY2VzbyBwYXJhIGVsIFBsYW50ZWFtaWVudG86IFRvZGEgaW52ZXN0aWdhY2nDg8KzbiBjb21pZW56YSBjb21vIHVuIGRlc3RlbGxvIGVuIGxhIG1lbnRlIGRlbCBpbnZlc3RpZ2Fkb3I6IGxhIGlkZWEuIEEgcGFydGlyIGRlIGFow4PCrSwgc2UgcmVxdWllcmUgdW4gcHJvY2VzbyBtZXTDg8KzZGljbyIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiaW1wcmVudGFfZWRpdG9yaWFsX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9iaWJsaW90ZWNhX2FyY28iLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiaW1wcmVudGFfZWRpdG9yaWFsX3BiciIsICJhbmltYWNpb24iOiAicm90YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkIjogMC43Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfYmlibGlvdGVjYV9hcmNvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhbGFuY2VvX3BlbmR1bGFyIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjk1LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJwcmVuc2FfaW1wcmVudGFfZWRpdG9yaWFsIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjI1LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuNTV9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzY4NjExNiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGFiZWxsb25fY29sdW1uYXNfY2xhc2ljYXMiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJwbGF0aW5vX2NyaXN0YWxfemFmaXJvIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA4ODg4NzV9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM2MzhhZCIsICIjMDQxNjc1IiwgIiMxZDFkNzQiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 5 línea(s):\r\n     [1] \"2.1 Proceso para el Planteamiento\"\r\n     [2] \"Toda investigación comienza como un destello en la mente del\"\r\n     [3] \"investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\r\n     [4] \"de refinamiento hasta convertirla en un problema científico susceptible\"\r\n     [5] \"de ser resuelto.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.1 Proceso para el Planteamiento\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 3\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.1 Proceso para el Planteamiento\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1 Proceso para el Planteamiento Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Proceso • Planteamiento • Toda • Investigacion • Comienza • Destello\r\n   1. 2.1 Proceso para el Planteamiento\r\n   2. Toda investigación comienza como un destello en la mente del\r\n   3. investigador: la idea. A partir de ahí, se requiere un proceso metódico\r\n   4. de refinamiento hasta convertirla en un problema científico susceptible\r\n   5. de ser resuelto.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Proceso)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 395 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 27, Bordes FREAK: 6327)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Verde Neón / Menta (2%), Azul Marino Institucional (1%), Azul Celeste / Cian (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 5 línea(s):\r\n     [1] \"2.1 Proceso para el Planteamiento\"\r\n     [2] \"Toda investigación comienza como un destello en la mente del\"\r\n     [3] \"investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\r\n     [4] \"de refinamiento hasta convertirla en un problema científico susceptible\"\r\n     [5] \"de ser resuelto.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.1 Proceso para el Planteamiento\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 3\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.1 Proceso para el Planteamiento\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1 Proceso para el Planteamiento Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Proceso • Planteamiento • Toda • Investigacion • Comienza • Destello\r\n   1. 2.1 Proceso para el Planteamiento\r\n   2. Toda investigación comienza como un destello en la mente del\r\n   3. investigador: la idea. A partir de ahí, se requiere un proceso metódico\r\n   4. de refinamiento hasta convertirla en un problema científico susceptible\r\n   5. de ser resuelto.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Proceso)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 395 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 27, Bordes FREAK: 6327)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Verde Neón / Menta (2%), Azul Marino Institucional (1%), Azul Celeste / Cian (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "imprenta_editorial_pbr",
+          "base_tipo": "base_biblioteca_arco",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "imprenta_editorial_pbr",
+            "animacion": "rotacion_suave",
+            "velocidad": 0.72
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_biblioteca_arco",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "prensa_imprenta_editorial",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.25,
+                "amplitud": 0.04,
+                "fase": 1.55
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_686116",
+            "escenografia_cinetica": "pabellon_columnas_clasicas",
+            "acabado_material": "platino_cristal_zafiro",
+            "es_actualizacion": false,
+            "semilla_creativa": 888875
+          },
+          "paleta_visual": [
+            "#3638ad",
+            "#041675",
+            "#1d1d74"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.936,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.052,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 21.285,
+          "trendLength": 1.785,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1107,
+          "sweepDurMs": 1775,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.687 5.400 5.453",
+            "rimPos": "-2.546 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico",
+        "targetIndex": 25,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 5 línea(s):\n[1] \"2.1 Proceso para el Planteamiento\"\n[2] \"Toda investigación comienza como un destello en la mente del\"\n[3] \"investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\n[4] \"de refinamiento hasta convertirla en un problema científico susceptible\"\n[5] \"de ser resuelto.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"2.1 Proceso para el Planteamiento\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 3\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"2.1 Proceso para el Planteamiento\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1 Proceso para el Planteamiento Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Proceso • Planteamiento • Toda • Investigacion • Comienza • Destello\n1. 2.1 Proceso para el Planteamiento\n2. Toda investigación comienza como un destello en la mente del\n3. investigador: la idea. A partir de ahí, se requiere un proceso metódico\n4. de refinamiento hasta convertirla en un problema científico susceptible\n5. de ser resuelto.\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Proceso)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 710 × 395 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 27, Bordes FREAK: 6327)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Verde Neón / Menta (2%), Azul Marino Institucional (1%), Azul Celeste / Cian (1%)\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [5] \"de ser resuelto.\", 5. de ser resuelto.. Desarrolla 17 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"; • Total de líneas de texto leídas en la imagen: 5 línea(s):; [3] \"investigador: la idea. A partir de ahí, se requiere un proceso metódico\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"2.1 Proceso para el Planteamiento\"",
+          "Explicaci�n central: [2] \"Toda investigación comienza como un destello en la mente del\"",
+          "Explicaci�n central: [4] \"de refinamiento hasta convertirla en un problema científico susceptible\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. 2.1 Proceso para el Planteamiento",
+          "Explicaci�n central: 2. Toda investigación comienza como un destello en la mente del",
+          "Explicaci�n central: 4. de refinamiento hasta convertirla en un problema científico susceptible",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"",
+          "• Total de líneas de texto leídas en la imagen: 5 línea(s):",
+          "[3] \"investigador: la idea. A partir de ahí, se requiere un proceso metódico\"",
+          "• Título / Tema central detectado: \"2.1 Proceso para el Planteamiento\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 3\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"2.1 Proceso para el Planteamiento\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1 Proceso para el Planteamiento Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico",
+          "• Conceptos nucleares identificados en el texto: Proceso • Planteamiento • Toda • Investigacion • Comienza • Destello",
+          "3. investigador: la idea. A partir de ahí, se requiere un proceso metódico",
+          "• Base única de generación: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Proceso)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 710 × 395 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 27, Bordes FREAK: 6327)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Verde Neón / Menta (2%), Azul Marino Institucional (1%), Azul Celeste / Cian (1%)",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "Secci�n / Eje tem�tico: [5] \"de ser resuelto.\"",
+          "Secci�n / Eje tem�tico: 5. de ser resuelto."
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico\"",
+          "• Total de líneas de texto leídas en la imagen: 5 línea(s):",
+          "[3] \"investigador: la idea. A partir de ahí, se requiere un proceso metódico\"",
+          "• Título / Tema central detectado: \"2.1 Proceso para el Planteamiento\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 3\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"2.1 Proceso para el Planteamiento\"",
+          "Explicaci�n central: [2] \"Toda investigación comienza como un destello en la mente del\"",
+          "Explicaci�n central: [4] \"de refinamiento hasta convertirla en un problema científico susceptible\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Proceso",
+          "Planteamiento",
+          "Toda",
+          "Investigaci"
+        ],
+        "cifrasDetectadas": [
+          "2.1",
+          "63%",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          24,
+          63,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico",
+          "heroObject": {
+            "id": "estudio_clasico__imprenta_editorial_pbr",
+            "nombre": "Escena Modular PBR (estudio_clasico: imprenta_editorial_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_reloj_ciclo_circular",
+              "nombre": "Dial Din�mico de Ciclo y Fases Continuas",
+              "palabrasClave": [
+                "proceso"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "meta"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "2.1 Proceso para el Planteamiento: Toda investigación comienza como un destello en la mente del investigador: la idea. A partir de ahí, se requiere un proceso metódico",
+            "sustantivosClave": [
+              "Proceso",
+              "Planteamiento",
+              "Toda",
+              "Investigaci"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: imprenta_editorial_pbr)",
+        "elementoVisualId": "estudio_clasico__imprenta_editorial_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: imprenta_editorial_pbr)",
+        "secundariosIds": [
+          "mod_reloj_ciclo_circular",
+          "mod_prisma_sintesis_objetivo",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Dial Din�mico de Ciclo y Fases Continuas, Prisma de S�ntesis y Objetivo Conceptual, Cubos de Descomposici�n Anal�tica en Partes)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "�ndigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_indigo_aurora|hero_mecanismo_autocorreccion|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_1767\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__imprenta_editorial_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjEgUHJvY2VzbyBwYXJhIGVsIFBsYW50ZWFtaWVudG86IFRvZGEgaW52ZXN0aWdhY2nDg8KzbiBjb21pZW56YSBjb21vIHVuIGRlc3RlbGxvIGVuIGxhIG1lbnRlIGRlbCBpbnZlc3RpZ2Fkb3I6IGxhIGlkZWEuIEEgcGFydGlyIGRlIGFow4PCrSwgc2UgcmVxdWllcmUgdW4gcHJvY2VzbyBtZXTDg8KzZGljbyIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiaW1wcmVudGFfZWRpdG9yaWFsX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9iaWJsaW90ZWNhX2FyY28iLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiaW1wcmVudGFfZWRpdG9yaWFsX3BiciIsICJhbmltYWNpb24iOiAicm90YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkIjogMC43Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfYmlibGlvdGVjYV9hcmNvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhbGFuY2VvX3BlbmR1bGFyIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjk1LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJwcmVuc2FfaW1wcmVudGFfZWRpdG9yaWFsIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjI1LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuNTV9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzY4NjExNiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGFiZWxsb25fY29sdW1uYXNfY2xhc2ljYXMiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJwbGF0aW5vX2NyaXN0YWxfemFmaXJvIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA4ODg4NzV9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM2MzhhZCIsICIjMDQxNjc1IiwgIiMxZDFkNzQiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_3_1796242791384.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_3.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:19 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:19 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
