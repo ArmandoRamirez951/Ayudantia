@@ -14,15 +14,15 @@
         const c2 = new THREE.Color((palColors && palColors[1]) || '#10b981');
         const c3 = new THREE.Color((palColors && palColors[2]) || '#f5b316');
 
-        const woodDark = new THREE.MeshStandardMaterial({ map: tex.createWoodTexture('#5a3721', '#341c0e'), roughness: 0.44, metalness: 0.08 });
-        const woodLight = new THREE.MeshStandardMaterial({ map: tex.createWoodTexture('#8a5a36', '#5c381c'), roughness: 0.46, metalness: 0.06 });
-        const slate = new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#1f2c40'), color: 0x1b273a, roughness: 0.36, metalness: 0.68 });
-        const steel = new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#cbd5e1'), color: 0xd9e4f0, roughness: 0.22, metalness: 0.90 });
-        const brass = new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#dfb659'), color: 0xe6be5c, roughness: 0.24, metalness: 0.90 });
-        const copper = new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#c8764b'), color: 0xd47d4e, roughness: 0.28, metalness: 0.86 });
-        const accent = new THREE.MeshStandardMaterial({ color: c1, emissive: c1, emissiveIntensity: 0.35, roughness: 0.25, metalness: 0.72 });
-        const accent2 = new THREE.MeshStandardMaterial({ color: c2, emissive: c2, emissiveIntensity: 0.35, roughness: 0.25, metalness: 0.72 });
-        const glass = new THREE.MeshPhysicalMaterial({ color: 0xdff6ff, transparent: true, opacity: 0.36, roughness: 0.06, metalness: 0.1 });
+        const woodDark = new THREE.MeshStandardMaterial({ map: tex.createWoodTexture('#7a4b2c', '#4d2b16'), roughness: 0.48, metalness: 0.08 });
+        const woodLight = new THREE.MeshStandardMaterial({ map: tex.createWoodTexture('#a67046', '#6e4524'), roughness: 0.46, metalness: 0.06 });
+        const slate = new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#475569'), color: 0x475569, roughness: 0.44, metalness: 0.28 });
+        const steel = new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#cbd5e1'), color: 0xe2e8f0, roughness: 0.34, metalness: 0.42 });
+        const brass = new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#eab308'), color: 0xfacc15, roughness: 0.32, metalness: 0.45 });
+        const copper = new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#d97745'), color: 0xea8c55, roughness: 0.34, metalness: 0.42 });
+        const accent = new THREE.MeshStandardMaterial({ color: c1, emissive: c1, emissiveIntensity: 0.25, roughness: 0.35, metalness: 0.28 });
+        const accent2 = new THREE.MeshStandardMaterial({ color: c2, emissive: c2, emissiveIntensity: 0.25, roughness: 0.35, metalness: 0.28 });
+        const glass = new THREE.MeshPhysicalMaterial({ color: 0xdff6ff, transparent: true, opacity: 0.44, roughness: 0.08, metalness: 0.08 });
 
         switch (baseTipo) {
             case 'base_brujula_octagonal': {

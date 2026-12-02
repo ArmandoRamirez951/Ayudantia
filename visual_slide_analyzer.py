@@ -402,26 +402,26 @@ def construir_json_escena_modular_estricto(
     shift = (int(target_index) + int(variante_index)) % max(1, len(pool_sec))
     objetos_secundarios = [dict(s) for s in (pool_sec[shift:] + pool_sec[:shift])[:7]]
 
-    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO (para que cada diapositiva sea única e irrepetible)
+    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: SOLO ACTORES EXACTOS DE LA IDEA PRINCIPAL (CERO RELLENO)
     mapa_actor_primario = {
-        "mapa_temario_pbr": ("brujula_temario", ["tableros_modulares", "reloj_bolsillo_mini"]),
-        "arbol_taxonomico_pbr": ("arbol_taxonomico", ["cuaderno_hojeo", "brujula_temario"]),
-        "carrusel_cientifico_pbr": ("carrusel_4_estaciones", ["matraz_reactivo", "reloj_bolsillo_mini"]),
-        "microscopio_fases_pbr": ("microscopio_optico", ["matraz_reactivo", "cuaderno_hojeo"]),
-        "lupa_empirica_pbr": ("lupa_optica", ["cuaderno_hojeo", "osciloscopio_mini"]),
-        "autocorreccion_engranajes_pbr": ("engranajes_sincronizados", ["osciloscopio_mini", "reloj_bolsillo_mini"]),
+        "mapa_temario_pbr": ("brujula_temario", ["tableros_modulares"]),
+        "arbol_taxonomico_pbr": ("arbol_taxonomico", []),
+        "carrusel_cientifico_pbr": ("carrusel_4_estaciones", []),
+        "microscopio_fases_pbr": ("microscopio_optico", ["matraz_reactivo"]),
+        "lupa_empirica_pbr": ("lupa_optica", []),
+        "autocorreccion_engranajes_pbr": ("engranajes_sincronizados", []),
         "triada_enfoques_pbr": ("balanza_clasica", ["histograma_barras", "microfono_ondas"]),
-        "cuantitativo_metricas_pbr": ("histograma_barras", ["osciloscopio_mini", "reloj_bolsillo_mini"]),
-        "cualitativo_dialogo_pbr": ("microfono_ondas", ["cuaderno_hojeo", "brujula_temario"]),
-        "contraste_dual_pbr": ("histograma_barras", ["cuaderno_hojeo", "tableros_modulares"]),
-        "mixto_balanza_pbr": ("balanza_clasica", ["cuaderno_hojeo", "osciloscopio_mini"]),
-        "deductivo_embudo_pbr": ("embudo_deductivo", ["tableros_modulares", "reloj_bolsillo_mini"]),
-        "cognitivo_descomposicion_pbr": ("cubo_descomposicion", ["osciloscopio_mini", "lupa_optica"]),
-        "alcance_torre_pbr": ("torre_niveles", ["brujula_temario", "reloj_bolsillo_mini"]),
-        "exploratorio_telescopio_pbr": ("telescopio_explorador", ["brujula_temario", "cuaderno_hojeo"]),
-        "descriptivo_escaner_pbr": ("escaner_perfil", ["osciloscopio_mini", "tableros_modulares"]),
-        "explicativo_causa_efecto_pbr": ("cadena_causal", ["engranajes_sincronizados", "osciloscopio_mini"]),
-        "explicativo_astrolabio_pbr": ("prisma_sintesis", ["telescopio_explorador", "reloj_bolsillo_mini"]),
+        "cuantitativo_metricas_pbr": ("histograma_barras", []),
+        "cualitativo_dialogo_pbr": ("microfono_ondas", ["cuaderno_hojeo"]),
+        "contraste_dual_pbr": ("histograma_barras", ["cuaderno_hojeo"]),
+        "mixto_balanza_pbr": ("balanza_clasica", []),
+        "deductivo_embudo_pbr": ("embudo_deductivo", []),
+        "cognitivo_descomposicion_pbr": ("cubo_descomposicion", []),
+        "alcance_torre_pbr": ("torre_niveles", []),
+        "exploratorio_telescopio_pbr": ("telescopio_explorador", []),
+        "descriptivo_escaner_pbr": ("escaner_perfil", []),
+        "explicativo_causa_efecto_pbr": ("cadena_causal", []),
+        "explicativo_astrolabio_pbr": ("prisma_sintesis", []),
     }
 
     estilos_coreo = [
@@ -432,58 +432,42 @@ def construir_json_escena_modular_estricto(
         "barrido_panoramico",
         "inclinacion_orbital"
     ]
-    disposiciones_actores = [
-        # (pos_principal, pos_aux1, pos_aux2, rot1, rot2)
-        ([0.0, -0.50, 0.04], [-1.14, -0.50, 0.24], [1.14, -0.50, -0.18], 0.32, -0.32),
-        ([-0.24, -0.50, 0.08], [1.08, -0.44, 0.22], [-1.18, -0.48, -0.34], -0.40, 0.45),
-        ([0.24, -0.50, 0.08], [-1.10, -0.44, 0.24], [1.18, -0.48, -0.34], 0.40, -0.45),
-        ([0.0, -0.48, -0.10], [-1.06, -0.50, 0.42], [1.06, -0.50, 0.42], 0.28, -0.28),
-        ([0.0, -0.52, 0.16], [-1.16, -0.46, -0.28], [1.16, -0.46, -0.28], 0.50, -0.50),
-    ]
 
-    prim_tipo, aux_tipos = mapa_actor_primario.get(eid, ("prisma_sintesis", ["cuaderno_hojeo", "reloj_bolsillo_mini"]))
-    d_idx = (int(target_index) + int(variante_index)) % len(disposiciones_actores)
-    p0, p1, p2, r1, r2 = disposiciones_actores[d_idx]
+    prim_tipo, aux_tipos = mapa_actor_primario.get(eid, ("prisma_sintesis", []))
     estilo_mov = estilos_coreo[(int(target_index) + int(variante_index)) % len(estilos_coreo)]
 
     coreografia_desde_cero = None
     if not es_portada:
+        actores_lista = [
+            {
+                "rol": "principal",
+                "tipo": prim_tipo,
+                "pos": [0.0, -0.50, 0.0],
+                "rotY": 0.0,
+                "scale": 1.18 if not aux_tipos else 1.06,
+                "frecuencia": round(1.15 + (int(target_index) % 4) * 0.16, 2),
+                "amplitud": 0.06,
+                "fase": 0.0
+            }
+        ]
+        posiciones_aux = [([-1.06, -0.50, 0.22], 0.30), ([1.06, -0.50, 0.22], -0.30)]
+        for i_aux, a_tipo in enumerate(aux_tipos[:2]):
+            pos_a, rot_a = posiciones_aux[i_aux]
+            actores_lista.append({
+                "rol": f"complemento_{i_aux + 1}",
+                "tipo": a_tipo,
+                "pos": pos_a,
+                "rotY": rot_a,
+                "scale": 0.78,
+                "frecuencia": round(1.30 + i_aux * 0.25, 2),
+                "amplitud": 0.05,
+                "fase": 1.1 * (i_aux + 1)
+            })
         coreografia_desde_cero = {
             "base_tipo": btipo,
             "estilo_movimiento": estilo_mov,
-            "velocidad_global": round(0.72 + ((int(target_index) * 7 + int(variante_index) * 3) % 5) * 0.08, 2),
-            "actores_3d": [
-                {
-                    "rol": "principal",
-                    "tipo": prim_tipo,
-                    "pos": p0,
-                    "rotY": round(((int(target_index) % 5) - 2) * 0.08, 2),
-                    "scale": 1.06,
-                    "frecuencia": round(1.15 + (int(target_index) % 4) * 0.18, 2),
-                    "amplitud": 0.07,
-                    "fase": 0.0
-                },
-                {
-                    "rol": "secundario_1",
-                    "tipo": aux_tipos[0],
-                    "pos": p1,
-                    "rotY": r1,
-                    "scale": 0.72,
-                    "frecuencia": round(1.35 + (int(target_index) % 3) * 0.22, 2),
-                    "amplitud": 0.05,
-                    "fase": 1.25
-                },
-                {
-                    "rol": "secundario_2",
-                    "tipo": aux_tipos[1],
-                    "pos": p2,
-                    "rotY": r2,
-                    "scale": 0.68,
-                    "frecuencia": round(1.50 + (int(target_index) % 4) * 0.15, 2),
-                    "amplitud": 0.05,
-                    "fase": 2.45
-                }
-            ]
+            "velocidad_global": round(0.74 + ((int(target_index) * 7 + int(variante_index) * 3) % 5) * 0.07, 2),
+            "actores_3d": actores_lista
         }
 
     return {
@@ -494,8 +478,8 @@ def construir_json_escena_modular_estricto(
         "base_tipo": btipo,
         "iluminacion": ilum_def,
         "objeto_principal": obj_principal,
-        "objetos_secundarios": objetos_secundarios,
-        "particulas": part_def,
+        "objetos_secundarios": objetos_secundarios if es_portada else [],
+        "particulas": "ninguna",
         "micro_movimiento_global": True,
         "coreografia_desde_cero": coreografia_desde_cero,
         "paleta_visual": list(paleta_colores or vis.get("coloresHex") or ["#38bdf8", "#10b981", "#f5b316"])[:3],

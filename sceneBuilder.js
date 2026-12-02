@@ -43,85 +43,42 @@
     function addStudioLighting(THREE, root, iluminacion) {
         const lightRig = new THREE.Group();
         if (iluminacion === 'calida') {
-            lightRig.add(new THREE.AmbientLight(0xfff1db, 0.72));
-            lightRig.add(new THREE.HemisphereLight(0xffe4b5, 0x1e140c, 0.85));
-            const key = new THREE.DirectionalLight(0xffdfad, 1.55);
-            key.position.set(2.8, 4.5, 3.6);
+            lightRig.add(new THREE.AmbientLight(0xfff5e6, 1.35));
+            lightRig.add(new THREE.HemisphereLight(0xfff0d4, 0x3b2a1e, 1.10));
+            const key = new THREE.DirectionalLight(0xffe8c2, 1.85);
+            key.position.set(2.6, 5.0, 5.2);
             key.castShadow = true;
             lightRig.add(key);
-            const rim = new THREE.PointLight(0xffa94d, 0.95, 10);
-            rim.position.set(-2.6, 2.2, -2.2);
+            const rim = new THREE.DirectionalLight(0xffbe76, 0.95);
+            rim.position.set(-2.8, 3.2, -3.4);
             lightRig.add(rim);
         } else if (iluminacion === 'fria') {
-            lightRig.add(new THREE.AmbientLight(0xdbeafe, 0.78));
-            lightRig.add(new THREE.HemisphereLight(0x7dd3fc, 0x0f172a, 0.90));
-            const key = new THREE.DirectionalLight(0xf0f9ff, 1.65);
-            key.position.set(3.0, 4.8, 4.0);
+            lightRig.add(new THREE.AmbientLight(0xe8f4ff, 1.40));
+            lightRig.add(new THREE.HemisphereLight(0xdbeafe, 0x334155, 1.15));
+            const key = new THREE.DirectionalLight(0xffffff, 1.90);
+            key.position.set(2.8, 5.2, 5.4);
             key.castShadow = true;
             lightRig.add(key);
-            const rim = new THREE.PointLight(0x38bdf8, 1.1, 10);
-            rim.position.set(-2.8, 2.4, -2.4);
+            const rim = new THREE.DirectionalLight(0x7dd3fc, 0.95);
+            rim.position.set(-2.8, 3.4, -3.4);
             lightRig.add(rim);
         } else {
-            lightRig.add(new THREE.AmbientLight(0xf1f5f9, 0.80));
-            lightRig.add(new THREE.HemisphereLight(0xe2e8f0, 0x1e293b, 0.85));
-            const key = new THREE.DirectionalLight(0xffffff, 1.55);
-            key.position.set(2.6, 4.6, 3.8);
+            lightRig.add(new THREE.AmbientLight(0xf8fafc, 1.40));
+            lightRig.add(new THREE.HemisphereLight(0xffffff, 0x334155, 1.15));
+            const key = new THREE.DirectionalLight(0xffffff, 1.85);
+            key.position.set(2.6, 5.0, 5.2);
             key.castShadow = true;
             lightRig.add(key);
-            const rim = new THREE.PointLight(0xfbbf24, 0.85, 10);
-            rim.position.set(-2.5, 2.2, -2.0);
+            const rim = new THREE.DirectionalLight(0xfde68a, 0.90);
+            rim.position.set(-2.6, 3.2, -3.2);
             lightRig.add(rim);
         }
         root.add(lightRig);
     }
 
-    function addAmbientParticles(THREE, tex, root, tipoParticulas, registerUpdate) {
-        if (!tipoParticulas || tipoParticulas === 'ninguna') return;
-        const count = tipoParticulas === 'chispas' ? 38 : 30;
-        const positions = new Float32Array(count * 3);
-        const seeds = [];
-        for (let i = 0; i < count; i++) {
-            const x = (Math.random() - 0.5) * 3.1;
-            const y = -0.35 + Math.random() * 1.85;
-            const z = (Math.random() - 0.5) * 1.9;
-            positions[i * 3] = x;
-            positions[i * 3 + 1] = y;
-            positions[i * 3 + 2] = z;
-            seeds.push({ x, y, z, phase: Math.random() * Math.PI * 2, speed: 0.25 + Math.random() * 0.45 });
-        }
-        const geom = new THREE.BufferGeometry();
-        geom.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-
-        const colMap = {
-            polvo_iluminado: 0xffe4a8,
-            vapor: 0xbae6fd,
-            chispas: 0x38bdf8
-        };
-        const mat = new THREE.PointsMaterial({
-            color: colMap[tipoParticulas] || 0xffe4a8,
-            map: tex.createSoftGlowTexture('#ffffff', 'rgba(255,255,255,0)'),
-            size: tipoParticulas === 'vapor' ? 0.16 : 0.09,
-            transparent: true,
-            opacity: tipoParticulas === 'vapor' ? 0.52 : 0.78,
-            blending: THREE.AdditiveBlending,
-            depthWrite: false
-        });
-        const points = new THREE.Points(geom, mat);
-        root.add(points);
-
-        registerUpdate((t) => {
-            const attr = geom.attributes.position;
-            for (let i = 0; i < count; i++) {
-                const s = seeds[i];
-                const driftY = tipoParticulas === 'polvo_iluminado'
-                    ? s.y + Math.sin(t * s.speed + s.phase) * 0.16
-                    : -0.35 + ((s.y + 0.35 + t * s.speed * 0.55) % 1.9);
-                const driftX = s.x + Math.sin(t * 0.7 + s.phase) * 0.10;
-                attr.setXYZ(i, driftX, driftY, s.z);
-            }
-            attr.needsUpdate = true;
-        });
+    function addAmbientParticles() {
+        // Desactivado para mantener las escenas 3D 100% limpias, sin puntos luminosos ni brillos de relleno
+        return;
     }
 
     function buildSceneFromJSON(configInput) {

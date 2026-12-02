@@ -16,16 +16,16 @@
         const c3 = new THREE.Color((palColors && palColors[2]) || '#f5b316');
         return {
             c1, c2, c3,
-            p1: new THREE.MeshStandardMaterial({ color: c1, emissive: c1, emissiveIntensity: 0.28, roughness: 0.24, metalness: 0.72 }),
-            p2: new THREE.MeshStandardMaterial({ color: c2, emissive: c2, emissiveIntensity: 0.28, roughness: 0.26, metalness: 0.68 }),
-            p3: new THREE.MeshStandardMaterial({ color: c3, emissive: c3, emissiveIntensity: 0.30, roughness: 0.22, metalness: 0.80 }),
-            brass: new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#dfb659'), color: 0xebc260, roughness: 0.22, metalness: 0.90 }),
-            steel: new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#cbd5e1'), color: 0xdce6f2, roughness: 0.22, metalness: 0.90 }),
-            slate: new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#1f2c40'), color: 0x1e293b, roughness: 0.36, metalness: 0.68 }),
-            wood: new THREE.MeshStandardMaterial({ map: tex.createWoodTexture('#6b4226', '#3d2210'), roughness: 0.45, metalness: 0.08 }),
+            p1: new THREE.MeshStandardMaterial({ color: c1, emissive: c1, emissiveIntensity: 0.22, roughness: 0.36, metalness: 0.28 }),
+            p2: new THREE.MeshStandardMaterial({ color: c2, emissive: c2, emissiveIntensity: 0.22, roughness: 0.36, metalness: 0.28 }),
+            p3: new THREE.MeshStandardMaterial({ color: c3, emissive: c3, emissiveIntensity: 0.24, roughness: 0.34, metalness: 0.32 }),
+            brass: new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#eab308'), color: 0xfacc15, roughness: 0.32, metalness: 0.44 }),
+            steel: new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#cbd5e1'), color: 0xe2e8f0, roughness: 0.34, metalness: 0.40 }),
+            slate: new THREE.MeshStandardMaterial({ map: tex.createBrushedMetalTexture('#475569'), color: 0x475569, roughness: 0.44, metalness: 0.26 }),
+            wood: new THREE.MeshStandardMaterial({ map: tex.createWoodTexture('#8a5a36', '#543219'), roughness: 0.48, metalness: 0.08 }),
             paper: new THREE.MeshStandardMaterial({ map: tex.createParchmentTexture('script'), roughness: 0.84, side: THREE.DoubleSide }),
             diag: new THREE.MeshStandardMaterial({ map: tex.createParchmentTexture('diagram'), roughness: 0.80, side: THREE.DoubleSide }),
-            glass: new THREE.MeshPhysicalMaterial({ color: 0xdff6ff, transparent: true, opacity: 0.34, roughness: 0.06, metalness: 0.1 })
+            glass: new THREE.MeshPhysicalMaterial({ color: 0xdff6ff, transparent: true, opacity: 0.42, roughness: 0.08, metalness: 0.08 })
         };
     }
 
@@ -121,13 +121,24 @@
                 break;
             }
             case 'lupa_optica': {
-                const rim = new THREE.Mesh(new THREE.TorusGeometry(0.34, 0.042, 14, 32), M.brass);
-                const lens = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, 0.03, 28), M.glass); lens.rotation.x = Math.PI / 2;
-                const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.058, 0.56, 14), M.wood); handle.position.y = -0.60;
-                g.add(rim, lens, handle); g.rotation.z = -0.32;
+                // Muestras físicas + expediente de evidencia apoyados sobre la base + lupa barriendo arriba (cero clipping)
+                const folder = new THREE.Mesh(new THREE.BoxGeometry(0.96, 0.06, 0.72), M.paper);
+                folder.position.set(0.38, 0.04, 0.04); folder.rotation.y = -0.18;
+                const sampleA = new THREE.Mesh(new THREE.DodecahedronGeometry(0.16, 0), M.p1);
+                sampleA.position.set(-0.62, 0.18, 0.12);
+                const sampleB = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.16, 0.28, 18), M.p2);
+                sampleB.position.set(-0.22, 0.16, -0.14);
+                const loupePivot = new THREE.Group();
+                loupePivot.position.set(0, 0.76, 0.08);
+                const rim = new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.045, 16, 36), M.brass);
+                const lens = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.03, 28), M.glass); lens.rotation.x = Math.PI / 2;
+                const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.058, 0.46, 14), M.wood); handle.position.y = -0.54;
+                loupePivot.add(rim, lens, handle); loupePivot.rotation.z = -0.34;
+                g.add(folder, sampleA, sampleB, loupePivot);
                 updateFn = (t) => {
-                    g.position.x = (actorSpec.pos ? actorSpec.pos[0] : 0) + Math.sin(t * freq + phase) * 0.48;
-                    g.rotation.y = Math.sin(t * 1.4 + phase) * 0.30;
+                    loupePivot.position.x = Math.sin(t * freq + phase) * 0.56;
+                    loupePivot.rotation.y = Math.sin(t * 1.4 + phase) * 0.28;
+                    sampleA.rotation.y = t * 0.9;
                 };
                 break;
             }
@@ -184,30 +195,36 @@
                 break;
             }
             case 'embudo_deductivo': {
-                const top = new THREE.Mesh(new THREE.BoxGeometry(1.24, 0.20, 0.42), M.p1); top.position.y = 1.12;
-                const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.66, 0.14, 0.58, 24, 1, true), M.glass); cone.position.y = 0.66;
-                const drop = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.20, 6), M.brass); drop.rotation.x = Math.PI;
+                const top = new THREE.Mesh(new THREE.BoxGeometry(1.38, 0.22, 0.46), M.p1); top.position.y = 1.18;
+                const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.72, 0.15, 0.60, 28, 1, true), M.glass); cone.position.y = 0.72;
+                const drop = new THREE.Mesh(new THREE.ConeGeometry(0.12, 0.22, 6), M.brass); drop.rotation.x = Math.PI;
+                const parts = [];
+                [-0.78, -0.26, 0.26, 0.78].forEach((px, i) => {
+                    const pb = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.22, 0.26), i % 2 === 0 ? M.p2 : M.p3);
+                    pb.position.set(px, 0.12, 0.08); g.add(pb); parts.push({ m: pb, ph: i * 0.7 });
+                });
                 g.add(top, cone, drop);
                 updateFn = (t) => {
                     const ph = (t * 0.72 * freq + phase) % 1.0;
-                    drop.position.y = 0.92 - ph * 0.74;
-                    top.position.y = 1.12 + Math.sin(t * 1.5) * 0.05;
+                    drop.position.y = 0.98 - ph * 0.76;
+                    top.position.y = 1.18 + Math.sin(t * 1.5) * 0.05;
+                    parts.forEach((p) => { p.m.position.y = 0.14 + Math.sin(t * 2.0 + p.ph) * 0.06; });
                 };
                 break;
             }
             case 'cubo_descomposicion': {
-                const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.22, 0), M.brass); core.position.y = 0.58;
-                const grp = new THREE.Group(); grp.position.y = 0.58;
+                const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.24, 0), M.brass); core.position.y = 0.64;
+                const grp = new THREE.Group(); grp.position.y = 0.64;
                 const cubes = [];
                 let k = 0;
                 for (const sx of [-1, 1]) for (const sy of [-1, 1]) for (const sz of [-1, 1]) {
-                    const c = new THREE.Mesh(new THREE.BoxGeometry(0.19, 0.19, 0.19), k % 2 === 0 ? M.p1 : M.p2);
+                    const c = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.22, 0.22), k % 2 === 0 ? M.p1 : M.p2);
                     grp.add(c); cubes.push({ m: c, sx, sy, sz, ph: k * 0.4 + phase }); k++;
                 }
                 g.add(core, grp);
                 updateFn = (t) => {
                     grp.rotation.y = t * 0.48 * freq; core.rotation.y = -t * 1.1;
-                    cubes.forEach((c) => { const d = 0.15 + (0.5 + 0.5 * Math.sin(t * 1.5 + c.ph)) * 0.22; c.m.position.set(c.sx * d, c.sy * d, c.sz * d); });
+                    cubes.forEach((c) => { const d = 0.17 + (0.5 + 0.5 * Math.sin(t * 1.5 + c.ph)) * 0.26; c.m.position.set(c.sx * d, c.sy * d, c.sz * d); });
                 };
                 break;
             }
