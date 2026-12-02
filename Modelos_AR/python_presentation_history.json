@@ -30,6 +30,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796195035285",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 22",
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_microscopio_articulado",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_esmeralda_solar|hero_microscopio_articulado|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -412,5 +427,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_esmeralda_solar|hero_microscopio_articulado|solo_idea_principal",
     "timestamp": 1796195022
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 23",
+    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
+    "nombreDiapositiva": "diapositiva 23",
+    "targetIndex": 21,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_escudo_multicapa_laser",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutCubic|pal_oro_azul_uabc|hero_escudo_multicapa_laser|solo_idea_principal",
+    "timestamp": 1796196060
   }
 ]
