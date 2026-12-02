@@ -375,6 +375,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796248761255",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 21",
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_mecanismo_autocorreccion",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|linear|pal_esmeralda_solar|hero_mecanismo_autocorreccion|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -1125,5 +1140,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|linear|pal_esmeralda_solar|hero_mecanismo_autocorreccion|solo_idea_principal",
     "timestamp": 1796248753
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapostiva 22",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapostiva 22",
+    "targetIndex": 44,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_oro_azul_uabc|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1796248838
   }
 ]
