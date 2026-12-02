@@ -10413,6 +10413,287 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 1:35 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796248097908",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 13",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_85408\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_purpura_neon|hero_columnas_comparativas|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__planteamiento_problema_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_5853\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__planteamiento_problema_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjMgT2JqZXRpdm9zIGRlIEludmVzdGlnYWNpw4PCs246IFVuYSB2ZXogcGxhbnRlYWRvIGVsIHByb2JsZW1hLCBlcyBmdW5kYW1lbnRhbCBlc3RhYmxlY2VyIHF1w4PCqSBzZSBwcmV0ZW5kZSBjb24gbGEgaW52ZXN0aWdhY2nDg8Kzbi4gTG9zIG9iamV0aXZvcyBzb24gbGFzIGd1w4PCrWFzIGRlbCBlc3R1ZGlvIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicGxhbnRlYW1pZW50b19wcm9ibGVtYV9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInBsYW50ZWFtaWVudG9fcHJvYmxlbWFfcGJyIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX2xhc2VyIiwgInZlbG9jaWRhZCI6IDAuODV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2xhYmVyaW50b19wcm9ibGVtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJpbmNsaW5hY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJwbGFudGVhbWllbnRvX3Byb2JsZW1hIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjEyLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuNTV9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzk5NzY2NCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGVkZXN0YWxfZWxldmFjaW9uX2hpZHJhdWxpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvYnNpZGlhbmFfb3JvX3Jvc2EiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDIwMTQxNX0sICJwYWxldGFfdmlzdWFsIjogWyIjMTEyMjQwIiwgIiM0MDU4OGIiLCAiIzIxMjk3OCJdLCAidmFyaWFudGVfaW5kZXgiOiAwfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 4 línea(s):\r\n     [1] \"2.3 Objetivos de Investigación\"\r\n     [2] \"Una vez planteado el problema, es fundamental establecer qué se\"\r\n     [3] \"pretende con la investigación. Los objetivos son las guías del estudio\"\r\n     [4] \"y hay que tenerlos presentes durante todo su desarrollo.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.3 Objetivos de Investigación\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 13\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.3 Objetivos de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.3 Objetivos de Investigación Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Objetivos • Investigacion • Planteado • Problema • Fundamental • Establecer\r\n   1. 2.3 Objetivos de Investigación\r\n   2. Una vez planteado el problema, es fundamental establecer qué se\r\n   3. pretende con la investigación. Los objetivos son las guías del estudio\r\n   4. y hay que tenerlos presentes durante todo su desarrollo.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Objetivos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 412 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 6157)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 4 línea(s):\r\n     [1] \"2.3 Objetivos de Investigación\"\r\n     [2] \"Una vez planteado el problema, es fundamental establecer qué se\"\r\n     [3] \"pretende con la investigación. Los objetivos son las guías del estudio\"\r\n     [4] \"y hay que tenerlos presentes durante todo su desarrollo.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.3 Objetivos de Investigación\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 13\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.3 Objetivos de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.3 Objetivos de Investigación Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Objetivos • Investigacion • Planteado • Problema • Fundamental • Establecer\r\n   1. 2.3 Objetivos de Investigación\r\n   2. Una vez planteado el problema, es fundamental establecer qué se\r\n   3. pretende con la investigación. Los objetivos son las guías del estudio\r\n   4. y hay que tenerlos presentes durante todo su desarrollo.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Objetivos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 412 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 6157)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "planteamiento_problema_pbr",
+          "base_tipo": "base_laberinto_problema",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "planteamiento_problema_pbr",
+            "animacion": "barrido_laser",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_laberinto_problema",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "planteamiento_problema",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.12,
+                "amplitud": 0.04,
+                "fase": 1.55
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_997664",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "obsidiana_oro_rosa",
+            "es_actualizacion": false,
+            "semilla_creativa": 201415
+          },
+          "paleta_visual": [
+            "#112240",
+            "#40588b",
+            "#212978"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.927,
+            1.046,
+            1.208
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.056,
+            0.003,
+            0.084
+          ],
+          "trendAngleDeg": 22.738,
+          "trendLength": 1.801,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1113,
+          "sweepDurMs": 2050,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.391 5.400 5.775",
+            "rimPos": "-2.266 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio",
+        "targetIndex": 35,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 4 línea(s):\n[1] \"2.3 Objetivos de Investigación\"\n[2] \"Una vez planteado el problema, es fundamental establecer qué se\"\n[3] \"pretende con la investigación. Los objetivos son las guías del estudio\"\n[4] \"y hay que tenerlos presentes durante todo su desarrollo.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"2.3 Objetivos de Investigación\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 13\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"2.3 Objetivos de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.3 Objetivos de Investigación Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Objetivos • Investigacion • Planteado • Problema • Fundamental • Establecer\n1. 2.3 Objetivos de Investigación\n2. Una vez planteado el problema, es fundamental establecer qué se\n3. pretende con la investigación. Los objetivos son las guías del estudio\n4. y hay que tenerlos presentes durante todo su desarrollo.\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Objetivos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 734 × 412 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 6157)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"2.3 Objetivos de Investigación\", 1. 2.3 Objetivos de Investigación. Desarrolla 15 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"; • Total de líneas de texto leídas en la imagen: 4 línea(s):; • Título / Tema central detectado: \"2.3 Objetivos de Investigación\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Una vez planteado el problema, es fundamental establecer qué se\"",
+          "Explicaci�n central: [3] \"pretende con la investigación. Los objetivos son las guías del estudio\"",
+          "Explicaci�n central: [4] \"y hay que tenerlos presentes durante todo su desarrollo.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 2. Una vez planteado el problema, es fundamental establecer qué se",
+          "Explicaci�n central: 3. pretende con la investigación. Los objetivos son las guías del estudio",
+          "Explicaci�n central: 4. y hay que tenerlos presentes durante todo su desarrollo.",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"",
+          "• Total de líneas de texto leídas en la imagen: 4 línea(s):",
+          "• Título / Tema central detectado: \"2.3 Objetivos de Investigación\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 13\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"2.3 Objetivos de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.3 Objetivos de Investigación Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio",
+          "• Conceptos nucleares identificados en el texto: Objetivos • Investigacion • Planteado • Problema • Fundamental • Establecer",
+          "• Base única de generación: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Objetivos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 734 × 412 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 6157)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "Secci�n / Eje tem�tico: [1] \"2.3 Objetivos de Investigación\"",
+          "Secci�n / Eje tem�tico: 1. 2.3 Objetivos de Investigación"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio\"",
+          "• Total de líneas de texto leídas en la imagen: 4 línea(s):",
+          "• Título / Tema central detectado: \"2.3 Objetivos de Investigación\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 13\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Una vez planteado el problema, es fundamental establecer qué se\"",
+          "Explicaci�n central: [3] \"pretende con la investigación. Los objetivos son las guías del estudio\"",
+          "Explicaci�n central: [4] \"y hay que tenerlos presentes durante todo su desarrollo.\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Objetivos",
+          "Investigaci",
+          "Planteado",
+          "Problema"
+        ],
+        "cifrasDetectadas": [
+          "2.3",
+          "62%",
+          "76%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          24,
+          62,
+          76,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio",
+          "heroObject": {
+            "id": "tecnologia__planteamiento_problema_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": [
+                "estudio"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "2.3 Objetivos de Investigación: Una vez planteado el problema, es fundamental establecer qué se pretende con la investigación. Los objetivos son las guías del estudio",
+            "sustantivosClave": [
+              "Objetivos",
+              "Investigaci",
+              "Planteado",
+              "Problema"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
+        "elementoVisualId": "tecnologia__planteamiento_problema_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "P�rpura Cibern�tico & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_purpura_neon|hero_columnas_comparativas|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_5853\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__planteamiento_problema_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjMgT2JqZXRpdm9zIGRlIEludmVzdGlnYWNpw4PCs246IFVuYSB2ZXogcGxhbnRlYWRvIGVsIHByb2JsZW1hLCBlcyBmdW5kYW1lbnRhbCBlc3RhYmxlY2VyIHF1w4PCqSBzZSBwcmV0ZW5kZSBjb24gbGEgaW52ZXN0aWdhY2nDg8Kzbi4gTG9zIG9iamV0aXZvcyBzb24gbGFzIGd1w4PCrWFzIGRlbCBlc3R1ZGlvIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicGxhbnRlYW1pZW50b19wcm9ibGVtYV9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInBsYW50ZWFtaWVudG9fcHJvYmxlbWFfcGJyIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX2xhc2VyIiwgInZlbG9jaWRhZCI6IDAuODV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2xhYmVyaW50b19wcm9ibGVtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJpbmNsaW5hY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJwbGFudGVhbWllbnRvX3Byb2JsZW1hIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjEyLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuNTV9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzk5NzY2NCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGVkZXN0YWxfZWxldmFjaW9uX2hpZHJhdWxpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvYnNpZGlhbmFfb3JvX3Jvc2EiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDIwMTQxNX0sICJwYWxldGFfdmlzdWFsIjogWyIjMTEyMjQwIiwgIiM0MDU4OGIiLCAiIzIxMjk3OCJdLCAidmFyaWFudGVfaW5kZXgiOiAwfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_13_1796248097821.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_13.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:48 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:48 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

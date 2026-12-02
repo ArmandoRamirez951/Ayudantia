@@ -240,6 +240,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796247342756",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 12",
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_estacion_matraces_lab",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_0_lab|procesos_secuencias|cascada_lateral_stagger|arco_panoramico|easeInOutQuad|pal_indigo_aurora|hero_estacion_matraces_lab|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -846,5 +861,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_0_lab|procesos_secuencias|cascada_lateral_stagger|arco_panoramico|easeInOutQuad|pal_indigo_aurora|hero_estacion_matraces_lab|solo_idea_principal",
     "timestamp": 1796247263
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 13",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 13",
+    "targetIndex": 35,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_columnas_comparativas",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_purpura_neon|hero_columnas_comparativas|solo_idea_principal",
+    "timestamp": 1796248091
   }
 ]
