@@ -505,283 +505,6 @@
       "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico)."
     },
     {
-      "id": "1795739676516",
-      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-      "nombreDiapositiva": "diapositiva 2",
-      "codigoAnimacion": "<a-entity id=\"escena_modular_slide_1\" position=\"0 0 0\" scale=\"0.16 0.16 0.16\">\n    \n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_4314\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__mapa_temario_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIHkgVGVtYXJpbzogQ29tcHJlbmRlciBsYXMgYmFzZXMgZXBpc3RlbW9sw7NnaWNhcywgbWV0w7NkaWNhcyB5IG9wZXJhdGl2YXMgcGFyYSBlbCBkaXNlw7FvIGRlIGludmVzdGlnYWNpb25lcyBjaWVudMOtZmljYXMgcmlndXJvc2FzIChNw6l0b2RvcykuIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJtYXBhX3RlbWFyaW9fcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogIm1hcGFfdGVtYXJpb19wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiYnJ1anVsYV90ZW1hcmlvIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNSwgImZyZWN1ZW5jaWEiOiAxLjMxLCAiYW1wbGl0dWQiOiAwLjA1LCAiZmFzZSI6IDAuMH1dfSwgInBhbGV0YV92aXN1YWwiOiBbIiMwMDE2N2EiLCAiIzA1MDUxMSIsICIjMGYxMDQzIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>\n</a-entity>",
-      "foto": "Diapositivas/diapositiva_2.png",
-      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_2.mind",
-      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Idea principal de la diapositiva: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\n\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):\n     [1] \"Estructura y Temario\"\n     [2] \"Objetivo\"\n     [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"\n     [4] \"Contenido Temático\"\n     [5] \"1.1 Tipos de métodos (Marco conceptual)\"\n     [6] \"1.2 El método científico y sus características\"\n     [7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"\n     [8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"\n     [9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"\n\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n   • Título / Tema central detectado: \"Estructura y Temario\"\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructura y Temario\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas. Organiza su contenido en torno a: Objetivo, Contenido Temático. Desarrolla 5 puntos temáticos/definiciones clave (1.1 Tipos de métodos (Marco conceptual); 1.2 El método científico y sus características; 1.3 Enfoques cuantitativo, cualitativo y mixto).\n\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n   • Conceptos nucleares identificados en el texto: Estructura • Temario • Comprender • Bases\n   1. Explicación central: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\n   2. 1.1 Tipos de métodos (Marco conceptual)\n   3. 1.2 El método científico y sus características\n   4. 1.3 Enfoques cuantitativo, cualitativo y mixto\n   5. 1.4 Métodos: Deductivo, inductivo, sintético y analítico\n   6. 1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\n   7. Sección / Eje temático: Objetivo\n\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Base única de generación: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\n   • Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n   • Dimensiones y formato: 1280 × 720 px (Relación 1.78:1) sobre fondo de alta legibilidad\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\n   • Paleta cromática dominante: Azul Institucional, Blanco, Verde Esmeralda",
-      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Idea principal de la diapositiva: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\n\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):\n     [1] \"Estructura y Temario\"\n     [2] \"Objetivo\"\n     [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"\n     [4] \"Contenido Temático\"\n     [5] \"1.1 Tipos de métodos (Marco conceptual)\"\n     [6] \"1.2 El método científico y sus características\"\n     [7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"\n     [8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"\n     [9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"\n\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n   • Título / Tema central detectado: \"Estructura y Temario\"\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructura y Temario\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas. Organiza su contenido en torno a: Objetivo, Contenido Temático. Desarrolla 5 puntos temáticos/definiciones clave (1.1 Tipos de métodos (Marco conceptual); 1.2 El método científico y sus características; 1.3 Enfoques cuantitativo, cualitativo y mixto).\n\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n   • Conceptos nucleares identificados en el texto: Estructura • Temario • Comprender • Bases\n   1. Explicación central: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\n   2. 1.1 Tipos de métodos (Marco conceptual)\n   3. 1.2 El método científico y sus características\n   4. 1.3 Enfoques cuantitativo, cualitativo y mixto\n   5. 1.4 Métodos: Deductivo, inductivo, sintético y analítico\n   6. 1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\n   7. Sección / Eje temático: Objetivo\n\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Base única de generación: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\n   • Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n   • Dimensiones y formato: 1280 × 720 px (Relación 1.78:1) sobre fondo de alta legibilidad\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\n   • Paleta cromática dominante: Azul Institucional, Blanco, Verde Esmeralda",
-      "pythonCoreografia": {
-        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
-        "escenaModularJson": {
-          "es_portada": false,
-          "idea_principal": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
-          "tema_catalogo": "estudio_clasico",
-          "escena_unica_id": "mapa_temario_pbr",
-          "base_tipo": "base_brujula_octagonal",
-          "iluminacion": "neutra",
-          "objeto_principal": {
-            "tipo": "mapa_temario_pbr",
-            "animacion": "hojear_paginas",
-            "velocidad": 0.78
-          },
-          "objetos_secundarios": [],
-          "particulas": "ninguna",
-          "micro_movimiento_global": true,
-          "coreografia_desde_cero": {
-            "base_tipo": "base_brujula_octagonal",
-            "estilo_movimiento": "orbita_suave",
-            "velocidad_global": 0.88,
-            "actores_3d": [
-              {
-                "rol": "principal",
-                "tipo": "brujula_temario",
-                "pos": [
-                  0,
-                  -0.46,
-                  0
-                ],
-                "rotY": 0,
-                "scale": 1.15,
-                "frecuencia": 1.31,
-                "amplitud": 0.05,
-                "fase": 0
-              }
-            ]
-          },
-          "paleta_visual": [
-            "#00167a",
-            "#050511",
-            "#0f1043"
-          ],
-          "variante_index": 0
-        },
-        "motorJavaActivo": true,
-        "cinematicaJava": {
-          "barHeights": [
-            0.774,
-            0.893,
-            1.029,
-            1.165
-          ],
-          "barCenterY": [
-            -0.133,
-            -0.074,
-            -0.006,
-            0.063
-          ],
-          "trendAngleDeg": 15.191,
-          "trendLength": 1.732,
-          "gearDurationsMs": [
-            5200,
-            4018,
-            2954
-          ],
-          "keplerOrbitDurationsMs": [
-            3600,
-            4615,
-            5710
-          ],
-          "pulseDurMs": 1034,
-          "sweepDurMs": 1676,
-          "phaseDelaysMs": [
-            0,
-            259,
-            518,
-            777
-          ],
-          "pendulumSwingDeg": 13.7,
-          "verticalLiftAmp": 0.166,
-          "studioLights": {
-            "keyPos": "2.911 5.400 5.157",
-            "rimPos": "-2.758 3.800 -3.400",
-            "fillPos": "-2.800 1.900 4.200"
-          }
-        },
-        "ideaPrincipal": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
-        "targetIndex": 1,
-        "es_portada": false,
-        "esPortada": false,
-        "mostrarTextoEnAR": false,
-        "textoAnimado": null,
-        "tituloDetectadoEnImagen": "\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"",
-        "textoExtraidoOCR": "\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\nTotal de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):\n[1] \"Estructura y Temario\"\n[2] \"Objetivo\"\n[3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"\n[4] \"Contenido Temático\"\n[5] \"1.1 Tipos de métodos (Marco conceptual)\"\n[6] \"1.2 El método científico y sus características\"\n[7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"\n[8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"\n[9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"\n\"Estructura y Temario\"\n\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")\nEstructura, Temario, Fases y Pasos Secuenciales\nLa diapositiva aborda de forma central el tema \"Estructura y Temario\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas. Organiza su contenido en torno a: Objetivo, Contenido Temático. Desarrolla 5 puntos temáticos/definiciones clave (1.1 Tipos de métodos (Marco conceptual); 1.2 El método científico y sus características; 1.3 Enfoques cuantitativo, cualitativo y mixto).\nConceptos nucleares identificados en el texto: Estructura • Temario • Comprender • Bases\n1. Explicación central: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\n2. 1.1 Tipos de métodos (Marco conceptual)\n3. 1.2 El método científico y sus características\n4. 1.3 Enfoques cuantitativo, cualitativo y mixto\n5. 1.4 Métodos: Deductivo, inductivo, sintético y analítico\n6. 1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\n7. Sección / Eje temático: Objetivo\nBase única de generación: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\nModelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
-        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\" Organiza su contenido en torno a: [1] \"Estructura y Temario\", [2] \"Objetivo\", [4] \"Contenido Temático\", \"Estructura y Temario\". Desarrolla 15 puntos temáticos/definiciones clave (\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"; Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):; [8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\").",
-        "informacionQueProporciona": [
-          "Explicación central: [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"",
-          "Explicación central: [5] \"1.1 Tipos de métodos (Marco conceptual)\"",
-          "Explicación central: [6] \"1.2 El método científico y sus características\"",
-          "Explicación central: [7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"",
-          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
-          "Explicación central: 2. 1.1 Tipos de métodos (Marco conceptual)",
-          "Explicación central: 3. 1.2 El método científico y sus características",
-          "Explicación central: 4. 1.3 Enfoques cuantitativo, cualitativo y mixto",
-          "\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"",
-          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):",
-          "[8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"",
-          "[9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"",
-          "\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")",
-          "La diapositiva aborda de forma central el tema \"Estructura y Temario\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas. Organiza su contenido en torno a: Objetivo, Contenido Temático. Desarrolla 5 puntos temáticos/definiciones clave (1.1 Tipos de métodos (Marco conceptual); 1.2 El método científico y sus características; 1.3 Enfoques cuantitativo, cualitativo y mixto).",
-          "Conceptos nucleares identificados en el texto: Estructura • Temario • Comprender • Bases",
-          "1. Explicación central: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.",
-          "5. 1.4 Métodos: Deductivo, inductivo, sintético y analítico",
-          "6. 1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo",
-          "7. Sección / Eje temático: Objetivo",
-          "Base única de generación: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"",
-          "Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)",
-          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
-          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
-          "Sección / Eje temático: [1] \"Estructura y Temario\"",
-          "Sección / Eje temático: [2] \"Objetivo\"",
-          "Sección / Eje temático: [4] \"Contenido Temático\""
-        ],
-        "subtemasDetectados": [
-          "\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"",
-          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):",
-          "[8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"",
-          "[9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"",
-          "\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")"
-        ],
-        "datosClaveDetectados": [
-          "Explicación central: [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"",
-          "Explicación central: [5] \"1.1 Tipos de métodos (Marco conceptual)\"",
-          "Explicación central: [6] \"1.2 El método científico y sus características\"",
-          "Explicación central: [7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"",
-          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales"
-        ],
-        "categoriaTematica": "estructura_pasos",
-        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
-        "modoCoreografia": "procesos_secuencias",
-        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
-        "conceptosClave": [
-          "Estructura",
-          "Temario",
-          "Comprender",
-          "Bases"
-        ],
-        "cifrasDetectadas": [
-          "44%",
-          "58%",
-          "74%",
-          "90%"
-        ],
-        "valoresNumericos": [
-          44,
-          58,
-          74,
-          90
-        ],
-        "descriptorEscenaCompuesta": {
-          "ideaPrincipalBase": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
-          "heroObject": {
-            "id": "estudio_clasico__mapa_temario_pbr",
-            "nombre": "Escena Modular PBR (estudio_clasico: mapa_temario_pbr)",
-            "categoriaId": "estructura_pasos",
-            "posicion": [
-              0,
-              0.08,
-              0.35
-            ]
-          },
-          "secondaryElements": [
-            {
-              "id": "mod_indice_temario_escalonado",
-              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
-              "palabrasClave": [
-                "temario",
-                "estructura",
-                "bases"
-              ]
-            },
-            {
-              "id": "mod_brujula_ruta_temario",
-              "nombre": "Brújula Señalizadora de Temario y Enfoques",
-              "palabrasClave": [
-                "temario",
-                "estructura",
-                "diseno"
-              ]
-            },
-            {
-              "id": "mod_engranaje_operativo",
-              "nombre": "Mecanismo de Engranajes Operativos",
-              "palabrasClave": [
-                "operativas"
-              ]
-            }
-          ],
-          "extraccionSemantica": {
-            "ideaPrincipal": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
-            "sustantivosClave": [
-              "Estructura",
-              "Temario",
-              "Comprender",
-              "Bases"
-            ],
-            "accionesDetectadas": [
-              "comprender"
-            ],
-            "herramientasDetectadas": [
-              "temario",
-              "estructura"
-            ],
-            "metaforaVisual": "Escalera Secuencial de Etapas"
-          },
-          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
-          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
-        },
-        "arquetipoId": "arq_4_observatorio",
-        "arquetipoIndice": 4,
-        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: mapa_temario_pbr)",
-        "elementoVisualId": "estudio_clasico__mapa_temario_pbr",
-        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: mapa_temario_pbr)",
-        "secundariosIds": [
-          "mod_indice_temario_escalonado",
-          "mod_brujula_ruta_temario",
-          "mod_engranaje_operativo"
-        ],
-        "zonaElementoId": "centro_idea_principal",
-        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Índice Modular de Temario y Bases Epistemológicas, Brújula Señalizadora de Temario y Enfoques, Mecanismo de Engranajes Operativos)",
-        "paleta": {
-          "id": "pal_oro_azul_uabc",
-          "nombre": "Oro Institucional & Azul UABC",
-          "primario": "#f5b316",
-          "secundario": "#38bdf8",
-          "acento": "#22c55e",
-          "contraste": "#a855f7",
-          "hudBg": "#061539",
-          "badgeBg": "#00843d"
-        },
-        "direccionEntrada": "orbita_radial_expansiva",
-        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
-        "disposicionEspacial": "centro_idea_principal",
-        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
-        "patronMovimiento": "linear",
-        "staggerMs": 300,
-        "durBase": 2300,
-        "firma": "arq_4_observatorio|procesos_secuencias|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_oro_azul_uabc|hero_mapa_temario_modular|solo_idea_principal",
-        "recursoVisualPython": {
-          "generadoCon": "procedural_3d_puro",
-          "archivoRelativo": ""
-        },
-        "fragmentosAFrame": {
-          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_4314\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__mapa_temario_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIHkgVGVtYXJpbzogQ29tcHJlbmRlciBsYXMgYmFzZXMgZXBpc3RlbW9sw7NnaWNhcywgbWV0w7NkaWNhcyB5IG9wZXJhdGl2YXMgcGFyYSBlbCBkaXNlw7FvIGRlIGludmVzdGlnYWNpb25lcyBjaWVudMOtZmljYXMgcmlndXJvc2FzIChNw6l0b2RvcykuIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJtYXBhX3RlbWFyaW9fcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogIm1hcGFfdGVtYXJpb19wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiYnJ1anVsYV90ZW1hcmlvIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNSwgImZyZWN1ZW5jaWEiOiAxLjMxLCAiYW1wbGl0dWQiOiAwLjA1LCAiZmFzZSI6IDAuMH1dfSwgInBhbGV0YV92aXN1YWwiOiBbIiMwMDE2N2EiLCAiIzA1MDUxMSIsICIjMGYxMDQzIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>",
-          "panelHolograficoPythonHtml": ""
-        }
-      },
-      "es_portada": false,
-      "esPortada": false,
-      "usuarioCreador": "admin",
-      "creadoPor": "Administrador General (@admin)",
-      "fechaCreacion": "26/11/26, 4:34 p.m.",
-      "actualizadoPor": "Administrador General (@admin)",
-      "fechaActualizacion": "30/11/26, 4:15 p.m.",
-      "ultimoEstado": "Actualizado",
-      "ideaPrincipal": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos)."
-    },
-    {
       "id": "1796063362593",
       "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
       "nombreDiapositiva": "diapositiva 3",
@@ -1292,6 +1015,283 @@
         "Tipos de Métodos"
       ],
       "ideaPrincipal": "Tipos de Métodos: Es el conjunto de pasos ordenados y estructurados que orientan la indagación para alcanzar un conocimiento veraz (Bernal, 2016) (Metodología, Método, Técnica, Empíricos)."
+    },
+    {
+      "id": "1795739676516",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 2",
+      "codigoAnimacion": "<a-entity id=\"escena_modular_slide_1\" position=\"0 0 0\" scale=\"0.16 0.16 0.16\">\n    \n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_4314\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__mapa_temario_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIHkgVGVtYXJpbzogQ29tcHJlbmRlciBsYXMgYmFzZXMgZXBpc3RlbW9sw7NnaWNhcywgbWV0w7NkaWNhcyB5IG9wZXJhdGl2YXMgcGFyYSBlbCBkaXNlw7FvIGRlIGludmVzdGlnYWNpb25lcyBjaWVudMOtZmljYXMgcmlndXJvc2FzIChNw6l0b2RvcykuIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJtYXBhX3RlbWFyaW9fcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogIm1hcGFfdGVtYXJpb19wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiYnJ1anVsYV90ZW1hcmlvIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNSwgImZyZWN1ZW5jaWEiOiAxLjMxLCAiYW1wbGl0dWQiOiAwLjA1LCAiZmFzZSI6IDAuMH1dfSwgInBhbGV0YV92aXN1YWwiOiBbIiMwMDE2N2EiLCAiIzA1MDUxMSIsICIjMGYxMDQzIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>\n</a-entity>",
+      "foto": "Diapositivas/diapositiva_2.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_2.mind",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Idea principal de la diapositiva: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\n\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):\n     [1] \"Estructura y Temario\"\n     [2] \"Objetivo\"\n     [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"\n     [4] \"Contenido Temático\"\n     [5] \"1.1 Tipos de métodos (Marco conceptual)\"\n     [6] \"1.2 El método científico y sus características\"\n     [7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"\n     [8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"\n     [9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"\n\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n   • Título / Tema central detectado: \"Estructura y Temario\"\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructura y Temario\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas. Organiza su contenido en torno a: Objetivo, Contenido Temático. Desarrolla 5 puntos temáticos/definiciones clave (1.1 Tipos de métodos (Marco conceptual); 1.2 El método científico y sus características; 1.3 Enfoques cuantitativo, cualitativo y mixto).\n\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n   • Conceptos nucleares identificados en el texto: Estructura • Temario • Comprender • Bases\n   1. Explicación central: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\n   2. 1.1 Tipos de métodos (Marco conceptual)\n   3. 1.2 El método científico y sus características\n   4. 1.3 Enfoques cuantitativo, cualitativo y mixto\n   5. 1.4 Métodos: Deductivo, inductivo, sintético y analítico\n   6. 1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\n   7. Sección / Eje temático: Objetivo\n\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Base única de generación: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\n   • Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n   • Dimensiones y formato: 1280 × 720 px (Relación 1.78:1) sobre fondo de alta legibilidad\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\n   • Paleta cromática dominante: Azul Institucional, Blanco, Verde Esmeralda",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Idea principal de la diapositiva: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\n\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):\n     [1] \"Estructura y Temario\"\n     [2] \"Objetivo\"\n     [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"\n     [4] \"Contenido Temático\"\n     [5] \"1.1 Tipos de métodos (Marco conceptual)\"\n     [6] \"1.2 El método científico y sus características\"\n     [7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"\n     [8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"\n     [9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"\n\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n   • Título / Tema central detectado: \"Estructura y Temario\"\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructura y Temario\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas. Organiza su contenido en torno a: Objetivo, Contenido Temático. Desarrolla 5 puntos temáticos/definiciones clave (1.1 Tipos de métodos (Marco conceptual); 1.2 El método científico y sus características; 1.3 Enfoques cuantitativo, cualitativo y mixto).\n\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n   • Conceptos nucleares identificados en el texto: Estructura • Temario • Comprender • Bases\n   1. Explicación central: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\n   2. 1.1 Tipos de métodos (Marco conceptual)\n   3. 1.2 El método científico y sus características\n   4. 1.3 Enfoques cuantitativo, cualitativo y mixto\n   5. 1.4 Métodos: Deductivo, inductivo, sintético y analítico\n   6. 1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\n   7. Sección / Eje temático: Objetivo\n\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Base única de generación: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\n   • Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n   • Dimensiones y formato: 1280 × 720 px (Relación 1.78:1) sobre fondo de alta legibilidad\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\n   • Paleta cromática dominante: Azul Institucional, Blanco, Verde Esmeralda",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "mapa_temario_pbr",
+          "base_tipo": "base_brujula_octagonal",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "mapa_temario_pbr",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_brujula_octagonal",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "brujula_temario",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.15,
+                "frecuencia": 1.31,
+                "amplitud": 0.05,
+                "fase": 0
+              }
+            ]
+          },
+          "paleta_visual": [
+            "#00167a",
+            "#050511",
+            "#0f1043"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.893,
+            1.029,
+            1.165
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.074,
+            -0.006,
+            0.063
+          ],
+          "trendAngleDeg": 15.191,
+          "trendLength": 1.732,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1034,
+          "sweepDurMs": 1676,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.911 5.400 5.157",
+            "rimPos": "-2.758 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
+        "targetIndex": 1,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"",
+        "textoExtraidoOCR": "\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\nTotal de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):\n[1] \"Estructura y Temario\"\n[2] \"Objetivo\"\n[3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"\n[4] \"Contenido Temático\"\n[5] \"1.1 Tipos de métodos (Marco conceptual)\"\n[6] \"1.2 El método científico y sus características\"\n[7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"\n[8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"\n[9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"\n\"Estructura y Temario\"\n\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")\nEstructura, Temario, Fases y Pasos Secuenciales\nLa diapositiva aborda de forma central el tema \"Estructura y Temario\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas. Organiza su contenido en torno a: Objetivo, Contenido Temático. Desarrolla 5 puntos temáticos/definiciones clave (1.1 Tipos de métodos (Marco conceptual); 1.2 El método científico y sus características; 1.3 Enfoques cuantitativo, cualitativo y mixto).\nConceptos nucleares identificados en el texto: Estructura • Temario • Comprender • Bases\n1. Explicación central: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\n2. 1.1 Tipos de métodos (Marco conceptual)\n3. 1.2 El método científico y sus características\n4. 1.3 Enfoques cuantitativo, cualitativo y mixto\n5. 1.4 Métodos: Deductivo, inductivo, sintético y analítico\n6. 1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\n7. Sección / Eje temático: Objetivo\nBase única de generación: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\nModelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\" Organiza su contenido en torno a: [1] \"Estructura y Temario\", [2] \"Objetivo\", [4] \"Contenido Temático\", \"Estructura y Temario\". Desarrolla 15 puntos temáticos/definiciones clave (\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"; Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):; [8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\").",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"",
+          "Explicación central: [5] \"1.1 Tipos de métodos (Marco conceptual)\"",
+          "Explicación central: [6] \"1.2 El método científico y sus características\"",
+          "Explicación central: [7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "Explicación central: 2. 1.1 Tipos de métodos (Marco conceptual)",
+          "Explicación central: 3. 1.2 El método científico y sus características",
+          "Explicación central: 4. 1.3 Enfoques cuantitativo, cualitativo y mixto",
+          "\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):",
+          "[8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"",
+          "[9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"",
+          "\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")",
+          "La diapositiva aborda de forma central el tema \"Estructura y Temario\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas. Organiza su contenido en torno a: Objetivo, Contenido Temático. Desarrolla 5 puntos temáticos/definiciones clave (1.1 Tipos de métodos (Marco conceptual); 1.2 El método científico y sus características; 1.3 Enfoques cuantitativo, cualitativo y mixto).",
+          "Conceptos nucleares identificados en el texto: Estructura • Temario • Comprender • Bases",
+          "1. Explicación central: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.",
+          "5. 1.4 Métodos: Deductivo, inductivo, sintético y analítico",
+          "6. 1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo",
+          "7. Sección / Eje temático: Objetivo",
+          "Base única de generación: \"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"",
+          "Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+          "Sección / Eje temático: [1] \"Estructura y Temario\"",
+          "Sección / Eje temático: [2] \"Objetivo\"",
+          "Sección / Eje temático: [4] \"Contenido Temático\""
+        ],
+        "subtemasDetectados": [
+          "\"Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (9 bloque(s) de información):",
+          "[8] \"1.4 Métodos: Deductivo, inductivo, sintético y analítico\"",
+          "[9] \"1.5 Alcances: Exploratorio, descriptivo, correlacional y explicativo\"",
+          "\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 2\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas.\"",
+          "Explicación central: [5] \"1.1 Tipos de métodos (Marco conceptual)\"",
+          "Explicación central: [6] \"1.2 El método científico y sus características\"",
+          "Explicación central: [7] \"1.3 Enfoques cuantitativo, cualitativo y mixto\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales"
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Estructura",
+          "Temario",
+          "Comprender",
+          "Bases"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "58%",
+          "74%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          44,
+          58,
+          74,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
+          "heroObject": {
+            "id": "estudio_clasico__mapa_temario_pbr",
+            "nombre": "Escena Modular PBR (estudio_clasico: mapa_temario_pbr)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "temario",
+                "estructura",
+                "bases"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "temario",
+                "estructura",
+                "diseno"
+              ]
+            },
+            {
+              "id": "mod_engranaje_operativo",
+              "nombre": "Mecanismo de Engranajes Operativos",
+              "palabrasClave": [
+                "operativas"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
+            "sustantivosClave": [
+              "Estructura",
+              "Temario",
+              "Comprender",
+              "Bases"
+            ],
+            "accionesDetectadas": [
+              "comprender"
+            ],
+            "herramientasDetectadas": [
+              "temario",
+              "estructura"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: mapa_temario_pbr)",
+        "elementoVisualId": "estudio_clasico__mapa_temario_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: mapa_temario_pbr)",
+        "secundariosIds": [
+          "mod_indice_temario_escalonado",
+          "mod_brujula_ruta_temario",
+          "mod_engranaje_operativo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Índice Modular de Temario y Bases Epistemológicas, Brújula Señalizadora de Temario y Enfoques, Mecanismo de Engranajes Operativos)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_4_observatorio|procesos_secuencias|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_oro_azul_uabc|hero_mapa_temario_modular|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_4314\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__mapa_temario_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIHkgVGVtYXJpbzogQ29tcHJlbmRlciBsYXMgYmFzZXMgZXBpc3RlbW9sw7NnaWNhcywgbWV0w7NkaWNhcyB5IG9wZXJhdGl2YXMgcGFyYSBlbCBkaXNlw7FvIGRlIGludmVzdGlnYWNpb25lcyBjaWVudMOtZmljYXMgcmlndXJvc2FzIChNw6l0b2RvcykuIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJtYXBhX3RlbWFyaW9fcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogIm1hcGFfdGVtYXJpb19wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiYnJ1anVsYV90ZW1hcmlvIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNSwgImZyZWN1ZW5jaWEiOiAxLjMxLCAiYW1wbGl0dWQiOiAwLjA1LCAiZmFzZSI6IDAuMH1dfSwgInBhbGV0YV92aXN1YWwiOiBbIiMwMDE2N2EiLCAiIzA1MDUxMSIsICIjMGYxMDQzIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "26/11/26, 4:34 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "30/11/26, 4:15 p.m.",
+      "ultimoEstado": "Actualizado",
+      "ideaPrincipal": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos)."
     },
     {
       "id": "1796075741827",
