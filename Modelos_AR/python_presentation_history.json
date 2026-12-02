@@ -75,6 +75,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796242624452",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 1",
+    "arquetipoId": "arq_5_espiral",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_servidor_holografico_cloud",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_5_espiral|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_purpura_neon|hero_servidor_holografico_cloud|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -505,5 +520,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_5_espiral|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_purpura_neon|hero_servidor_holografico_cloud|solo_idea_principal",
     "timestamp": 1796242615
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 2",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 2",
+    "targetIndex": 24,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_doble_helice_adn",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|procesos_secuencias|ascenso_vertical_progresivo|constelacion_multicapa_z|easeOutBack|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
+    "timestamp": 1796242684
   }
 ]

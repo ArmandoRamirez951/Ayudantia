@@ -7260,6 +7260,285 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:17 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796242697493",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 2",
+      "codigoAnimacion": "<a-entity id=\"arq_4_observatorio_16599\" data-anim-signature=\"arq_4_observatorio|procesos_secuencias|ascenso_vertical_progresivo|constelacion_multicapa_z|easeOutBack|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"tecnologia__puente_ingenieria_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_3363\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__puente_ingenieria_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIGRlIGxhIFVuaWRhZDogQ29udGVuaWRvIGEgZGVzYXJyb2xsYXI6IiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicHVlbnRlX2luZ2VuaWVyaWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX211ZXN0cmVvIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInB1ZW50ZV9pbmdlbmllcmlhX3BiciIsICJhbmltYWNpb24iOiAicm90YWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWQiOiAwLjk1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wb2Rpb19tdWVzdHJlbyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJsZXZpdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJwdWVudGVfYXJxdWl0ZWN0b25pY29fZXN0cnVjdHVyYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjYyfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ181OTEwNDYiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImFyY29zX2ZsdWpvX2RhdG9zIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAicGxhdGlub19jcmlzdGFsX3phZmlybyIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNzk0ODAyfSwgInBhbGV0YV92aXN1YWwiOiBbIiMwMDE2N2EiLCAiIzA1MDUxMSIsICIjMGYxMDQzIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructura de la Unidad: Contenido a desarrollar:\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 2 línea(s):\r\n     [1] \"Estructura de la Unidad\"\r\n     [2] \"Contenido a desarrollar:\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructura de la Unidad\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 2\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Estructura de la Unidad\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Estructura de la Unidad Contenido a desarrollar:\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Desarrollar • Planteamiento • Problema • Observacion\r\n   1. Estructura de la Unidad\r\n   2. Contenido a desarrollar:\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructura de la Unidad: Contenido a desarrollar:\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Desarrollar)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 397 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 24, Bordes FREAK: 5602)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (96%), Azul Marino Institucional (1%), Verde Neón / Menta (1%), Azul Celeste / Cian (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructura de la Unidad: Contenido a desarrollar:\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 2 línea(s):\r\n     [1] \"Estructura de la Unidad\"\r\n     [2] \"Contenido a desarrollar:\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructura de la Unidad\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 2\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Estructura de la Unidad\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Estructura de la Unidad Contenido a desarrollar:\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Desarrollar • Planteamiento • Problema • Observacion\r\n   1. Estructura de la Unidad\r\n   2. Contenido a desarrollar:\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructura de la Unidad: Contenido a desarrollar:\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Desarrollar)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 397 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 24, Bordes FREAK: 5602)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (96%), Azul Marino Institucional (1%), Verde Neón / Menta (1%), Azul Celeste / Cian (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Estructura de la Unidad: Contenido a desarrollar:",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "puente_ingenieria_pbr",
+          "base_tipo": "base_podio_muestreo",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "puente_ingenieria_pbr",
+            "animacion": "rotacion_orbital",
+            "velocidad": 0.95
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_podio_muestreo",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "puente_arquitectonico_estructura",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_591046",
+            "escenografia_cinetica": "arcos_flujo_datos",
+            "acabado_material": "platino_cristal_zafiro",
+            "es_actualizacion": false,
+            "semilla_creativa": 794802
+          },
+          "paleta_visual": [
+            "#00167a",
+            "#050511",
+            "#0f1043"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.808,
+            0.944,
+            1.038,
+            1.191
+          ],
+          "barCenterY": [
+            -0.116,
+            -0.048,
+            -0.001,
+            0.075
+          ],
+          "trendAngleDeg": 14.876,
+          "trendLength": 1.73,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1223,
+          "sweepDurMs": 1711,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 18.1,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "1.957 5.400 6.143",
+            "rimPos": "-1.854 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Estructura de la Unidad: Contenido a desarrollar:",
+        "targetIndex": 24,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Estructura de la Unidad: Contenido a desarrollar:\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 2 línea(s):\n[1] \"Estructura de la Unidad\"\n[2] \"Contenido a desarrollar:\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Estructura de la Unidad\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 2\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Estructura de la Unidad\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Estructura de la Unidad Contenido a desarrollar:\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Desarrollar • Planteamiento • Problema • Observacion\n1. Estructura de la Unidad\n2. Contenido a desarrollar:\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Estructura de la Unidad: Contenido a desarrollar:\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Desarrollar)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 710 × 397 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 24, Bordes FREAK: 5602)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (96%), Azul Marino Institucional (1%), Verde Neón / Menta (1%), Azul Celeste / Cian (1%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Estructura de la Unidad\", 1. Estructura de la Unidad. Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Estructura de la Unidad: Contenido a desarrollar:\"; • Total de líneas de texto leídas en la imagen: 2 línea(s):; [2] \"Contenido a desarrollar:\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Estructura de la Unidad: Contenido a desarrollar:\"",
+          "• Total de líneas de texto leídas en la imagen: 2 línea(s):",
+          "[2] \"Contenido a desarrollar:\"",
+          "• Título / Tema central detectado: \"Estructura de la Unidad\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 2\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Estructura de la Unidad\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Estructura de la Unidad Contenido a desarrollar:",
+          "• Conceptos nucleares identificados en el texto: Desarrollar • Planteamiento • Problema • Observacion",
+          "2. Contenido a desarrollar:",
+          "• Base única de generación: \"Estructura de la Unidad: Contenido a desarrollar:\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Desarrollar)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 710 × 397 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 24, Bordes FREAK: 5602)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (96%), Azul Marino Institucional (1%), Verde Neón / Menta (1%), Azul Celeste / Cian (1%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Estructura de la Unidad\"",
+          "Secci�n / Eje tem�tico: 1. Estructura de la Unidad"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Estructura de la Unidad: Contenido a desarrollar:\"",
+          "• Total de líneas de texto leídas en la imagen: 2 línea(s):",
+          "[2] \"Contenido a desarrollar:\"",
+          "• Título / Tema central detectado: \"Estructura de la Unidad\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 2\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA"
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Estructura",
+          "Unidad",
+          "Contenido",
+          "Desarrollar"
+        ],
+        "cifrasDetectadas": [
+          "48%",
+          "64%",
+          "75%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          48,
+          64,
+          75,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Estructura de la Unidad: Contenido a desarrollar:",
+          "heroObject": {
+            "id": "tecnologia__puente_ingenieria_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: puente_ingenieria_pbr)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura",
+                "unidad"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "�ndice Modular de Temario y Bases Epistemol�gicas",
+              "palabrasClave": [
+                "estructura",
+                "unidad"
+              ]
+            },
+            {
+              "id": "mod_reloj_ciclo_circular",
+              "nombre": "Dial Din�mico de Ciclo y Fases Continuas",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Estructura de la Unidad: Contenido a desarrollar:",
+            "sustantivosClave": [
+              "Estructura",
+              "Unidad",
+              "Contenido",
+              "Desarrollar"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: puente_ingenieria_pbr)",
+        "elementoVisualId": "tecnologia__puente_ingenieria_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: puente_ingenieria_pbr)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_indice_temario_escalonado",
+          "mod_reloj_ciclo_circular"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Br�jula Se�alizadora de Temario y Enfoques, �ndice Modular de Temario y Bases Epistemol�gicas, Dial Din�mico de Ciclo y Fases Continuas)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biom�dico & �mbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_4_observatorio|procesos_secuencias|ascenso_vertical_progresivo|constelacion_multicapa_z|easeOutBack|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_3363\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__puente_ingenieria_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIGRlIGxhIFVuaWRhZDogQ29udGVuaWRvIGEgZGVzYXJyb2xsYXI6IiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicHVlbnRlX2luZ2VuaWVyaWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX211ZXN0cmVvIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInB1ZW50ZV9pbmdlbmllcmlhX3BiciIsICJhbmltYWNpb24iOiAicm90YWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWQiOiAwLjk1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wb2Rpb19tdWVzdHJlbyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJsZXZpdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJwdWVudGVfYXJxdWl0ZWN0b25pY29fZXN0cnVjdHVyYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjYyfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ181OTEwNDYiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImFyY29zX2ZsdWpvX2RhdG9zIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAicGxhdGlub19jcmlzdGFsX3phZmlybyIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNzk0ODAyfSwgInBhbGV0YV92aXN1YWwiOiBbIiMwMDE2N2EiLCAiIzA1MDUxMSIsICIjMGYxMDQzIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_2_1796242697408.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_2.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:18 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:18 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
