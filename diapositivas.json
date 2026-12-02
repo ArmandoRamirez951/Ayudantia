@@ -14151,6 +14151,293 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 2:06 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796249319868",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 26",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_39058\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_oro_azul_uabc|hero_escudo_multicapa_laser|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__libro_abierto\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_1124\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__libro_abierto\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkdyYWNpYXM6IHN1IGF0ZW5jacODwrNuLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZXN0dWRpb19jbGFzaWNvX3BvcnRhZGEiLCAiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19jYW9iYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJsaWJyb19hYmllcnRvIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInZlbGEiLCAiYW5pbWFjaW9uIjogInBhcnBhZGVvX2ZsYW1hIn0sIHsidGlwbyI6ICJ0YXphX2NhZmUiLCAiYW5pbWFjaW9uIjogInZhcG9yX2FzY2VuZGVudGUifSwgeyJ0aXBvIjogInJlbG9qX2JvbHNpbGxvIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifSwgeyJ0aXBvIjogImxhbXBhcmEiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJwbHVtYV90aW50ZXJvIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX3N1dGlsIn0sIHsidGlwbyI6ICJsZW50ZXMiLCAiYW5pbWFjaW9uIjogIm1pY3JvX3ZpYnJhY2lvbiJ9LCB7InRpcG8iOiAicGlsYV9saWJyb3MiLCAiYW5pbWFjaW9uIjogInJlc3BpcmFjaW9uX3N1dGlsIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiBudWxsLCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18xMTkzODEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm11c2VvX3ZpdHJpbmFfYWJpZXJ0YSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9yb192ZW5lY2lhbm9fY2FvYmEiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDMyMjEzM30sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbmlkYWQgSUlfIFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRpdHVsb19wb3J0YWRhIjogIkdyYWNpYXMiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAic3UgYXRlbmNpw4PCs24uIn0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Gracias: su atención.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 2 línea(s):\r\n     [1] \"Gracias\"\r\n     [2] \"su atención.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Gracias\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Gracias\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Gracias su atención.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Gracias • Atencion • Planteamiento • Problema\r\n   1. Gracias\r\n   2. su atención.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Gracias: su atención.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Gracias)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 2759)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Gracias: su atención.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 2 línea(s):\r\n     [1] \"Gracias\"\r\n     [2] \"su atención.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Gracias\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Gracias\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Gracias su atención.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Gracias • Atencion • Planteamiento • Problema\r\n   1. Gracias\r\n   2. su atención.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Gracias: su atención.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Gracias)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 2759)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": true,
+          "idea_principal": "Gracias: su atención.",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "estudio_clasico_portada",
+          "base_tipo": "base_escritorio_caoba",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "libro_abierto",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [
+            {
+              "tipo": "vela",
+              "animacion": "parpadeo_flama"
+            },
+            {
+              "tipo": "taza_cafe",
+              "animacion": "vapor_ascendente"
+            },
+            {
+              "tipo": "reloj_bolsillo",
+              "animacion": "segundero_continuo"
+            },
+            {
+              "tipo": "lampara",
+              "animacion": "micro_balanceo"
+            },
+            {
+              "tipo": "pluma_tintero",
+              "animacion": "oscilacion_sutil"
+            },
+            {
+              "tipo": "lentes",
+              "animacion": "micro_vibracion"
+            },
+            {
+              "tipo": "pila_libros",
+              "animacion": "respiracion_sutil"
+            }
+          ],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": null,
+          "adn_originalidad": {
+            "firma_unica": "orig_119381",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "oro_veneciano_caoba",
+            "es_actualizacion": false,
+            "semilla_creativa": 322133
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "insignia_portada": "Unidad II_ Planteamiento del Problema",
+          "titulo_portada": "Gracias",
+          "subtitulo_portada": "su atención."
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.808,
+            0.936,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.116,
+            -0.052,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 13.924,
+          "trendLength": 1.724,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1024,
+          "sweepDurMs": 1614,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 18.1,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "3.291 5.400 4.500",
+            "rimPos": "-3.118 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Gracias: su atención.",
+        "targetIndex": 48,
+        "es_portada": true,
+        "esPortada": true,
+        "mostrarTextoEnAR": true,
+        "textoAnimado": {
+          "tituloPrincipal": "Gracias",
+          "subtituloBienvenida": "Gracias: su atenciA3n.",
+          "insigniaPortada": "DIAPOSITIVA 26 - PORTADA"
+        },
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Gracias: su atención.\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 2 línea(s):\n[1] \"Gracias\"\n[2] \"su atención.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Gracias\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Gracias\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Gracias su atención.\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Gracias • Atencion • Planteamiento • Problema\n1. Gracias\n2. su atención.\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Gracias: su atención.\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Gracias)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 2759)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\n• Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Gracias\", [2] \"su atención.\", 1. Gracias, 2. su atención.. Desarrolla 15 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Gracias: su atención.\"; • Total de líneas de texto leídas en la imagen: 2 línea(s):; • Título / Tema central detectado: \"Gracias\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Gracias: su atención.\"",
+          "• Total de líneas de texto leídas en la imagen: 2 línea(s):",
+          "• Título / Tema central detectado: \"Gracias\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Gracias\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Gracias su atención.",
+          "• Conceptos nucleares identificados en el texto: Gracias • Atencion • Planteamiento • Problema",
+          "• Base única de generación: \"Gracias: su atención.\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Gracias)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 2759)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)",
+          "• Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "Secci�n / Eje tem�tico: [1] \"Gracias\"",
+          "Secci�n / Eje tem�tico: [2] \"su atención.\"",
+          "Secci�n / Eje tem�tico: 1. Gracias",
+          "Secci�n / Eje tem�tico: 2. su atención."
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Gracias: su atención.\"",
+          "• Total de líneas de texto leídas en la imagen: 2 línea(s):",
+          "• Título / Tema central detectado: \"Gracias\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Gracias",
+          "Atenci",
+          "Metodo",
+          "Sintesis"
+        ],
+        "cifrasDetectadas": [
+          "48%",
+          "63%",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          48,
+          63,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Gracias: su atención.",
+          "heroObject": {
+            "id": "estudio_clasico__libro_abierto",
+            "nombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              -0.32,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Gracias: su atención.",
+            "sustantivosClave": [
+              "Gracias",
+              "Atenci",
+              "Metodo",
+              "Sintesis"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
+        "elementoVisualId": "estudio_clasico__libro_abierto",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_cubos_descomposicion_analitica",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de S�ntesis y Objetivo Conceptual, Cubos de Descomposici�n Anal�tica en Partes, Pila de Libros de Fundamentos y Marco Te�rico)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_oro_azul_uabc|hero_escudo_multicapa_laser|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_1124\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__libro_abierto\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkdyYWNpYXM6IHN1IGF0ZW5jacODwrNuLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZXN0dWRpb19jbGFzaWNvX3BvcnRhZGEiLCAiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19jYW9iYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJsaWJyb19hYmllcnRvIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInZlbGEiLCAiYW5pbWFjaW9uIjogInBhcnBhZGVvX2ZsYW1hIn0sIHsidGlwbyI6ICJ0YXphX2NhZmUiLCAiYW5pbWFjaW9uIjogInZhcG9yX2FzY2VuZGVudGUifSwgeyJ0aXBvIjogInJlbG9qX2JvbHNpbGxvIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifSwgeyJ0aXBvIjogImxhbXBhcmEiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJwbHVtYV90aW50ZXJvIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX3N1dGlsIn0sIHsidGlwbyI6ICJsZW50ZXMiLCAiYW5pbWFjaW9uIjogIm1pY3JvX3ZpYnJhY2lvbiJ9LCB7InRpcG8iOiAicGlsYV9saWJyb3MiLCAiYW5pbWFjaW9uIjogInJlc3BpcmFjaW9uX3N1dGlsIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiBudWxsLCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18xMTkzODEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm11c2VvX3ZpdHJpbmFfYWJpZXJ0YSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9yb192ZW5lY2lhbm9fY2FvYmEiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDMyMjEzM30sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbmlkYWQgSUlfIFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRpdHVsb19wb3J0YWRhIjogIkdyYWNpYXMiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAic3UgYXRlbmNpw4PCs24uIn0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": true,
+      "esPortada": true,
+      "foto": "Diapositivas/diapositiva_26.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_26.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 2:08 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 2:08 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

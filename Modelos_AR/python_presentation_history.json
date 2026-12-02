@@ -1,35 +1,5 @@
 [
   {
-    "idDiapositiva": "1796196927228",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 18",
-    "arquetipoId": "arq_5_espiral",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "arco_panoramico",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_coral_cobalto",
-    "elementoVisualId": "hero_escalera_etapas",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_5_espiral|procesos_secuencias|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_coral_cobalto|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
-    "idDiapositiva": "1796191431584",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 19",
-    "arquetipoId": "arq_2_ejecutivo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_purpura_neon",
-    "elementoVisualId": "hero_mecanismo_autocorreccion",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_purpura_neon|hero_mecanismo_autocorreccion|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
     "idDiapositiva": "1796192443302",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 20",
@@ -432,6 +402,21 @@
     "elementoVisualId": "hero_escalera_etapas",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_4_observatorio|procesos_secuencias|ejes_opuestos_alternados|diamante_orbital|easeInOutQuad|pal_purpura_neon|hero_escalera_etapas|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
+    "idDiapositiva": "1796249217035",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 25",
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_mecanismo_autocorreccion",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|escalera_diagonal_3d|easeOutBack|pal_coral_cobalto|hero_mecanismo_autocorreccion|solo_idea_principal",
     "timestamp": 1
   },
   {
@@ -1249,5 +1234,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|escalera_diagonal_3d|easeOutBack|pal_coral_cobalto|hero_mecanismo_autocorreccion|solo_idea_principal",
     "timestamp": 1796249201
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 26",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 26",
+    "targetIndex": 48,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_escudo_multicapa_laser",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_oro_azul_uabc|hero_escudo_multicapa_laser|solo_idea_principal",
+    "timestamp": 1796249302
   }
 ]
