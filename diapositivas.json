@@ -13266,6 +13266,295 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 2:00 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796249003329",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 23",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_40056\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__instrumentos_encuesta_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_7046\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__instrumentos_encuesta_pbr\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDcml0ZXJpb3MgZGUgRXZhbHVhY2nDg8KzbiAoQWNrb2ZmIC8gU2FtcGllcmkpOiBVbmEgaW52ZXN0aWdhY2nDg8KzbiBwdWVkZSBqdXN0aWZpY2Fyc2Ugc2kgY3VtcGxlIHBvc2l0aXZhbWVudGUgY29uIHVubyBvIG3Dg8KhcyBkZSBsb3Mgc2lndWllbnRlcyBjcml0ZXJpb3M6IDEgQ29udmVuaWVuY2lhIDIuIFJlbGV2YW5jaWEgU29jaWFsIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJpbnN0cnVtZW50b3NfZW5jdWVzdGFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2VzY3JpdG9yaW9fZW5jdWVzdGEiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiaW5zdHJ1bWVudG9zX2VuY3Vlc3RhX3BiciIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC43OH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19lbmN1ZXN0YSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDEuMDIsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVuY3Vlc3RhX2luc3RydW1lbnRvcyIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS4yNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjMxfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ184OTM1NzgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvcm9uYV9lbmdyYW5hamVzX2Jhc2FsIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiY29icmVfaW5kdXN0cmlhbF9hY2VybyIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogOTYzMzF9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzAwMTY3YSIsICIjMjkyZWExIiwgIiMwODBhMmEiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 10 línea(s):\r\n     [1] \"Criterios de Evaluación (Ackoff / Sampieri)\"\r\n     [2] \"Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\"\r\n     [3] \"1 Conveniencia 2. Relevancia Social\"\r\n     [4] \"¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se\"\r\n     [5] \"qué sirvo? Rosponde ala funionldad inmediata de los bonaficiarán co os rsutdos?, ¿Do qué modo? (pacto\"\r\n     [6] \"resultados socia\"\r\n     [7] \"3. Valor Teórico 4. Utilidad Metodológica\"\r\n     [8] \"¿Sa Honoré algún hueco de conocimiento? ¿Se podrán ¿Ayuda a crer un nuevo instrument para reclotar o\"\r\n     [9] \"generalizar los resultados?, ¿Apoya o refuta alguna teoría analizar datos?, ¿Sugiere cómo estudiar más\"\r\n     [10] \"edison? adecuadamente una población?\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Criterios de Evaluación (Ackoff / Sampieri)\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 23\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Criterios de Evaluación (Ackoff / Sampieri)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Criterios de Evaluación (Ackoff / Sampieri) Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Criterios • Evaluacion • Ackoff • Sampieri • Investigacion • Puede\r\n   1. Criterios de Evaluación (Ackoff / Sampieri)\r\n   2. Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\r\n   3. 1 Conveniencia 2. Relevancia Social\r\n   4. ¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se\r\n   5. qué sirvo? Rosponde ala funionldad inmediata de los bonaficiarán co os rsutdos?, ¿Do qué modo? (pacto\r\n   6. resultados socia\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Criterios)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 412 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 10069)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (7%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 10 línea(s):\r\n     [1] \"Criterios de Evaluación (Ackoff / Sampieri)\"\r\n     [2] \"Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\"\r\n     [3] \"1 Conveniencia 2. Relevancia Social\"\r\n     [4] \"¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se\"\r\n     [5] \"qué sirvo? Rosponde ala funionldad inmediata de los bonaficiarán co os rsutdos?, ¿Do qué modo? (pacto\"\r\n     [6] \"resultados socia\"\r\n     [7] \"3. Valor Teórico 4. Utilidad Metodológica\"\r\n     [8] \"¿Sa Honoré algún hueco de conocimiento? ¿Se podrán ¿Ayuda a crer un nuevo instrument para reclotar o\"\r\n     [9] \"generalizar los resultados?, ¿Apoya o refuta alguna teoría analizar datos?, ¿Sugiere cómo estudiar más\"\r\n     [10] \"edison? adecuadamente una población?\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Criterios de Evaluación (Ackoff / Sampieri)\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 23\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Criterios de Evaluación (Ackoff / Sampieri)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Criterios de Evaluación (Ackoff / Sampieri) Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Criterios • Evaluacion • Ackoff • Sampieri • Investigacion • Puede\r\n   1. Criterios de Evaluación (Ackoff / Sampieri)\r\n   2. Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\r\n   3. 1 Conveniencia 2. Relevancia Social\r\n   4. ¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se\r\n   5. qué sirvo? Rosponde ala funionldad inmediata de los bonaficiarán co os rsutdos?, ¿Do qué modo? (pacto\r\n   6. resultados socia\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Criterios)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 412 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 10069)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (7%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "instrumentos_encuesta_pbr",
+          "base_tipo": "base_escritorio_encuesta",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "instrumentos_encuesta_pbr",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_escritorio_encuesta",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "encuesta_instrumentos",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.25,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_893578",
+            "escenografia_cinetica": "corona_engranajes_basal",
+            "acabado_material": "cobre_industrial_acero",
+            "es_actualizacion": false,
+            "semilla_creativa": 96331
+          },
+          "paleta_visual": [
+            "#00167a",
+            "#292ea1",
+            "#080a2a"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.791,
+            0.927,
+            1.046,
+            1.165
+          ],
+          "barCenterY": [
+            -0.125,
+            -0.056,
+            0.003,
+            0.063
+          ],
+          "trendAngleDeg": 14.559,
+          "trendLength": 1.728,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1046,
+          "sweepDurMs": 1586,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.340 5.400 5.825",
+            "rimPos": "-2.216 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social",
+        "targetIndex": 45,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 10 línea(s):\n[1] \"Criterios de Evaluación (Ackoff / Sampieri)\"\n[2] \"Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\"\n[3] \"1 Conveniencia 2. Relevancia Social\"\n[4] \"¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se\"\n[5] \"qué sirvo? Rosponde ala funionldad inmediata de los bonaficiarán co os rsutdos?, ¿Do qué modo? (pacto\"\n[6] \"resultados socia\"\n[7] \"3. Valor Teórico 4. Utilidad Metodológica\"\n[8] \"¿Sa Honoré algún hueco de conocimiento? ¿Se podrán ¿Ayuda a crer un nuevo instrument para reclotar o\"\n[9] \"generalizar los resultados?, ¿Apoya o refuta alguna teoría analizar datos?, ¿Sugiere cómo estudiar más\"\n[10] \"edison? adecuadamente una población?\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Criterios de Evaluación (Ackoff / Sampieri)\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 23\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Criterios de Evaluación (Ackoff / Sampieri)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Criterios de Evaluación (Ackoff / Sampieri) Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Criterios • Evaluacion • Ackoff • Sampieri • Investigacion • Puede\n1. Criterios de Evaluación (Ackoff / Sampieri)\n2. Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\n3. 1 Conveniencia 2. Relevancia Social\n4. ¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se\n5. qué sirvo? Rosponde ala funionldad inmediata de los bonaficiarán co os rsutdos?, ¿Do qué modo? (pacto\n6. resultados socia\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Criterios)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 734 × 412 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 10069)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (7%), Verde Neón / Menta (2%), Azul Corporativo (1%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [6] \"resultados socia\", [10] \"edison? adecuadamente una población?\", 6. resultados socia. Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"; • Total de líneas de texto leídas en la imagen: 10 línea(s):; [2] \"Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Criterios de Evaluación (Ackoff / Sampieri)\"",
+          "Explicaci�n central: [3] \"1 Conveniencia 2. Relevancia Social\"",
+          "Explicaci�n central: [4] \"¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se\"",
+          "Explicaci�n central: [5] \"qué sirvo? Rosponde ala funionldad inmediata de los bonaficiarán co os rsutdos?, ¿Do qué modo? (pacto\"",
+          "Explicaci�n central: [7] \"3. Valor Teórico 4. Utilidad Metodológica\"",
+          "Explicaci�n central: [8] \"¿Sa Honoré algún hueco de conocimiento? ¿Se podrán ¿Ayuda a crer un nuevo instrument para reclotar o\"",
+          "Explicaci�n central: [9] \"generalizar los resultados?, ¿Apoya o refuta alguna teoría analizar datos?, ¿Sugiere cómo estudiar más\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Criterios de Evaluación (Ackoff / Sampieri)",
+          "Explicaci�n central: 3. 1 Conveniencia 2. Relevancia Social",
+          "Explicaci�n central: 4. ¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se",
+          "Explicaci�n central: 5. qué sirvo? Rosponde ala funionldad inmediata de los bonaficiarán co os rsutdos?, ¿Do qué modo? (pacto",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"",
+          "• Total de líneas de texto leídas en la imagen: 10 línea(s):",
+          "[2] \"Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\"",
+          "• Título / Tema central detectado: \"Criterios de Evaluación (Ackoff / Sampieri)\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 23\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Criterios de Evaluación (Ackoff / Sampieri)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Criterios de Evaluación (Ackoff / Sampieri) Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social",
+          "• Conceptos nucleares identificados en el texto: Criterios • Evaluacion • Ackoff • Sampieri • Investigacion • Puede",
+          "2. Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:",
+          "• Base única de generación: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Criterios)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 734 × 412 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 23, Bordes FREAK: 10069)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (7%), Verde Neón / Menta (2%), Azul Corporativo (1%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [6] \"resultados socia\"",
+          "Secci�n / Eje tem�tico: [10] \"edison? adecuadamente una población?\"",
+          "Secci�n / Eje tem�tico: 6. resultados socia"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social\"",
+          "• Total de líneas de texto leídas en la imagen: 10 línea(s):",
+          "[2] \"Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios:\"",
+          "• Título / Tema central detectado: \"Criterios de Evaluación (Ackoff / Sampieri)\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 23\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Criterios de Evaluación (Ackoff / Sampieri)\"",
+          "Explicaci�n central: [3] \"1 Conveniencia 2. Relevancia Social\"",
+          "Explicaci�n central: [4] \"¿Qué tan convenient s la mvestgación?; eso es ¿para ¿Cuáles su tescondanci pra la sociedad? ¿Quiénes se\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Criterios",
+          "Evaluaci",
+          "Ackoff",
+          "Sampieri"
+        ],
+        "cifrasDetectadas": [
+          "46%",
+          "62%",
+          "76%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          46,
+          62,
+          76,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social",
+          "heroObject": {
+            "id": "estudio_clasico__instrumentos_encuesta_pbr",
+            "nombre": "Escena Modular PBR (estudio_clasico: instrumentos_encuesta_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_tarjetas_dialogo_cualitativo",
+              "nombre": "Paneles de Di�logo, Significados y Perspectivas",
+              "palabrasClave": [
+                "social"
+              ]
+            },
+            {
+              "id": "mod_grabadora_entrevista_cualitativa",
+              "nombre": "Consola de Entrevista y Ondas de Di�logo Cualitativo",
+              "palabrasClave": [
+                "social"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Criterios de Evaluación (Ackoff / Sampieri): Una investigación puede justificarse si cumple positivamente con uno o más de los siguientes criterios: 1 Conveniencia 2. Relevancia Social",
+            "sustantivosClave": [
+              "Criterios",
+              "Evaluaci",
+              "Ackoff",
+              "Sampieri"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: instrumentos_encuesta_pbr)",
+        "elementoVisualId": "estudio_clasico__instrumentos_encuesta_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: instrumentos_encuesta_pbr)",
+        "secundariosIds": [
+          "mod_tarjetas_dialogo_cualitativo",
+          "mod_grabadora_entrevista_cualitativa",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Paneles de Di�logo, Significados y Perspectivas, Consola de Entrevista y Ondas de Di�logo Cualitativo, Prisma de S�ntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "�ndigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_7046\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__instrumentos_encuesta_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDcml0ZXJpb3MgZGUgRXZhbHVhY2nDg8KzbiAoQWNrb2ZmIC8gU2FtcGllcmkpOiBVbmEgaW52ZXN0aWdhY2nDg8KzbiBwdWVkZSBqdXN0aWZpY2Fyc2Ugc2kgY3VtcGxlIHBvc2l0aXZhbWVudGUgY29uIHVubyBvIG3Dg8KhcyBkZSBsb3Mgc2lndWllbnRlcyBjcml0ZXJpb3M6IDEgQ29udmVuaWVuY2lhIDIuIFJlbGV2YW5jaWEgU29jaWFsIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJpbnN0cnVtZW50b3NfZW5jdWVzdGFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2VzY3JpdG9yaW9fZW5jdWVzdGEiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiaW5zdHJ1bWVudG9zX2VuY3Vlc3RhX3BiciIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC43OH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19lbmN1ZXN0YSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDEuMDIsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVuY3Vlc3RhX2luc3RydW1lbnRvcyIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS4yNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjMxfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ184OTM1NzgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvcm9uYV9lbmdyYW5hamVzX2Jhc2FsIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiY29icmVfaW5kdXN0cmlhbF9hY2VybyIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogOTYzMzF9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzAwMTY3YSIsICIjMjkyZWExIiwgIiMwODBhMmEiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_23_1796249002902.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_23.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 2:03 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 2:03 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
