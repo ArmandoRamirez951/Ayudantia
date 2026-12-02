@@ -6120,6 +6120,282 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "01/12/26, 10:20 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796195035285",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 21",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_49749\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_esmeralda_solar|hero_microscopio_articulado|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"naturaleza__energia_renovable_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_7601\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__energia_renovable_pbr\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDb21wb3NpY2nDs24gdmlzdWFsIHRlbcOhdGljYSBkZSBhbsOhbGlzaXMgY29uY2VwdHVhbCB5IHPDrW50ZXNpcyB0cmlkaW1lbnNpb25hbC4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJlbmVyZ2lhX3Jlbm92YWJsZV9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImVuZXJnaWFfcmVub3ZhYmxlX3BiciIsICJhbmltYWNpb24iOiAiYnJpc2Ffb3JnYW5pY2EiLCAidmVsb2NpZGFkIjogMC43OH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImVzdGlsb19tb3ZpbWllbnRvIjogInB1bHNvX3Jlc3BpcmFjaW9uIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlY29zaXN0ZW1hX2VuZXJnaWFfcmVub3ZhYmxlIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjI1LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuNjJ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzkzMTUzNSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGVkZXN0YWxfZWxldmFjaW9uX2hpZHJhdWxpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJicm9uY2VfYm90YW5pY29fbm9nYWwiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDEzNDM0Mn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 21\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\r\n   1. Planteamiento del problema y delimitación del objeto de estudio\r\n   2. Formulación de hipótesis y definición de variables de investigación\r\n   3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\r\n   4. Recolección de datos, validación empírica y conclusiones científicas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 708 × 395 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 57, Bordes FREAK: 23539)\r\n   • Paleta cromática dominante: Azul Marino Institucional (49%), Negro / Azul Noche Profundo (35%), Azul Celeste / Cian (6%), Gris Plata (4%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 21\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\r\n   1. Planteamiento del problema y delimitación del objeto de estudio\r\n   2. Formulación de hipótesis y definición de variables de investigación\r\n   3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\r\n   4. Recolección de datos, validación empírica y conclusiones científicas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 708 × 395 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 57, Bordes FREAK: 23539)\r\n   • Paleta cromática dominante: Azul Marino Institucional (49%), Negro / Azul Noche Profundo (35%), Azul Celeste / Cian (6%), Gris Plata (4%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Composici�n visual tem�tica de an�lisis conceptual y s�ntesis tridimensional.",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "energia_renovable_pbr",
+          "base_tipo": "base_laberinto_problema",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "energia_renovable_pbr",
+            "animacion": "brisa_organica",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_laberinto_problema",
+            "estilo_movimiento": "pulso_respiracion",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "ecosistema_energia_renovable",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.25,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_931535",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "bronce_botanico_nogal",
+            "es_actualizacion": false,
+            "semilla_creativa": 134342
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.791,
+            0.944,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.125,
+            -0.048,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 14.559,
+          "trendLength": 1.728,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1001,
+          "sweepDurMs": 1871,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.868 5.400 5.218",
+            "rimPos": "-2.717 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Composici�n visual tem�tica de an�lisis conceptual y s�ntesis tridimensional.",
+        "targetIndex": 20,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Título y contexto identificados: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"\n• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"\n• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 21\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\n1. Planteamiento del problema y delimitación del objeto de estudio\n2. Formulación de hipótesis y definición de variables de investigación\n3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\n4. Recolección de datos, validación empírica y conclusiones científicas\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 708 × 395 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 57, Bordes FREAK: 23539)\n• Paleta cromática dominante: Azul Marino Institucional (49%), Negro / Azul Noche Profundo (35%), Azul Celeste / Cian (6%), Gris Plata (4%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"; • Título y contexto identificados: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"; • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis).",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Planteamiento del problema y delimitación del objeto de estudio",
+          "Explicaci�n central: 2. Formulación de hipótesis y definición de variables de investigación",
+          "Explicaci�n central: 4. Recolección de datos, validación empírica y conclusiones científicas",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Título y contexto identificados: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis",
+          "• Título / Tema central detectado: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 21\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.",
+          "• Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis",
+          "3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto",
+          "• Base única de generación: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 708 × 395 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 57, Bordes FREAK: 23539)",
+          "• Paleta cromática dominante: Azul Marino Institucional (49%), Negro / Azul Noche Profundo (35%), Azul Celeste / Cian (6%), Gris Plata (4%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Título y contexto identificados: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis",
+          "• Título / Tema central detectado: \"diapositiva 21 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 21\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Planteamiento del problema y delimitación del objeto de estudio"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Diapositiva",
+          "Unidad",
+          "Fundamentos",
+          "Metodolog"
+        ],
+        "cifrasDetectadas": [
+          "46%",
+          "64%",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          46,
+          64,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Composici�n visual tem�tica de an�lisis conceptual y s�ntesis tridimensional.",
+          "heroObject": {
+            "id": "naturaleza__energia_renovable_pbr",
+            "nombre": "Escena Modular PBR (naturaleza: energia_renovable_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "sintesis"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Composici�n visual tem�tica de an�lisis conceptual y s�ntesis tridimensional.",
+            "sustantivosClave": [
+              "Diapositiva",
+              "Unidad",
+              "Fundamentos",
+              "Metodolog"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "fundamentos"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: energia_renovable_pbr)",
+        "elementoVisualId": "naturaleza__energia_renovable_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: energia_renovable_pbr)",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico, Cubos de Descomposici�n Anal�tica en Partes)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biom�dico & �mbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_esmeralda_solar|hero_microscopio_articulado|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_7601\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__energia_renovable_pbr\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDb21wb3NpY2nDs24gdmlzdWFsIHRlbcOhdGljYSBkZSBhbsOhbGlzaXMgY29uY2VwdHVhbCB5IHPDrW50ZXNpcyB0cmlkaW1lbnNpb25hbC4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJlbmVyZ2lhX3Jlbm92YWJsZV9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImVuZXJnaWFfcmVub3ZhYmxlX3BiciIsICJhbmltYWNpb24iOiAiYnJpc2Ffb3JnYW5pY2EiLCAidmVsb2NpZGFkIjogMC43OH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImVzdGlsb19tb3ZpbWllbnRvIjogInB1bHNvX3Jlc3BpcmFjaW9uIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlY29zaXN0ZW1hX2VuZXJnaWFfcmVub3ZhYmxlIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjI1LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuNjJ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzkzMTUzNSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAicGVkZXN0YWxfZWxldmFjaW9uX2hpZHJhdWxpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJicm9uY2VfYm90YW5pY29fbm9nYWwiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDEzNDM0Mn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_21.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_21.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "01/12/26, 11:03 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "01/12/26, 11:03 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
