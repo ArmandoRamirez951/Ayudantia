@@ -10120,6 +10120,299 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:44 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796247342756",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 12",
+      "codigoAnimacion": "<a-entity id=\"arq_0_lab_90889\" data-anim-signature=\"arq_0_lab|procesos_secuencias|cascada_lateral_stagger|arco_panoramico|easeInOutQuad|pal_indigo_aurora|hero_estacion_matraces_lab|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"tecnologia__timon_innovacion_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_8155\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__timon_innovacion_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbGVtZW50b3MgZGVsIERpYWduw4PCs3N0aWNvOiBQbGFudGVhciBlbCBwcm9ibGVtYSBpbXBsaWNhIHJlbGF0YXIgbGEgc2l0dWFjacODwrNuIGFjdHVhbCBlc3RydWN0dXLDg8KhbmRvbGEgYW5hbGl0aWNhbWVudGUgKE3Dg8KpdG9kbyBkZSBNw4PCqW5kZXosIDE5OTUpOiAxLiBTw4PCrW50b21hcyAoRWwgUXXDg8KpKSAyLiBDYXVzYXMgKEVsIFBvciBxdcODwqkpIDMuIENvbnNlY3VlbmNpYXMgKEVsIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAidGltb25faW5ub3ZhY2lvbl9wYnIiLCAiYmFzZV90aXBvIjogImJhc2Vfb2JzZXJ2YXRvcmlvX2RvbW8iLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAidGltb25faW5ub3ZhY2lvbl9wYnIiLCAiYW5pbWFjaW9uIjogImJhcnJpZG9fbGFzZXIiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2Vfb2JzZXJ2YXRvcmlvX2RvbW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAiaW5jbGluYWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC45NSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiYnJ1anVsYV9uYXZlZ2FjaW9uX2lubm92YWNpb24iLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMTIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC42Mn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTcxMTE4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwYWJlbGxvbl9jb2x1bW5hc19jbGFzaWNhcyIsICJhY2FiYWRvX21hdGVyaWFsIjogInBsYXRpbm9fY3Jpc3RhbF96YWZpcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDM3Mzg3Mn0sICJwYWxldGFfdmlzdWFsIjogWyIjMDgwNzFkIiwgIiMyZTM1OTkiLCAiIzFlMjA2OCJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 10 línea(s):\r\n     [1] \"Elementos del Diagnóstico\"\r\n     [2] \"Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\"\r\n     [3] \"1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\r\n     [4] \"Son los hechos o situaciones Los motivos 0 variables que Pronóstico)\"\r\n     [5] \"observables que evidencian la producen los síntomas Lo que sucederá si la situación\"\r\n     [6] \"existencia del problema, identificados. anómala persiste y no se\"\r\n     [7] \"implementan soluciones.\"\r\n     [8] \"Ej: La rotación de personal Ej: \"Insatisfaccién salarial y\"\r\n     [9] \"aumentó un 40% en el último ausencia de un plan de Ej: \"Pérdida de competitividad\"\r\n     [10] \"semestre . carrera\". y fuga de talento clave\".\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Elementos del Diagnóstico\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 12\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Elementos del Diagnóstico\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Elementos del Diagnóstico Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Elementos • Diagnostico • Plantear • Problema • Implica • Relatar\r\n   1. Elementos del Diagnóstico\r\n   2. Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\r\n   3. 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\r\n   4. Son los hechos o situaciones Los motivos 0 variables que Pronóstico)\r\n   5. observables que evidencian la producen los síntomas Lo que sucederá si la situación\r\n   6. existencia del problema, identificados. anómala persiste y no se\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Elementos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9772)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (7%), Azul Celeste / Cian (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 10 línea(s):\r\n     [1] \"Elementos del Diagnóstico\"\r\n     [2] \"Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\"\r\n     [3] \"1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\r\n     [4] \"Son los hechos o situaciones Los motivos 0 variables que Pronóstico)\"\r\n     [5] \"observables que evidencian la producen los síntomas Lo que sucederá si la situación\"\r\n     [6] \"existencia del problema, identificados. anómala persiste y no se\"\r\n     [7] \"implementan soluciones.\"\r\n     [8] \"Ej: La rotación de personal Ej: \"Insatisfaccién salarial y\"\r\n     [9] \"aumentó un 40% en el último ausencia de un plan de Ej: \"Pérdida de competitividad\"\r\n     [10] \"semestre . carrera\". y fuga de talento clave\".\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Elementos del Diagnóstico\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 12\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Elementos del Diagnóstico\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Elementos del Diagnóstico Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Elementos • Diagnostico • Plantear • Problema • Implica • Relatar\r\n   1. Elementos del Diagnóstico\r\n   2. Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\r\n   3. 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\r\n   4. Son los hechos o situaciones Los motivos 0 variables que Pronóstico)\r\n   5. observables que evidencian la producen los síntomas Lo que sucederá si la situación\r\n   6. existencia del problema, identificados. anómala persiste y no se\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Elementos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9772)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (7%), Azul Celeste / Cian (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "timon_innovacion_pbr",
+          "base_tipo": "base_observatorio_domo",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "timon_innovacion_pbr",
+            "animacion": "barrido_laser",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_observatorio_domo",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "brujula_navegacion_innovacion",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.12,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_171118",
+            "escenografia_cinetica": "pabellon_columnas_clasicas",
+            "acabado_material": "platino_cristal_zafiro",
+            "es_actualizacion": false,
+            "semilla_creativa": 373872
+          },
+          "paleta_visual": [
+            "#08071d",
+            "#2e3599",
+            "#1e2068"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.783,
+            0.936,
+            1.055,
+            1.165
+          ],
+          "barCenterY": [
+            -0.129,
+            -0.052,
+            0.007,
+            0.063
+          ],
+          "trendAngleDeg": 14.876,
+          "trendLength": 1.73,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1255,
+          "sweepDurMs": 1779,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.070 5.400 6.058",
+            "rimPos": "-1.961 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El",
+        "targetIndex": 34,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 10 línea(s):\n[1] \"Elementos del Diagnóstico\"\n[2] \"Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\"\n[3] \"1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\n[4] \"Son los hechos o situaciones Los motivos 0 variables que Pronóstico)\"\n[5] \"observables que evidencian la producen los síntomas Lo que sucederá si la situación\"\n[6] \"existencia del problema, identificados. anómala persiste y no se\"\n[7] \"implementan soluciones.\"\n[8] \"Ej: La rotación de personal Ej: \"Insatisfaccién salarial y\"\n[9] \"aumentó un 40% en el último ausencia de un plan de Ej: \"Pérdida de competitividad\"\n[10] \"semestre . carrera\". y fuga de talento clave\".\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Elementos del Diagnóstico\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 12\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Elementos del Diagnóstico\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Elementos del Diagnóstico Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Elementos • Diagnostico • Plantear • Problema • Implica • Relatar\n1. Elementos del Diagnóstico\n2. Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\n3. 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\n4. Son los hechos o situaciones Los motivos 0 variables que Pronóstico)\n5. observables que evidencian la producen los síntomas Lo que sucederá si la situación\n6. existencia del problema, identificados. anómala persiste y no se\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Elementos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9772)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (7%), Azul Celeste / Cian (2%), Azul Corporativo (1%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Elementos del Diagnóstico\", [7] \"implementan soluciones.\", 1. Elementos del Diagnóstico. Desarrolla 21 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"; • Total de líneas de texto leídas en la imagen: 10 línea(s):; [2] \"Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"",
+          "Explicaci�n central: [4] \"Son los hechos o situaciones Los motivos 0 variables que Pronóstico)\"",
+          "Explicaci�n central: [5] \"observables que evidencian la producen los síntomas Lo que sucederá si la situación\"",
+          "Explicaci�n central: [6] \"existencia del problema, identificados. anómala persiste y no se\"",
+          "Explicaci�n central: [10] \"semestre . carrera\". y fuga de talento clave\".\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 3. 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El",
+          "Explicaci�n central: 4. Son los hechos o situaciones Los motivos 0 variables que Pronóstico)",
+          "Explicaci�n central: 5. observables que evidencian la producen los síntomas Lo que sucederá si la situación",
+          "Explicaci�n central: 6. existencia del problema, identificados. anómala persiste y no se",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"",
+          "• Total de líneas de texto leídas en la imagen: 10 línea(s):",
+          "[2] \"Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\"",
+          "[8] \"Ej: La rotación de personal Ej: \"Insatisfaccién salarial y\"",
+          "[9] \"aumentó un 40% en el último ausencia de un plan de Ej: \"Pérdida de competitividad\"",
+          "• Título / Tema central detectado: \"Elementos del Diagnóstico\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 12\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Elementos del Diagnóstico\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Elementos del Diagnóstico Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El",
+          "• Conceptos nucleares identificados en el texto: Elementos • Diagnostico • Plantear • Problema • Implica • Relatar",
+          "2. Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):",
+          "• Base única de generación: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Elementos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9772)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (7%), Azul Celeste / Cian (2%), Azul Corporativo (1%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Elementos del Diagnóstico\"",
+          "Secci�n / Eje tem�tico: [7] \"implementan soluciones.\"",
+          "Secci�n / Eje tem�tico: 1. Elementos del Diagnóstico"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"",
+          "• Total de líneas de texto leídas en la imagen: 10 línea(s):",
+          "[2] \"Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995):\"",
+          "[8] \"Ej: La rotación de personal Ej: \"Insatisfaccién salarial y\"",
+          "[9] \"aumentó un 40% en el último ausencia de un plan de Ej: \"Pérdida de competitividad\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El\"",
+          "Explicaci�n central: [4] \"Son los hechos o situaciones Los motivos 0 variables que Pronóstico)\"",
+          "Explicaci�n central: [5] \"observables que evidencian la producen los síntomas Lo que sucederá si la situación\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Elementos",
+          "Diagn",
+          "Stico",
+          "Plantear"
+        ],
+        "cifrasDetectadas": [
+          "1995",
+          "63%",
+          "77%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          45,
+          63,
+          77,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El",
+          "heroObject": {
+            "id": "tecnologia__timon_innovacion_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: timon_innovacion_pbr)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "elementos",
+                "analitica",
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "�ndice Modular de Temario y Bases Epistemol�gicas",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Elementos del Diagnóstico: Plantear el problema implica relatar la situación actual estructurándola analiticamente (Método de Méndez, 1995): 1. Síntomas (El Qué) 2. Causas (El Por qué) 3. Consecuencias (El",
+            "sustantivosClave": [
+              "Elementos",
+              "Diagn",
+              "Stico",
+              "Plantear"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_0_lab",
+        "arquetipoIndice": 0,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: timon_innovacion_pbr)",
+        "elementoVisualId": "tecnologia__timon_innovacion_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: timon_innovacion_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_indice_temario_escalonado",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, �ndice Modular de Temario y Bases Epistemol�gicas, Br�jula Se�alizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "�ndigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_0_lab|procesos_secuencias|cascada_lateral_stagger|arco_panoramico|easeInOutQuad|pal_indigo_aurora|hero_estacion_matraces_lab|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_8155\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__timon_innovacion_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbGVtZW50b3MgZGVsIERpYWduw4PCs3N0aWNvOiBQbGFudGVhciBlbCBwcm9ibGVtYSBpbXBsaWNhIHJlbGF0YXIgbGEgc2l0dWFjacODwrNuIGFjdHVhbCBlc3RydWN0dXLDg8KhbmRvbGEgYW5hbGl0aWNhbWVudGUgKE3Dg8KpdG9kbyBkZSBNw4PCqW5kZXosIDE5OTUpOiAxLiBTw4PCrW50b21hcyAoRWwgUXXDg8KpKSAyLiBDYXVzYXMgKEVsIFBvciBxdcODwqkpIDMuIENvbnNlY3VlbmNpYXMgKEVsIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAidGltb25faW5ub3ZhY2lvbl9wYnIiLCAiYmFzZV90aXBvIjogImJhc2Vfb2JzZXJ2YXRvcmlvX2RvbW8iLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAidGltb25faW5ub3ZhY2lvbl9wYnIiLCAiYW5pbWFjaW9uIjogImJhcnJpZG9fbGFzZXIiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2Vfb2JzZXJ2YXRvcmlvX2RvbW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAiaW5jbGluYWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC45NSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiYnJ1anVsYV9uYXZlZ2FjaW9uX2lubm92YWNpb24iLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMTIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC42Mn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTcxMTE4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwYWJlbGxvbl9jb2x1bW5hc19jbGFzaWNhcyIsICJhY2FiYWRvX21hdGVyaWFsIjogInBsYXRpbm9fY3Jpc3RhbF96YWZpcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDM3Mzg3Mn0sICJwYWxldGFfdmlzdWFsIjogWyIjMDgwNzFkIiwgIiMyZTM1OTkiLCAiIzFlMjA2OCJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_12_1796247342688.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_12.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:35 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:35 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
