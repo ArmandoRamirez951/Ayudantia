@@ -10694,6 +10694,298 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 1:48 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796248159372",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 14",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_45059\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_ciclo_metodo_cientifico|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__teatro_comunicacion_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_1380\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__teatro_comunicacion_pbr\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICLDgsK/UXXDg8KpIHNvbiBsb3MgT2JqZXRpdm9zPzogRGVmaW5pY2nDg8KzbiBMb3Mgb2JqZXRpdm9zIHNvbiBscyBwcm9ww4PCs3NpdG9zIGRlbCBlc3R1ZGlvOyBleHByZXNhbiBsbyIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAidGVhdHJvX2NvbXVuaWNhY2lvbl9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfcGVkZXN0YWxfbWFybW9sX2V0aWNhIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInRlYXRyb19jb211bmljYWNpb25fcGJyIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9tYXJtb2xfZXRpY2EiLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAidGVhdHJvX2RpYWxvZ29fY29tdW5pY2FjaW9uIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjI1LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuMTd9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzA1NzY1NyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAibWFyZmlsX2xhdG9uX2ltcGVyaWFsIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAyNjE0MDd9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzExMjI0MCIsICIjMmEyZThmIiwgIiM1ODczOTIiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"¿Qué son los Objetivos?\"\r\n     [2] \"Definición\"\r\n     [3] \"Los objetivos son ls propósitos del estudio; expresan lo\"\r\n     [4] \"que se pretende lograr con a investigación. Inican los p\"\r\n     [5] \"resultados esperados, no as actividades que se van a >\"\r\n     [6] \"realizar (como leer, encuestar, etc.). -\"\r\n     [7] \"Características Fundamentales:\"\r\n     [8] \"= Doben expresarse con elaridad para eviar posibles\"\r\n     [9] \"® Deben ser susceptibles de alcanzarse (realistas).\"\r\n     [10] \"= Sempre nici con un verbo en infinitivo (eniza\"\r\n     [11] \"determinar evaluar\"\r\n     [12] \"Tienen que ser congruentes con as preguntas de\"\r\n     [13] \"investigación\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"¿Qué son los Objetivos?\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"¿Qué son los Objetivos?\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: ¿Qué son los Objetivos? Definición Los objetivos son ls propósitos del estudio; expresan lo\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Objetivos • Definicion • Propositos • Estudio • Expresan • Pretende\r\n   1. ¿Qué son los Objetivos?\r\n   2. Definición\r\n   3. Los objetivos son ls propósitos del estudio; expresan lo\r\n   4. que se pretende lograr con a investigación. Inican los p\r\n   5. resultados esperados, no as actividades que se van a >\r\n   6. realizar (como leer, encuestar, etc.). -\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Objetivos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 43, Bordes FREAK: 10406)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (77%), Azul Marino Institucional (5%), Rojo Carmesí / Coral (4%), Azul Celeste / Cian (4%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"¿Qué son los Objetivos?\"\r\n     [2] \"Definición\"\r\n     [3] \"Los objetivos son ls propósitos del estudio; expresan lo\"\r\n     [4] \"que se pretende lograr con a investigación. Inican los p\"\r\n     [5] \"resultados esperados, no as actividades que se van a >\"\r\n     [6] \"realizar (como leer, encuestar, etc.). -\"\r\n     [7] \"Características Fundamentales:\"\r\n     [8] \"= Doben expresarse con elaridad para eviar posibles\"\r\n     [9] \"® Deben ser susceptibles de alcanzarse (realistas).\"\r\n     [10] \"= Sempre nici con un verbo en infinitivo (eniza\"\r\n     [11] \"determinar evaluar\"\r\n     [12] \"Tienen que ser congruentes con as preguntas de\"\r\n     [13] \"investigación\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"¿Qué son los Objetivos?\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"¿Qué son los Objetivos?\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: ¿Qué son los Objetivos? Definición Los objetivos son ls propósitos del estudio; expresan lo\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Objetivos • Definicion • Propositos • Estudio • Expresan • Pretende\r\n   1. ¿Qué son los Objetivos?\r\n   2. Definición\r\n   3. Los objetivos son ls propósitos del estudio; expresan lo\r\n   4. que se pretende lograr con a investigación. Inican los p\r\n   5. resultados esperados, no as actividades que se van a >\r\n   6. realizar (como leer, encuestar, etc.). -\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Objetivos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 43, Bordes FREAK: 10406)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (77%), Azul Marino Institucional (5%), Rojo Carmesí / Coral (4%), Azul Celeste / Cian (4%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "teatro_comunicacion_pbr",
+          "base_tipo": "base_pedestal_marmol_etica",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "teatro_comunicacion_pbr",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_pedestal_marmol_etica",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "teatro_dialogo_comunicacion",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.25,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_057657",
+            "escenografia_cinetica": "anillos_giroscopio",
+            "acabado_material": "marfil_laton_imperial",
+            "es_actualizacion": false,
+            "semilla_creativa": 261407
+          },
+          "paleta_visual": [
+            "#112240",
+            "#2a2e8f",
+            "#587392"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.757,
+            0.893,
+            1.072,
+            1.191
+          ],
+          "barCenterY": [
+            -0.142,
+            -0.074,
+            0.016,
+            0.075
+          ],
+          "trendAngleDeg": 16.754,
+          "trendLength": 1.744,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1160,
+          "sweepDurMs": 1960,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "3.291 5.400 4.500",
+            "rimPos": "-3.118 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo",
+        "targetIndex": 36,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"¿Qué son los Objetivos?\"\n[2] \"Definición\"\n[3] \"Los objetivos son ls propósitos del estudio; expresan lo\"\n[4] \"que se pretende lograr con a investigación. Inican los p\"\n[5] \"resultados esperados, no as actividades que se van a >\"\n[6] \"realizar (como leer, encuestar, etc.). -\"\n[7] \"Características Fundamentales:\"\n[8] \"= Doben expresarse con elaridad para eviar posibles\"\n[9] \"® Deben ser susceptibles de alcanzarse (realistas).\"\n[10] \"= Sempre nici con un verbo en infinitivo (eniza\"\n[11] \"determinar evaluar\"\n[12] \"Tienen que ser congruentes con as preguntas de\"\n[13] \"investigación\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"¿Qué son los Objetivos?\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 14\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"¿Qué son los Objetivos?\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: ¿Qué son los Objetivos? Definición Los objetivos son ls propósitos del estudio; expresan lo\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Objetivos • Definicion • Propositos • Estudio • Expresan • Pretende\n1. ¿Qué son los Objetivos?\n2. Definición\n3. Los objetivos son ls propósitos del estudio; expresan lo\n4. que se pretende lograr con a investigación. Inican los p\n5. resultados esperados, no as actividades que se van a >\n6. realizar (como leer, encuestar, etc.). -\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Objetivos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 43, Bordes FREAK: 10406)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (77%), Azul Marino Institucional (5%), Rojo Carmesí / Coral (4%), Azul Celeste / Cian (4%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"¿Qué son los Objetivos?\", [2] \"Definición\", [11] \"determinar evaluar\", [13] \"investigación\". Desarrolla 18 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [7] \"Características Fundamentales:\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Los objetivos son ls propósitos del estudio; expresan lo\"",
+          "Explicaci�n central: [4] \"que se pretende lograr con a investigación. Inican los p\"",
+          "Explicaci�n central: [5] \"resultados esperados, no as actividades que se van a >\"",
+          "Explicaci�n central: [6] \"realizar (como leer, encuestar, etc.). -\"",
+          "Explicaci�n central: [8] \"= Doben expresarse con elaridad para eviar posibles\"",
+          "Explicaci�n central: [9] \"® Deben ser susceptibles de alcanzarse (realistas).\"",
+          "Explicaci�n central: [10] \"= Sempre nici con un verbo en infinitivo (eniza\"",
+          "Explicaci�n central: [12] \"Tienen que ser congruentes con as preguntas de\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 3. Los objetivos son ls propósitos del estudio; expresan lo",
+          "Explicaci�n central: 4. que se pretende lograr con a investigación. Inican los p",
+          "Explicaci�n central: 5. resultados esperados, no as actividades que se van a >",
+          "Explicaci�n central: 6. realizar (como leer, encuestar, etc.). -",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[7] \"Características Fundamentales:\"",
+          "• Título / Tema central detectado: \"¿Qué son los Objetivos?\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 14\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"¿Qué son los Objetivos?\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: ¿Qué son los Objetivos? Definición Los objetivos son ls propósitos del estudio; expresan lo",
+          "• Conceptos nucleares identificados en el texto: Objetivos • Definicion • Propositos • Estudio • Expresan • Pretende",
+          "• Base única de generación: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Objetivos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 43, Bordes FREAK: 10406)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (77%), Azul Marino Institucional (5%), Rojo Carmesí / Coral (4%), Azul Celeste / Cian (4%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"¿Qué son los Objetivos?\"",
+          "Secci�n / Eje tem�tico: [2] \"Definición\"",
+          "Secci�n / Eje tem�tico: [11] \"determinar evaluar\"",
+          "Secci�n / Eje tem�tico: [13] \"investigación\"",
+          "Secci�n / Eje tem�tico: 1. ¿Qué son los Objetivos?",
+          "Secci�n / Eje tem�tico: 2. Definición"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[7] \"Características Fundamentales:\"",
+          "• Título / Tema central detectado: \"¿Qué son los Objetivos?\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 14\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Los objetivos son ls propósitos del estudio; expresan lo\"",
+          "Explicaci�n central: [4] \"que se pretende lograr con a investigación. Inican los p\"",
+          "Explicaci�n central: [5] \"resultados esperados, no as actividades que se van a >\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Objetivos",
+          "Definici",
+          "Prop",
+          "Sitos"
+        ],
+        "cifrasDetectadas": [
+          "42%",
+          "58%",
+          "79%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          42,
+          58,
+          79,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo",
+          "heroObject": {
+            "id": "estudio_clasico__teatro_comunicacion_pbr",
+            "nombre": "Escena Modular PBR (estudio_clasico: teatro_comunicacion_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": [
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "¿Qué son los Objetivos?: Definición Los objetivos son ls propósitos del estudio; expresan lo",
+            "sustantivosClave": [
+              "Objetivos",
+              "Definici",
+              "Prop",
+              "Sitos"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansi�n Radial desde el N�cleo del Marcador"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: teatro_comunicacion_pbr)",
+        "elementoVisualId": "estudio_clasico__teatro_comunicacion_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: teatro_comunicacion_pbr)",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico, Cubos de Descomposici�n Anal�tica en Partes)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biom�dico & �mbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansi�n Radial desde el N�cleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_ciclo_metodo_cientifico|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_1380\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__teatro_comunicacion_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICLDgsK/UXXDg8KpIHNvbiBsb3MgT2JqZXRpdm9zPzogRGVmaW5pY2nDg8KzbiBMb3Mgb2JqZXRpdm9zIHNvbiBscyBwcm9ww4PCs3NpdG9zIGRlbCBlc3R1ZGlvOyBleHByZXNhbiBsbyIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAidGVhdHJvX2NvbXVuaWNhY2lvbl9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfcGVkZXN0YWxfbWFybW9sX2V0aWNhIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInRlYXRyb19jb211bmljYWNpb25fcGJyIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9tYXJtb2xfZXRpY2EiLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAidGVhdHJvX2RpYWxvZ29fY29tdW5pY2FjaW9uIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjI1LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuMTd9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzA1NzY1NyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAibWFyZmlsX2xhdG9uX2ltcGVyaWFsIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAyNjE0MDd9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzExMjI0MCIsICIjMmEyZThmIiwgIiM1ODczOTIiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_14_1796248159275.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_14.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:49 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:49 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
