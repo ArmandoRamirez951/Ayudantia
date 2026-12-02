@@ -3756,58 +3756,56 @@ def construir_geometria_modulo_idea_principal(mod_id: str, pal: dict, patron: di
         </a-entity>"""
 
 
-def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool, java_data: dict = None, variante_index: int = 0) -> str:
+def construir_elemento_3d_tematico_html(semantica: dict, combinacion: dict, es_portada: bool, java_data: dict = None, variante_index: int = 0, escena_modular_json: dict = None) -> str:
     """
-    Sintetiza DESDE CERO una escultura 3D volumétrica articulada directamente
-    a partir de la Idea Principal exacta (cero tarjetas/stickers 2D repetidos,
-    cero anillos, cero esferas sueltas y cero texto en diapositivas internas).
+    Emite la entidad A-Frame conectada al Catálogo Modular Three.js PBR
+    (sceneBuilder.js + catalog/) alimentada por el JSON estructurado estricto.
+    Sin texto en diapositivas internas y sin figuras geométricas de relleno.
     """
-    pal = combinacion["paleta"]
     j_ok = isinstance(java_data, dict) and java_data.get("ok")
-    java_cinematica = java_data.get("cinematicaExacta") if j_ok else None
+    cfg = escena_modular_json if isinstance(escena_modular_json, dict) else {
+        "es_portada": bool(es_portada),
+        "idea_principal": semantica.get("ideaPrincipal", ""),
+        "tema_catalogo": "estudio_clasico" if es_portada else "laboratorio",
+        "iluminacion": "calida" if es_portada else "fria",
+        "objeto_principal": {"tipo": "libro_abierto", "animacion": "hojear_paginas", "velocidad": 0.85},
+        "objetos_secundarios": [
+            {"tipo": "vela", "animacion": "parpadeo_flama"},
+            {"tipo": "taza_cafe", "animacion": "vapor_ascendente"},
+            {"tipo": "reloj_bolsillo", "animacion": "segundero_continuo"},
+            {"tipo": "lampara", "animacion": "micro_balanceo"},
+            {"tipo": "pluma_tintero", "animacion": "oscilacion_sutil"},
+            {"tipo": "lentes", "animacion": "micro_vibracion"},
+            {"tipo": "pila_libros", "animacion": "respiracion_sutil"}
+        ],
+        "particulas": "polvo_iluminado",
+        "micro_movimiento_global": True
+    }
+    cfg_b64 = base64.b64encode(json.dumps(cfg, ensure_ascii=False).encode("utf-8")).decode("ascii")
+    tema = cfg.get("tema_catalogo", "generico")
+    obj_tipo = (cfg.get("objeto_principal") or {}).get("tipo", "prisma_arquitectonico")
+    combinacion["heroObject"] = {
+        "id": f"{tema}__{obj_tipo}",
+        "nombre": f"Escena Modular PBR ({tema}: {obj_tipo})",
+        "categoriaId": semantica.get("categoriaId", tema)
+    }
 
-    try:
-        import from_scratch_3d_synthesizer as f3d
-        sint = f3d.construir_escena_3d_desde_cero(
-            idea_principal=semantica.get("ideaPrincipal", ""),
-            pal=pal,
-            valores=semantica.get("valoresNumericos", [48, 64, 78, 92]),
-            java_cinematica=java_cinematica,
-            es_portada=es_portada,
-            variante_index=variante_index,
-            seed=int(semantica.get("seed", 1234))
-        )
-        # Sincronizar el nombre/id real sintetizado en combinacion para reportes y firma
-        combinacion["heroObject"] = {
-            "id": sint["id"],
-            "nombre": sint["nombre"],
-            "categoriaId": semantica.get("categoriaId", "ciencia_investigacion")
-        }
-        return calibrar_materiales_pbr_realistas(sint["html"])
-    except Exception:
-        pass
+    hy = -0.26 if es_portada else -0.08
+    escala_mod = "1.22 1.22 1.22" if es_portada else "1.34 1.34 1.34"
+    uid = f"py_mod3d_{tema}_{(semantica.get('seed', 1234) % 9000) + 1000}"
 
-    patron = combinacion["patron"]
-    hero = combinacion["heroObject"]
-    disp = combinacion["disposicion"]
-    hx = 0.0
-    hy = -0.30 if es_portada else 0.04
-    hz = 0.35
-    escala_modelo = "1.28 1.28 1.28" if es_portada else "1.46 1.46 1.46"
-    uid_hero = f"py_hero_{hero['id']}_{(semantica['seed'] % 9000) + 1000}"
-    hero_fallback = construir_geometria_hero_object(hero["id"], pal, patron, semantica["valoresNumericos"], java_cinematica)
-    escena_bruta = f"""
-    <a-entity id="{uid_hero}" class="ar-thematic-visual-element ar-hero-main-idea"
+    return f"""
+    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->
+    <a-entity id="{uid}" class="ar-thematic-visual-element ar-modular-pbr-scene"
         data-python-generated="true"
+        data-modular-catalog="true"
         data-java-calibrated="{str(bool(j_ok)).lower()}"
-        data-visual-element="{hero['id']}"
-        data-visual-category="{hero['categoriaId']}"
-        data-visual-zone="{disp['id']}"
-        position="{hx} {hy} {hz}"
-        scale="{escala_modelo}">
-        {hero_fallback}
+        data-visual-element="{tema}__{obj_tipo}"
+        data-tema-catalogo="{tema}"
+        position="0 {hy} 0.32"
+        scale="{escala_mod}"
+        modular-three-scene="configB64: {cfg_b64}">
     </a-entity>"""
-    return calibrar_materiales_pbr_realistas(escena_bruta)
 
 
 def construir_panel_holografico_python_html(recurso_python: dict, combinacion: dict, semantica: dict, es_portada: bool) -> str:
@@ -3817,30 +3815,70 @@ def construir_panel_holografico_python_html(recurso_python: dict, combinacion: d
 
 def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
     """
-    Ejecuta el análisis integral de la diapositiva conservando todos los datos actuales
-    y extrayendo explícitamente la 'Idea principal de la diapositiva'.
+    Ejecuta el análisis de la diapositiva distinguiendo estrictamente entre:
+    - PORTADAS (es_portada=True): analiza TANTO texto (OCR) como elementos visuales.
+    - DEMÁS DIAPOSITIVAS (es_portada=False, SIN texto): NO depende de OCR ni busca texto;
+      analiza ÚNICAMENTE el contenido visual (colores, iluminación, formas, composición).
+    Siempre emite el JSON estructurado estricto ('escenaModularJson') para el catálogo 3D.
     """
+    import visual_slide_analyzer as vsa
+
     nombre_pres = str(payload.get("nombrePresentacion") or "Presentacion").strip()
     nombre_diap = str(payload.get("nombreDiapositiva") or "Diapositiva").strip()
     foto_b64 = str(payload.get("fotoDataUrl") or "").strip()
     ruta_foto = resolver_ruta_foto_diapositiva(payload)
     texto_ocr_previo = str(payload.get("textoOCRCliente") or "").strip()
+    es_portada = determinar_es_portada(payload)
+    target_index = int(payload.get("targetIndex") or 0)
 
-    ocr_res = extraer_texto_ocr_alta_precision_python(foto_b64, ruta_foto)
-    if not ocr_res.get("ok") and texto_ocr_previo:
-        lineas_prev = [
-            limpiar_artefactos_ocr_linea(l)
-            for l in texto_ocr_previo.splitlines()
-            if not es_ruido_ocr_linea(limpiar_artefactos_ocr_linea(l))
-        ]
-        ocr_res = {
-            "ok": len(lineas_prev) > 0,
-            "lineas": lineas_prev,
-            "bloques": lineas_prev,
-            "textoCompleto": "\n".join(lineas_prev)
+    # Análisis visual puro (siempre se ejecuta para temperatura de luz, paleta y composición)
+    analisis_visual = vsa.analizar_contenido_visual_sin_ocr(foto_b64, ruta_foto, seed_extra=target_index)
+
+    if es_portada:
+        # PORTADA (única diapositiva con texto): analiza texto + elementos visuales
+        ocr_res = extraer_texto_ocr_alta_precision_python(foto_b64, ruta_foto)
+        if not ocr_res.get("ok") and texto_ocr_previo:
+            lineas_prev = [
+                limpiar_artefactos_ocr_linea(l)
+                for l in texto_ocr_previo.splitlines()
+                if not es_ruido_ocr_linea(limpiar_artefactos_ocr_linea(l))
+            ]
+            ocr_res = {
+                "ok": len(lineas_prev) > 0,
+                "lineas": lineas_prev,
+                "bloques": lineas_prev,
+                "textoCompleto": "\n".join(lineas_prev)
+            }
+        sintesis = sintetizar_informacion_diapositiva_python(ocr_res, nombre_pres, nombre_diap)
+    else:
+        # DIAPOSITIVA INTERNA (SIN texto): NO depende de OCR ni busca texto; solo análisis visual
+        idea_vis = analisis_visual.get("ideaVisual") or f"Composición visual temática de {nombre_diap}."
+        sintesis = {
+            "ideaPrincipal": idea_vis,
+            "tituloDetectadoEnImagen": nombre_diap,
+            "subtituloDetectado": nombre_pres,
+            "textoExtraidoCompleto": "",
+            "lineasDetectadasOCR": [],
+            "bloquesInformacion": [],
+            "deQueTrataLaDiapositiva": idea_vis,
+            "informacionQueProporciona": [
+                f"Análisis visual puro (sin OCR): estilo {analisis_visual.get('estiloVisual', 'composicion_academica')}",
+                f"Iluminación detectada: {analisis_visual.get('iluminacion', 'neutra')}",
+                f"Paleta cromática visual: {', '.join(analisis_visual.get('coloresHex', []))}"
+            ],
+            "subtemasDetectados": [analisis_visual.get("temaVisual", "generico"), analisis_visual.get("iluminacion", "neutra")],
+            "datosClaveDetectados": analisis_visual.get("coloresHex", []),
+            "conceptosClaveExtraidos": [analisis_visual.get("temaVisual", "generico"), analisis_visual.get("iluminacion", "neutra"), "Visual", "PBR"]
         }
 
-    sintesis = sintetizar_informacion_diapositiva_python(ocr_res, nombre_pres, nombre_diap)
+    escena_modular_json = vsa.construir_json_escena_modular_estricto(
+        es_portada=es_portada,
+        idea_principal=sintesis["ideaPrincipal"],
+        analisis_visual=analisis_visual,
+        variante_index=0,
+        target_index=target_index,
+        paleta_colores=analisis_visual.get("coloresHex")
+    )
 
     payload_enriquecido = dict(payload)
     payload_enriquecido["ideaPrincipal"] = sintesis["ideaPrincipal"]
@@ -3923,18 +3961,29 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
         "cifrasDetectadas": semantica["cifrasDetectadas"],
         "modoCoreografiaDetectado": semantica["modoCoreografia"],
         "categoriaVisualDetectada": semantica["categoriaId"],
-        "conceptoVisualPrincipal": f"{hero_nombre} ({semantica['conceptosClave'][0]})"
+        "conceptoVisualPrincipal": f"{hero_nombre} ({semantica['conceptosClave'][0]})",
+        "escenaModularJson": escena_modular_json
     }
 
 
 def procesar_diapositiva_en_python(payload: dict) -> dict:
+    import visual_slide_analyzer as vsa
+
     offset = int(payload.get("varianteIndex") or 0)
     es_portada = determinar_es_portada(payload)
     target_index = int(payload.get("targetIndex") or 0)
 
-    # REGLA ESTRICTA: Construir la animación tomando ÚNICAMENTE la Idea principal de la diapositiva
+    # Análisis visual puro de la imagen (sin OCR para internas; complementa texto en portadas)
+    foto_b64 = str(payload.get("fotoDataUrl") or "").strip()
+    ruta_foto = resolver_ruta_foto_diapositiva(payload)
+    analisis_visual = vsa.analizar_contenido_visual_sin_ocr(foto_b64, ruta_foto, seed_extra=target_index)
+
+    # REGLA ESTRICTA: Construir la animación tomando la Idea principal y el análisis visual
     semantica = clasificar_semantica_diapositiva(payload, solo_idea_principal=True)
     idea_principal = semantica["ideaPrincipal"]
+    if not es_portada and (not idea_principal or idea_principal.lower().startswith("diapositiva")):
+        idea_principal = analisis_visual.get("ideaVisual") or idea_principal
+        semantica["ideaPrincipal"] = idea_principal
     sintesis_info = semantica.get("sintesisInfo") or {}
     combinacion = seleccionar_combinacion_unica_python(payload, semantica, offset)
     modulos_idea = seleccionar_modulos_idea_principal(
@@ -3943,7 +3992,18 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     combinacion["modulosIdeaPrincipal"] = modulos_idea
     java_precision = invocar_motor_precision_java(semantica, combinacion, target_index)
 
-    elemento_3d_html = construir_elemento_3d_tematico_html(semantica, combinacion, es_portada, java_precision, offset)
+    escena_modular_json = vsa.construir_json_escena_modular_estricto(
+        es_portada=es_portada,
+        idea_principal=idea_principal,
+        analisis_visual=analisis_visual,
+        variante_index=offset,
+        target_index=target_index,
+        paleta_colores=analisis_visual.get("coloresHex")
+    )
+
+    elemento_3d_html = construir_elemento_3d_tematico_html(
+        semantica, combinacion, es_portada, java_precision, offset, escena_modular_json=escena_modular_json
+    )
     panel_python_html = ""
 
     if es_portada:
@@ -3984,7 +4044,8 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     }
 
     coreografia_json = {
-        "motor": "Java21_Python311_MainIdea_Clean3D_v5",
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": escena_modular_json,
         "motorJavaActivo": bool(java_precision.get("ok")),
         "cinematicaJava": java_precision.get("cinematicaExacta") if java_precision.get("ok") else None,
         "ideaPrincipal": idea_principal,
