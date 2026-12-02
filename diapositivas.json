@@ -12697,6 +12697,281 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 1:57 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796248761255",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 21",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_92998\" data-anim-signature=\"arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|linear|pal_esmeralda_solar|hero_mecanismo_autocorreccion|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__descriptivo_escaner_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_4134\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__descriptivo_escaner_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjUgSnVzdGlmaWNhY2nDg8KzbiBkZSBsYSBJbnZlc3RpZ2FjacODwrNuOiBUb2RhIGludmVzdGlnYWNpw4PCs24gc2UgcmVhbGl6YSBjb24gdW4gcHJvcMODwrNzaXRvIGRlZmluaWRvOyBubyBzZSBoYWNlIHBvciBtZXJvIGNhcHJpY2hvIGRlIHVuYSBwZXJzb25hLCB5IGVzZSBwcm9ww4PCs3NpdG8gZGViZSBzZXIgbG8iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNjcmlwdGl2b19lc2NhbmVyX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9jcnV6X2VzY2FuZXIiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2NyaXB0aXZvX2VzY2FuZXJfcGJyIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZCI6IDAuOTV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2NydXpfZXNjYW5lciIsICJlc3RpbG9fbW92aW1pZW50byI6ICJwdWxzb19yZXNwaXJhY2lvbiIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjYW5lcl9wZXJmaWwiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMTIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS4yNH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNjU2NDA4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwYWJlbGxvbl9jb2x1bW5hc19jbGFzaWNhcyIsICJhY2FiYWRvX21hdGVyaWFsIjogInBsYXRpbm9fY3Jpc3RhbF96YWZpcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDg1ODE2NH0sICJwYWxldGFfdmlzdWFsIjogWyIjMDAxNjdhIiwgIiMyMTI4OGMiLCAiIzQ3NjY5YiJdLCAidmFyaWFudGVfaW5kZXgiOiAyfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 4 línea(s):\r\n     [1] \"2.5 Justificación de la Investigación\"\r\n     [2] \"Toda investigación se realiza con un propósito definido; no se hace\"\r\n     [3] \"por mero capricho de una persona, y ese propósito debe ser lo\"\r\n     [4] \"suficientemente significativo para que se justifique su realización.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.5 Justificación de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 21\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.5 Justificación de la Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.5 Justificación de la Investigación Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Justificacion • Investigacion • Toda • Realiza • Proposito • Definido\r\n   1. 2.5 Justificación de la Investigación\r\n   2. Toda investigación se realiza con un propósito definido; no se hace\r\n   3. por mero capricho de una persona, y ese propósito debe ser lo\r\n   4. suficientemente significativo para que se justifique su realización.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Justificacion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 415 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 6581)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Verde Neón / Menta (2%), Azul Marino Institucional (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 4 línea(s):\r\n     [1] \"2.5 Justificación de la Investigación\"\r\n     [2] \"Toda investigación se realiza con un propósito definido; no se hace\"\r\n     [3] \"por mero capricho de una persona, y ese propósito debe ser lo\"\r\n     [4] \"suficientemente significativo para que se justifique su realización.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.5 Justificación de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 21\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.5 Justificación de la Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.5 Justificación de la Investigación Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Justificacion • Investigacion • Toda • Realiza • Proposito • Definido\r\n   1. 2.5 Justificación de la Investigación\r\n   2. Toda investigación se realiza con un propósito definido; no se hace\r\n   3. por mero capricho de una persona, y ese propósito debe ser lo\r\n   4. suficientemente significativo para que se justifique su realización.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Justificacion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 415 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 6581)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Verde Neón / Menta (2%), Azul Marino Institucional (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "descriptivo_escaner_pbr",
+          "base_tipo": "base_cruz_escaner",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "descriptivo_escaner_pbr",
+            "animacion": "rotacion_orbital",
+            "velocidad": 0.95
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_cruz_escaner",
+            "estilo_movimiento": "pulso_respiracion",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escaner_perfil",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.12,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_656408",
+            "escenografia_cinetica": "pabellon_columnas_clasicas",
+            "acabado_material": "platino_cristal_zafiro",
+            "es_actualizacion": false,
+            "semilla_creativa": 858164
+          },
+          "paleta_visual": [
+            "#00167a",
+            "#21288c",
+            "#47669b"
+          ],
+          "variante_index": 2
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.927,
+            1.08,
+            1.208
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.056,
+            0.02,
+            0.084
+          ],
+          "trendAngleDeg": 22.738,
+          "trendLength": 1.801,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1154,
+          "sweepDurMs": 2010,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.014 5.400 6.101",
+            "rimPos": "-1.908 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo",
+        "targetIndex": 43,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 4 línea(s):\n[1] \"2.5 Justificación de la Investigación\"\n[2] \"Toda investigación se realiza con un propósito definido; no se hace\"\n[3] \"por mero capricho de una persona, y ese propósito debe ser lo\"\n[4] \"suficientemente significativo para que se justifique su realización.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"2.5 Justificación de la Investigación\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 21\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"2.5 Justificación de la Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.5 Justificación de la Investigación Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Justificacion • Investigacion • Toda • Realiza • Proposito • Definido\n1. 2.5 Justificación de la Investigación\n2. Toda investigación se realiza con un propósito definido; no se hace\n3. por mero capricho de una persona, y ese propósito debe ser lo\n4. suficientemente significativo para que se justifique su realización.\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Justificacion)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 736 × 415 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 6581)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Verde Neón / Menta (2%), Azul Marino Institucional (2%), Azul Corporativo (1%)\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Desarrolla 15 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"; • Total de líneas de texto leídas en la imagen: 4 línea(s):; • Título / Tema central detectado: \"2.5 Justificación de la Investigación\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"2.5 Justificación de la Investigación\"",
+          "Explicaci�n central: [2] \"Toda investigación se realiza con un propósito definido; no se hace\"",
+          "Explicaci�n central: [3] \"por mero capricho de una persona, y ese propósito debe ser lo\"",
+          "Explicaci�n central: [4] \"suficientemente significativo para que se justifique su realización.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. 2.5 Justificación de la Investigación",
+          "Explicaci�n central: 2. Toda investigación se realiza con un propósito definido; no se hace",
+          "Explicaci�n central: 3. por mero capricho de una persona, y ese propósito debe ser lo",
+          "Explicaci�n central: 4. suficientemente significativo para que se justifique su realización.",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"",
+          "• Total de líneas de texto leídas en la imagen: 4 línea(s):",
+          "• Título / Tema central detectado: \"2.5 Justificación de la Investigación\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 21\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"2.5 Justificación de la Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.5 Justificación de la Investigación Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo",
+          "• Conceptos nucleares identificados en el texto: Justificacion • Investigacion • Toda • Realiza • Proposito • Definido",
+          "• Base única de generación: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Justificacion)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 736 × 415 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 6581)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Verde Neón / Menta (2%), Azul Marino Institucional (2%), Azul Corporativo (1%)",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo\"",
+          "• Total de líneas de texto leídas en la imagen: 4 línea(s):",
+          "• Título / Tema central detectado: \"2.5 Justificación de la Investigación\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 21\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"2.5 Justificación de la Investigación\"",
+          "Explicaci�n central: [2] \"Toda investigación se realiza con un propósito definido; no se hace\"",
+          "Explicaci�n central: [3] \"por mero capricho de una persona, y ese propósito debe ser lo\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Justificaci",
+          "Investigaci",
+          "Toda",
+          "Realiza"
+        ],
+        "cifrasDetectadas": [
+          "2.5",
+          "62%",
+          "80%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          24,
+          62,
+          80,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo",
+          "heroObject": {
+            "id": "tecnologia__descriptivo_escaner_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: descriptivo_escaner_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "2.5 Justificación de la Investigación: Toda investigación se realiza con un propósito definido; no se hace por mero capricho de una persona, y ese propósito debe ser lo",
+            "sustantivosClave": [
+              "Justificaci",
+              "Investigaci",
+              "Toda",
+              "Realiza"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: descriptivo_escaner_pbr)",
+        "elementoVisualId": "tecnologia__descriptivo_escaner_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: descriptivo_escaner_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biom�dico & �mbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|linear|pal_esmeralda_solar|hero_mecanismo_autocorreccion|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_4134\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__descriptivo_escaner_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjUgSnVzdGlmaWNhY2nDg8KzbiBkZSBsYSBJbnZlc3RpZ2FjacODwrNuOiBUb2RhIGludmVzdGlnYWNpw4PCs24gc2UgcmVhbGl6YSBjb24gdW4gcHJvcMODwrNzaXRvIGRlZmluaWRvOyBubyBzZSBoYWNlIHBvciBtZXJvIGNhcHJpY2hvIGRlIHVuYSBwZXJzb25hLCB5IGVzZSBwcm9ww4PCs3NpdG8gZGViZSBzZXIgbG8iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNjcmlwdGl2b19lc2NhbmVyX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9jcnV6X2VzY2FuZXIiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2NyaXB0aXZvX2VzY2FuZXJfcGJyIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZCI6IDAuOTV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2NydXpfZXNjYW5lciIsICJlc3RpbG9fbW92aW1pZW50byI6ICJwdWxzb19yZXNwaXJhY2lvbiIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjYW5lcl9wZXJmaWwiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMTIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS4yNH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNjU2NDA4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwYWJlbGxvbl9jb2x1bW5hc19jbGFzaWNhcyIsICJhY2FiYWRvX21hdGVyaWFsIjogInBsYXRpbm9fY3Jpc3RhbF96YWZpcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDg1ODE2NH0sICJwYWxldGFfdmlzdWFsIjogWyIjMDAxNjdhIiwgIiMyMTI4OGMiLCAiIzQ3NjY5YiJdLCAidmFyaWFudGVfaW5kZXgiOiAyfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_21_1796248761150.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_21.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:59 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:59 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
