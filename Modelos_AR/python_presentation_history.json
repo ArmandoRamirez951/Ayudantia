@@ -165,6 +165,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796243614891",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 7",
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -691,5 +706,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
     "timestamp": 1796243598
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 8",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 8",
+    "targetIndex": 30,
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_piramide_deductiva_inductiva",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|linear|pal_esmeralda_solar|hero_piramide_deductiva_inductiva|solo_idea_principal",
+    "timestamp": 1796243728
   }
 ]
