@@ -210,6 +210,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796244083718",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 10",
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_microscopio_articulado",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeOutBack|pal_indigo_aurora|hero_microscopio_articulado|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -784,5 +799,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeOutBack|pal_indigo_aurora|hero_microscopio_articulado|solo_idea_principal",
     "timestamp": 1796244075
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 11",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 11",
+    "targetIndex": 33,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_lupa_evidencia_empirica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|linear|pal_purpura_neon|hero_lupa_evidencia_empirica|solo_idea_principal",
+    "timestamp": 1796244235
   }
 ]

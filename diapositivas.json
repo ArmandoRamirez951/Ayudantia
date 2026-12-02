@@ -9827,6 +9827,299 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:41 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796244244122",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 11",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_29217\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|linear|pal_purpura_neon|hero_lupa_evidencia_empirica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__etica_investigacion_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_2051\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__etica_investigacion_pbr\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbsODwqFsaXNpcyBkZWwgQ29udGV4dG8gT3JnYW5pemFjaW9uYWw6IEN1YW5kbyBsYSBpbnZlc3RpZ2FjacODwrNuIHNlIGNlbnRyYSBlbiBvcmdhbml6YWNpb25lcywgZWwgY29udGV4dG8gZGViZSBhbmFsaXphcnNlIGVuIGRvcyBkaW1lbnNpb25lcyBjb21wbGVtZW50YXJpYXM6IE1hY3JvZW50b3JubyBNaWNyb2VudG9ybm8gKEludGVybm8pIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJldGljYV9pbnZlc3RpZ2FjaW9uX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9tYXJtb2xfZXRpY2EiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZXRpY2FfaW52ZXN0aWdhY2lvbl9wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3BlZGVzdGFsX21hcm1vbF9ldGljYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImV0aWNhX2p1c3RpY2lhIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjY0LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuMTd9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzE0NDAwMCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYnJvbmNlX2JvdGFuaWNvX25vZ2FsIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAzNDY3NTd9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzIwMjU2ZSIsICIjMGQwZDMyIiwgIiNkZWUzZWUiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 14 línea(s):\r\n     [1] \"Análisis del Contexto Organizacional\"\r\n     [2] \"Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\"\r\n     [3] \"Macroentorno Microentorno (Interno)\"\r\n     [4] \"Variables externas que la organización no Variables internas y específicas del sector donde\"\r\n     [5] \"controla pero que afectan el problema: opera la organización:\"\r\n     [6] \"Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,\"\r\n     [7] \". Cambios en hábitos liderazgo, cima laboral.\"\r\n     [8] \"de consumo, tendencias culturales. \"Procesos internos: Fallas en logística,\"\r\n     [9] \"= Tecnológicas: Innovaciones disruptivas, IA. producción a ventas.\"\r\n     [10] \"= Recursos: Carencias tecnológicas, financieras\"\r\n     [11] \"= Político-Legales: Nuevas normativas o 9\"\r\n     [12] \"0 de capital humano,\"\r\n     [13] \"reformas fiscales.\"\r\n     [14] \"= Competidores y Clientes.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Análisis del Contexto Organizacional\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 11\")\r\n   • Área / Clasificación disciplinar: Administración Estratégica, Gestión y Desarrollo Organizacional\r\n   • Síntesis temática: La diapositiva aborda el tema \"Análisis del Contexto Organizacional\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Análisis del Contexto Organizacional Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Contexto • Organizacional • Investigacion • Centra • Organizaciones • Debe\r\n   1. Análisis del Contexto Organizacional\r\n   2. Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\r\n   3. Macroentorno Microentorno (Interno)\r\n   4. Variables externas que la organización no Variables internas y específicas del sector donde\r\n   5. controla pero que afectan el problema: opera la organización:\r\n   6. Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"\r\n   • Modelo 3D principal seleccionado: Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial (Contexto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 12174)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (7%), Azul Corporativo (4%), Azul Celeste / Cian (3%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 14 línea(s):\r\n     [1] \"Análisis del Contexto Organizacional\"\r\n     [2] \"Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\"\r\n     [3] \"Macroentorno Microentorno (Interno)\"\r\n     [4] \"Variables externas que la organización no Variables internas y específicas del sector donde\"\r\n     [5] \"controla pero que afectan el problema: opera la organización:\"\r\n     [6] \"Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,\"\r\n     [7] \". Cambios en hábitos liderazgo, cima laboral.\"\r\n     [8] \"de consumo, tendencias culturales. \"Procesos internos: Fallas en logística,\"\r\n     [9] \"= Tecnológicas: Innovaciones disruptivas, IA. producción a ventas.\"\r\n     [10] \"= Recursos: Carencias tecnológicas, financieras\"\r\n     [11] \"= Político-Legales: Nuevas normativas o 9\"\r\n     [12] \"0 de capital humano,\"\r\n     [13] \"reformas fiscales.\"\r\n     [14] \"= Competidores y Clientes.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Análisis del Contexto Organizacional\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 11\")\r\n   • Área / Clasificación disciplinar: Administración Estratégica, Gestión y Desarrollo Organizacional\r\n   • Síntesis temática: La diapositiva aborda el tema \"Análisis del Contexto Organizacional\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Análisis del Contexto Organizacional Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Contexto • Organizacional • Investigacion • Centra • Organizaciones • Debe\r\n   1. Análisis del Contexto Organizacional\r\n   2. Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\r\n   3. Macroentorno Microentorno (Interno)\r\n   4. Variables externas que la organización no Variables internas y específicas del sector donde\r\n   5. controla pero que afectan el problema: opera la organización:\r\n   6. Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"\r\n   • Modelo 3D principal seleccionado: Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial (Contexto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 12174)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (7%), Azul Corporativo (4%), Azul Celeste / Cian (3%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "etica_investigacion_pbr",
+          "base_tipo": "base_pedestal_marmol_etica",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "etica_investigacion_pbr",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_pedestal_marmol_etica",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "etica_justicia",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_144000",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "bronce_botanico_nogal",
+            "es_actualizacion": false,
+            "semilla_creativa": 346757
+          },
+          "paleta_visual": [
+            "#20256e",
+            "#0d0d32",
+            "#dee3ee"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.936,
+            1.055,
+            1.216
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.052,
+            0.007,
+            0.088
+          ],
+          "trendAngleDeg": 17.064,
+          "trendLength": 1.746,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1171,
+          "sweepDurMs": 1987,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.868 5.400 5.218",
+            "rimPos": "-2.717 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)",
+        "targetIndex": 33,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 14 línea(s):\n[1] \"Análisis del Contexto Organizacional\"\n[2] \"Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\"\n[3] \"Macroentorno Microentorno (Interno)\"\n[4] \"Variables externas que la organización no Variables internas y específicas del sector donde\"\n[5] \"controla pero que afectan el problema: opera la organización:\"\n[6] \"Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,\"\n[7] \". Cambios en hábitos liderazgo, cima laboral.\"\n[8] \"de consumo, tendencias culturales. \"Procesos internos: Fallas en logística,\"\n[9] \"= Tecnológicas: Innovaciones disruptivas, IA. producción a ventas.\"\n[10] \"= Recursos: Carencias tecnológicas, financieras\"\n[11] \"= Político-Legales: Nuevas normativas o 9\"\n[12] \"0 de capital humano,\"\n[13] \"reformas fiscales.\"\n[14] \"= Competidores y Clientes.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Análisis del Contexto Organizacional\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 11\")\n• Área / Clasificación disciplinar: Administración Estratégica, Gestión y Desarrollo Organizacional\n• Síntesis temática: La diapositiva aborda el tema \"Análisis del Contexto Organizacional\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Análisis del Contexto Organizacional Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Contexto • Organizacional • Investigacion • Centra • Organizaciones • Debe\n1. Análisis del Contexto Organizacional\n2. Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\n3. Macroentorno Microentorno (Interno)\n4. Variables externas que la organización no Variables internas y específicas del sector donde\n5. controla pero que afectan el problema: opera la organización:\n6. Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"\n• Modelo 3D principal seleccionado: Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial (Contexto)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 12174)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (7%), Azul Corporativo (4%), Azul Celeste / Cian (3%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Análisis del Contexto Organizacional\", [3] \"Macroentorno Microentorno (Interno)\", [12] \"0 de capital humano,\", [13] \"reformas fiscales.\". Desarrolla 27 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"; • Total de líneas de texto leídas en la imagen: 14 línea(s):; [2] \"Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [4] \"Variables externas que la organización no Variables internas y específicas del sector donde\"",
+          "Explicaci�n central: [7] \". Cambios en hábitos liderazgo, cima laboral.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 4. Variables externas que la organización no Variables internas y específicas del sector donde",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"",
+          "• Total de líneas de texto leídas en la imagen: 14 línea(s):",
+          "[2] \"Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\"",
+          "[5] \"controla pero que afectan el problema: opera la organización:\"",
+          "[6] \"Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,\"",
+          "[8] \"de consumo, tendencias culturales. \"Procesos internos: Fallas en logística,\"",
+          "[9] \"= Tecnológicas: Innovaciones disruptivas, IA. producción a ventas.\"",
+          "[10] \"= Recursos: Carencias tecnológicas, financieras\"",
+          "[11] \"= Político-Legales: Nuevas normativas o 9\"",
+          "• Título / Tema central detectado: \"Análisis del Contexto Organizacional\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 11\")",
+          "• Área / Clasificación disciplinar: Administración Estratégica, Gestión y Desarrollo Organizacional",
+          "• Síntesis temática: La diapositiva aborda el tema \"Análisis del Contexto Organizacional\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Análisis del Contexto Organizacional Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)",
+          "• Conceptos nucleares identificados en el texto: Contexto • Organizacional • Investigacion • Centra • Organizaciones • Debe",
+          "2. Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:",
+          "5. controla pero que afectan el problema: opera la organización:",
+          "6. Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,",
+          "• Base única de generación: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"",
+          "• Modelo 3D principal seleccionado: Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial (Contexto)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 12174)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (7%), Azul Corporativo (4%), Azul Celeste / Cian (3%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Análisis del Contexto Organizacional\"",
+          "Secci�n / Eje tem�tico: [3] \"Macroentorno Microentorno (Interno)\"",
+          "Secci�n / Eje tem�tico: [12] \"0 de capital humano,\"",
+          "Secci�n / Eje tem�tico: [13] \"reformas fiscales.\"",
+          "Secci�n / Eje tem�tico: [14] \"= Competidores y Clientes.\"",
+          "Secci�n / Eje tem�tico: 1. Análisis del Contexto Organizacional",
+          "Secci�n / Eje tem�tico: 3. Macroentorno Microentorno (Interno)"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)\"",
+          "• Total de líneas de texto leídas en la imagen: 14 línea(s):",
+          "[2] \"Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias:\"",
+          "[5] \"controla pero que afectan el problema: opera la organización:\"",
+          "[6] \"Económicas: nfacon, po de cambio, crisi. = Estructura organizacional: Organigrama,\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [4] \"Variables externas que la organización no Variables internas y específicas del sector donde\"",
+          "Explicaci�n central: [7] \". Cambios en hábitos liderazgo, cima laboral.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Lisis",
+          "Contexto",
+          "Organizacional",
+          "Investigaci"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "63%",
+          "77%",
+          "96%"
+        ],
+        "valoresNumericos": [
+          44,
+          63,
+          77,
+          96
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)",
+          "heroObject": {
+            "id": "estudio_clasico__etica_investigacion_pbr",
+            "nombre": "Escena Modular PBR (estudio_clasico: etica_investigacion_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "analizar"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "organiza"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Análisis del Contexto Organizacional: Cuando la investigación se centra en organizaciones, el contexto debe analizarse en dos dimensiones complementarias: Macroentorno Microentorno (Interno)",
+            "sustantivosClave": [
+              "Lisis",
+              "Contexto",
+              "Organizacional",
+              "Investigaci"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: etica_investigacion_pbr)",
+        "elementoVisualId": "estudio_clasico__etica_investigacion_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: etica_investigacion_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_brujula_ruta_temario",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, Br�jula Se�alizadora de Temario y Enfoques, Pila de Libros de Fundamentos y Marco Te�rico)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "P�rpura Cibern�tico & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|linear|pal_purpura_neon|hero_lupa_evidencia_empirica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_2051\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__etica_investigacion_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbsODwqFsaXNpcyBkZWwgQ29udGV4dG8gT3JnYW5pemFjaW9uYWw6IEN1YW5kbyBsYSBpbnZlc3RpZ2FjacODwrNuIHNlIGNlbnRyYSBlbiBvcmdhbml6YWNpb25lcywgZWwgY29udGV4dG8gZGViZSBhbmFsaXphcnNlIGVuIGRvcyBkaW1lbnNpb25lcyBjb21wbGVtZW50YXJpYXM6IE1hY3JvZW50b3JubyBNaWNyb2VudG9ybm8gKEludGVybm8pIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJldGljYV9pbnZlc3RpZ2FjaW9uX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9tYXJtb2xfZXRpY2EiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZXRpY2FfaW52ZXN0aWdhY2lvbl9wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3BlZGVzdGFsX21hcm1vbF9ldGljYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImV0aWNhX2p1c3RpY2lhIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjY0LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuMTd9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzE0NDAwMCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYnJvbmNlX2JvdGFuaWNvX25vZ2FsIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAzNDY3NTd9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzIwMjU2ZSIsICIjMGQwZDMyIiwgIiNkZWUzZWUiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_11_1796244243980.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_11.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:44 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:44 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
