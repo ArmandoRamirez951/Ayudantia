@@ -1,5 +1,20 @@
 [
   {
+    "idDiapositiva": "1796191431584",
+    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+    "nombreDiapositiva": "diapositiva 19",
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_mecanismo_autocorreccion",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_purpura_neon|hero_mecanismo_autocorreccion|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -350,5 +365,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_purpura_neon|hero_mecanismo_autocorreccion|solo_idea_principal",
     "timestamp": 1796191423
+  },
+  {
+    "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 20",
+    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
+    "nombreDiapositiva": "diapositiva 20",
+    "targetIndex": 19,
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_grafica_barras_tendencia",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_0_lab|comparativas_listas|orbita_radial_expansiva|diamante_orbital|linear|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
+    "timestamp": 1796192432
   }
 ]
