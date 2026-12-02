@@ -9547,6 +9547,286 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:38 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796244083718",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 10",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_81806\" data-anim-signature=\"arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeOutBack|pal_indigo_aurora|hero_microscopio_articulado|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__red_neuronal_ia_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_6850\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__red_neuronal_ia_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDb21wb3NpY2nDs24gdmlzdWFsIGRlIGFsdG8gY29udHJhc3RlIHTDqWNuaWNvIGNvbiBlc3RydWN0dXJhIGFuYWzDrXRpY2EsIGVuZ3JhbmFqZXMgeSBwcmVjaXNpw7NuIGRpZ2l0YWwuIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicmVkX25ldXJvbmFsX2lhX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9tYXRyaXpfaGV4YWdvbmFsX2Zsb3RhbnRlIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJyZWRfbmV1cm9uYWxfaWFfcGJyIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX2xhc2VyIiwgInZlbG9jaWRhZCI6IDAuODV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX21hdHJpel9oZXhhZ29uYWxfZmxvdGFudGUiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogInJlZF9uZXVyb25hbF9hcnF1aXRlY3R1cmEiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMzgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi4xN31dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfOTgzODcyIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwdWVudGVfY2luZXRpY28iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAxODc2Mjd9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzNkMzVhNSIsICIjMTkxODYwIiwgIiMwYTBhMjYiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"\r\n   • Conceptos detectados: Planteamiento, Problema, Observacion, Hipotesis\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 10\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Planteamiento • Problema • Observacion • Hipotesis\r\n   1. Planteamiento del problema y delimitación del objeto de estudio\r\n   2. Formulación de hipótesis y definición de variables de investigación\r\n   3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\r\n   4. Recolección de datos, validación empírica y conclusiones científicas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Planteamiento)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 42, Bordes FREAK: 19807)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (59%), Azul Marino Institucional (12%), Azul Corporativo (11%), Gris Pizarra (9%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"\r\n   • Conceptos detectados: Planteamiento, Problema, Observacion, Hipotesis\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 10\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Planteamiento • Problema • Observacion • Hipotesis\r\n   1. Planteamiento del problema y delimitación del objeto de estudio\r\n   2. Formulación de hipótesis y definición de variables de investigación\r\n   3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\r\n   4. Recolección de datos, validación empírica y conclusiones científicas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Planteamiento)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 42, Bordes FREAK: 19807)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (59%), Azul Marino Institucional (12%), Azul Corporativo (11%), Gris Pizarra (9%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Composici�n visual de alto contraste t�cnico con estructura anal�tica, engranajes y precisi�n digital.",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "red_neuronal_ia_pbr",
+          "base_tipo": "base_matriz_hexagonal_flotante",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "red_neuronal_ia_pbr",
+            "animacion": "barrido_laser",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_matriz_hexagonal_flotante",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "red_neuronal_arquitectura",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.38,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_983872",
+            "escenografia_cinetica": "puente_cinetico",
+            "acabado_material": "cobre_industrial_acero",
+            "es_actualizacion": false,
+            "semilla_creativa": 187627
+          },
+          "paleta_visual": [
+            "#3d35a5",
+            "#191860",
+            "#0a0a26"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.927,
+            1.063,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.056,
+            0.012,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1110,
+          "sweepDurMs": 1798,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.543 5.400 5.618",
+            "rimPos": "-2.409 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Composici�n visual de alto contraste t�cnico con estructura anal�tica, engranajes y precisi�n digital.",
+        "targetIndex": 32,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Título y contexto identificados: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"\n• Conceptos detectados: Planteamiento, Problema, Observacion, Hipotesis\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 10\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Planteamiento • Problema • Observacion • Hipotesis\n1. Planteamiento del problema y delimitación del objeto de estudio\n2. Formulación de hipótesis y definición de variables de investigación\n3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\n4. Recolección de datos, validación empírica y conclusiones científicas\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Planteamiento)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 734 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 42, Bordes FREAK: 19807)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (59%), Azul Marino Institucional (12%), Azul Corporativo (11%), Gris Pizarra (9%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"; • Título y contexto identificados: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"; • Conceptos detectados: Planteamiento, Problema, Observacion, Hipotesis).",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Planteamiento del problema y delimitación del objeto de estudio",
+          "Explicaci�n central: 2. Formulación de hipótesis y definición de variables de investigación",
+          "Explicaci�n central: 4. Recolección de datos, validación empírica y conclusiones científicas",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"",
+          "• Título y contexto identificados: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"",
+          "• Conceptos detectados: Planteamiento, Problema, Observacion, Hipotesis",
+          "• Título / Tema central detectado: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 10\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.",
+          "• Conceptos nucleares identificados en el texto: Planteamiento • Problema • Observacion • Hipotesis",
+          "3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto",
+          "• Base única de generación: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Planteamiento)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 734 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 42, Bordes FREAK: 19807)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (59%), Azul Marino Institucional (12%), Azul Corporativo (11%), Gris Pizarra (9%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"diapositiva 10 (Unidad II_ Planteamiento del Problema): Planteamiento, Problema, Observacion.\"",
+          "• Título y contexto identificados: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"",
+          "• Conceptos detectados: Planteamiento, Problema, Observacion, Hipotesis",
+          "• Título / Tema central detectado: \"diapositiva 10 (Unidad II_ Planteamiento del Problema)\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 10\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Planteamiento del problema y delimitación del objeto de estudio"
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentaci�n y M�todo Cient�fico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio �ptico Articulado 3D de Investigaci�n",
+        "conceptosClave": [
+          "Diapositiva",
+          "Unidad",
+          "Planteamiento",
+          "Problema"
+        ],
+        "cifrasDetectadas": [
+          "10",
+          "62%",
+          "78%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          62,
+          78,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Composici�n visual de alto contraste t�cnico con estructura anal�tica, engranajes y precisi�n digital.",
+          "heroObject": {
+            "id": "tecnologia__red_neuronal_ia_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "analitica"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "�ndice Modular de Temario y Bases Epistemol�gicas",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_puente_integracion_mixta",
+              "nombre": "Puente Articulado de Integraci�n y Contraste",
+              "palabrasClave": [
+                "contraste"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Composici�n visual de alto contraste t�cnico con estructura anal�tica, engranajes y precisi�n digital.",
+            "sustantivosClave": [
+              "Diapositiva",
+              "Unidad",
+              "Planteamiento",
+              "Problema"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "ciencia_investigacion"
+            ],
+            "metaforaVisual": "Microscopio de Investigaci�n Cient�fica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+        "elementoVisualId": "tecnologia__red_neuronal_ia_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_indice_temario_escalonado",
+          "mod_puente_integracion_mixta"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, �ndice Modular de Temario y Bases Epistemol�gicas, Puente Articulado de Integraci�n y Contraste)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "�ndigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeOutBack|pal_indigo_aurora|hero_microscopio_articulado|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_6850\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__red_neuronal_ia_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDb21wb3NpY2nDs24gdmlzdWFsIGRlIGFsdG8gY29udHJhc3RlIHTDqWNuaWNvIGNvbiBlc3RydWN0dXJhIGFuYWzDrXRpY2EsIGVuZ3JhbmFqZXMgeSBwcmVjaXNpw7NuIGRpZ2l0YWwuIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicmVkX25ldXJvbmFsX2lhX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9tYXRyaXpfaGV4YWdvbmFsX2Zsb3RhbnRlIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJyZWRfbmV1cm9uYWxfaWFfcGJyIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX2xhc2VyIiwgInZlbG9jaWRhZCI6IDAuODV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX21hdHJpel9oZXhhZ29uYWxfZmxvdGFudGUiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogInJlZF9uZXVyb25hbF9hcnF1aXRlY3R1cmEiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMzgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi4xN31dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfOTgzODcyIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwdWVudGVfY2luZXRpY28iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAxODc2Mjd9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzNkMzVhNSIsICIjMTkxODYwIiwgIiMwYTBhMjYiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_10_1796244083403.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_10.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:41 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:41 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
