@@ -6958,6 +6958,308 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "01/12/26, 11:21 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796242624452",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 1",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_10173\" data-anim-signature=\"arq_5_espiral|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_purpura_neon|hero_servidor_holografico_cloud|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_7488\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIlVuaXZlcnNpZGFkIEF1dMODwrNub21hIGRlIEJhamEgQ2FsaWZvcm5pYTogRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw4PCrWEgZGUgbGEgSW52ZXN0aWdhY2nDg8KzbiBVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJyZXN1bHRhZG9zX2NvbmNsdXNpb25lc19wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fYXN0cm9sYWJpb19maW5hbCIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJyZXN1bHRhZG9zX2NvbmNsdXNpb25lc19wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFt7InRpcG8iOiAicGx1bWFfdGludGVybyIsICJhbmltYWNpb24iOiAib3NjaWxhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAibGVudGVzIiwgImFuaW1hY2lvbiI6ICJtaWNyb192aWJyYWNpb24ifSwgeyJ0aXBvIjogInBpbGFfbGlicm9zIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAidmVsYSIsICJhbmltYWNpb24iOiAicGFycGFkZW9fZmxhbWEifSwgeyJ0aXBvIjogInRhemFfY2FmZSIsICJhbmltYWNpb24iOiAidmFwb3JfYXNjZW5kZW50ZSJ9LCB7InRpcG8iOiAicmVsb2pfYm9sc2lsbG8iLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAibGFtcGFyYSIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IG51bGwsICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzUyMTgwOSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3MjM1NzF9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMiwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIElJXyBQbGFudGVhbWllbnRvIGRlbCBQcm9ibGVtYSIsICJ0aXR1bG9fcG9ydGFkYSI6ICJVbml2ZXJzaWRhZCBBdXTDg8Kzbm9tYSBkZSBCYWphIENhbGlmb3JuaWEiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw4PCrWEgZGUgbGEgSW52ZXN0aWdhY2nDg8KzbiBVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIn0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 6 línea(s):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad II: Planteamiento del Problema\"\r\n     [4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\"\r\n     [5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\r\n     [6] \"| Profesor: Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Universidad Autónoma de Baja California\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Universidad Autónoma de Baja California\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Universidad Autónoma de Baja California Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Universidad • Autonoma • Baja • California • Fundamentos • Metodologia\r\n   1. Universidad Autónoma de Baja California\r\n   2. Fundamentos de Metodología de la Investigación\r\n   3. Unidad II: Planteamiento del Problema\r\n   4. Análisis del Contexto, Objetivos, Preguntas y Justificación\r\n   5. Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\r\n   6. | Profesor: Dr. Ricardo Rosales\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Universidad)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 400 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 47, Bordes FREAK: 12512)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Blanco / Gris Muy Claro (2%), Azul Marino Institucional (2%), Azul Celeste / Cian (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 6 línea(s):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad II: Planteamiento del Problema\"\r\n     [4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\"\r\n     [5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\r\n     [6] \"| Profesor: Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Universidad Autónoma de Baja California\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Universidad Autónoma de Baja California\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Universidad Autónoma de Baja California Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Universidad • Autonoma • Baja • California • Fundamentos • Metodologia\r\n   1. Universidad Autónoma de Baja California\r\n   2. Fundamentos de Metodología de la Investigación\r\n   3. Unidad II: Planteamiento del Problema\r\n   4. Análisis del Contexto, Objetivos, Preguntas y Justificación\r\n   5. Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\r\n   6. | Profesor: Dr. Ricardo Rosales\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Universidad)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 400 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 47, Bordes FREAK: 12512)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Blanco / Gris Muy Claro (2%), Azul Marino Institucional (2%), Azul Celeste / Cian (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": true,
+          "idea_principal": "Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "resultados_conclusiones_pbr",
+          "base_tipo": "base_podio_astrolabio_final",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "resultados_conclusiones_pbr",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [
+            {
+              "tipo": "pluma_tintero",
+              "animacion": "oscilacion_sutil"
+            },
+            {
+              "tipo": "lentes",
+              "animacion": "micro_vibracion"
+            },
+            {
+              "tipo": "pila_libros",
+              "animacion": "respiracion_sutil"
+            },
+            {
+              "tipo": "vela",
+              "animacion": "parpadeo_flama"
+            },
+            {
+              "tipo": "taza_cafe",
+              "animacion": "vapor_ascendente"
+            },
+            {
+              "tipo": "reloj_bolsillo",
+              "animacion": "segundero_continuo"
+            },
+            {
+              "tipo": "lampara",
+              "animacion": "micro_balanceo"
+            }
+          ],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": null,
+          "adn_originalidad": {
+            "firma_unica": "orig_521809",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "obsidiana_oro_rosa",
+            "es_actualizacion": false,
+            "semilla_creativa": 723571
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 2,
+          "insignia_portada": "Unidad II_ Planteamiento del Problema",
+          "titulo_portada": "Universidad Autónoma de Baja California",
+          "subtitulo_portada": "Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema"
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.766,
+            0.91,
+            1.029,
+            1.165
+          ],
+          "barCenterY": [
+            -0.137,
+            -0.065,
+            -0.006,
+            0.063
+          ],
+          "trendAngleDeg": 15.506,
+          "trendLength": 1.734,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1028,
+          "sweepDurMs": 1581,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "3.150 5.400 4.772",
+            "rimPos": "-2.985 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
+        "targetIndex": 23,
+        "es_portada": true,
+        "esPortada": true,
+        "mostrarTextoEnAR": true,
+        "textoAnimado": {
+          "tituloPrincipal": "Universidad AutA3noma de Baja California",
+          "subtituloBienvenida": "Universidad AutA3noma de Baja California: Fundamentos de MetodologA ",
+          "insigniaPortada": "DIAPOSITIVA 1 - PORTADA"
+        },
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 6 línea(s):\n[1] \"Universidad Autónoma de Baja California\"\n[2] \"Fundamentos de Metodología de la Investigación\"\n[3] \"Unidad II: Planteamiento del Problema\"\n[4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\"\n[5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\n[6] \"| Profesor: Dr. Ricardo Rosales\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Universidad Autónoma de Baja California\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 1\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Universidad Autónoma de Baja California\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Universidad Autónoma de Baja California Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Universidad • Autonoma • Baja • California • Fundamentos • Metodologia\n1. Universidad Autónoma de Baja California\n2. Fundamentos de Metodología de la Investigación\n3. Unidad II: Planteamiento del Problema\n4. Análisis del Contexto, Objetivos, Preguntas y Justificación\n5. Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\n6. | Profesor: Dr. Ricardo Rosales\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Universidad)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 710 × 400 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 47, Bordes FREAK: 12512)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Blanco / Gris Muy Claro (2%), Azul Marino Institucional (2%), Azul Celeste / Cian (2%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+        "deQueTrataLaDiapositiva": "Esta diapositiva corresponde a la presentaci�n introductoria/portada de \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" (⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA), enfocada en \"• Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\", impartida por [6] \"| Profesor: Dr. Ricardo Rosales\".",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Universidad Autónoma de Baja California\"",
+          "Explicaci�n central: [2] \"Fundamentos de Metodología de la Investigación\"",
+          "Explicaci�n central: [4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Universidad Autónoma de Baja California",
+          "Explicaci�n central: 2. Fundamentos de Metodología de la Investigación",
+          "Explicaci�n central: 4. Análisis del Contexto, Objetivos, Preguntas y Justificación",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"",
+          "• Total de líneas de texto leídas en la imagen: 6 línea(s):",
+          "[3] \"Unidad II: Planteamiento del Problema\"",
+          "[5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"",
+          "[6] \"| Profesor: Dr. Ricardo Rosales\"",
+          "• Título / Tema central detectado: \"Universidad Autónoma de Baja California\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 1\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Universidad Autónoma de Baja California\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Universidad Autónoma de Baja California Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
+          "• Conceptos nucleares identificados en el texto: Universidad • Autonoma • Baja • California • Fundamentos • Metodologia",
+          "3. Unidad II: Planteamiento del Problema",
+          "5. Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la",
+          "6. | Profesor: Dr. Ricardo Rosales",
+          "• Base única de generación: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Universidad)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 710 × 400 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 47, Bordes FREAK: 12512)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Blanco / Gris Muy Claro (2%), Azul Marino Institucional (2%), Azul Celeste / Cian (2%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"",
+          "• Total de líneas de texto leídas en la imagen: 6 línea(s):",
+          "[3] \"Unidad II: Planteamiento del Problema\"",
+          "[5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"",
+          "[6] \"| Profesor: Dr. Ricardo Rosales\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Universidad Autónoma de Baja California\"",
+          "Explicaci�n central: [2] \"Fundamentos de Metodología de la Investigación\"",
+          "Explicaci�n central: [4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Universidad",
+          "Noma",
+          "Baja",
+          "California"
+        ],
+        "cifrasDetectadas": [
+          "43%",
+          "60%",
+          "74%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          43,
+          60,
+          74,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
+          "heroObject": {
+            "id": "estudio_clasico__resultados_conclusiones_pbr",
+            "nombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              -0.32,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": [
+                "fundamentos"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "�ndice Modular de Temario y Bases Epistemol�gicas",
+              "palabrasClave": [
+                "unidad"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
+            "sustantivosClave": [
+              "Universidad",
+              "Noma",
+              "Baja",
+              "California"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "fundamentos"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansi�n Radial desde el N�cleo del Marcador"
+        },
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
+        "elementoVisualId": "estudio_clasico__resultados_conclusiones_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_pila_libros_fundamentos",
+          "mod_indice_temario_escalonado"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, Pila de Libros de Fundamentos y Marco Te�rico, �ndice Modular de Temario y Bases Epistemol�gicas)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "P�rpura Cibern�tico & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansi�n Radial desde el N�cleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_5_espiral|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_purpura_neon|hero_servidor_holografico_cloud|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_7488\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIlVuaXZlcnNpZGFkIEF1dMODwrNub21hIGRlIEJhamEgQ2FsaWZvcm5pYTogRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw4PCrWEgZGUgbGEgSW52ZXN0aWdhY2nDg8KzbiBVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJyZXN1bHRhZG9zX2NvbmNsdXNpb25lc19wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fYXN0cm9sYWJpb19maW5hbCIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJyZXN1bHRhZG9zX2NvbmNsdXNpb25lc19wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFt7InRpcG8iOiAicGx1bWFfdGludGVybyIsICJhbmltYWNpb24iOiAib3NjaWxhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAibGVudGVzIiwgImFuaW1hY2lvbiI6ICJtaWNyb192aWJyYWNpb24ifSwgeyJ0aXBvIjogInBpbGFfbGlicm9zIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAidmVsYSIsICJhbmltYWNpb24iOiAicGFycGFkZW9fZmxhbWEifSwgeyJ0aXBvIjogInRhemFfY2FmZSIsICJhbmltYWNpb24iOiAidmFwb3JfYXNjZW5kZW50ZSJ9LCB7InRpcG8iOiAicmVsb2pfYm9sc2lsbG8iLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAibGFtcGFyYSIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IG51bGwsICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzUyMTgwOSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3MjM1NzF9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMiwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIElJXyBQbGFudGVhbWllbnRvIGRlbCBQcm9ibGVtYSIsICJ0aXR1bG9fcG9ydGFkYSI6ICJVbml2ZXJzaWRhZCBBdXTDg8Kzbm9tYSBkZSBCYWphIENhbGlmb3JuaWEiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw4PCrWEgZGUgbGEgSW52ZXN0aWdhY2nDg8KzbiBVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIn0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": true,
+      "esPortada": true,
+      "foto": "Diapositivas/diapositiva_1.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_1.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:17 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:17 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

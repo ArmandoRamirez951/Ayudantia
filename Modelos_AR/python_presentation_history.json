@@ -363,22 +363,6 @@
     "timestamp": 1796179233
   },
   {
-    "idDiapositiva": "1796169566651",
-    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
-    "nombreDiapositiva": "diapositiva 19",
-    "targetIndex": 18,
-    "arquetipoId": "arq_6_comparativo",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_piramide_deductiva_inductiva",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|procesos_secuencias|eje_z_profundidad|columnas_opuestas_duales|easeOutBack|pal_oro_azul_uabc|hero_piramide_deductiva_inductiva|solo_idea_principal",
-    "timestamp": 1796197816
-  },
-  {
     "idDiapositiva": "1796169441885",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 17",
@@ -489,5 +473,37 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_5_espiral|procesos_secuencias|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_coral_cobalto|hero_escalera_etapas|solo_idea_principal",
     "timestamp": 1796196916
+  },
+  {
+    "idDiapositiva": "1796169566651",
+    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
+    "nombreDiapositiva": "diapositiva 19",
+    "targetIndex": 18,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_piramide_deductiva_inductiva",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|procesos_secuencias|eje_z_profundidad|columnas_opuestas_duales|easeOutBack|pal_oro_azul_uabc|hero_piramide_deductiva_inductiva|solo_idea_principal",
+    "timestamp": 1796197816
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 1",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 1",
+    "targetIndex": 23,
+    "arquetipoId": "arq_5_espiral",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_servidor_holografico_cloud",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_5_espiral|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_purpura_neon|hero_servidor_holografico_cloud|solo_idea_principal",
+    "timestamp": 1796242615
   }
 ]
