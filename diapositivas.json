@@ -7820,6 +7820,296 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:19 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796243015406",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 4",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_25747\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeOutBack|pal_oro_azul_uabc|hero_arquitectura_estrategica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__diseno_experimental_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_7399\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__diseno_experimental_pbr\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjEuMSBMYSBJZGVhIGRlIEludmVzdGlnYWNpw4PCs246IEVsIFByaW1lciBBY2VyY2FtaWVudG8gYSBsYSBSZWFsaWRhZCBMYSBpbnZlc3RpZ2FjacODwrNuIHNlIG9yaWdpbmEgZGUgaWRlYXMsIHNpbiBpbXBvcnRhciBxdcODwqkgdGlwbyB1ZSIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkaXNlbm9fZXhwZXJpbWVudGFsX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9iYW5jb19leHBlcmltZW50YWwiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRpc2Vub19leHBlcmltZW50YWxfcGJyIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX29wdGljbyIsICJ2ZWxvY2lkYWQiOiAwLjh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZGlzZW5vX2V4cGVyaW1lbnRhbCIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS4yNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjE3fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ185MDg2MTEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvcm9uYV9lbmdyYW5hamVzX2Jhc2FsIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTEyMzY3fSwgInBhbGV0YV92aXN1YWwiOiBbIiMwYTE5MzAiLCAiIzAwMTY3YSIsICIjNGY1YTczIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"2.1.1 La Idea de Investigación\"\r\n     [2] \"El Primer Acercamiento a la Realidad\"\r\n     [3] \"La investigación se origina de ideas, sin importar qué tipo ue\"\r\n     [4] \"de paradigma fundamente nuestro estudio ni el enfoque _ -\"\r\n     [5] \"Mendoza, 2018). =\"\r\n     [6] \"Fuentes Generadoras de Ideas: |\"\r\n     [7] \"= Experiencias individuales: Observaciones cotidianas |\"\r\n     [8] \"en el ámbito laboral o socia.\"\r\n     [9] \"= Materiales escritos: Libros, artículos, tesis, revistas _\"\r\n     [10] \"científicas. |\"\r\n     [11] \"= Materiales audiovisuales: Conferencias, foros,\"\r\n     [12] \"documentales.\"\r\n     [13] \"= Teorías y descubrimientos: Hallazgos previos que\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.1.1 La Idea de Investigación\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 4\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.1.1 La Idea de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1.1 La Idea de Investigación El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Idea • Investigacion • Primer • Acercamiento • Realidad • Origina\r\n   1. 2.1.1 La Idea de Investigación\r\n   2. El Primer Acercamiento a la Realidad\r\n   3. La investigación se origina de ideas, sin importar qué tipo ue\r\n   4. de paradigma fundamente nuestro estudio ni el enfoque _ -\r\n   5. Mendoza, 2018). =\r\n   6. Fuentes Generadoras de Ideas: |\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Idea)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 9862)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (5%), Azul Celeste / Cian (1%), Azul Corporativo (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"2.1.1 La Idea de Investigación\"\r\n     [2] \"El Primer Acercamiento a la Realidad\"\r\n     [3] \"La investigación se origina de ideas, sin importar qué tipo ue\"\r\n     [4] \"de paradigma fundamente nuestro estudio ni el enfoque _ -\"\r\n     [5] \"Mendoza, 2018). =\"\r\n     [6] \"Fuentes Generadoras de Ideas: |\"\r\n     [7] \"= Experiencias individuales: Observaciones cotidianas |\"\r\n     [8] \"en el ámbito laboral o socia.\"\r\n     [9] \"= Materiales escritos: Libros, artículos, tesis, revistas _\"\r\n     [10] \"científicas. |\"\r\n     [11] \"= Materiales audiovisuales: Conferencias, foros,\"\r\n     [12] \"documentales.\"\r\n     [13] \"= Teorías y descubrimientos: Hallazgos previos que\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.1.1 La Idea de Investigación\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 4\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.1.1 La Idea de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1.1 La Idea de Investigación El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Idea • Investigacion • Primer • Acercamiento • Realidad • Origina\r\n   1. 2.1.1 La Idea de Investigación\r\n   2. El Primer Acercamiento a la Realidad\r\n   3. La investigación se origina de ideas, sin importar qué tipo ue\r\n   4. de paradigma fundamente nuestro estudio ni el enfoque _ -\r\n   5. Mendoza, 2018). =\r\n   6. Fuentes Generadoras de Ideas: |\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Idea)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 9862)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (5%), Azul Celeste / Cian (1%), Azul Corporativo (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "diseno_experimental_pbr",
+          "base_tipo": "base_banco_experimental",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "diseno_experimental_pbr",
+            "animacion": "barrido_optico",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_banco_experimental",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "diseno_experimental",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.25,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_908611",
+            "escenografia_cinetica": "corona_engranajes_basal",
+            "acabado_material": "oro_veneciano_caoba",
+            "es_actualizacion": false,
+            "semilla_creativa": 112367
+          },
+          "paleta_visual": [
+            "#0a1930",
+            "#00167a",
+            "#4f5a73"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.936,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.052,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 21.285,
+          "trendLength": 1.785,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1219,
+          "sweepDurMs": 2031,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.180 5.400 5.968",
+            "rimPos": "-2.065 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue",
+        "targetIndex": 26,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"2.1.1 La Idea de Investigación\"\n[2] \"El Primer Acercamiento a la Realidad\"\n[3] \"La investigación se origina de ideas, sin importar qué tipo ue\"\n[4] \"de paradigma fundamente nuestro estudio ni el enfoque _ -\"\n[5] \"Mendoza, 2018). =\"\n[6] \"Fuentes Generadoras de Ideas: |\"\n[7] \"= Experiencias individuales: Observaciones cotidianas |\"\n[8] \"en el ámbito laboral o socia.\"\n[9] \"= Materiales escritos: Libros, artículos, tesis, revistas _\"\n[10] \"científicas. |\"\n[11] \"= Materiales audiovisuales: Conferencias, foros,\"\n[12] \"documentales.\"\n[13] \"= Teorías y descubrimientos: Hallazgos previos que\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"2.1.1 La Idea de Investigación\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 4\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"2.1.1 La Idea de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1.1 La Idea de Investigación El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Idea • Investigacion • Primer • Acercamiento • Realidad • Origina\n1. 2.1.1 La Idea de Investigación\n2. El Primer Acercamiento a la Realidad\n3. La investigación se origina de ideas, sin importar qué tipo ue\n4. de paradigma fundamente nuestro estudio ni el enfoque _ -\n5. Mendoza, 2018). =\n6. Fuentes Generadoras de Ideas: |\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Idea)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 9862)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (5%), Azul Celeste / Cian (1%), Azul Corporativo (1%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [5] \"Mendoza, 2018). =\", [10] \"científicas. |\", [12] \"documentales.\", 5. Mendoza, 2018). =. Desarrolla 23 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [6] \"Fuentes Generadoras de Ideas: |\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"2.1.1 La Idea de Investigación\"",
+          "Explicaci�n central: [2] \"El Primer Acercamiento a la Realidad\"",
+          "Explicaci�n central: [3] \"La investigación se origina de ideas, sin importar qué tipo ue\"",
+          "Explicaci�n central: [4] \"de paradigma fundamente nuestro estudio ni el enfoque _ -\"",
+          "Explicaci�n central: [8] \"en el ámbito laboral o socia.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. 2.1.1 La Idea de Investigación",
+          "Explicaci�n central: 2. El Primer Acercamiento a la Realidad",
+          "Explicaci�n central: 3. La investigación se origina de ideas, sin importar qué tipo ue",
+          "Explicaci�n central: 4. de paradigma fundamente nuestro estudio ni el enfoque _ -",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[6] \"Fuentes Generadoras de Ideas: |\"",
+          "[7] \"= Experiencias individuales: Observaciones cotidianas |\"",
+          "[9] \"= Materiales escritos: Libros, artículos, tesis, revistas _\"",
+          "[11] \"= Materiales audiovisuales: Conferencias, foros,\"",
+          "[13] \"= Teorías y descubrimientos: Hallazgos previos que\"",
+          "• Título / Tema central detectado: \"2.1.1 La Idea de Investigación\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 4\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"2.1.1 La Idea de Investigación\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1.1 La Idea de Investigación El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue",
+          "• Conceptos nucleares identificados en el texto: Idea • Investigacion • Primer • Acercamiento • Realidad • Origina",
+          "6. Fuentes Generadoras de Ideas: |",
+          "• Base única de generación: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Idea)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 29, Bordes FREAK: 9862)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (5%), Azul Celeste / Cian (1%), Azul Corporativo (1%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [5] \"Mendoza, 2018). =\"",
+          "Secci�n / Eje tem�tico: [10] \"científicas. |\"",
+          "Secci�n / Eje tem�tico: [12] \"documentales.\"",
+          "Secci�n / Eje tem�tico: 5. Mendoza, 2018). ="
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[6] \"Fuentes Generadoras de Ideas: |\"",
+          "[7] \"= Experiencias individuales: Observaciones cotidianas |\"",
+          "[9] \"= Materiales escritos: Libros, artículos, tesis, revistas _\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"2.1.1 La Idea de Investigación\"",
+          "Explicaci�n central: [2] \"El Primer Acercamiento a la Realidad\"",
+          "Explicaci�n central: [3] \"La investigación se origina de ideas, sin importar qué tipo ue\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Idea",
+          "Investigaci",
+          "Primer",
+          "Acercamiento"
+        ],
+        "cifrasDetectadas": [
+          "2.1",
+          "63%",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          24,
+          63,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue",
+          "heroObject": {
+            "id": "laboratorio__diseno_experimental_pbr",
+            "nombre": "Escena Modular PBR (laboratorio: diseno_experimental_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor �ptico de Observaci�n y Exploraci�n",
+              "palabrasClave": [
+                "realidad"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "2.1.1 La Idea de Investigación: El Primer Acercamiento a la Realidad La investigación se origina de ideas, sin importar qué tipo ue",
+            "sustantivosClave": [
+              "Idea",
+              "Investigaci",
+              "Primer",
+              "Acercamiento"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: diseno_experimental_pbr)",
+        "elementoVisualId": "laboratorio__diseno_experimental_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: diseno_experimental_pbr)",
+        "secundariosIds": [
+          "mod_telescopio_observacion",
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Visor �ptico de Observaci�n y Exploraci�n, Cubos de Descomposici�n Anal�tica en Partes, Prisma de S�ntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeOutBack|pal_oro_azul_uabc|hero_arquitectura_estrategica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_7399\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__diseno_experimental_pbr\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjEuMSBMYSBJZGVhIGRlIEludmVzdGlnYWNpw4PCs246IEVsIFByaW1lciBBY2VyY2FtaWVudG8gYSBsYSBSZWFsaWRhZCBMYSBpbnZlc3RpZ2FjacODwrNuIHNlIG9yaWdpbmEgZGUgaWRlYXMsIHNpbiBpbXBvcnRhciBxdcODwqkgdGlwbyB1ZSIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkaXNlbm9fZXhwZXJpbWVudGFsX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9iYW5jb19leHBlcmltZW50YWwiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRpc2Vub19leHBlcmltZW50YWxfcGJyIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX29wdGljbyIsICJ2ZWxvY2lkYWQiOiAwLjh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZGlzZW5vX2V4cGVyaW1lbnRhbCIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS4yNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjE3fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ185MDg2MTEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvcm9uYV9lbmdyYW5hamVzX2Jhc2FsIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTEyMzY3fSwgInBhbGV0YV92aXN1YWwiOiBbIiMwYTE5MzAiLCAiIzAwMTY3YSIsICIjNGY1YTczIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_4_1796243015344.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_4.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:23 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:23 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

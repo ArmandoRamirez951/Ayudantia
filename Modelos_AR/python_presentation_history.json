@@ -105,6 +105,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796242791431",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 3",
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_mecanismo_autocorreccion",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_indigo_aurora|hero_mecanismo_autocorreccion|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -567,5 +582,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_indigo_aurora|hero_mecanismo_autocorreccion|solo_idea_principal",
     "timestamp": 1796242777
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 4",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 4",
+    "targetIndex": 26,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeOutBack|pal_oro_azul_uabc|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1796243006
   }
 ]
