@@ -1,35 +1,5 @@
 [
   {
-    "idDiapositiva": "1796243118578",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 5",
-    "arquetipoId": "arq_1_cyber",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "orbita_radial_expansiva",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_coral_cobalto",
-    "elementoVisualId": "hero_tren_engranajes_industriales",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_1_cyber|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_tren_engranajes_industriales|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
-    "idDiapositiva": "1796243345583",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 6",
-    "arquetipoId": "arq_0_lab",
-    "modoCoreografia": "metricas_datos",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_grafica_barras_tendencia",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_0_lab|metricas_datos|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
     "idDiapositiva": "1796243614891",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 7",
@@ -312,6 +282,21 @@
     "elementoVisualId": "hero_mecanismo_autocorreccion",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|escalera_diagonal_3d|easeOutBack|pal_coral_cobalto|hero_mecanismo_autocorreccion|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
+    "idDiapositiva": "1796250699377",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 1",
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|easeInOutSine|pal_coral_cobalto|hero_libro_academico_abierto|solo_idea_principal",
     "timestamp": 1
   },
   {
@@ -1257,5 +1242,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|easeInOutSine|pal_coral_cobalto|hero_libro_academico_abierto|solo_idea_principal",
     "timestamp": 1796250684
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 2",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 2",
+    "targetIndex": 50,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_columnas_comparativas",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|procesos_secuencias|eje_z_profundidad|diamante_orbital|easeInOutCubic|pal_indigo_aurora|hero_columnas_comparativas|solo_idea_principal",
+    "timestamp": 1796250780
   }
 ]
