@@ -367,6 +367,31 @@ ESCENAS_Y_BASES_UNICAS = [
     ("atomo_molecular_pbr", "base_banco_experimental", "laboratorio", "fria", "ninguna", ["quimica", "atomo", "molecula", "fisica cuantica", "materia", "reaccion", "energia nuclear", "ciencia basica"]),
     ("imprenta_editorial_pbr", "base_escritorio_encuesta", "estudio_clasico", "calida", "ninguna", ["literatura", "redaccion", "publicacion", "tesis", "articulo cientifico", "editorial", "escritura", "documentacion", "historia", "libro"]),
     ("timon_innovacion_pbr", "base_observatorio_domo", "tecnologia", "calida", "ninguna", ["innovacion", "emprendimiento", "vision", "futuro", "startup", "transformacion", "direccion", "rumbo", "liderazgo innovador"]),
+    # === 24 NUEVAS OBRAS MAESTRAS 3D SÚPER ORIGINALES (65 ESCENAS TOTALES / 64 ACTIVAS ÚNICAS) ===
+    ("cimientos_templo_teorico_pbr", "base_pedestal_marmol_etica", "estudio_clasico", "calida", "ninguna", ["cimientos del estudio", "base solida", "sustento conceptual", "fundamentacion", "teorias", "que es un marco teorico", "perspectiva teorica"]),
+    ("faro_orientador_estudio_pbr", "base_observatorio_domo", "laboratorio", "calida", "ninguna", ["funciones del marco teorico", "prevenir errores", "orientar el estudio", "orientar", "guia del estudio", "faro"]),
+    ("tamiz_filtrado_critico_pbr", "base_cascada_3_niveles", "laboratorio", "fria", "ninguna", ["filtrado critico", "busqueda del conocimiento", "selectiva", "millones de articulos", "depurar", "seleccion critica", "tamiz"]),
+    ("piramide_fuentes_3niveles_pbr", "base_ziggurat_profundidad", "estudio_clasico", "neutra", "ninguna", ["clasificacion de fuentes", "fuentes primarias", "fuentes secundarias", "fuentes terciarias", "tipos de fuentes"]),
+    ("diagrama_venn_booleano_pbr", "base_matriz_hexagonal_flotante", "tecnologia", "fria", "ninguna", ["operadores booleanos", "bases de datos", "estrategias de busqueda", "motores cientificos", "palabras clave", "booleano"]),
+    ("globo_coordenadas_referencial_pbr", "base_brujula_octagonal", "laboratorio", "calida", "ninguna", ["marco referencial", "coordenadas", "fronteras", "entorno", "normativas", "enfoques disciplinares", "referencial"]),
+    ("lentes_macro_micro_pbr", "base_atril_inclinado_vidrio", "tecnologia", "fria", "ninguna", ["ubicando el problema", "delimitacion del entorno", "contexto macro", "macro y micro", "micro", "contexto del problema"]),
+    ("reloj_arena_cronologia_pbr", "base_tarima_cronograma", "estudio_clasico", "calida", "ninguna", ["cronologia", "evolucion historica", "proceso para el planteamiento", "etapas historicas", "momento", "tiempo"]),
+    ("observatorio_constelacion_citas_pbr", "base_estrella_sintesis", "laboratorio", "fria", "ninguna", ["revision de literatura", "detectar consultar", "obtener bibliografia", "recopilar informacion", "estado del arte"]),
+    ("espiral_conocimiento_fibonacci_pbr", "base_tornamesa_circular_cobre", "finanzas", "calida", "ninguna", ["estructura de la unidad", "contenido a desarrollar", "progresion", "ruta de aprendizaje", "secuencia tematica"]),
+    ("boveda_archivo_clasificador_pbr", "base_biblioteca_arco", "estudio_clasico", "calida", "ninguna", ["fichas", "archivo", "recopilacion", "extracccion", "catalogo", "repositorio", "documental"]),
+    ("catapulta_idea_chispa_pbr", "base_pista_causal_lineal", "tecnologia", "calida", "ninguna", ["idea de investigacion", "buena idea", "primer acercamiento", "chispa", "creatividad", "origen de la investigacion"]),
+    ("brujula_criterios_seleccion_pbr", "base_podio_muestreo", "finanzas", "neutra", "ninguna", ["criterios practicos", "eleccion del tema", "delimitando el terreno", "viabilidad practica", "acceso a recursos"]),
+    ("embudo_delimitacion_espiral_pbr", "base_cascada_3_niveles", "laboratorio", "fria", "ninguna", ["embudo de la investigacion", "transicion", "delimitacion", "acotar el tema", "enfoque especifico"]),
+    ("radar_contexto_organizacional_pbr", "base_cruz_escaner", "tecnologia", "fria", "ninguna", ["contexto organizacional", "diagnostico", "elementos del diagnostico", "organizacion", "entorno empresarial"]),
+    ("diana_objetivos_precision_pbr", "base_podio_astrolabio_final", "finanzas", "calida", "ninguna", ["objetivos de investigacion", "que son los objetivos", "clasificacion de objetivos", "objetivo general", "objetivos especificos"]),
+    ("escalera_taxonomia_bloom_pbr", "base_pedestal_escalonado_madera", "estudio_clasico", "neutra", "ninguna", ["taxonomia de bloom", "estructura y verbos", "verbos en infinitivo", "niveles cognitivos", "bloom"]),
+    ("interrogante_motor_preguntas_pbr", "base_arco_equilibrio", "tecnologia", "calida", "ninguna", ["preguntas de investigacion", "funcion de las preguntas", "requisitos de las preguntas", "motor del estudio"]),
+    ("matriz_congruencia_3d_pbr", "base_plataforma_dual_dividida", "finanzas", "fria", "ninguna", ["matriz de congruencia", "congruencia", "coherencia metodologica", "alineacion", "tabla matriz"]),
+    ("pilares_justificacion_arco_pbr", "base_pedestal_marmol_etica", "estudio_clasico", "calida", "ninguna", ["justificacion de la investigacion", "criterios de evaluacion", "ackoff", "sampieri", "relevancia social", "valor teorico"]),
+    ("taller_mesa_ingenieria_pbr", "base_banco_experimental", "tecnologia", "neutra", "ninguna", ["taller practico", "dinamica de sesion", "planteamiento estructurado", "ejercicio practico", "aplicacion"]),
+    ("estanteria_referencias_apa_pbr", "base_biblioteca_arco", "estudio_clasico", "calida", "ninguna", ["referencias bibliograficas", "formato apa", "citas y referencias", "bibliografia unidad", "fuentes consultadas"]),
+    ("pendulo_newton_causal_pbr", "base_puente_industrial_rieles", "tecnologia", "fria", "ninguna", ["causa y efecto", "causas directas", "impulso", "reaccion en cadena", "impacto causal", "mecanismo causal"]),
+    ("orbe_sintesis_cristalino_pbr", "base_estrella_sintesis", "generico", "calida", "ninguna", ["sintesis final", "integracion global", "cierre academico", "reflexion final", "vision integradora"]),
 ]
 
 TODAS_LAS_BASES = [
@@ -391,6 +416,10 @@ ESCENOGRAFIAS_CINETICAS = [
     "arcos_flujo_datos",
     "estacion_luminaria_estudio",
     "pabellon_columnas_clasicas",
+    "orbita_astrolabio_doble",
+    "columnata_hexagonal_luz",
+    "anillos_pendulo_orbital",
+    "marco_perspectiva_cinematica",
 ]
 
 ACABADOS_AUTOR = [
@@ -400,6 +429,10 @@ ACABADOS_AUTOR = [
     "bronce_botanico_nogal",
     "obsidiana_oro_rosa",
     "marfil_laton_imperial",
+    "esmeralda_oro_mate",
+    "cobalto_cobre_cepillado",
+    "amatista_plata_lunar",
+    "terracota_bronce_antiguo",
 ]
 
 
@@ -416,51 +449,63 @@ RITMOS_CINEMATICOS = [
 # manteniéndose SIEMPRE 100% fiel a la Idea Principal (tanto en portadas como en internas).
 FAMILIAS_SEMANTICAS_IDEA = [
     (
+        "marco_teorico_fuentes_referencial",
+        ["marco teorico", "cimientos", "perspectiva teorica", "sustento conceptual", "revision de literatura", "filtrado critico", "busqueda del conocimiento", "clasificacion de fuentes", "fuentes primarias", "fuentes secundarias", "operadores booleanos", "bases de datos", "marco referencial", "coordenadas", "fronteras", "contexto macro", "macro y micro", "referencias bibliograficas", "bibliografia", "antecedentes", "estado del arte", "fichas", "citas"],
+        ["cimientos_templo_teorico_pbr", "faro_orientador_estudio_pbr", "tamiz_filtrado_critico_pbr", "piramide_fuentes_3niveles_pbr", "diagrama_venn_booleano_pbr", "globo_coordenadas_referencial_pbr", "lentes_macro_micro_pbr", "observatorio_constelacion_citas_pbr", "boveda_archivo_clasificador_pbr", "estanteria_referencias_apa_pbr", "marco_teorico_pbr", "imprenta_editorial_pbr"],
+        ["cuaderno_hojeo", "lupa_optica"]
+    ),
+    (
+        "planteamiento_objetivos_preguntas",
+        ["planteamiento del problema", "idea de investigacion", "buena idea", "eleccion del tema", "criterios practicos", "embudo de la investigacion", "contexto del problema", "contexto organizacional", "diagnostico", "objetivos de investigacion", "objetivo general", "taxonomia de bloom", "verbos", "preguntas de investigacion", "matriz de congruencia", "justificacion", "ackoff", "sampieri", "taller practico", "viabilidad"],
+        ["planteamiento_problema_pbr", "catapulta_idea_chispa_pbr", "brujula_criterios_seleccion_pbr", "embudo_delimitacion_espiral_pbr", "radar_contexto_organizacional_pbr", "diana_objetivos_precision_pbr", "escalera_taxonomia_bloom_pbr", "interrogante_motor_preguntas_pbr", "matriz_congruencia_3d_pbr", "pilares_justificacion_arco_pbr", "taller_mesa_ingenieria_pbr", "reloj_arena_cronologia_pbr", "espiral_conocimiento_fibonacci_pbr"],
+        ["matraz_reactivo", "cuaderno_hojeo"]
+    ),
+    (
         "metodologia_cientifica",
-        ["metodologia", "metodo cientifico", "fases del metodo", "fundamentos", "temario", "tipos de metodos", "empiric", "evidencia", "autocorreccion", "investigacion cientifica"],
-        ["carrusel_cientifico_pbr", "mapa_temario_pbr", "microscopio_fases_pbr", "lupa_empirica_pbr", "arbol_taxonomico_pbr", "autocorreccion_engranajes_pbr", "prisma_optica_pbr", "tourbillon_precision_pbr"],
+        ["metodologia", "metodo cientifico", "fases del metodo", "fundamentos", "temario", "estructura de la unidad", "tipos de metodos", "empiric", "evidencia", "autocorreccion", "investigacion cientifica"],
+        ["carrusel_cientifico_pbr", "mapa_temario_pbr", "espiral_conocimiento_fibonacci_pbr", "microscopio_fases_pbr", "lupa_empirica_pbr", "arbol_taxonomico_pbr", "autocorreccion_engranajes_pbr", "prisma_optica_pbr", "tourbillon_precision_pbr", "faro_orientador_estudio_pbr"],
         ["matraz_reactivo", "cuaderno_hojeo"]
     ),
     (
         "cuantitativo_datos_medicion",
         ["cuantitativo", "estadistica", "metricas", "medirse numericamente", "muestreo", "poblacion", "muestra", "correlacion", "encuesta", "cuestionario", "datos numericos", "enfoque mixto", "balanza"],
-        ["cuantitativo_metricas_pbr", "correlacional_puente_pbr", "poblacion_muestra_pbr", "instrumentos_encuesta_pbr", "mixto_balanza_pbr", "contraste_dual_pbr", "triada_enfoques_pbr", "globo_economia_pbr"],
+        ["cuantitativo_metricas_pbr", "correlacional_puente_pbr", "poblacion_muestra_pbr", "instrumentos_encuesta_pbr", "mixto_balanza_pbr", "contraste_dual_pbr", "triada_enfoques_pbr", "globo_economia_pbr", "matriz_congruencia_3d_pbr"],
         ["histograma_barras", "balanza_clasica"]
     ),
     (
         "cualitativo_dialogo_social",
         ["cualitativo", "significados", "interpretaciones", "entrevista", "comunicacion", "sociedad", "psicologia", "cultura", "educacion", "pedagogia", "etica", "derechos"],
-        ["cualitativo_dialogo_pbr", "teatro_comunicacion_pbr", "instrumentos_encuesta_pbr", "etica_investigacion_pbr", "marco_teorico_pbr", "arbol_taxonomico_pbr", "contraste_dual_pbr"],
+        ["cualitativo_dialogo_pbr", "teatro_comunicacion_pbr", "instrumentos_encuesta_pbr", "etica_investigacion_pbr", "pilares_justificacion_arco_pbr", "arbol_taxonomico_pbr", "contraste_dual_pbr"],
         ["cuaderno_hojeo", "microfono_ondas"]
     ),
     (
         "alcances_profundidad_causas",
-        ["alcance", "exploratorio", "descriptivo", "correlacional", "explicativo", "causas", "profundidad", "brechas", "perfiles", "fenomenos"],
-        ["explicativo_causa_efecto_pbr", "alcance_torre_pbr", "exploratorio_telescopio_pbr", "descriptivo_escaner_pbr", "correlacional_puente_pbr", "hipotesis_variables_pbr", "prisma_optica_pbr", "timon_innovacion_pbr"],
+        ["alcance", "exploratorio", "descriptivo", "correlacional", "explicativo", "causas", "causa y efecto", "profundidad", "brechas", "perfiles", "fenomenos"],
+        ["explicativo_causa_efecto_pbr", "pendulo_newton_causal_pbr", "alcance_torre_pbr", "exploratorio_telescopio_pbr", "descriptivo_escaner_pbr", "correlacional_puente_pbr", "hipotesis_variables_pbr", "prisma_optica_pbr", "timon_innovacion_pbr", "lentes_macro_micro_pbr"],
         ["matraz_reactivo", "lupa_optica"]
     ),
     (
         "razonamiento_problema_hipotesis",
-        ["deductivo", "inductivo", "razonado", "cognitivos", "descomponer", "analitico", "planteamiento", "problema", "pregunta", "objetivos", "hipotesis", "variables", "estrategia", "decisiones"],
-        ["deductivo_embudo_pbr", "cognitivo_descomposicion_pbr", "planteamiento_problema_pbr", "hipotesis_variables_pbr", "estrategia_ajedrez_pbr", "tourbillon_precision_pbr", "prisma_optica_pbr"],
+        ["deductivo", "inductivo", "razonado", "cognitivos", "descomponer", "analitico", "problema", "hipotesis", "variables", "estrategia", "decisiones"],
+        ["deductivo_embudo_pbr", "cognitivo_descomposicion_pbr", "planteamiento_problema_pbr", "hipotesis_variables_pbr", "estrategia_ajedrez_pbr", "embudo_delimitacion_espiral_pbr", "matriz_congruencia_3d_pbr", "prisma_optica_pbr"],
         ["matraz_reactivo", "cuaderno_hojeo"]
     ),
     (
         "biologia_salud_ciencia_lab",
         ["biologia", "genetica", "adn", "celula", "salud", "medicina", "anatomia", "quimica", "atomo", "molecula", "fisica", "experimento", "grupo control", "ecologia", "sostenibilidad", "energia"],
-        ["biolab_adn_pbr", "diseno_experimental_pbr", "atomo_molecular_pbr", "microscopio_fases_pbr", "energia_renovable_pbr", "hipotesis_variables_pbr", "prisma_optica_pbr"],
+        ["biolab_adn_pbr", "diseno_experimental_pbr", "atomo_molecular_pbr", "microscopio_fases_pbr", "energia_renovable_pbr", "pendulo_newton_causal_pbr", "hipotesis_variables_pbr", "prisma_optica_pbr"],
         ["matraz_reactivo"]
     ),
     (
         "tecnologia_ingenieria_innovacion",
         ["inteligencia artificial", "machine learning", "red neuronal", "software", "algoritmo", "tecnologia", "digital", "programacion", "ingenieria", "arquitectura", "puente", "infraestructura", "innovacion", "sistemas", "procesos"],
-        ["red_neuronal_ia_pbr", "puente_ingenieria_pbr", "tourbillon_precision_pbr", "timon_innovacion_pbr", "autocorreccion_engranajes_pbr", "cognitivo_descomposicion_pbr"],
+        ["red_neuronal_ia_pbr", "puente_ingenieria_pbr", "tourbillon_precision_pbr", "timon_innovacion_pbr", "diagrama_venn_booleano_pbr", "radar_contexto_organizacional_pbr", "taller_mesa_ingenieria_pbr", "autocorreccion_engranajes_pbr", "cognitivo_descomposicion_pbr"],
         ["histograma_barras"]
     ),
     (
         "gestion_documentacion_cierre",
-        ["marco teorico", "bibliografia", "antecedentes", "estado del arte", "literatura", "redaccion", "tesis", "publicacion", "historia", "libro", "cronograma", "gantt", "resultados", "conclusiones", "finanzas", "economia", "negocios", "gracias", "atencion", "despedida", "cierre"],
-        ["marco_teorico_pbr", "imprenta_editorial_pbr", "cronograma_fases_pbr", "resultados_conclusiones_pbr", "globo_economia_pbr", "estrategia_ajedrez_pbr", "etica_investigacion_pbr"],
+        ["redaccion", "tesis", "publicacion", "historia", "libro", "cronograma", "gantt", "resultados", "conclusiones", "finanzas", "economia", "negocios", "gracias", "atencion", "despedida", "cierre", "sintesis"],
+        ["resultados_conclusiones_pbr", "orbe_sintesis_cristalino_pbr", "cronograma_fases_pbr", "reloj_arena_cronologia_pbr", "globo_economia_pbr", "imprenta_editorial_pbr", "estanteria_referencias_apa_pbr", "estrategia_ajedrez_pbr", "etica_investigacion_pbr"],
         ["cuaderno_hojeo"]
     ),
 ]
@@ -484,17 +529,29 @@ def construir_json_escena_modular_estricto(
     estilo_previo_propio: str = "",
     escenas_evitadas_sesion: list = None,
     escenografias_usadas: list = None,
-    acabados_usados: list = None
+    acabados_usados: list = None,
+    conteo_escenas_global: dict = None,
+    escenas_misma_presentacion: set = None,
+    conteo_bases_global: dict = None
 ) -> dict:
     """
-    Construye el JSON estricto con 40 esculturas físicas únicas, 29 bases de museo,
-    8 familias semánticas por Idea Principal y motor de ADN de Originalidad con
-    mutación TOTAL al crear, actualizar o cambiar variante (tanto en portadas —SIN
-    libro fijo— como en diapositivas internas).
+    Construye el JSON estricto con 64 esculturas físicas únicas, 29 bases de museo,
+    12 escenografías cinéticas, 10 acabados artesanales, 10 familias semánticas y
+    anti-repetición ponderada por frecuencia global + presentación (cero repeticiones).
     """
     vis = analisis_visual if isinstance(analisis_visual, dict) else {}
     usadas_esc = set(escenas_usadas or set())
     usadas_bas = set(bases_usadas or set())
+    cnt_global = dict(conteo_escenas_global or {})
+    for u in usadas_esc:
+        if u and cnt_global.get(u, 0) < 1:
+            cnt_global[u] = 1
+    misma_pres = set(escenas_misma_presentacion or set())
+    cnt_bases = dict(conteo_bases_global or {})
+    for ub in usadas_bas:
+        if ub and cnt_bases.get(ub, 0) < 1:
+            cnt_bases[ub] = 1
+
     evitadas_sesion = set(str(x) for x in (escenas_evitadas_sesion or []) if x)
     if escena_previa_propia:
         evitadas_sesion.add(str(escena_previa_propia))
@@ -515,64 +572,77 @@ def construir_json_escena_modular_estricto(
             mejor_familia_miembros = set(fam_miembros)
             mejor_familia_comps = list(fam_comps)
 
-    # 2. Puntuar todas las escenas físicas contra la Idea Principal (NUNCA forzar estudio_clasico_portada / libro fijo)
+    # 2. Puntuar las 64 esculturas físicas contra la Idea Principal con anti-repetición por frecuencia + unidad
     candidatos = []
     for idx, (eid, btipo, tema_cat, ilum_def, part_def, kws) in enumerate(ESCENAS_Y_BASES_UNICAS):
         sc = 0
         if eid == "estudio_clasico_portada":
-            sc -= 50000
+            sc -= 100000
         kw_hits = 0
         for kw in kws:
             if kw in t:
-                sc += 90 if " " in kw else 45
+                sc += 95 if " " in kw else 48
                 kw_hits += 1
-        # Bonificar fuertemente todas las esculturas dentro de la misma familia semántica de la Idea Principal
         if eid in mejor_familia_miembros:
-            sc += 160
-        # Anti-repetición contra las demás diapositivas (preferir no usadas dentro de la misma familia sin salirse de la idea)
-        if eid in usadas_esc:
-            sc -= 120
-        if btipo in usadas_bas:
-            sc -= 2
-        # Al actualizar o pulsar "Crear otra animación", SIEMPRE cambiar a una escultura distinta de la misma idea
+            sc += 150
+        # Anti-repetición ponderada por frecuencia global (evita acumulaciones de 3-6x y prioriza las nunca usadas)
+        usos_g = int(cnt_global.get(eid, 0))
+        sc -= usos_g * 450
+        # Penalización severa para no repetir nunca dentro de la misma presentación / unidad
+        if eid in misma_pres:
+            sc -= 1500
+        # Al actualizar o pulsar "Crear otra animación", SIEMPRE cambiar a una escultura distinta
         if forzar_cambio and eid in evitadas_sesion:
-            sc -= 900
-        # Desempate determinista por Idea + target (no salta aleatoriamente entre variantes)
-        desempate = ((idx * 13 + int(target_index) * 7 + (idea_hash % 31)) % total_cat)
+            sc -= 2200
+        desempate = ((idx * 13 + int(target_index) * 7 + (idea_hash % 37)) % total_cat)
         sc += desempate
         es_alineada = (eid in mejor_familia_miembros) or (kw_hits > 0)
-        candidatos.append((sc, idx, eid, btipo, tema_cat, ilum_def, part_def, es_alineada))
+        candidatos.append((sc, idx, eid, btipo, tema_cat, ilum_def, part_def, es_alineada, usos_g))
 
     candidatos.sort(key=lambda x: x[0], reverse=True)
-    # Seleccionar dentro de las esculturas semánticamente alineadas y no repetidas en la sesión
-    cands_alineados = [c for c in candidatos if c[7] and c[0] > -400]
-    if cands_alineados:
-        if evitadas_sesion:
-            # Con historial de sesión o actualización, tomar la mejor opción aún no mostrada de la misma idea
-            chosen = cands_alineados[0]
-        else:
-            chosen = cands_alineados[int(variante_index) % len(cands_alineados)]
+
+    # Selección en 3 niveles para garantizar: 1) Fidelidad a la Idea Principal, 2) Cero repeticiones globales y por unidad
+    tier1_alineadas_nuevas = [
+        c for c in candidatos
+        if c[2] != "estudio_clasico_portada" and c[7] and c[8] == 0 and c[2] not in evitadas_sesion and c[2] not in misma_pres
+    ]
+    tier2_globales_nuevas = [
+        c for c in candidatos
+        if c[2] != "estudio_clasico_portada" and c[8] == 0 and c[2] not in evitadas_sesion and c[2] not in misma_pres
+    ]
+    tier3_alineadas_distintas = [
+        c for c in candidatos
+        if c[2] != "estudio_clasico_portada" and c[7] and c[2] not in evitadas_sesion and c[2] not in misma_pres
+    ]
+
+    if tier1_alineadas_nuevas:
+        chosen = tier1_alineadas_nuevas[0] if evitadas_sesion else tier1_alineadas_nuevas[int(variante_index) % len(tier1_alineadas_nuevas)]
+    elif forzar_cambio and tier3_alineadas_distintas:
+        # Al actualizar o pulsar "Crear otra animación", priorizar fidelidad a la familia sin repetir en la unidad
+        chosen = tier3_alineadas_distintas[0] if evitadas_sesion else tier3_alineadas_distintas[int(variante_index) % len(tier3_alineadas_distintas)]
+    elif tier2_globales_nuevas:
+        # Al crear diapositiva nueva, si todas las de su familia ya se usaron, tomar una obra maestra aún SIN USAR (0 repeticiones)
+        chosen = tier2_globales_nuevas[0] if evitadas_sesion else tier2_globales_nuevas[int(variante_index) % len(tier2_globales_nuevas)]
+    elif tier3_alineadas_distintas:
+        chosen = tier3_alineadas_distintas[0] if evitadas_sesion else tier3_alineadas_distintas[int(variante_index) % len(tier3_alineadas_distintas)]
     else:
-        # Si ya se recorrieron TODAS las esculturas de la familia en la sesión, volver a rotar dentro de la familia
-        # evitando únicamente la inmediatamente anterior (escena_previa_propia)
-        cands_fam_ciclo = [c for c in candidatos if c[7] and c[2] != "estudio_clasico_portada" and c[2] != escena_previa_propia]
-        if cands_fam_ciclo:
-            chosen = cands_fam_ciclo[int(variante_index) % len(cands_fam_ciclo)]
-        else:
-            pool_libre = [c for c in candidatos if c[2] != "estudio_clasico_portada" and c[2] != escena_previa_propia][:8]
-            chosen = pool_libre[int(variante_index) % len(pool_libre)] if pool_libre else candidatos[0]
+        # Último respaldo si existen >64 diapositivas y se recorrió toda la familia: evitar escena previa e intra-presentación
+        cands_respaldo = [
+            c for c in candidatos
+            if c[2] != "estudio_clasico_portada" and c[2] != escena_previa_propia and c[2] not in misma_pres
+        ] or [c for c in candidatos if c[2] != "estudio_clasico_portada" and c[2] != escena_previa_propia]
+        chosen = cands_respaldo[int(variante_index) % min(6, len(cands_respaldo))] if cands_respaldo else candidatos[0]
 
-    _, _, eid, btipo, tema, ilum_def, _, _ = chosen
+    _, _, eid, btipo, tema, ilum_def, _, _, _ = chosen
 
-    # 3. Elegir base arquitectónica única (y distinta a la base previa al actualizar/variar)
-    bases_prohibidas = set(usadas_bas)
-    if forzar_cambio and base_previa_propia:
-        bases_prohibidas.add(base_previa_propia)
-    if btipo in bases_prohibidas:
-        bases_libres = [b for b in TODAS_LAS_BASES if b not in bases_prohibidas]
-        if not bases_libres:
-            bases_libres = [b for b in TODAS_LAS_BASES if b != base_previa_propia] or list(TODAS_LAS_BASES)
-        btipo = bases_libres[(semilla_base + int(variante_index) * 3 + int(target_index)) % len(bases_libres)]
+    # 3. Elegir base arquitectónica balanceada por frecuencia global (y siempre distinta a la previa al actualizar/variar)
+    bases_cand = [b for b in TODAS_LAS_BASES if not (forzar_cambio and b == base_previa_propia)]
+    if not bases_cand:
+        bases_cand = list(TODAS_LAS_BASES)
+    # Si la base natural de la escena tiene 0 usos y no es la previa, conservarla; si no, elegir la menos usada globalmente
+    if cnt_bases.get(btipo, 0) > 0 or (forzar_cambio and btipo == base_previa_propia):
+        bases_cand.sort(key=lambda b: (cnt_bases.get(b, 0), (semilla_base + TODAS_LAS_BASES.index(b) * 7 + int(target_index) * 3) % 29))
+        btipo = bases_cand[int(variante_index) % min(4, len(bases_cand))]
 
     # 4. Mutar también iluminación al actualizar o variar
     ilums = ["calida", "fria", "neutra"]
@@ -589,7 +659,7 @@ def construir_json_escena_modular_estricto(
     shift = (int(target_index) + int(variante_index)) % max(1, len(pool_sec))
     objetos_secundarios = [dict(s) for s in (pool_sec[shift:] + pool_sec[:shift])[:7]]
 
-    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: 40 ACTORES FÍSICOS ÚNICOS (PARA PORTADAS E INTERNAS)
+    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: 64 ACTORES FÍSICOS ÚNICOS (PARA PORTADAS E INTERNAS)
     mapa_actor_primario = {
         "mapa_temario_pbr": ("brujula_temario", []),
         "arbol_taxonomico_pbr": ("arbol_taxonomico", []),
@@ -631,6 +701,31 @@ def construir_json_escena_modular_estricto(
         "atomo_molecular_pbr": ("laboratorio_atomo_molecular", []),
         "imprenta_editorial_pbr": ("prensa_imprenta_editorial", []),
         "timon_innovacion_pbr": ("brujula_navegacion_innovacion", []),
+        # 24 nuevas obras maestras de catalog/actorMasterpieces.js
+        "cimientos_templo_teorico_pbr": ("cimientos_templo_teorico", []),
+        "faro_orientador_estudio_pbr": ("faro_orientador_estudio", []),
+        "tamiz_filtrado_critico_pbr": ("tamiz_filtrado_critico", []),
+        "piramide_fuentes_3niveles_pbr": ("piramide_fuentes_3niveles", []),
+        "diagrama_venn_booleano_pbr": ("diagrama_venn_booleano", []),
+        "globo_coordenadas_referencial_pbr": ("globo_coordenadas_referencial", []),
+        "lentes_macro_micro_pbr": ("lentes_macro_micro", []),
+        "reloj_arena_cronologia_pbr": ("reloj_arena_cronologia", []),
+        "observatorio_constelacion_citas_pbr": ("observatorio_constelacion_citas", []),
+        "espiral_conocimiento_fibonacci_pbr": ("espiral_conocimiento_fibonacci", []),
+        "boveda_archivo_clasificador_pbr": ("boveda_archivo_clasificador", []),
+        "catapulta_idea_chispa_pbr": ("catapulta_idea_chispa", []),
+        "brujula_criterios_seleccion_pbr": ("brujula_criterios_seleccion", []),
+        "embudo_delimitacion_espiral_pbr": ("embudo_delimitacion_espiral", []),
+        "radar_contexto_organizacional_pbr": ("radar_contexto_organizacional", []),
+        "diana_objetivos_precision_pbr": ("diana_objetivos_precision", []),
+        "escalera_taxonomia_bloom_pbr": ("escalera_taxonomia_bloom", []),
+        "interrogante_motor_preguntas_pbr": ("interrogante_motor_preguntas", []),
+        "matriz_congruencia_3d_pbr": ("matriz_congruencia_3d", []),
+        "pilares_justificacion_arco_pbr": ("pilares_justificacion_arco", []),
+        "taller_mesa_ingenieria_pbr": ("taller_mesa_ingenieria", []),
+        "estanteria_referencias_apa_pbr": ("estanteria_referencias_apa", []),
+        "pendulo_newton_causal_pbr": ("pendulo_newton_causal", []),
+        "orbe_sintesis_cristalino_pbr": ("orbe_sintesis_cristalino", []),
     }
 
     estilos_coreo = [

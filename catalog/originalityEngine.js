@@ -23,7 +23,11 @@
         'corona_engranajes_basal',
         'arcos_flujo_datos',
         'estacion_luminaria_estudio',
-        'pabellon_columnas_clasicas'
+        'pabellon_columnas_clasicas',
+        'orbita_astrolabio_doble',
+        'columnata_hexagonal_luz',
+        'anillos_pendulo_orbital',
+        'marco_perspectiva_cinematica'
     ];
 
     const ACABADOS = {
@@ -32,7 +36,11 @@
         platino_cristal_zafiro: ['#06b6d4', '#6366f1', '#38bdf8'],
         bronce_botanico_nogal: ['#10b981', '#84cc16', '#f59e0b'],
         obsidiana_oro_rosa: ['#ec4899', '#8b5cf6', '#fbbf24'],
-        marfil_laton_imperial: ['#0ea5e9', '#e11d48', '#eab308']
+        marfil_laton_imperial: ['#0ea5e9', '#e11d48', '#eab308'],
+        esmeralda_oro_mate: ['#14b8a6', '#22c55e', '#fbbf24'],
+        cobalto_cobre_cepillado: ['#2563eb', '#f97316', '#38bdf8'],
+        amatista_plata_lunar: ['#a855f7', '#06b6d4', '#f472b6'],
+        terracota_bronce_antiguo: ['#ea580c', '#eab308', '#10b981']
     };
     const ACABADOS_KEYS = Object.keys(ACABADOS);
 
@@ -271,6 +279,89 @@
                         gm.m.rotation.y = t * (1.3 + gm.idx * 0.2);
                         gm.m.position.y = yBase + 0.72 + Math.sin(t * 2.0 + gm.idx * 1.4) * 0.04;
                     });
+                });
+                break;
+            }
+
+            case 'orbita_astrolabio_doble': {
+                // Dos grandes aros de astrolabio inclinado rodeando la pieza con 2 satélites dorados opuestos
+                const ringA = new THREE.Mesh(new THREE.TorusGeometry(1.48, 0.024, 12, 48), M.brass);
+                ringA.position.y = yBase + 0.66; ringA.rotation.x = 1.18;
+                const ringB = new THREE.Mesh(new THREE.TorusGeometry(1.36, 0.018, 10, 44), M.p1);
+                ringB.position.y = yBase + 0.66; ringB.rotation.x = -1.18;
+                const satA = new THREE.Mesh(new THREE.OctahedronGeometry(0.085, 0), M.p3);
+                const satB = new THREE.Mesh(new THREE.OctahedronGeometry(0.075, 0), M.p2);
+                g.add(ringA, ringB, satA, satB);
+                registerUpdate((t) => {
+                    ringA.rotation.z = t * 0.45;
+                    ringB.rotation.z = -t * 0.58;
+                    satA.position.set(Math.cos(t * 0.9) * 1.52, yBase + 0.72 + Math.sin(t * 1.8) * 0.16, Math.sin(t * 0.9) * 0.85);
+                    satB.position.set(Math.cos(-t * 1.1 + 2.4) * 1.40, yBase + 0.62 + Math.cos(t * 1.6) * 0.14, Math.sin(-t * 1.1 + 2.4) * 0.82);
+                    satA.rotation.y = t * 2.2; satB.rotation.y = -t * 2.0;
+                });
+                break;
+            }
+
+            case 'columnata_hexagonal_luz': {
+                // 6 Balizas hexagonales perimetrales con aros luminosos pulsantes en onda circular
+                const beacons = [];
+                for (let k = 0; k < 6; k++) {
+                    const a = (k / 6) * Math.PI * 2 + 0.26;
+                    const cx = Math.cos(a) * 1.66;
+                    const cz = Math.sin(a) * 0.96;
+                    const col = new THREE.Mesh(new THREE.CylinderGeometry(0.042, 0.056, 0.34, 6), M.slate);
+                    col.position.set(cx, yBase + 0.17, cz);
+                    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.072, 0.014, 8, 18), k % 2 === 0 ? M.p1 : M.p3);
+                    ring.rotation.x = Math.PI / 2; ring.position.set(cx, yBase + 0.38, cz);
+                    g.add(col, ring);
+                    beacons.push({ m: ring, k });
+                }
+                registerUpdate((t) => {
+                    beacons.forEach((b) => {
+                        b.m.position.y = yBase + 0.38 + Math.sin(t * 2.4 + b.k * 1.04) * 0.06;
+                        b.m.rotation.z = t * 1.4;
+                    });
+                });
+                break;
+            }
+
+            case 'anillos_pendulo_orbital': {
+                // Dos arcos laterales en media luna con péndulos gemelos balanceándose en contrafase
+                const pends = [];
+                [-1, 1].forEach((sgn) => {
+                    const arch = new THREE.Mesh(new THREE.TorusGeometry(0.64, 0.022, 10, 32, Math.PI), M.copper);
+                    arch.position.set(sgn * 1.46, yBase + 0.56, 0);
+                    arch.rotation.z = sgn * 0.16;
+                    const piv = new THREE.Group(); piv.position.set(sgn * 1.46, yBase + 1.18, 0);
+                    const wire = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, 0.44, 8), M.brass); wire.position.y = -0.22;
+                    const bob = new THREE.Mesh(new THREE.OctahedronGeometry(0.082, 0), sgn < 0 ? M.p1 : M.p2); bob.position.y = -0.46;
+                    piv.add(wire, bob);
+                    g.add(arch, piv);
+                    pends.push({ m: piv, sgn });
+                });
+                registerUpdate((t) => {
+                    pends.forEach((p) => { p.m.rotation.z = Math.sin(t * 1.75) * 0.34 * p.sgn; });
+                });
+                break;
+            }
+
+            case 'marco_perspectiva_cinematica': {
+                // Marco escultórico trasero en L invertida doble con rieles de latón y prisma guía deslizante
+                const railPts = [
+                    new THREE.Vector3(-1.58, yBase + 0.04, -0.82),
+                    new THREE.Vector3(-1.58, yBase + 1.38, -0.82),
+                    new THREE.Vector3(1.58, yBase + 1.38, -0.82),
+                    new THREE.Vector3(1.58, yBase + 0.04, -0.82)
+                ];
+                g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(railPts), 36, 0.026, 10, false), M.brass));
+                const runner = new THREE.Mesh(new THREE.OctahedronGeometry(0.092, 0), M.p3);
+                runner.position.set(0, yBase + 1.38, -0.82);
+                const cornerL = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.08, 0.18), M.iron); cornerL.position.set(-1.58, yBase + 0.04, -0.82);
+                const cornerR = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.08, 0.18), M.iron); cornerR.position.set(1.58, yBase + 0.04, -0.82);
+                g.add(runner, cornerL, cornerR);
+                registerUpdate((t) => {
+                    runner.position.x = Math.sin(t * 0.95) * 1.36;
+                    runner.rotation.y = t * 2.4;
                 });
                 break;
             }

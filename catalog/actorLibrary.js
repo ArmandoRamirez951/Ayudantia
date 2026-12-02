@@ -84,12 +84,15 @@
         const M = makePalette(THREE, tex, palColors, craft);
         const tipo = actorSpec.tipo || 'prisma_sintesis';
 
-        // Delegar a los 10 actores nuevos de catalog/actorExtensions.js o a las 12 esculturas originales de catalog/bespokeIdeaSynthesizer.js
+        // Delegar a los 10 actores de actorExtensions.js, las 12 esculturas de bespokeIdeaSynthesizer.js y las 24 obras maestras de actorMasterpieces.js (64 actores físicos únicos)
         if (global.ModularActorExtensions && typeof global.ModularActorExtensions.hasActor === 'function' && global.ModularActorExtensions.hasActor(tipo)) {
             return global.ModularActorExtensions.createExtendedActor(THREE, tex, actorSpec, M, craft, palColors);
         }
         if (global.ModularBespokeActors && typeof global.ModularBespokeActors.hasBespokeActor === 'function' && global.ModularBespokeActors.hasBespokeActor(tipo)) {
             return global.ModularBespokeActors.createBespokeActor(THREE, tex, actorSpec, M, craft);
+        }
+        if (global.ModularMasterpieceActors && typeof global.ModularMasterpieceActors.hasMasterpieceActor === 'function' && global.ModularMasterpieceActors.hasMasterpieceActor(tipo)) {
+            return global.ModularMasterpieceActors.createMasterpieceActor(THREE, tex, actorSpec, M, craft);
         }
 
         const g = new THREE.Group();

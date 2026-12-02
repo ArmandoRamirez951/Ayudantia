@@ -949,25 +949,36 @@ def corregir_typos_ocr_semantico(texto: str) -> str:
 
 def resolver_ruta_foto_diapositiva(payload: dict) -> str:
     """
-    Si el payload no incluye fotoPath, busca la ruta de imagen en diapositivas.json
-    a partir del id o nombreDiapositiva.
+    Si el payload no incluye fotoDataUrl ni fotoPath/foto/imagen, busca la ruta
+    de imagen en diapositivas.json exigiendo coincidencia por id o por
+    (nombrePresentacion + nombreDiapositiva) para nunca cruzar presentaciones.
     """
-    foto_path = str(payload.get("fotoPath") or payload.get("foto") or "").strip()
+    if str(payload.get("fotoDataUrl") or "").strip():
+        return ""
+
+    foto_path = str(payload.get("fotoPath") or payload.get("foto") or payload.get("imagen") or "").strip()
     if foto_path:
         cand = foto_path if os.path.isabs(foto_path) else os.path.join(BASE_DIR, foto_path)
         if os.path.exists(cand):
             return cand
 
     id_buscado = str(payload.get("id") or "").strip()
+    pres_buscada = normalizar_minusculas(payload.get("nombrePresentacion") or "")
     diap_buscada = normalizar_minusculas(payload.get("nombreDiapositiva") or "")
-    if os.path.exists(DIAPOSITIVAS_JSON_PATH) and (id_buscado or diap_buscada):
+    if os.path.exists(DIAPOSITIVAS_JSON_PATH) and (id_buscado or (pres_buscada and diap_buscada)):
         try:
             with open(DIAPOSITIVAS_JSON_PATH, "r", encoding="utf-8") as f:
                 db = json.load(f)
                 for item in db.get("diapositivas", []):
-                    if (id_buscado and str(item.get("id")) == id_buscado) or (
-                        diap_buscada and normalizar_minusculas(item.get("nombreDiapositiva") or "") == diap_buscada
-                    ):
+                    match_id = bool(id_buscado and str(item.get("id")) == id_buscado)
+                    match_pres_diap = bool(
+                        not id_buscado
+                        and pres_buscada
+                        and diap_buscada
+                        and normalizar_minusculas(item.get("nombrePresentacion") or "") == pres_buscada
+                        and normalizar_minusculas(item.get("nombreDiapositiva") or "") == diap_buscada
+                    )
+                    if match_id or match_pres_diap:
                         f_rel = str(item.get("foto") or "").strip()
                         if f_rel:
                             cand = os.path.join(BASE_DIR, f_rel)
@@ -3834,25 +3845,26 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
     # Análisis visual puro (siempre se ejecuta para temperatura de luz, paleta y composición)
     analisis_visual = vsa.analizar_contenido_visual_sin_ocr(foto_b64, ruta_foto, seed_extra=target_index)
 
-    if es_portada:
-        # PORTADA (única diapositiva con texto): analiza texto + elementos visuales
-        ocr_res = extraer_texto_ocr_alta_precision_python(foto_b64, ruta_foto)
-        if not ocr_res.get("ok") and texto_ocr_previo:
-            lineas_prev = [
-                limpiar_artefactos_ocr_linea(l)
-                for l in texto_ocr_previo.splitlines()
-                if not es_ruido_ocr_linea(limpiar_artefactos_ocr_linea(l))
-            ]
-            ocr_res = {
-                "ok": len(lineas_prev) > 0,
-                "lineas": lineas_prev,
-                "bloques": lineas_prev,
-                "textoCompleto": "\n".join(lineas_prev)
-            }
+    # Extraer la Idea Principal REAL del texto de la lámina mediante OCR (tanto en portadas como en internas).
+    # Nota: en internas (es_portada=False) la escena 3D sigue teniendo 0% texto; el OCR sirve para comprender el tema real.
+    ocr_res = extraer_texto_ocr_alta_precision_python(foto_b64, ruta_foto)
+    if not ocr_res.get("ok") and texto_ocr_previo:
+        lineas_prev = [
+            limpiar_artefactos_ocr_linea(l)
+            for l in texto_ocr_previo.splitlines()
+            if not es_ruido_ocr_linea(limpiar_artefactos_ocr_linea(l))
+        ]
+        ocr_res = {
+            "ok": len(lineas_prev) > 0,
+            "lineas": lineas_prev,
+            "bloques": lineas_prev,
+            "textoCompleto": "\n".join(lineas_prev)
+        }
+
+    if ocr_res.get("ok") and ocr_res.get("lineas"):
         sintesis = sintetizar_informacion_diapositiva_python(ocr_res, nombre_pres, nombre_diap)
     else:
-        # DIAPOSITIVA INTERNA (SIN texto): NO depende de OCR ni busca texto; solo análisis visual
-        idea_vis = analisis_visual.get("ideaVisual") or f"Composición visual temática de {nombre_diap}."
+        idea_vis = analisis_visual.get("ideaVisual") or f"Composición visual temática de {nombre_diap} ({nombre_pres})."
         sintesis = {
             "ideaPrincipal": idea_vis,
             "tituloDetectadoEnImagen": nombre_diap,
@@ -3862,7 +3874,7 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
             "bloquesInformacion": [],
             "deQueTrataLaDiapositiva": idea_vis,
             "informacionQueProporciona": [
-                f"Análisis visual puro (sin OCR): estilo {analisis_visual.get('estiloVisual', 'composicion_academica')}",
+                f"Análisis visual puro: estilo {analisis_visual.get('estiloVisual', 'composicion_academica')}",
                 f"Iluminación detectada: {analisis_visual.get('iluminacion', 'neutra')}",
                 f"Paleta cromática visual: {', '.join(analisis_visual.get('coloresHex', []))}"
             ],
@@ -3871,13 +3883,49 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
             "conceptosClaveExtraidos": [analisis_visual.get("temaVisual", "generico"), analisis_visual.get("iluminacion", "neutra"), "Visual", "PBR"]
         }
 
+    # Cargar conteos globales y de la misma presentación para evitar repeticiones desde el análisis inicial
+    cnt_esc_an = {}
+    cnt_bas_an = {}
+    misma_pres_an = set()
+    escenos_an = []
+    acabs_an = []
+    pres_norm_an = vsa._norm(nombre_pres)
+    if os.path.exists(DIAPOSITIVAS_JSON_PATH):
+        try:
+            with open(DIAPOSITIVAS_JSON_PATH, "r", encoding="utf-8") as f_an:
+                db_an = json.load(f_an)
+                for it in db_an.get("diapositivas", []):
+                    em_it = (it.get("pythonCoreografia") or {}).get("escenaModularJson") or {}
+                    adn_it = em_it.get("adn_originalidad") or {}
+                    eid_it = em_it.get("escena_unica_id")
+                    bt_it = em_it.get("base_tipo")
+                    if eid_it:
+                        cnt_esc_an[eid_it] = cnt_esc_an.get(eid_it, 0) + 1
+                        if pres_norm_an and vsa._norm(it.get("nombrePresentacion") or "") == pres_norm_an:
+                            misma_pres_an.add(eid_it)
+                    if bt_it:
+                        cnt_bas_an[bt_it] = cnt_bas_an.get(bt_it, 0) + 1
+                    if adn_it.get("escenografia_cinetica"):
+                        escenos_an.append(adn_it["escenografia_cinetica"])
+                    if adn_it.get("acabado_material"):
+                        acabs_an.append(adn_it["acabado_material"])
+        except Exception:
+            pass
+
     escena_modular_json = vsa.construir_json_escena_modular_estricto(
         es_portada=es_portada,
         idea_principal=sintesis["ideaPrincipal"],
         analisis_visual=analisis_visual,
         variante_index=0,
         target_index=target_index,
-        paleta_colores=analisis_visual.get("coloresHex")
+        paleta_colores=analisis_visual.get("coloresHex"),
+        escenas_usadas=set(cnt_esc_an.keys()),
+        bases_usadas=set(cnt_bas_an.keys()),
+        escenografias_usadas=escenos_an,
+        acabados_usados=acabs_an,
+        conteo_escenas_global=cnt_esc_an,
+        escenas_misma_presentacion=misma_pres_an,
+        conteo_bases_global=cnt_bas_an
     )
 
     payload_enriquecido = dict(payload)
@@ -3992,9 +4040,12 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     combinacion["modulosIdeaPrincipal"] = modulos_idea
     java_precision = invocar_motor_precision_java(semantica, combinacion, target_index)
 
-    # Cargar escenas, bases y ADN ya usados en otras diapositivas (y el ADN previo de esta misma si se está actualizando)
+    # Cargar escenas, bases, conteos globales, escenas de la misma presentación y ADN ya usados
     escenas_usadas = set(payload.get("escenasUsadas") or [])
     bases_usadas = set(payload.get("basesUsadas") or [])
+    conteo_escenas_global = {}
+    conteo_bases_global = {}
+    escenas_misma_presentacion = set()
     escenografias_usadas = []
     acabados_usados = []
     adn_previo_propio = None
@@ -4003,6 +4054,7 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     ilum_previa_propia = ""
     estilo_previo_propio = ""
     id_actual_req = str(payload.get("id") or "").strip()
+    pres_actual_norm = vsa._norm(payload.get("nombrePresentacion") or "")
     es_actualizacion = bool(payload.get("esActualizacion")) or bool(id_actual_req)
     semilla_creativa = int(payload.get("semillaCreativa") or 0)
     escenas_evitadas_sesion = list(payload.get("escenasEvitadasSesion") or [])
@@ -4020,10 +4072,16 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
                         ilum_previa_propia = str(em_prev.get("iluminacion") or "")
                         estilo_previo_propio = str((em_prev.get("coreografia_desde_cero") or {}).get("estilo_movimiento") or "")
                         continue
-                    if em_prev.get("escena_unica_id"):
-                        escenas_usadas.add(em_prev["escena_unica_id"])
-                    if em_prev.get("base_tipo"):
-                        bases_usadas.add(em_prev["base_tipo"])
+                    eid_it = em_prev.get("escena_unica_id")
+                    bt_it = em_prev.get("base_tipo")
+                    if eid_it:
+                        escenas_usadas.add(eid_it)
+                        conteo_escenas_global[eid_it] = conteo_escenas_global.get(eid_it, 0) + 1
+                        if pres_actual_norm and vsa._norm(it.get("nombrePresentacion") or "") == pres_actual_norm:
+                            escenas_misma_presentacion.add(eid_it)
+                    if bt_it:
+                        bases_usadas.add(bt_it)
+                        conteo_bases_global[bt_it] = conteo_bases_global.get(bt_it, 0) + 1
                     if adn_it.get("escenografia_cinetica"):
                         escenografias_usadas.append(adn_it["escenografia_cinetica"])
                     if adn_it.get("acabado_material"):
@@ -4063,7 +4121,10 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
         estilo_previo_propio=estilo_previo_propio,
         escenas_evitadas_sesion=escenas_evitadas_sesion,
         escenografias_usadas=escenografias_usadas,
-        acabados_usados=acabados_usados
+        acabados_usados=acabados_usados,
+        conteo_escenas_global=conteo_escenas_global,
+        escenas_misma_presentacion=escenas_misma_presentacion,
+        conteo_bases_global=conteo_bases_global
     )
 
     if es_portada:
