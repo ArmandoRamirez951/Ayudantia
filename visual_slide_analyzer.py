@@ -354,6 +354,52 @@ ESCENAS_Y_BASES_UNICAS = [
     ("etica_investigacion_pbr", "base_pedestal_marmol_etica", "estudio_clasico", "calida", "ninguna", ["etica", "consentimiento informado", "confidencialidad", "plagio", "integridad", "normatividad", "derechos", "bioetica", "valores"]),
     ("cronograma_fases_pbr", "base_tarima_cronograma", "finanzas", "neutra", "ninguna", ["cronograma", "plan de trabajo", "gantt", "calendario", "tiempos", "presupuesto", "actividades", "programacion"]),
     ("resultados_conclusiones_pbr", "base_podio_astrolabio_final", "estudio_clasico", "calida", "ninguna", ["resultados", "conclusiones", "discusion", "hallazgos", "recomendaciones", "informe final", "reporte", "cierre"]),
+    # === 12 NUEVAS ESCULTURAS ORIGINALES UNIVERSALES (41 ESCENAS ÚNICAS EN TOTAL) ===
+    ("tourbillon_precision_pbr", "base_tornamesa_circular_cobre", "tecnologia", "calida", "ninguna", ["precision", "procesos", "sistemas", "eficiencia", "mecanismo", "calidad", "automatizacion", "control", "reloj"]),
+    ("biolab_adn_pbr", "base_laboratorio_buretas", "naturaleza", "fria", "ninguna", ["biologia", "genetica", "adn", "celula", "salud", "medicina", "enfermedad", "organismo", "vida", "anatomia"]),
+    ("red_neuronal_ia_pbr", "base_matriz_hexagonal_flotante", "tecnologia", "fria", "ninguna", ["inteligencia artificial", "machine learning", "red neuronal", "algoritmo", "software", "datos", "computacion", "tecnologia", "digital", "redes", "programacion"]),
+    ("globo_economia_pbr", "base_podio_astrolabio_final", "finanzas", "calida", "ninguna", ["economia", "finanzas", "mercado", "negocios", "comercio", "globalizacion", "inversion", "empresa", "capital", "rentabilidad", "marketing"]),
+    ("puente_ingenieria_pbr", "base_puente_industrial_rieles", "tecnologia", "neutra", "ninguna", ["arquitectura", "ingenieria", "infraestructura", "construccion", "estructura", "diseno urbano", "puente", "resistencia", "civil"]),
+    ("prisma_optica_pbr", "base_atril_inclinado_vidrio", "laboratorio", "fria", "ninguna", ["optica", "luz", "espectro", "fisica", "perspectivas", "teoria", "creatividad", "colores", "paradigmas", "enfoques teoricos"]),
+    ("teatro_comunicacion_pbr", "base_pedestal_marmol_etica", "estudio_clasico", "calida", "ninguna", ["comunicacion", "sociedad", "psicologia", "cultura", "educacion", "discurso", "lenguaje", "pedagogia", "comunidad", "interaccion"]),
+    ("energia_renovable_pbr", "base_pedestal_escalonado_madera", "naturaleza", "calida", "ninguna", ["ecologia", "sostenibilidad", "medio ambiente", "energia renovable", "cambio climatico", "naturaleza", "solar", "eolica", "sustentable"]),
+    ("estrategia_ajedrez_pbr", "base_plataforma_dual_dividida", "finanzas", "neutra", "ninguna", ["estrategia", "toma de decisiones", "liderazgo", "gestion", "administracion", "tactica", "planeacion estrategica", "competitividad"]),
+    ("atomo_molecular_pbr", "base_banco_experimental", "laboratorio", "fria", "ninguna", ["quimica", "atomo", "molecula", "fisica cuantica", "materia", "reaccion", "energia nuclear", "ciencia basica"]),
+    ("imprenta_editorial_pbr", "base_escritorio_encuesta", "estudio_clasico", "calida", "ninguna", ["literatura", "redaccion", "publicacion", "tesis", "articulo cientifico", "editorial", "escritura", "documentacion", "historia", "libro"]),
+    ("timon_innovacion_pbr", "base_observatorio_domo", "tecnologia", "calida", "ninguna", ["innovacion", "emprendimiento", "vision", "futuro", "startup", "transformacion", "direccion", "rumbo", "liderazgo innovador"]),
+]
+
+TODAS_LAS_BASES = [
+    "base_brujula_octagonal", "base_pedestal_escalonado_madera", "base_tornamesa_circular_cobre",
+    "base_mesa_lab_acero", "base_atril_inclinado_vidrio", "base_puente_industrial_rieles",
+    "base_triangulo_equilatero", "base_tarima_grafica_graduada", "base_mesa_redonda_nogal",
+    "base_plataforma_dual_dividida", "base_arco_equilibrio", "base_cascada_3_niveles",
+    "base_matriz_hexagonal_flotante", "base_ziggurat_profundidad", "base_observatorio_domo",
+    "base_cruz_escaner", "base_pista_causal_lineal", "base_estrella_sintesis",
+    "base_correlacion_puente", "base_laboratorio_buretas", "base_podio_muestreo",
+    "base_escritorio_encuesta", "base_biblioteca_arco", "base_laberinto_problema",
+    "base_banco_experimental", "base_pedestal_marmol_etica", "base_tarima_cronograma",
+    "base_podio_astrolabio_final"
+]
+
+ESCENOGRAFIAS_CINETICAS = [
+    "museo_vitrina_abierta",
+    "anillos_giroscopio",
+    "puente_cinetico",
+    "pedestal_elevacion_hidraulica",
+    "corona_engranajes_basal",
+    "arcos_flujo_datos",
+    "estacion_luminaria_estudio",
+    "pabellon_columnas_clasicas",
+]
+
+ACABADOS_AUTOR = [
+    "oro_veneciano_caoba",
+    "cobre_industrial_acero",
+    "platino_cristal_zafiro",
+    "bronce_botanico_nogal",
+    "obsidiana_oro_rosa",
+    "marfil_laton_imperial",
 ]
 
 
@@ -365,20 +411,27 @@ def construir_json_escena_modular_estricto(
     target_index: int = 0,
     paleta_colores: list = None,
     escenas_usadas: set = None,
-    bases_usadas: set = None
+    bases_usadas: set = None,
+    es_actualizacion: bool = False,
+    semilla_creativa: int = 0,
+    adn_previo: dict = None,
+    escena_previa_propia: str = "",
+    escenografias_usadas: list = None,
+    acabados_usados: list = None
 ) -> dict:
     """
-    Construye el JSON estricto con anti-repetición GARANTIZADA de escena Y base
-    (29 escenas y bases únicas + emparejamiento semántico de actores para nuevas
-    diapositivas): ninguna diapositiva repite escena_unica_id ni base_tipo.
+    Construye el JSON estricto con 41 escenas únicas, 29 bases de museo y
+    motor de ADN de Originalidad (8 escenografías cinéticas x 6 acabados de autor)
+    con mutación garantizada al agregar o actualizar diapositivas.
     """
     vis = analisis_visual if isinstance(analisis_visual, dict) else {}
     usadas_esc = set(escenas_usadas or set())
     usadas_bas = set(bases_usadas or set())
     t = _norm(idea_principal)
     total_cat = len(ESCENAS_Y_BASES_UNICAS)
+    semilla_base = abs(int(semilla_creativa or 0)) + sum(ord(c) * (i + 1) for i, c in enumerate(t[:48]))
 
-    # Puntuar cada una de las 29 escenas únicas contra la Idea Principal, penalizando fuertemente las ya usadas
+    # Puntuar cada una de las 41 escenas únicas contra la Idea Principal
     candidatos = []
     for idx, (eid, btipo, tema_cat, ilum_def, part_def, kws) in enumerate(ESCENAS_Y_BASES_UNICAS):
         sc = 0
@@ -386,22 +439,34 @@ def construir_json_escena_modular_estricto(
             sc += 500
         elif not es_portada and eid == "estudio_clasico_portada":
             sc -= 900
+        kw_hits = 0
         for kw in kws:
             if kw in t:
-                sc += 34 if " " in kw else 16
-        # Anti-repetición estricta: nunca repetir ni escena ni base en la misma presentación
+                sc += 38 if " " in kw else 18
+                kw_hits += 1
+        # Anti-repetición estricta contra las demás diapositivas (la base se reasigna automáticamente a una libre luego)
         if eid in usadas_esc:
             sc -= 2000
         if btipo in usadas_bas:
-            sc -= 2000
-        # Desempate determinístico por target_index
-        sc += (total_cat - abs(idx - int(target_index)))
+            sc -= 2
+        # Al actualizar o pedir otra variante, penalizar la escena anterior propia para garantizar originalidad fresca
+        if escena_previa_propia and eid == escena_previa_propia and (int(variante_index) > 0 or (es_actualizacion and kw_hits == 0)):
+            sc -= 1500
+        # Desempate original variado por semilla creativa en diapositivas nuevas/actualizadas
+        desempate = ((idx * 13 + int(target_index) * 7 + (semilla_base % 29)) % total_cat)
+        sc += (total_cat - abs(idx - int(target_index))) if kw_hits > 0 else desempate
         candidatos.append((sc, idx, eid, btipo, tema_cat, ilum_def, part_def))
 
     candidatos.sort(key=lambda x: x[0], reverse=True)
-    # Al pulsar "Crear otra animación" (variante_index > 0), avanzar a otra escena + base distinta
-    pool = candidatos[:min(10, len(candidatos))]
+    # Al pulsar "Crear otra animación" (variante_index > 0), avanzar a otra escultura 3D distinta
+    pool = candidatos[:min(14, len(candidatos))]
     _, _, eid, btipo, tema, ilum_def, _ = pool[int(variante_index) % len(pool)]
+
+    # Si la base por defecto de la escena elegida ya fue usada, asignar automáticamente una base libre del catálogo de 29 bases
+    if not es_portada and btipo in usadas_bas:
+        bases_libres = [b for b in TODAS_LAS_BASES if b not in usadas_bas]
+        if bases_libres:
+            btipo = bases_libres[(semilla_base + int(variante_index) + int(target_index)) % len(bases_libres)]
 
     cfg_tema = CATALOGO_DEFINICIONES.get(tema, CATALOGO_DEFINICIONES["generico"])
     principales = cfg_tema["objetos_principales"]
@@ -415,7 +480,7 @@ def construir_json_escena_modular_estricto(
     shift = (int(target_index) + int(variante_index)) % max(1, len(pool_sec))
     objetos_secundarios = [dict(s) for s in (pool_sec[shift:] + pool_sec[:shift])[:7]]
 
-    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: SOLO ACTORES EXACTOS DE LA IDEA PRINCIPAL (27 ACTORES FÍSICOS)
+    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: 39 ACTORES FÍSICOS ÚNICOS
     mapa_actor_primario = {
         "mapa_temario_pbr": ("brujula_temario", []),
         "arbol_taxonomico_pbr": ("arbol_taxonomico", []),
@@ -445,6 +510,18 @@ def construir_json_escena_modular_estricto(
         "etica_investigacion_pbr": ("etica_justicia", []),
         "cronograma_fases_pbr": ("cronograma_reloj", []),
         "resultados_conclusiones_pbr": ("resultados_trofeo_sintesis", []),
+        "tourbillon_precision_pbr": ("reloj_mecanismo_tourbillon", []),
+        "biolab_adn_pbr": ("celula_adn_biolab", []),
+        "red_neuronal_ia_pbr": ("red_neuronal_arquitectura", []),
+        "globo_economia_pbr": ("globo_economico_mercadeo", []),
+        "puente_ingenieria_pbr": ("puente_arquitectonico_estructura", []),
+        "prisma_optica_pbr": ("prisma_optico_espectro", []),
+        "teatro_comunicacion_pbr": ("teatro_dialogo_comunicacion", []),
+        "energia_renovable_pbr": ("ecosistema_energia_renovable", []),
+        "estrategia_ajedrez_pbr": ("tablero_estrategia_ajedrez", []),
+        "atomo_molecular_pbr": ("laboratorio_atomo_molecular", []),
+        "imprenta_editorial_pbr": ("prensa_imprenta_editorial", []),
+        "timon_innovacion_pbr": ("brujula_navegacion_innovacion", []),
     }
 
     estilos_coreo = [
@@ -455,6 +532,29 @@ def construir_json_escena_modular_estricto(
         "barrido_panoramico",
         "inclinacion_orbital"
     ]
+
+    # Selección de ADN de Originalidad (escenografía cinética + acabado de autor) con mutación forzada al actualizar
+    prev_adn = adn_previo if isinstance(adn_previo, dict) else {}
+    prev_esc = str(prev_adn.get("escenografia_cinetica") or "")
+    prev_acab = str(prev_adn.get("acabado_material") or "")
+    cnt_esc = {e: (escenografias_usadas or []).count(e) for e in ESCENOGRAFIAS_CINETICAS}
+    cnt_acab = {a: (acabados_usados or []).count(a) for a in ACABADOS_AUTOR}
+
+    esc_opts = [e for e in ESCENOGRAFIAS_CINETICAS if not (es_actualizacion and e == prev_esc)]
+    esc_opts.sort(key=lambda e: (cnt_esc.get(e, 0), (semilla_base + ESCENOGRAFIAS_CINETICAS.index(e) * 5) % 17))
+    escenografia_elegida = esc_opts[int(variante_index) % len(esc_opts)] if esc_opts else ESCENOGRAFIAS_CINETICAS[0]
+
+    acab_opts = [a for a in ACABADOS_AUTOR if not (es_actualizacion and a == prev_acab)]
+    acab_opts.sort(key=lambda a: (cnt_acab.get(a, 0), (semilla_base + ACABADOS_AUTOR.index(a) * 7) % 19))
+    acabado_elegido = acab_opts[int(variante_index) % len(acab_opts)] if acab_opts else ACABADOS_AUTOR[0]
+
+    adn_originalidad = {
+        "firma_unica": f"orig_{(semilla_base + int(variante_index) * 997) % 999999:06d}",
+        "escenografia_cinetica": escenografia_elegida,
+        "acabado_material": acabado_elegido,
+        "es_actualizacion": bool(es_actualizacion),
+        "semilla_creativa": int(semilla_base % 1000000)
+    }
 
     prim_tipo, aux_tipos = mapa_actor_primario.get(eid, ("prisma_sintesis", []))
     aux_tipos = list(aux_tipos)
@@ -468,12 +568,11 @@ def construir_json_escena_modular_estricto(
         ]
         for comp_tipo, comp_kws in reglas_comp:
             if comp_tipo != prim_tipo and any(k in t for k in comp_kws):
-                # Solo complementar si el actor principal no es ya un diorama panorámico completo
                 if prim_tipo in ("microscopio_optico", "microfono_ondas", "lupa_optica", "prisma_sintesis"):
                     aux_tipos.append(comp_tipo)
                     break
 
-    estilo_mov = estilos_coreo[(int(target_index) + int(variante_index)) % len(estilos_coreo)]
+    estilo_mov = estilos_coreo[(int(target_index) + int(variante_index) + (1 if es_actualizacion else 0)) % len(estilos_coreo)]
 
     coreografia_desde_cero = None
     if not es_portada:
@@ -486,19 +585,18 @@ def construir_json_escena_modular_estricto(
                 "pos": [0.0, -0.46, 0.0],
                 "rotY": 0.0,
                 "scale": 1.14,
-                "frecuencia": round(1.15 + (int(target_index) % 4) * 0.14, 2),
+                "frecuencia": round(1.12 + ((int(target_index) + int(variante_index)) % 5) * 0.13, 2),
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": round((semilla_base % 10) * 0.31, 2)
             })
         elif total_actores == 2:
-            # Distribución simétrica balanceada izquierda / derecha (cero solapamiento)
             actores_lista.append({
                 "rol": "principal",
                 "tipo": prim_tipo,
                 "pos": [-0.76, -0.46, 0.04],
                 "rotY": 0.22,
                 "scale": 0.78,
-                "frecuencia": round(1.15 + (int(target_index) % 4) * 0.14, 2),
+                "frecuencia": round(1.12 + ((int(target_index) + int(variante_index)) % 5) * 0.13, 2),
                 "amplitud": 0.04,
                 "fase": 0.0
             })
@@ -513,14 +611,13 @@ def construir_json_escena_modular_estricto(
                 "fase": 1.1
             })
         else:
-            # Triángulo de galería (3 actores bien separados)
             actores_lista.append({
                 "rol": "principal",
                 "tipo": prim_tipo,
                 "pos": [0.0, -0.46, -0.34],
                 "rotY": 0.0,
                 "scale": 0.76,
-                "frecuencia": round(1.15 + (int(target_index) % 4) * 0.14, 2),
+                "frecuencia": round(1.12 + ((int(target_index) + int(variante_index)) % 5) * 0.13, 2),
                 "amplitud": 0.04,
                 "fase": 0.0
             })
@@ -541,7 +638,7 @@ def construir_json_escena_modular_estricto(
         coreografia_desde_cero = {
             "base_tipo": btipo,
             "estilo_movimiento": estilo_mov,
-            "velocidad_global": round(0.74 + ((int(target_index) * 7 + int(variante_index) * 3) % 5) * 0.07, 2),
+            "velocidad_global": round(0.74 + ((int(target_index) * 7 + int(variante_index) * 3 + (semilla_base % 5)) % 5) * 0.07, 2),
             "actores_3d": actores_lista
         }
 
@@ -557,6 +654,7 @@ def construir_json_escena_modular_estricto(
         "particulas": "ninguna",
         "micro_movimiento_global": True,
         "coreografia_desde_cero": coreografia_desde_cero,
+        "adn_originalidad": adn_originalidad,
         "paleta_visual": list(paleta_colores or vis.get("coloresHex") or ["#38bdf8", "#10b981", "#f5b316"])[:3],
         "variante_index": int(variante_index)
     }

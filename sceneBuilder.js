@@ -221,15 +221,19 @@
             entryNodes.push(coverWrap);
         } else if (!config.es_portada && coreo0 && Array.isArray(coreo0.actores_3d) && coreo0.actores_3d.length > 0 && global.ModularActorLibrary) {
             diorama = new THREE.Group();
+            const origEng = global.ModularOriginalityEngine;
+            const palEfectiva = (origEng && typeof origEng.resolveArtisanPalette === 'function')
+                ? origEng.resolveArtisanPalette(config)
+                : config.paleta_visual;
             if (global.ModularUniqueBases && typeof global.ModularUniqueBases.buildUniqueBase === 'function') {
                 const baseWrap = new THREE.Group();
-                baseWrap.add(global.ModularUniqueBases.buildUniqueBase(THREE, tex, coreo0.base_tipo || config.base_tipo, config.paleta_visual));
+                baseWrap.add(global.ModularUniqueBases.buildUniqueBase(THREE, tex, coreo0.base_tipo || config.base_tipo, palEfectiva));
                 diorama.add(baseWrap);
                 entryNodes.push(baseWrap);
             }
             const balancedSpecs = normalizeMultiActorSpecs(coreo0.actores_3d);
             balancedSpecs.forEach((spec) => {
-                const built = global.ModularActorLibrary.createActor(THREE, tex, spec, config.paleta_visual);
+                const built = global.ModularActorLibrary.createActor(THREE, tex, spec, palEfectiva);
                 if (built && built.group) {
                     const actorWrap = new THREE.Group();
                     actorWrap.add(built.group);
@@ -243,13 +247,23 @@
                 const primSpec = balancedSpecs[0] || {};
                 const tiposAll = balancedSpecs.map((s) => s.tipo);
                 const propsGroup = global.ModularThemeDetailProps.buildThemeDetailProps(
-                    THREE, tex, primSpec.tipo, tiposAll, config.paleta_visual, registerUpdate, primSpec.frecuencia
+                    THREE, tex, primSpec.tipo, tiposAll, palEfectiva, registerUpdate, primSpec.frecuencia
                 );
                 if (propsGroup) {
                     const propsWrap = new THREE.Group();
                     propsWrap.add(propsGroup);
                     diorama.add(propsWrap);
                     entryNodes.push(propsWrap);
+                }
+            }
+            // Escenografía cinética de autor única por diapositiva (vitrina, giroscopio, puente aéreo, pistones, engranajes, obeliscos, etc.)
+            if (origEng && typeof origEng.buildKineticStaging === 'function') {
+                const stagingGroup = origEng.buildKineticStaging(THREE, tex, config, palEfectiva, registerUpdate);
+                if (stagingGroup) {
+                    const stageWrap = new THREE.Group();
+                    stageWrap.add(stagingGroup);
+                    diorama.add(stageWrap);
+                    entryNodes.push(stageWrap);
                 }
             }
         } else if (escenaUnicaId && escenaUnicaId !== 'estudio_clasico_portada' && global.ModularUniqueScenes && typeof global.ModularUniqueScenes.buildUniqueScene === 'function') {

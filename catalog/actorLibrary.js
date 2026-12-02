@@ -84,9 +84,12 @@
         const M = makePalette(THREE, tex, palColors, craft);
         const tipo = actorSpec.tipo || 'prisma_sintesis';
 
-        // Delegar a los 10 actores nuevos de catalog/actorExtensions.js si corresponde
+        // Delegar a los 10 actores nuevos de catalog/actorExtensions.js o a las 12 esculturas originales de catalog/bespokeIdeaSynthesizer.js
         if (global.ModularActorExtensions && typeof global.ModularActorExtensions.hasActor === 'function' && global.ModularActorExtensions.hasActor(tipo)) {
             return global.ModularActorExtensions.createExtendedActor(THREE, tex, actorSpec, M, craft, palColors);
+        }
+        if (global.ModularBespokeActors && typeof global.ModularBespokeActors.hasBespokeActor === 'function' && global.ModularBespokeActors.hasBespokeActor(tipo)) {
+            return global.ModularBespokeActors.createBespokeActor(THREE, tex, actorSpec, M, craft);
         }
 
         const g = new THREE.Group();
@@ -1242,6 +1245,7 @@
                 break;
             }
 
+            case 'prisma_sintesis':
             default: {
                 // ASTROLABIO DE SÍNTESIS CLÁSICO (fallback / síntesis general de alto detalle)
                 const pedPts = [new THREE.Vector2(0, 0), new THREE.Vector2(0.36, 0), new THREE.Vector2(0.20, 0.12), new THREE.Vector2(0.08, 0.34), new THREE.Vector2(0, 0.36)];

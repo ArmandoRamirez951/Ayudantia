@@ -2916,6 +2916,8 @@
                     targetIndex: targetIdx,
                     es_portada: esPortada,
                     esPortada,
+                    esActualizacion: Boolean(context && (context.esActualizacion || context.id)),
+                    semillaCreativa: Number((context && context.semillaCreativa) || Date.now()),
                     varianteIndex: offset
                 });
                 if (data && data.ok && data.coreografia) {

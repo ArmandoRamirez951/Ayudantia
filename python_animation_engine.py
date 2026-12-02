@@ -3992,22 +3992,35 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     combinacion["modulosIdeaPrincipal"] = modulos_idea
     java_precision = invocar_motor_precision_java(semantica, combinacion, target_index)
 
-    # Cargar escenas y bases ya usadas en otras diapositivas para anti-repetición estricta (0 repetidas)
+    # Cargar escenas, bases y ADN ya usados en otras diapositivas (y el ADN previo de esta misma si se está actualizando)
     escenas_usadas = set(payload.get("escenasUsadas") or [])
     bases_usadas = set(payload.get("basesUsadas") or [])
+    escenografias_usadas = []
+    acabados_usados = []
+    adn_previo_propio = None
+    escena_previa_propia = ""
     id_actual_req = str(payload.get("id") or "").strip()
-    if not escenas_usadas and os.path.exists(DIAPOSITIVAS_JSON_PATH):
+    es_actualizacion = bool(payload.get("esActualizacion")) or bool(id_actual_req)
+    semilla_creativa = int(payload.get("semillaCreativa") or 0)
+    if os.path.exists(DIAPOSITIVAS_JSON_PATH):
         try:
             with open(DIAPOSITIVAS_JSON_PATH, "r", encoding="utf-8") as f_db:
                 db_prev = json.load(f_db)
                 for it in db_prev.get("diapositivas", []):
-                    if id_actual_req and str(it.get("id") or "") == id_actual_req:
-                        continue
                     em_prev = (it.get("pythonCoreografia") or {}).get("escenaModularJson") or {}
+                    adn_it = em_prev.get("adn_originalidad") or {}
+                    if id_actual_req and str(it.get("id") or "") == id_actual_req:
+                        adn_previo_propio = adn_it or None
+                        escena_previa_propia = str(em_prev.get("escena_unica_id") or "")
+                        continue
                     if em_prev.get("escena_unica_id"):
                         escenas_usadas.add(em_prev["escena_unica_id"])
                     if em_prev.get("base_tipo"):
                         bases_usadas.add(em_prev["base_tipo"])
+                    if adn_it.get("escenografia_cinetica"):
+                        escenografias_usadas.append(adn_it["escenografia_cinetica"])
+                    if adn_it.get("acabado_material"):
+                        acabados_usados.append(adn_it["acabado_material"])
         except Exception:
             pass
 
@@ -4019,7 +4032,13 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
         target_index=target_index,
         paleta_colores=analisis_visual.get("coloresHex"),
         escenas_usadas=escenas_usadas,
-        bases_usadas=bases_usadas
+        bases_usadas=bases_usadas,
+        es_actualizacion=es_actualizacion,
+        semilla_creativa=semilla_creativa,
+        adn_previo=adn_previo_propio,
+        escena_previa_propia=escena_previa_propia,
+        escenografias_usadas=escenografias_usadas,
+        acabados_usados=acabados_usados
     )
 
     if es_portada:
