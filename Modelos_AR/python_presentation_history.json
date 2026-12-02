@@ -270,6 +270,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796248159372",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 14",
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_ciclo_metodo_cientifico",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_ciclo_metodo_cientifico|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -908,5 +923,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_ciclo_metodo_cientifico|solo_idea_principal",
     "timestamp": 1796248151
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositva 15",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositva 15",
+    "targetIndex": 37,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_mapa_temario_modular",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_mapa_temario_modular|solo_idea_principal",
+    "timestamp": 1796248217
   }
 ]

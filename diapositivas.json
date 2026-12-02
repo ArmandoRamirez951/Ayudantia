@@ -10986,6 +10986,300 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 1:49 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796248226050",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositva 15",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_98467\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_mapa_temario_modular|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__tourbillon_precision_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_1160\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__tourbillon_precision_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDbGFzaWZpY2FjacODwrNuIGRlIE9iamV0aXZvczogT2JqZXRpdm8gR2VuZXJhbCBPYmpldGl2b3MgRXNwZWPDg8KtZmljb3MgRXhwcmVzYSBlbCBwcm9ww4PCs3NpdG8gY2VudHJhbCBvIGdsb2JhbCBkZSBsYSBTb24gbG9zIHBhc29zIHBhcmNpYWxlcywgc2VjdWVuY2lhbGVzIG8iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJ0b3VyYmlsbG9uX3ByZWNpc2lvbl9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInRvdXJiaWxsb25fcHJlY2lzaW9uX3BiciIsICJhbmltYWNpb24iOiAiZW5ncmFuYWplX3NpbmNyb25vIiwgInZlbG9jaWRhZCI6IDAuOX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicmVsb2pfbWVjYW5pc21vX3RvdXJiaWxsb24iLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMzgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS41NX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTI0NDY1IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhcmNvc19mbHVqb19kYXRvcyIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9yb192ZW5lY2lhbm9fY2FvYmEiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDMyODIxNX0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Clasificación de Objetivos\"\r\n     [2] \"Objetivo General Objetivos Específicos\"\r\n     [3] \"Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\r\n     [4] \"investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo\"\r\n     [5] \"busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema\"\r\n     [6] \"a pregunta principal. Regla: La suma de los objetivos específicos debe\"\r\n     [7] \"Regla: Solo debe existir UN objetivo general por ser igual al logro del objetivo general.\"\r\n     [8] \"investigación.\"\r\n     [9] \"® 1 Identificar el nivel de satisfacción salarial.\"\r\n     [10] \"Ej: Determinar los foctores que influyen en la\"\r\n     [11] \"deserción laboral del área operativa de la m2. Evaluar el impacto del liderazgo de los\"\r\n     [12] \"empresa X durante 2025 cupervisores.\"\r\n     [13] \"= 3, Comparar la tasa de deserción por turno...\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Clasificación de Objetivos\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositva 15\")\r\n   • Área / Clasificación disciplinar: Administración Estratégica, Gestión y Desarrollo Organizacional\r\n   • Síntesis temática: La diapositiva aborda el tema \"Clasificación de Objetivos\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Clasificación de Objetivos Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Objetivos • Objetivo • General • Especificos • Expresa • Proposito\r\n   1. Clasificación de Objetivos\r\n   2. Objetivo General Objetivos Específicos\r\n   3. Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\r\n   4. investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo\r\n   5. busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema\r\n   6. a pregunta principal. Regla: La suma de los objetivos específicos debe\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\r\n   • Modelo 3D principal seleccionado: Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial (Objetivos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 24, Bordes FREAK: 11067)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Clasificación de Objetivos\"\r\n     [2] \"Objetivo General Objetivos Específicos\"\r\n     [3] \"Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\r\n     [4] \"investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo\"\r\n     [5] \"busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema\"\r\n     [6] \"a pregunta principal. Regla: La suma de los objetivos específicos debe\"\r\n     [7] \"Regla: Solo debe existir UN objetivo general por ser igual al logro del objetivo general.\"\r\n     [8] \"investigación.\"\r\n     [9] \"® 1 Identificar el nivel de satisfacción salarial.\"\r\n     [10] \"Ej: Determinar los foctores que influyen en la\"\r\n     [11] \"deserción laboral del área operativa de la m2. Evaluar el impacto del liderazgo de los\"\r\n     [12] \"empresa X durante 2025 cupervisores.\"\r\n     [13] \"= 3, Comparar la tasa de deserción por turno...\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Clasificación de Objetivos\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositva 15\")\r\n   • Área / Clasificación disciplinar: Administración Estratégica, Gestión y Desarrollo Organizacional\r\n   • Síntesis temática: La diapositiva aborda el tema \"Clasificación de Objetivos\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Clasificación de Objetivos Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Objetivos • Objetivo • General • Especificos • Expresa • Proposito\r\n   1. Clasificación de Objetivos\r\n   2. Objetivo General Objetivos Específicos\r\n   3. Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\r\n   4. investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo\r\n   5. busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema\r\n   6. a pregunta principal. Regla: La suma de los objetivos específicos debe\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\r\n   • Modelo 3D principal seleccionado: Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial (Objetivos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 24, Bordes FREAK: 11067)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "tourbillon_precision_pbr",
+          "base_tipo": "base_tornamesa_circular_cobre",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "tourbillon_precision_pbr",
+            "animacion": "engranaje_sincrono",
+            "velocidad": 0.9
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tornamesa_circular_cobre",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "reloj_mecanismo_tourbillon",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.38,
+                "amplitud": 0.04,
+                "fase": 1.55
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_124465",
+            "escenografia_cinetica": "arcos_flujo_datos",
+            "acabado_material": "oro_veneciano_caoba",
+            "es_actualizacion": false,
+            "semilla_creativa": 328215
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.8,
+            0.919,
+            1.08,
+            1.216
+          ],
+          "barCenterY": [
+            -0.12,
+            -0.061,
+            0.02,
+            0.088
+          ],
+          "trendAngleDeg": 16.132,
+          "trendLength": 1.739,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1160,
+          "sweepDurMs": 1705,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 17,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "3.291 5.400 4.500",
+            "rimPos": "-3.118 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o",
+        "targetIndex": 37,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"Clasificación de Objetivos\"\n[2] \"Objetivo General Objetivos Específicos\"\n[3] \"Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\n[4] \"investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo\"\n[5] \"busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema\"\n[6] \"a pregunta principal. Regla: La suma de los objetivos específicos debe\"\n[7] \"Regla: Solo debe existir UN objetivo general por ser igual al logro del objetivo general.\"\n[8] \"investigación.\"\n[9] \"® 1 Identificar el nivel de satisfacción salarial.\"\n[10] \"Ej: Determinar los foctores que influyen en la\"\n[11] \"deserción laboral del área operativa de la m2. Evaluar el impacto del liderazgo de los\"\n[12] \"empresa X durante 2025 cupervisores.\"\n[13] \"= 3, Comparar la tasa de deserción por turno...\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Clasificación de Objetivos\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositva 15\")\n• Área / Clasificación disciplinar: Administración Estratégica, Gestión y Desarrollo Organizacional\n• Síntesis temática: La diapositiva aborda el tema \"Clasificación de Objetivos\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Clasificación de Objetivos Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Objetivos • Objetivo • General • Especificos • Expresa • Proposito\n1. Clasificación de Objetivos\n2. Objetivo General Objetivos Específicos\n3. Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\n4. investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo\n5. busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema\n6. a pregunta principal. Regla: La suma de los objetivos específicos debe\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"\n• Modelo 3D principal seleccionado: Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial (Objetivos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 24, Bordes FREAK: 11067)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Azul Corporativo (1%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Clasificación de Objetivos\", [2] \"Objetivo General Objetivos Específicos\", [8] \"investigación.\", 1. Clasificación de Objetivos. Desarrolla 21 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [6] \"a pregunta principal. Regla: La suma de los objetivos específicos debe\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"",
+          "Explicaci�n central: [4] \"investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo\"",
+          "Explicaci�n central: [5] \"busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema\"",
+          "Explicaci�n central: [9] \"® 1 Identificar el nivel de satisfacción salarial.\"",
+          "Explicaci�n central: [11] \"deserción laboral del área operativa de la m2. Evaluar el impacto del liderazgo de los\"",
+          "Explicaci�n central: [12] \"empresa X durante 2025 cupervisores.\"",
+          "Explicaci�n central: [13] \"= 3, Comparar la tasa de deserción por turno...\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 3. Expresa el propósito central o global de la Son los pasos parciales, secuenciales o",
+          "Explicaci�n central: 4. investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo",
+          "Explicaci�n central: 5. busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[6] \"a pregunta principal. Regla: La suma de los objetivos específicos debe\"",
+          "[7] \"Regla: Solo debe existir UN objetivo general por ser igual al logro del objetivo general.\"",
+          "[10] \"Ej: Determinar los foctores que influyen en la\"",
+          "• Título / Tema central detectado: \"Clasificación de Objetivos\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositva 15\")",
+          "• Área / Clasificación disciplinar: Administración Estratégica, Gestión y Desarrollo Organizacional",
+          "• Síntesis temática: La diapositiva aborda el tema \"Clasificación de Objetivos\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Clasificación de Objetivos Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o",
+          "• Conceptos nucleares identificados en el texto: Objetivos • Objetivo • General • Especificos • Expresa • Proposito",
+          "6. a pregunta principal. Regla: La suma de los objetivos específicos debe",
+          "• Base única de generación: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"",
+          "• Modelo 3D principal seleccionado: Tren de Engranajes Sincronizados 3D, Bloques de Ensamblaje y Flujo Secuencial (Objetivos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 24, Bordes FREAK: 11067)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Azul Corporativo (1%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Clasificación de Objetivos\"",
+          "Secci�n / Eje tem�tico: [2] \"Objetivo General Objetivos Específicos\"",
+          "Secci�n / Eje tem�tico: [8] \"investigación.\"",
+          "Secci�n / Eje tem�tico: 1. Clasificación de Objetivos",
+          "Secci�n / Eje tem�tico: 2. Objetivo General Objetivos Específicos"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[6] \"a pregunta principal. Regla: La suma de los objetivos específicos debe\"",
+          "[7] \"Regla: Solo debe existir UN objetivo general por ser igual al logro del objetivo general.\"",
+          "[10] \"Ej: Determinar los foctores que influyen en la\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Expresa el propósito central o global de la Son los pasos parciales, secuenciales o\"",
+          "Explicaci�n central: [4] \"investigación. Resume el resultado final que se dimensiones necesarias para alcanzar el objetivo\"",
+          "Explicaci�n central: [5] \"busca alcanzar en relación directa con el ttulo y general. Desglosan la complejidad del problema\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Clasificaci",
+          "Objetivos",
+          "Objetivo",
+          "General"
+        ],
+        "cifrasDetectadas": [
+          "47%",
+          "61%",
+          "80%",
+          "96%"
+        ],
+        "valoresNumericos": [
+          47,
+          61,
+          80,
+          96
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o",
+          "heroObject": {
+            "id": "tecnologia__tourbillon_precision_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: tourbillon_precision_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada L�gica Deductiva (General a Particular)",
+              "palabrasClave": [
+                "general",
+                "secuencial",
+                "pasos"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Clasificación de Objetivos: Objetivo General Objetivos Específicos Expresa el propósito central o global de la Son los pasos parciales, secuenciales o",
+            "sustantivosClave": [
+              "Clasificaci",
+              "Objetivos",
+              "Objetivo",
+              "General"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "pasos"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: tourbillon_precision_pbr)",
+        "elementoVisualId": "tecnologia__tourbillon_precision_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: tourbillon_precision_pbr)",
+        "secundariosIds": [
+          "mod_flujo_deductivo_inductivo",
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cascada L�gica Deductiva (General a Particular), Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cu�ntico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_mapa_temario_modular|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_1160\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__tourbillon_precision_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDbGFzaWZpY2FjacODwrNuIGRlIE9iamV0aXZvczogT2JqZXRpdm8gR2VuZXJhbCBPYmpldGl2b3MgRXNwZWPDg8KtZmljb3MgRXhwcmVzYSBlbCBwcm9ww4PCs3NpdG8gY2VudHJhbCBvIGdsb2JhbCBkZSBsYSBTb24gbG9zIHBhc29zIHBhcmNpYWxlcywgc2VjdWVuY2lhbGVzIG8iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJ0b3VyYmlsbG9uX3ByZWNpc2lvbl9wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInRvdXJiaWxsb25fcHJlY2lzaW9uX3BiciIsICJhbmltYWNpb24iOiAiZW5ncmFuYWplX3NpbmNyb25vIiwgInZlbG9jaWRhZCI6IDAuOX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicmVsb2pfbWVjYW5pc21vX3RvdXJiaWxsb24iLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMzgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS41NX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTI0NDY1IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhcmNvc19mbHVqb19kYXRvcyIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9yb192ZW5lY2lhbm9fY2FvYmEiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDMyODIxNX0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositva_15.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositva_15.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:50 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:50 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
