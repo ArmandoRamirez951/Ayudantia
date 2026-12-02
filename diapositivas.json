@@ -8400,6 +8400,296 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:25 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796243345583",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 6",
+      "codigoAnimacion": "<a-entity id=\"arq_0_lab_13293\" data-anim-signature=\"arq_0_lab|metricas_datos|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal\" data-choreography=\"metricas_datos\" data-visual-element=\"laboratorio__atomo_molecular_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_9508\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__atomo_molecular_pbr\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjEuMiBFbGVjY2nDg8KzbiBkZWwgVGVtYTogRGVsaW1pdGFuZG8gZWwgVGVycmVubyBkZSBFc3R1ZGlvIEVsIHRlbWEgZXMgZWwgYXN1bnRvLCBtYXRlcmlhIDAgw4PCoXJlYSBkaXNjaXBsaW5hciBzb2JyZSBlbCIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJhdG9tb19tb2xlY3VsYXJfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BlZGVzdGFsX21hcm1vbF9ldGljYSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiYXRvbW9fbW9sZWN1bGFyX3BiciIsICJhbmltYWNpb24iOiAiZWJ1bGxpY2lvbl9yZWFjdGl2YSIsICJ2ZWxvY2lkYWQiOiAwLjkyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9tYXJtb2xfZXRpY2EiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFycmlkb19wYW5vcmFtaWNvIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJsYWJvcmF0b3Jpb19hdG9tb19tb2xlY3VsYXIiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuNTEsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMjQzOTU0IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwdWVudGVfY2luZXRpY28iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA0NDc3MDl9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzA5MDkyNCIsICIjMTkxYzU4IiwgIiMyODI4OWEiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"2.1.2 Elección del Tema\"\r\n     [2] \"Delimitando el Terreno de Estudio\"\r\n     [3] \"El tema es el asunto, materia 0 área disciplinar sobre el\"\r\n     [4] \"cual se va a investigar. Es la cristalización inicial de la\"\r\n     [5] \"idea. N\"\r\n     [6] \"La Necesidad de Conocer los Antecedentes: |\"\r\n     [7] \"= Evitar duplicidad: No investigar sobre algún tema que ó\"\r\n     [8] \"ya se haya estudiado muy a fondo (a menos que se\"\r\n     [9] \"= Estructurar formalmente aides Esbozar con mayor |\"\r\n     [10] \"claridad lo que se desea hacer\"\r\n     [11] \"= Seleccionar la perspectiva: Decicir la disciplina desde\"\r\n     [12] \"la cual se abordará la idea (ej. psicológica, sociológica,\"\r\n     [13] \"administrativa).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.1.2 Elección del Tema\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 6\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.1.2 Elección del Tema\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1.2 Elección del Tema Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Eleccion • Delimitando • Terreno • Estudio • Asunto • Materia\r\n   1. 2.1.2 Elección del Tema\r\n   2. Delimitando el Terreno de Estudio\r\n   3. El tema es el asunto, materia 0 área disciplinar sobre el\r\n   4. cual se va a investigar. Es la cristalización inicial de la\r\n   5. idea. N\r\n   6. La Necesidad de Conocer los Antecedentes: |\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Eleccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 89, Bordes FREAK: 13703)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (68%), Blanco / Gris Muy Claro (16%), Azul Marino Institucional (5%), Gris Plata (4%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"2.1.2 Elección del Tema\"\r\n     [2] \"Delimitando el Terreno de Estudio\"\r\n     [3] \"El tema es el asunto, materia 0 área disciplinar sobre el\"\r\n     [4] \"cual se va a investigar. Es la cristalización inicial de la\"\r\n     [5] \"idea. N\"\r\n     [6] \"La Necesidad de Conocer los Antecedentes: |\"\r\n     [7] \"= Evitar duplicidad: No investigar sobre algún tema que ó\"\r\n     [8] \"ya se haya estudiado muy a fondo (a menos que se\"\r\n     [9] \"= Estructurar formalmente aides Esbozar con mayor |\"\r\n     [10] \"claridad lo que se desea hacer\"\r\n     [11] \"= Seleccionar la perspectiva: Decicir la disciplina desde\"\r\n     [12] \"la cual se abordará la idea (ej. psicológica, sociológica,\"\r\n     [13] \"administrativa).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"2.1.2 Elección del Tema\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 6\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"2.1.2 Elección del Tema\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1.2 Elección del Tema Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Eleccion • Delimitando • Terreno • Estudio • Asunto • Materia\r\n   1. 2.1.2 Elección del Tema\r\n   2. Delimitando el Terreno de Estudio\r\n   3. El tema es el asunto, materia 0 área disciplinar sobre el\r\n   4. cual se va a investigar. Es la cristalización inicial de la\r\n   5. idea. N\r\n   6. La Necesidad de Conocer los Antecedentes: |\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Eleccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 89, Bordes FREAK: 13703)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (68%), Blanco / Gris Muy Claro (16%), Azul Marino Institucional (5%), Gris Plata (4%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "atomo_molecular_pbr",
+          "base_tipo": "base_pedestal_marmol_etica",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "atomo_molecular_pbr",
+            "animacion": "ebullicion_reactiva",
+            "velocidad": 0.92
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_pedestal_marmol_etica",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "laboratorio_atomo_molecular",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.51,
+                "amplitud": 0.04,
+                "fase": 2.79
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_243954",
+            "escenografia_cinetica": "puente_cinetico",
+            "acabado_material": "cobre_industrial_acero",
+            "es_actualizacion": false,
+            "semilla_creativa": 447709
+          },
+          "paleta_visual": [
+            "#090924",
+            "#191c58",
+            "#28289a"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.604,
+            1.063,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.218,
+            0.012,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 988,
+          "sweepDurMs": 1766,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 18.1,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "3.355 5.400 4.360",
+            "rimPos": "-3.179 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el",
+        "targetIndex": 28,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"2.1.2 Elección del Tema\"\n[2] \"Delimitando el Terreno de Estudio\"\n[3] \"El tema es el asunto, materia 0 área disciplinar sobre el\"\n[4] \"cual se va a investigar. Es la cristalización inicial de la\"\n[5] \"idea. N\"\n[6] \"La Necesidad de Conocer los Antecedentes: |\"\n[7] \"= Evitar duplicidad: No investigar sobre algún tema que ó\"\n[8] \"ya se haya estudiado muy a fondo (a menos que se\"\n[9] \"= Estructurar formalmente aides Esbozar con mayor |\"\n[10] \"claridad lo que se desea hacer\"\n[11] \"= Seleccionar la perspectiva: Decicir la disciplina desde\"\n[12] \"la cual se abordará la idea (ej. psicológica, sociológica,\"\n[13] \"administrativa).\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"2.1.2 Elección del Tema\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 6\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"2.1.2 Elección del Tema\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1.2 Elección del Tema Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Eleccion • Delimitando • Terreno • Estudio • Asunto • Materia\n1. 2.1.2 Elección del Tema\n2. Delimitando el Terreno de Estudio\n3. El tema es el asunto, materia 0 área disciplinar sobre el\n4. cual se va a investigar. Es la cristalización inicial de la\n5. idea. N\n6. La Necesidad de Conocer los Antecedentes: |\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Eleccion)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 89, Bordes FREAK: 13703)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (68%), Blanco / Gris Muy Claro (16%), Azul Marino Institucional (5%), Gris Plata (4%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"2.1.2 Elección del Tema\", [5] \"idea. N\", [13] \"administrativa).\", 1. 2.1.2 Elección del Tema. Desarrolla 21 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [6] \"La Necesidad de Conocer los Antecedentes: |\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Delimitando el Terreno de Estudio\"",
+          "Explicaci�n central: [3] \"El tema es el asunto, materia 0 área disciplinar sobre el\"",
+          "Explicaci�n central: [4] \"cual se va a investigar. Es la cristalización inicial de la\"",
+          "Explicaci�n central: [8] \"ya se haya estudiado muy a fondo (a menos que se\"",
+          "Explicaci�n central: [9] \"= Estructurar formalmente aides Esbozar con mayor |\"",
+          "Explicaci�n central: [10] \"claridad lo que se desea hacer\"",
+          "Explicaci�n central: [12] \"la cual se abordará la idea (ej. psicológica, sociológica,\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 2. Delimitando el Terreno de Estudio",
+          "Explicaci�n central: 3. El tema es el asunto, materia 0 área disciplinar sobre el",
+          "Explicaci�n central: 4. cual se va a investigar. Es la cristalización inicial de la",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[6] \"La Necesidad de Conocer los Antecedentes: |\"",
+          "[7] \"= Evitar duplicidad: No investigar sobre algún tema que ó\"",
+          "[11] \"= Seleccionar la perspectiva: Decicir la disciplina desde\"",
+          "• Título / Tema central detectado: \"2.1.2 Elección del Tema\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 6\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"2.1.2 Elección del Tema\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: 2.1.2 Elección del Tema Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el",
+          "• Conceptos nucleares identificados en el texto: Eleccion • Delimitando • Terreno • Estudio • Asunto • Materia",
+          "6. La Necesidad de Conocer los Antecedentes: |",
+          "• Base única de generación: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Eleccion)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 89, Bordes FREAK: 13703)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (68%), Blanco / Gris Muy Claro (16%), Azul Marino Institucional (5%), Gris Plata (4%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"2.1.2 Elección del Tema\"",
+          "Secci�n / Eje tem�tico: [5] \"idea. N\"",
+          "Secci�n / Eje tem�tico: [13] \"administrativa).\"",
+          "Secci�n / Eje tem�tico: 1. 2.1.2 Elección del Tema",
+          "Secci�n / Eje tem�tico: 5. idea. N"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[6] \"La Necesidad de Conocer los Antecedentes: |\"",
+          "[7] \"= Evitar duplicidad: No investigar sobre algún tema que ó\"",
+          "[11] \"= Seleccionar la perspectiva: Decicir la disciplina desde\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Delimitando el Terreno de Estudio\"",
+          "Explicaci�n central: [3] \"El tema es el asunto, materia 0 área disciplinar sobre el\"",
+          "Explicaci�n central: [4] \"cual se va a investigar. Es la cristalización inicial de la\""
+        ],
+        "categoriaTematica": "finanzas_metricas",
+        "etiquetaTema": "Finanzas, M�tricas y Estad�stica",
+        "modoCoreografia": "metricas_datos",
+        "etiquetaCoreografia": "Gr�fica de Barras 3D en Crecimiento y Flecha de Tendencia",
+        "conceptosClave": [
+          "Elecci",
+          "Tema",
+          "Delimitando",
+          "Terreno"
+        ],
+        "cifrasDetectadas": [
+          "2.1",
+          "0",
+          "78%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          24,
+          78,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el",
+          "heroObject": {
+            "id": "laboratorio__atomo_molecular_pbr",
+            "nombre": "Escena Modular PBR (laboratorio: atomo_molecular_pbr)",
+            "categoriaId": "finanzas_metricas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": [
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medici�n",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "2.1.2 Elección del Tema: Delimitando el Terreno de Estudio El tema es el asunto, materia 0 área disciplinar sobre el",
+            "sustantivosClave": [
+              "Elecci",
+              "Tema",
+              "Delimitando",
+              "Terreno"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "finanzas_metricas"
+            ],
+            "metaforaVisual": "Gr�fica Cuantitativa 3D"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_0_lab",
+        "arquetipoIndice": 0,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: atomo_molecular_pbr)",
+        "elementoVisualId": "laboratorio__atomo_molecular_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: atomo_molecular_pbr)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_carpeta_muestreo_datos",
+          "mod_calibrador_medicion"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Te�rico, Portapapeles de Muestreo y Registro de Datos, Calibrador Cuantitativo y Barras de Medici�n)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cu�ntico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_0_lab|metricas_datos|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_9508\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__atomo_molecular_pbr\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIyLjEuMiBFbGVjY2nDg8KzbiBkZWwgVGVtYTogRGVsaW1pdGFuZG8gZWwgVGVycmVubyBkZSBFc3R1ZGlvIEVsIHRlbWEgZXMgZWwgYXN1bnRvLCBtYXRlcmlhIDAgw4PCoXJlYSBkaXNjaXBsaW5hciBzb2JyZSBlbCIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJhdG9tb19tb2xlY3VsYXJfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BlZGVzdGFsX21hcm1vbF9ldGljYSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiYXRvbW9fbW9sZWN1bGFyX3BiciIsICJhbmltYWNpb24iOiAiZWJ1bGxpY2lvbl9yZWFjdGl2YSIsICJ2ZWxvY2lkYWQiOiAwLjkyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9tYXJtb2xfZXRpY2EiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFycmlkb19wYW5vcmFtaWNvIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJsYWJvcmF0b3Jpb19hdG9tb19tb2xlY3VsYXIiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuNTEsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMjQzOTU0IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwdWVudGVfY2luZXRpY28iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA0NDc3MDl9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzA5MDkyNCIsICIjMTkxYzU4IiwgIiMyODI4OWEiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_6_1796243345309.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_6.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:29 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:29 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

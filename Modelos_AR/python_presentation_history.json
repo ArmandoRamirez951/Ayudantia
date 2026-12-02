@@ -135,6 +135,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796243118578",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 5",
+    "arquetipoId": "arq_1_cyber",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_tren_engranajes_industriales",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_1_cyber|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_tren_engranajes_industriales|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -629,5 +644,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_1_cyber|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_tren_engranajes_industriales|solo_idea_principal",
     "timestamp": 1796243110
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 6",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 6",
+    "targetIndex": 28,
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "metricas_datos",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_grafica_barras_tendencia",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_0_lab|metricas_datos|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
+    "timestamp": 1796243338
   }
 ]
