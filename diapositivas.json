@@ -14987,6 +14987,275 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 2:33 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796250858205",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 3",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_76362\" data-anim-signature=\"arq_5_espiral|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeOutBack|pal_cian_esmeralda|hero_tren_engranajes_industriales|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"tecnologia__red_neuronal_ia_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_5342\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__red_neuronal_ia_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDb21wb3NpY2nDs24gdmlzdWFsIGRlIGFsdG8gY29udHJhc3RlIHTDqWNuaWNvIGNvbiBlc3RydWN0dXJhIGFuYWzDrXRpY2EsIGVuZ3JhbmFqZXMgeSBwcmVjaXNpw7NuIGRpZ2l0YWwuIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicmVkX25ldXJvbmFsX2lhX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9wdWVudGVfaW5kdXN0cmlhbF9yaWVsZXMiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInJlZF9uZXVyb25hbF9pYV9wYnIiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkIjogMC45NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcHVlbnRlX2luZHVzdHJpYWxfcmllbGVzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC45NSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicmVkX25ldXJvbmFsX2FycXVpdGVjdHVyYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4xNjUsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS4zOCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjg2fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ183NTQ0OTgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm11c2VvX3ZpdHJpbmFfYWJpZXJ0YSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm1hcmZpbF9sYXRvbl9pbXBlcmlhbCIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9sZWFqZV9vcmdhbmljbyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDk1ODI0Nn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzYzOGFkIiwgIiMwNDE2NzUiLCAiIzFkMWQ3NCJdLCAidmFyaWFudGVfaW5kZXgiOiAwfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 3\" (Unidad III_ Marco Teórico)\r\n   • Conceptos detectados: Composicion, Visual, Alto, Contraste\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 3\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 3\")\r\n   • Área / Clasificación disciplinar: Ingeniería, Manufactura y Operación Industrial\r\n   • Síntesis temática: Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Composicion • Visual • Alto • Contraste\r\n   1. Análisis visual puro (sin OCR): estilo diagrama_estructurado\r\n   2. Iluminación detectada: fria\r\n   3. Paleta cromática visual: #3638ad, #041675, #1d1d74\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"\r\n   • Modelo 3D principal seleccionado: Sistema Mecánico de 3 Engranajes Dentados y Banda (hero_tren_engranajes_industriales)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (91%), Azul Marino Institucional (5%), Verde Neón / Menta (2%), Azul Celeste / Cian (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 3\" (Unidad III_ Marco Teórico)\r\n   • Conceptos detectados: Composicion, Visual, Alto, Contraste\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 3\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 3\")\r\n   • Área / Clasificación disciplinar: Ingeniería, Manufactura y Operación Industrial\r\n   • Síntesis temática: Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Composicion • Visual • Alto • Contraste\r\n   1. Análisis visual puro (sin OCR): estilo diagrama_estructurado\r\n   2. Iluminación detectada: fria\r\n   3. Paleta cromática visual: #3638ad, #041675, #1d1d74\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"\r\n   • Modelo 3D principal seleccionado: Sistema Mecánico de 3 Engranajes Dentados y Banda (hero_tren_engranajes_industriales)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (91%), Azul Marino Institucional (5%), Verde Neón / Menta (2%), Azul Celeste / Cian (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "red_neuronal_ia_pbr",
+          "base_tipo": "base_puente_industrial_rieles",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "red_neuronal_ia_pbr",
+            "animacion": "rotacion_orbital",
+            "velocidad": 0.95
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_puente_industrial_rieles",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "red_neuronal_arquitectura",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.165,
+                "scale": 1.14,
+                "frecuencia": 1.38,
+                "amplitud": 0.04,
+                "fase": 1.86
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_754498",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": -0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 958246
+          },
+          "paleta_visual": [
+            "#3638ad",
+            "#041675",
+            "#1d1d74"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.893,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.074,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 15.191,
+          "trendLength": 1.732,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1142,
+          "sweepDurMs": 1840,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.640 5.400 5.509",
+            "rimPos": "-2.501 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.",
+        "targetIndex": 51,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"",
+        "textoExtraidoOCR": "\"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"\nTítulo y contexto identificados: \"diapositiva 3\" (Unidad III_ Marco Teórico)\nConceptos detectados: Composicion, Visual, Alto, Contraste\n\"diapositiva 3\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 3\")\nIngeniería, Manufactura y Operación Industrial\nComposición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\nConceptos nucleares identificados en el texto: Composicion • Visual • Alto • Contraste\n1. Análisis visual puro (sin OCR): estilo diagrama_estructurado\n2. Iluminación detectada: fria\n3. Paleta cromática visual: #3638ad, #041675, #1d1d74\nBase única de generación: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"\nModelo 3D principal seleccionado: Sistema Mecánico de 3 Engranajes Dentados y Banda (hero_tren_engranajes_industriales)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\" Organiza su contenido en torno a: \"diapositiva 3\", Ingeniería, Manufactura y Operación Industrial. Desarrolla 11 puntos temáticos/definiciones clave (Título y contexto identificados: \"diapositiva 3\" (Unidad III_ Marco Teórico); Conceptos detectados: Composicion, Visual, Alto, Contraste; \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 3\")).",
+        "informacionQueProporciona": [
+          "Explicación central: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"",
+          "Explicación central: Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.",
+          "Título y contexto identificados: \"diapositiva 3\" (Unidad III_ Marco Teórico)",
+          "Conceptos detectados: Composicion, Visual, Alto, Contraste",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 3\")",
+          "Conceptos nucleares identificados en el texto: Composicion • Visual • Alto • Contraste",
+          "1. Análisis visual puro (sin OCR): estilo diagrama_estructurado",
+          "2. Iluminación detectada: fria",
+          "3. Paleta cromática visual: #3638ad, #041675, #1d1d74",
+          "Base única de generación: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"",
+          "Modelo 3D principal seleccionado: Sistema Mecánico de 3 Engranajes Dentados y Banda (hero_tren_engranajes_industriales)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: Ingeniería, Manufactura y Operación Industrial"
+        ],
+        "subtemasDetectados": [
+          "Título y contexto identificados: \"diapositiva 3\" (Unidad III_ Marco Teórico)",
+          "Conceptos detectados: Composicion, Visual, Alto, Contraste",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 3\")",
+          "Conceptos nucleares identificados en el texto: Composicion • Visual • Alto • Contraste",
+          "1. Análisis visual puro (sin OCR): estilo diagrama_estructurado"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: \"Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.\"",
+          "Explicación central: Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.",
+          "Título y contexto identificados: \"diapositiva 3\" (Unidad III_ Marco Teórico)",
+          "Conceptos detectados: Composicion, Visual, Alto, Contraste",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 3\")"
+        ],
+        "categoriaTematica": "ingenieria_procesos",
+        "etiquetaTema": "Ingeniería, Manufactura y Operación Industrial",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Engranajes Dentados Sincronizados 3D",
+        "conceptosClave": [
+          "Composicion",
+          "Visual",
+          "Alto",
+          "Contraste"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "58%",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          44,
+          58,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.",
+          "heroObject": {
+            "id": "tecnologia__red_neuronal_ia_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+            "categoriaId": "ingenieria_procesos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_puente_integracion_mixta",
+              "nombre": "Puente Articulado de Integración y Contraste",
+              "palabrasClave": [
+                "contraste"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Composición visual de alto contraste técnico con estructura analítica, engranajes y precisión digital.",
+            "sustantivosClave": [
+              "Composicion",
+              "Visual",
+              "Alto",
+              "Contraste"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura",
+              "engranaje"
+            ],
+            "metaforaVisual": "Mecanismo de Engranajes Sincronizados"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+        "elementoVisualId": "tecnologia__red_neuronal_ia_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+        "secundariosIds": [
+          "mod_indice_temario_escalonado",
+          "mod_puente_integracion_mixta",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Índice Modular de Temario y Bases Epistemológicas, Puente Articulado de Integración y Contraste, Brújula Señalizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_5_espiral|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeOutBack|pal_cian_esmeralda|hero_tren_engranajes_industriales|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_5342\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__red_neuronal_ia_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDb21wb3NpY2nDs24gdmlzdWFsIGRlIGFsdG8gY29udHJhc3RlIHTDqWNuaWNvIGNvbiBlc3RydWN0dXJhIGFuYWzDrXRpY2EsIGVuZ3JhbmFqZXMgeSBwcmVjaXNpw7NuIGRpZ2l0YWwuIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAicmVkX25ldXJvbmFsX2lhX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9wdWVudGVfaW5kdXN0cmlhbF9yaWVsZXMiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInJlZF9uZXVyb25hbF9pYV9wYnIiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkIjogMC45NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcHVlbnRlX2luZHVzdHJpYWxfcmllbGVzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC45NSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicmVkX25ldXJvbmFsX2FycXVpdGVjdHVyYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4xNjUsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS4zOCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjg2fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ183NTQ0OTgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm11c2VvX3ZpdHJpbmFfYWJpZXJ0YSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm1hcmZpbF9sYXRvbl9pbXBlcmlhbCIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9sZWFqZV9vcmdhbmljbyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDk1ODI0Nn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzYzOGFkIiwgIiMwNDE2NzUiLCAiIzFkMWQ3NCJdLCAidmFyaWFudGVfaW5kZXgiOiAwfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_3_1796250858047.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_3.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 2:34 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 2:34 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
