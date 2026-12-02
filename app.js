@@ -319,7 +319,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 sceneEl.setAttribute(
                     'mindar-image',
-                    `imageTargetSrc: ${targetSrcUrl}; autoStart: false; uiScanning: no; uiLoading: no;`
+                    `imageTargetSrc: ${targetSrcUrl}; autoStart: false; uiScanning: no; uiLoading: no; warmupTolerance: 2; missTolerance: 8;`
                 );
 
                 if (mindarSystem) {
@@ -511,9 +511,8 @@ document.addEventListener("DOMContentLoaded", () => {
             const frameCenterX = rect.left + rect.width * 0.5;
             const frameCenterY = rect.top + rect.height * 0.5;
 
-            // Condición A: El centro de la diapositiva debe estar bien alineado con el centro del recuadro guía
-            // Usamos histéresis: estricto para activar (24%), y ligeramente más tolerante (30%) cuando ya está activa para evitar parpadeos por pulso de la mano
-            const factorCentro = animacionMostradaEnCuadro ? 0.30 : 0.24;
+            // Condición A: El centro de la diapositiva dentro de la zona útil del recuadro guía (tolerante y fluida)
+            const factorCentro = animacionMostradaEnCuadro ? 0.56 : 0.46;
             const desvX = Math.abs(centro.x - frameCenterX);
             const desvY = Math.abs(centro.y - frameCenterY);
             const maxDesvX = rect.width * factorCentro;
@@ -522,19 +521,19 @@ document.addEventListener("DOMContentLoaded", () => {
             if (desvX > maxDesvX || desvY > maxDesvY) {
                 return {
                     enfocado: false,
-                    motivo: '🎯 Centra bien la diapositiva dentro del recuadro'
+                    motivo: '🎯 Centra la diapositiva dentro del recuadro'
                 };
             }
 
-            // Condición B: La diapositiva debe tener un tamaño en pantalla cercano al del recuadro guía
-            const minAncho = rect.width * (animacionMostradaEnCuadro ? 0.42 : 0.48);
-            const maxAncho = rect.width * (animacionMostradaEnCuadro ? 1.42 : 1.32);
-            const minAlto = rect.height * (animacionMostradaEnCuadro ? 0.28 : 0.34);
+            // Condición B: Rango amplio de distancia (funciona tanto en pantalla cercana como proyector lejano)
+            const minAncho = rect.width * (animacionMostradaEnCuadro ? 0.18 : 0.24);
+            const maxAncho = rect.width * (animacionMostradaEnCuadro ? 2.20 : 1.95);
+            const minAlto = rect.height * (animacionMostradaEnCuadro ? 0.12 : 0.16);
 
             if (anchoDiapoPx < minAncho || altoDiapoPx < minAlto) {
                 return {
                     enfocado: false,
-                    motivo: '🔍 Acerca la cámara o usa el Zoom para llenar el recuadro'
+                    motivo: '🔍 Acerca un poco la cámara o usa el Zoom'
                 };
             }
 
@@ -545,18 +544,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 };
             }
 
-            // Condición C: Orientación frontal (evitar que salga si la cámara mira la diapositiva muy de lado)
+            // Condición C: Orientación tolerante (permite inclinaciones naturales al sostener el celular)
             const nx = elms[8];
             const ny = elms[9];
             const nz = elms[10];
             const normLen = Math.hypot(nx, ny, nz);
             if (normLen > 0.0001) {
                 const cosFrontal = Math.abs(nz) / normLen;
-                const minCos = animacionMostradaEnCuadro ? 0.50 : 0.58;
+                const minCos = animacionMostradaEnCuadro ? 0.20 : 0.28;
                 if (cosFrontal < minCos) {
                     return {
                         enfocado: false,
-                        motivo: '📐 Enfoca la diapositiva más de frente'
+                        motivo: '📐 Enfoca la diapositiva un poco más de frente'
                     };
                 }
             }
