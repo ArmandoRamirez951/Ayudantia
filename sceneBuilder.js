@@ -141,11 +141,25 @@
         // 1. Iluminación PBR realista según JSON (calida | fria | neutra)
         addStudioLighting(THREE, root, config.iluminacion || 'calida');
 
-        // 2. Instanciar escena única irrepetible (con su propia base única) o catálogo por tema / fallback 'generico'
+        // 2. Construir escena DESDE CERO a partir de coreografia_desde_cero (actores PBR + base única + coreografía propia)
         const tema = String(config.tema_catalogo || 'generico').trim();
+        const coreo0 = config.coreografia_desde_cero;
         const escenaUnicaId = String(config.escena_unica_id || '').trim();
         let diorama;
-        if (escenaUnicaId && escenaUnicaId !== 'estudio_clasico_portada' && global.ModularUniqueScenes && typeof global.ModularUniqueScenes.buildUniqueScene === 'function') {
+
+        if (!config.es_portada && coreo0 && Array.isArray(coreo0.actores_3d) && coreo0.actores_3d.length > 0 && global.ModularActorLibrary) {
+            diorama = new THREE.Group();
+            if (global.ModularUniqueBases && typeof global.ModularUniqueBases.buildUniqueBase === 'function') {
+                diorama.add(global.ModularUniqueBases.buildUniqueBase(THREE, tex, coreo0.base_tipo || config.base_tipo, config.paleta_visual));
+            }
+            coreo0.actores_3d.forEach((spec) => {
+                const built = global.ModularActorLibrary.createActor(THREE, tex, spec, config.paleta_visual);
+                if (built && built.group) {
+                    diorama.add(built.group);
+                    if (typeof built.update === 'function') registerUpdate(built.update);
+                }
+            });
+        } else if (escenaUnicaId && escenaUnicaId !== 'estudio_clasico_portada' && global.ModularUniqueScenes && typeof global.ModularUniqueScenes.buildUniqueScene === 'function') {
             diorama = global.ModularUniqueScenes.buildUniqueScene(THREE, tex, config, registerUpdate);
         } else {
             const builderFn = catalog[tema] || catalog.generico;
@@ -156,12 +170,32 @@
         // 3. Partículas ambientales suaves compatibles con fondo transparente WebAR
         addAmbientParticles(THREE, tex, root, config.particulas || 'polvo_iluminado', registerUpdate);
 
-        // 4. Micro-movimiento global orgánico
+        // 4. Coreografía global diferenciada por diapositiva (para que no se muevan igual)
         const globalMicro = config.micro_movimiento_global !== false;
         if (globalMicro) {
+            const estiloMov = (coreo0 && coreo0.estilo_movimiento) || 'levitacion_suave';
+            const velG = (coreo0 && Number(coreo0.velocidad_global)) || 0.85;
             registerUpdate((t) => {
-                diorama.position.y = Math.sin(t * 0.95) * 0.028;
-                diorama.rotation.y = Math.sin(t * 0.42) * 0.12;
+                if (estiloMov === 'orbita_suave') {
+                    diorama.rotation.y = t * 0.28 * velG;
+                    diorama.position.y = Math.sin(t * 1.1) * 0.022;
+                } else if (estiloMov === 'balanceo_pendular') {
+                    diorama.rotation.z = Math.sin(t * 1.15 * velG) * 0.065;
+                    diorama.rotation.y = Math.cos(t * 0.55) * 0.14;
+                } else if (estiloMov === 'pulso_respiracion') {
+                    const s = 1.0 + Math.sin(t * 1.45 * velG) * 0.032;
+                    diorama.scale.set(s, s, s);
+                    diorama.rotation.y = Math.sin(t * 0.45) * 0.12;
+                } else if (estiloMov === 'barrido_panoramico') {
+                    diorama.rotation.y = Math.sin(t * 0.65 * velG) * 0.26;
+                    diorama.position.x = Math.sin(t * 0.65 * velG) * 0.04;
+                } else if (estiloMov === 'inclinacion_orbital') {
+                    diorama.rotation.x = Math.sin(t * 0.9 * velG) * 0.055;
+                    diorama.rotation.y = Math.cos(t * 0.5 * velG) * 0.18;
+                } else {
+                    diorama.position.y = Math.sin(t * 0.95 * velG) * 0.030;
+                    diorama.rotation.y = Math.sin(t * 0.42) * 0.12;
+                }
             });
         }
 
