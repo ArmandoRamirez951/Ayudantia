@@ -1,18 +1,20 @@
 /**
  * catalog/portadaAnimada.js
  * ============================================================================
- * Escenario 3D Súper Animado y Colorido para Portadas (Diapositivas con Texto):
- * - Construye una marquesina 3D biselada con tipografía animada en vivo sobre
- *   CanvasTexture HD (1024x384): gradiente multicolor cambiante, destello de
- *   luz diagonal, texto completo bien ajustado en líneas (sin recortes),
- *   etiqueta superior dinámica y banderines ondulantes en los costados.
- * - Analiza automáticamente el TÍTULO e IDEA PRINCIPAL de la portada para
- *   colocar alrededor del pedestal los elementos 3D coloridos y animados
- *   mencionados en el título (microscopio, matraz burbujeante, balanza,
- *   gráfica multicolor, telescopio, engranajes neón, árbol taxonómico,
- *   libro iluminado con páginas arqueadas, doble hélice ADN, núcleo IA, etc.).
- * - Aplica automáticamente a la Diapositiva 1 y a cualquier portada nueva o
- *   actualizada.
+ * Escenario 3D Súper Animado y Colorido para Portadas (Diapositivas con Texto)
+ * — SIN LIBRO FIJO:
+ * - El protagonista central de CADA portada se construye dinámicamente desde
+ *   ModularActorLibrary a partir de la Idea Principal y el Título (p. ej.
+ *   Carrusel Científico / Brújula / Microscopio para Metodología; Red Neuronal
+ *   para IA; Doble Hélice ADN para Biología; Globo Económico para Finanzas;
+ *   Puente Atirantado para Ingeniería; Prisma Óptico para Física; Imprenta o
+ *   Biblioteca solo si el título trata de literatura/libros).
+ * - Marquesina 3D HD (1024x384) multicolor viva sin recortes + escenario
+ *   arquitectónico variable (circular, octagonal, estrellado o escalonado) +
+ *   6 mini-elementos coloridos extraídos del título + cintas 3D festivas.
+ * - Al actualizar la portada o pulsar "Crear otra animación", cambia por
+ *   completo el protagonista central, la plataforma, el estilo de marquesina,
+ *   la paleta cromática y la composición manteniendo 100% fidelidad al título.
  * ============================================================================
  */
 (function (global) {
@@ -27,7 +29,6 @@
 
     function parseCoverTexts(config) {
         let rawIdea = String(config.idea_principal || 'Presentación Interactiva 3D').trim();
-        // Limpiar prefijo redundante "Introducción académica a " si viene del sintetizador automático
         rawIdea = rawIdea.replace(/^Introducci[oó]n acad[eé]mica a\s+/i, '').trim();
 
         let badge = String(config.insignia_portada || '').trim();
@@ -42,7 +43,6 @@
         let subtitle = String(config.subtitulo_portada || '').trim();
 
         if (!title) {
-            // Separar título principal y subtítulo en ":" o en frases temáticas ("Métodos, Enfoques...")
             const colonIdx = rawIdea.indexOf(':');
             const subSplit = rawIdea.match(/\s+(M[eé]todos,|Enfoques,|Unidad\s|Cap[ií]tulo\s|Temas:|Contenido:)/i);
             if (colonIdx > 8 && colonIdx < 68) {
@@ -52,7 +52,6 @@
                 title = rawIdea.slice(0, subSplit.index).trim();
                 subtitle = subtitle || rawIdea.slice(subSplit.index).trim();
             } else if (rawIdea.length > 52) {
-                // Corte limpio por palabra
                 const words = rawIdea.split(/\s+/);
                 let acc = '';
                 let splitAt = 0;
@@ -118,9 +117,67 @@
     }
 
     /**
-     * Crea una marquesina 3D con texto súper animado y colorido renderizado en CanvasTexture HD (1024x384).
+     * Elige dinámicamente el protagonista 3D central de la portada a partir del título y variante (CERO libro fijo).
      */
-    function createAnimatedMarquee(THREE, texts, craft, M) {
+    function resolveDynamicCoverHeroSpec(config, texts) {
+        const coreo0 = config && config.coreografia_desde_cero;
+        if (coreo0 && Array.isArray(coreo0.actores_3d) && coreo0.actores_3d.length > 0 && coreo0.actores_3d[0].tipo) {
+            return Object.assign({}, coreo0.actores_3d[0], {
+                pos: [0, -0.46, 0.04],
+                scale: 0.86
+            });
+        }
+
+        const t = normText((texts.title || '') + ' ' + (texts.subtitle || '') + ' ' + (config.idea_principal || ''));
+        const varIdx = Number((config && config.variante_index) || 0);
+        const seed = Number((config && config.adn_originalidad && config.adn_originalidad.semilla_creativa) || 0);
+        const families = [
+            [['inteligencia artificial', 'ia', 'software', 'robot', 'datos', 'algoritmo', 'redes', 'computacion', 'tecnologia'],
+             ['red_neuronal_arquitectura', 'reloj_mecanismo_tourbillon', 'cubo_descomposicion', 'engranajes_sincronizados']],
+            [['biologia', 'genetica', 'adn', 'celula', 'salud', 'medicina', 'anatomia', 'organismo'],
+             ['celula_adn_biolab', 'microscopio_optico', 'laboratorio_atomo_molecular', 'ecosistema_energia_renovable']],
+            [['finanzas', 'economia', 'mercado', 'negocios', 'comercio', 'empresa', 'administracion', 'marketing'],
+             ['globo_economico_mercadeo', 'tablero_estrategia_ajedrez', 'histograma_barras', 'balanza_clasica']],
+            [['ingenieria', 'arquitectura', 'puente', 'construccion', 'infraestructura', 'estructura', 'civil'],
+             ['puente_arquitectonico_estructura', 'reloj_mecanismo_tourbillon', 'engranajes_sincronizados', 'torre_niveles']],
+            [['ecologia', 'sostenibilidad', 'energia', 'clima', 'ambiente', 'naturaleza', 'solar', 'eolica'],
+             ['ecosistema_energia_renovable', 'arbol_taxonomico', 'globo_economico_mercadeo', 'celula_adn_biolab']],
+            [['fisica', 'quimica', 'optica', 'atomo', 'molecula', 'luz', 'astronomia', 'universo'],
+             ['prisma_optico_espectro', 'laboratorio_atomo_molecular', 'telescopio_explorador', 'carrusel_4_estaciones']],
+            [['comunicacion', 'psicologia', 'sociedad', 'cultura', 'educacion', 'pedagogia', 'etica', 'derecho'],
+             ['teatro_dialogo_comunicacion', 'etica_justicia', 'microfono_ondas', 'balanza_clasica']],
+            [['literatura', 'redaccion', 'editorial', 'imprenta', 'historia', 'libro', 'bibliografia'],
+             ['prensa_imprenta_editorial', 'marco_teorico_biblioteca', 'cuaderno_hojeo', 'brujula_temario']],
+            [['metodologia', 'investigacion', 'cientific', 'metodo', 'enfoque', 'alcance', 'tipologia', 'hipotesis'],
+             ['carrusel_4_estaciones', 'brujula_temario', 'microscopio_optico', 'prisma_optico_espectro', 'balanza_clasica', 'telescopio_explorador']]
+        ];
+
+        let pool = ['carrusel_4_estaciones', 'prisma_optico_espectro', 'brujula_navegacion_innovacion', 'reloj_mecanismo_tourbillon', 'globo_economico_mercadeo'];
+        let bestScore = 0;
+        families.forEach(([kws, actors]) => {
+            const sc = kws.reduce((acc, k) => acc + (t.includes(k) ? (k.includes(' ') ? 3 : 1) : 0), 0);
+            if (sc > bestScore) {
+                bestScore = sc;
+                pool = actors;
+            }
+        });
+
+        const chosen = pool[(varIdx + (seed % pool.length)) % pool.length];
+        return {
+            tipo: chosen,
+            pos: [0, -0.46, 0.04],
+            rotY: 0,
+            scale: 0.86,
+            frecuencia: 1.25,
+            amplitud: 0.04,
+            fase: 0
+        };
+    }
+
+    /**
+     * Marquesina 3D con texto súper animado y colorido renderizado en CanvasTexture HD (1024x384).
+     */
+    function createAnimatedMarquee(THREE, texts, craft, M, hueOffset, bgStyleIdx) {
         const canvas = document.createElement('canvas');
         canvas.width = 1024;
         canvas.height = 384;
@@ -129,38 +186,43 @@
         if (THREE.SRGBColorSpace) cTex.colorSpace = THREE.SRGBColorSpace;
         cTex.anisotropy = 4;
 
+        const bgThemes = [
+            ['#0f1c3f', '#191b4c', '#10294a'],
+            ['#1b103f', '#2b1354', '#0e2847'],
+            ['#082538', '#0f3847', '#1a2352'],
+            ['#261233', '#3b1540', '#142147']
+        ];
+        const bgT = bgThemes[bgStyleIdx % bgThemes.length];
+
         function redraw(t) {
-            const hue = (t * 46) % 360;
-            const cA = vibrantColor(hue, 0.92, 0.62);
-            const cB = vibrantColor(hue + 68, 0.94, 0.60);
-            const cC = vibrantColor(hue + 148, 0.90, 0.64);
-            const cD = vibrantColor(hue + 220, 0.92, 0.64);
+            const hue = (hueOffset + t * 48) % 360;
+            const cA = vibrantColor(hue, 0.94, 0.62);
+            const cB = vibrantColor(hue + 72, 0.94, 0.60);
+            const cC = vibrantColor(hue + 150, 0.92, 0.64);
+            const cD = vibrantColor(hue + 225, 0.92, 0.64);
 
             ctx.clearRect(0, 0, 1024, 384);
 
-            // Fondo profundo luminoso con degradado radial vibrante
             const bg = ctx.createLinearGradient(0, 0, 1024, 384);
-            bg.addColorStop(0, '#0f1c3f');
-            bg.addColorStop(0.5, '#191b4c');
-            bg.addColorStop(1, '#10294a');
+            bg.addColorStop(0, bgT[0]);
+            bg.addColorStop(0.5, bgT[1]);
+            bg.addColorStop(1, bgT[2]);
             roundRectPath(ctx, 14, 14, 996, 356, 34);
             ctx.fillStyle = bg;
             ctx.fill();
 
-            // Destello diagonal iridiscente recorriendo la marquesina
-            const sweepX = ((t * 280) % 1400) - 220;
+            const sweepX = ((t * 290) % 1400) - 220;
             ctx.save();
             roundRectPath(ctx, 14, 14, 996, 356, 34);
             ctx.clip();
             const sheen = ctx.createLinearGradient(sweepX - 110, 0, sweepX + 110, 384);
             sheen.addColorStop(0, 'rgba(255,255,255,0)');
-            sheen.addColorStop(0.5, 'rgba(255,255,255,0.14)');
+            sheen.addColorStop(0.5, 'rgba(255,255,255,0.16)');
             sheen.addColorStop(1, 'rgba(255,255,255,0)');
             ctx.fillStyle = sheen;
             ctx.fillRect(0, 0, 1024, 384);
             ctx.restore();
 
-            // Borde multicolor animado
             const borderGrad = ctx.createLinearGradient(0, 0, 1024, 384);
             borderGrad.addColorStop(0, cA);
             borderGrad.addColorStop(0.35, cB);
@@ -171,7 +233,6 @@
             ctx.strokeStyle = borderGrad;
             ctx.stroke();
 
-            // Píldora superior colorida con insignia / unidad
             const badgeText = '★  ' + texts.badge.toUpperCase().slice(0, 48) + '  ★';
             ctx.font = 'bold 24px "Segoe UI", Arial, sans-serif';
             const bw = Math.min(780, ctx.measureText(badgeText).width + 64);
@@ -187,7 +248,6 @@
             ctx.textBaseline = 'middle';
             ctx.fillText(badgeText, 512, 57);
 
-            // Título principal gigante con degradado multicolor luminoso
             const titleFontSize = texts.title.length > 36 ? 48 : 56;
             ctx.font = `900 ${titleFontSize}px "Segoe UI", Arial, sans-serif`;
             const titleLines = wrapLines(ctx, texts.title, 900, 2);
@@ -209,7 +269,6 @@
                 ctx.restore();
             });
 
-            // Barra separadora animada de colores
             const barW = 460 + Math.sin(t * 3.0) * 65;
             const barGrad = ctx.createLinearGradient(512 - barW / 2, 0, 512 + barW / 2, 0);
             barGrad.addColorStop(0, 'rgba(255,255,255,0)');
@@ -220,7 +279,6 @@
             ctx.fillStyle = barGrad;
             ctx.fillRect(512 - barW / 2, 252, barW, 6);
 
-            // Subtítulo vibrante
             if (texts.subtitle) {
                 ctx.font = 'bold 27px "Segoe UI", Arial, sans-serif';
                 const subLines = wrapLines(ctx, texts.subtitle, 890, 2);
@@ -230,7 +288,6 @@
                 });
             }
 
-            // Estrellas destellantes en las 4 esquinas
             [[54, 54], [970, 54], [54, 330], [970, 330]].forEach(([sx, sy], i) => {
                 const sc = 8 + Math.sin(t * 4.5 + i * 1.4) * 4;
                 ctx.fillStyle = i % 2 === 0 ? cA : cC;
@@ -245,7 +302,6 @@
         redraw(0);
 
         const group = new THREE.Group();
-        // Marco 3D biselado detrás de la marquesina
         const frame = craft.createBeveledPlaque(THREE, 3.62, 1.38, 0.08, 0.12, M.brass);
         frame.position.z = -0.05;
         const screen = new THREE.Mesh(
@@ -255,27 +311,26 @@
         screen.position.z = 0.01;
         group.add(frame, screen);
 
-        // 4 Estrellas / gemas giratorias de colores en las esquinas de la marquesina
         const cornerGems = [];
         const cornerCols = [0x38bdf8, 0xf43f5e, 0xfacc15, 0x10b981];
         [[-1.82, 0.68], [1.82, 0.68], [-1.82, -0.68], [1.82, -0.68]].forEach(([cx, cy], i) => {
             const gem = new THREE.Mesh(
                 new THREE.OctahedronGeometry(0.11, 0),
-                new THREE.MeshPhysicalMaterial({ color: cornerCols[i], emissive: cornerCols[i], emissiveIntensity: 0.75, roughness: 0.15, clearcoat: 1.0 })
+                new THREE.MeshPhysicalMaterial({ color: cornerCols[(i + bgStyleIdx) % 4], emissive: cornerCols[(i + bgStyleIdx) % 4], emissiveIntensity: 0.75, roughness: 0.15, clearcoat: 1.0 })
             );
             gem.position.set(cx, cy, 0.04);
             group.add(gem);
             cornerGems.push(gem);
         });
 
-        // 2 Banderines ondulantes laterales coloridos
         const pennants = [];
         [-1, 1].forEach((sgn, idx) => {
             const pGeom = new THREE.PlaneGeometry(0.56, 0.24, 8, 2);
+            const colHex = cornerCols[(idx + bgStyleIdx + 1) % 4];
             const pMat = new THREE.MeshPhysicalMaterial({
-                color: idx === 0 ? 0xf43f5e : 0x06b6d4,
-                emissive: idx === 0 ? 0xe11d48 : 0x0891b2,
-                emissiveIntensity: 0.45,
+                color: colHex,
+                emissive: colHex,
+                emissiveIntensity: 0.48,
                 roughness: 0.28,
                 side: THREE.DoubleSide
             });
@@ -287,12 +342,11 @@
 
         let lastDraw = -1;
         const update = (t) => {
-            // Re-renderizar canvas cada ~45ms para degradado multicolor y destello fluido sin sobrecargar GPU
             if (t - lastDraw >= 0.045 || lastDraw < 0) {
                 redraw(t);
                 lastDraw = t;
             }
-            group.position.y = 1.62 + Math.sin(t * 1.65) * 0.08;
+            group.position.y = 1.72 + Math.sin(t * 1.65) * 0.08;
             group.rotation.y = Math.sin(t * 0.75) * 0.09;
             group.rotation.z = Math.cos(t * 1.1) * 0.022;
             cornerGems.forEach((gm, i) => {
@@ -313,9 +367,6 @@
         return { group, update };
     }
 
-    /**
-     * Construye cada mini-elemento 3D colorido vinculado a palabras del título de la portada.
-     */
     function buildColorfulTitleProp(THREE, tex, craft, M, kind, accentHex, accentHex2) {
         const g = new THREE.Group();
         const matA = new THREE.MeshPhysicalMaterial({ color: accentHex, emissive: accentHex, emissiveIntensity: 0.28, roughness: 0.20, metalness: 0.35, clearcoat: 0.75 });
@@ -323,11 +374,11 @@
         let upd = () => {};
 
         if (kind === 'microscopio_color') {
-            const base = craft.createBeveledPlaque(THREE, 0.56, 0.08, 0.44, 0.06, matA); base.position.y = 0.04;
+            const base = craft.createBeveledPlaque(THREE, 0.54, 0.08, 0.42, 0.06, matA); base.position.y = 0.04;
             const curve = new THREE.CatmullRomCurve3([new THREE.Vector3(-0.18, 0.08, 0), new THREE.Vector3(-0.30, 0.36, 0), new THREE.Vector3(-0.22, 0.68, 0), new THREE.Vector3(0.04, 0.76, 0)]);
             const arm = new THREE.Mesh(new THREE.TubeGeometry(curve, 20, 0.048, 12, false), M.brass);
-            const stage = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.04, 0.34), M.iron); stage.position.set(0.06, 0.34, 0);
-            const slide = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.02, 0.12), matB); slide.position.set(0.06, 0.37, 0);
+            const stage = new THREE.Mesh(new THREE.BoxGeometry(0.40, 0.04, 0.32), M.iron); stage.position.set(0.06, 0.34, 0);
+            const slide = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.02, 0.12), matB); slide.position.set(0.06, 0.37, 0);
             const eye = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.055, 0.26, 16), matA); eye.position.set(0.10, 0.86, 0); eye.rotation.z = -0.32;
             const rev = new THREE.Group(); rev.position.set(0.06, 0.64, 0);
             rev.add(new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.04, 18), M.brass));
@@ -421,8 +472,14 @@
             }
             g.add(dnaG);
             upd = (t) => { dnaG.rotation.y = t * 1.4; };
+        } else if (kind === 'lupa_color') {
+            const st = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.05, 0.36, 12), M.brass); st.position.y = 0.18;
+            const lp = new THREE.Group(); lp.position.y = 0.56;
+            lp.add(new THREE.Mesh(new THREE.TorusGeometry(0.22, 0.032, 12, 28), matA));
+            const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.20, 0.20, 0.024, 22), M.glass); lg.rotation.x = Math.PI / 2; lp.add(lg);
+            g.add(st, lp);
+            upd = (t) => { lp.rotation.y = Math.sin(t * 1.6) * 0.6; };
         } else {
-            // Átomo / prisma científico colorido
             const core = new THREE.Mesh(new THREE.OctahedronGeometry(0.16, 0), matA); core.position.y = 0.44;
             const r1 = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.02, 10, 28), matB); r1.position.y = 0.44;
             const r2 = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.02, 10, 28), M.brass); r2.position.y = 0.44; r2.rotation.x = Math.PI / 3;
@@ -433,7 +490,7 @@
         return { group: g, update: upd };
     }
 
-    function selectPropsFromTitle(ideaText) {
+    function selectPropsFromTitle(ideaText, varIdx) {
         const t = normText(ideaText);
         const picks = [];
         const rules = [
@@ -444,95 +501,81 @@
             ['engranajes_color', ['tecnolog', 'software', 'ingenier', 'sistema', 'tipolog', 'metodo', 'proceso', 'robot', 'ia', 'algoritmo']],
             ['brujula_color', ['fundamento', 'temario', 'mapa', 'historia', 'geograf', 'guia', 'estructura', 'investigacion']],
             ['matraz_burbujas', ['quimic', 'experiment', 'cientific', 'laboratorio', 'biolog', 'fase']],
-            ['adn_color', ['biolog', 'genet', 'salud', 'medicin', 'naturaleza', 'vida', 'celula']]
+            ['adn_color', ['biolog', 'genet', 'salud', 'medicin', 'naturaleza', 'vida', 'celula']],
+            ['lupa_color', ['analisis', 'evidencia', 'descriptiv', 'empiric', 'investigacion', 'auditoria']],
+            ['atomo_color', ['ciencia', 'fisica', 'innovacion', 'teoria', 'cuantic', 'energia']]
         ];
         rules.forEach(([kind, kws]) => {
             if (kws.some((k) => t.includes(k))) picks.push(kind);
         });
-        // Garantizar siempre 6 elementos coloridos variados aunque el título sea muy corto o genérico
-        const defaults = ['microscopio_color', 'balanza_color', 'grafica_color', 'telescopio_color', 'engranajes_color', 'matraz_burbujas'];
-        defaults.forEach((d) => { if (picks.length < 6 && !picks.includes(d)) picks.push(d); });
-        return picks.slice(0, 6);
+        const allPool = ['microscopio_color', 'balanza_color', 'grafica_color', 'telescopio_color', 'engranajes_color', 'matraz_burbujas', 'brujula_color', 'lupa_color', 'atomo_color', 'adn_color'];
+        allPool.forEach((d) => { if (!picks.includes(d)) picks.push(d); });
+        // Rotar suavemente la selección al cambiar variante para que los accesorios también se renueven
+        const shift = (Number(varIdx || 0) * 2) % Math.max(1, picks.length);
+        const rotated = picks.slice(shift).concat(picks.slice(0, shift));
+        return rotated.slice(0, 4);
     }
 
     function buildPortadaAnimada(THREE, tex, config, registerUpdate) {
         const craft = global.ModularMaterialCraft;
+        const origEng = global.ModularOriginalityEngine;
+        const palEfectiva = (origEng && typeof origEng.resolveArtisanPalette === 'function')
+            ? origEng.resolveArtisanPalette(config)
+            : ['#38bdf8', '#f43f5e', '#facc15'];
         const M = craft && craft.createCraftMaterials
-            ? craft.createCraftMaterials(THREE, tex, ['#38bdf8', '#f43f5e', '#facc15'])
+            ? craft.createCraftMaterials(THREE, tex, palEfectiva)
             : {};
         const root = new THREE.Group();
         const texts = parseCoverTexts(config || {});
+        const varIdx = Number((config && config.variante_index) || 0);
+        const adn = (config && config.adn_originalidad) || {};
+        const seed = Number(adn.semilla_creativa || 0);
+        const hueOffset = ((varIdx * 78) + (seed % 360)) % 360;
 
-        // 1. Escenario colorido escalonado con aro perimetral que cambia suavemente de color + sombra de contacto
+        // 1. Plataforma escénica variable (usa la base única elegida o varía silueta poligonal + aro LED multicolor)
         if (craft && craft.createContactShadow) {
             const sh = craft.createContactShadow(THREE, tex, 2.35, 1.75, -0.71);
             if (sh) root.add(sh);
         }
-        const stageBot = new THREE.Mesh(new THREE.CylinderGeometry(2.05, 2.18, 0.12, 48), M.slate); stageBot.position.y = -0.63;
-        const stageTop = new THREE.Mesh(new THREE.CylinderGeometry(1.82, 1.90, 0.09, 48), M.wood); stageTop.position.y = -0.53;
-        const compassInlay = new THREE.Mesh(
-            new THREE.CircleGeometry(1.42, 42),
-            new THREE.MeshStandardMaterial({ map: tex.createCompassRoseTexture ? tex.createCompassRoseTexture() : null, roughness: 0.38, metalness: 0.25 })
-        );
-        compassInlay.rotation.x = -Math.PI / 2; compassInlay.position.y = -0.482;
-
+        const sidesOpt = [48, 8, 6, 12];
+        const segs = sidesOpt[(varIdx + (seed % 4)) % sidesOpt.length];
+        const stageBot = new THREE.Mesh(new THREE.CylinderGeometry(2.05, 2.18, 0.12, segs), M.slate); stageBot.position.y = -0.63;
+        const stageTop = new THREE.Mesh(new THREE.CylinderGeometry(1.82, 1.90, 0.09, segs), varIdx % 2 === 0 ? M.wood : M.marble); stageTop.position.y = -0.53;
         const ledRingMat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, emissive: 0x38bdf8, emissiveIntensity: 1.25, roughness: 0.2 });
-        const ledRing = new THREE.Mesh(new THREE.TorusGeometry(1.94, 0.038, 12, 56), ledRingMat);
+        const ledRing = new THREE.Mesh(new THREE.TorusGeometry(1.94, 0.038, 12, Math.max(segs, 24)), ledRingMat);
         ledRing.rotation.x = Math.PI / 2; ledRing.position.y = -0.55;
-        const brassTrim = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.025, 10, 48), M.brass);
+        const brassTrim = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.025, 10, Math.max(segs, 24)), M.brass);
         brassTrim.rotation.x = Math.PI / 2; brassTrim.position.y = -0.485;
-        root.add(stageBot, stageTop, compassInlay, ledRing, brassTrim);
+        root.add(stageBot, stageTop, ledRing, brassTrim);
 
-        // 2. Objeto Protagonista Central: Gran Libro Iluminado en Cuero Azul/Oro con 3 páginas arqueadas hojeándose + Prisma Multicolor girando sobre el libro
-        const bookGroup = new THREE.Group();
-        bookGroup.position.set(0, -0.46, 0.16);
-        bookGroup.rotation.x = 0.16;
-        const covL = new THREE.Mesh(new THREE.BoxGeometry(0.76, 0.045, 0.96), M.leatherNavy); covL.position.set(-0.40, 0.02, 0); covL.rotation.z = -0.09;
-        const covR = new THREE.Mesh(new THREE.BoxGeometry(0.76, 0.045, 0.96), M.leatherNavy); covR.position.set(0.40, 0.02, 0); covR.rotation.z = 0.09;
-        const blkL = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.08, 0.88), M.paper); blkL.position.set(-0.37, 0.075, 0); blkL.rotation.z = -0.09;
-        const blkR = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.08, 0.88), M.diag); blkR.position.set(0.37, 0.075, 0); blkR.rotation.z = 0.09;
-        const ribbon = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.012, 1.12), M.crimson); ribbon.position.set(0, 0.12, 0.08);
-        bookGroup.add(covL, covR, blkL, blkR, ribbon);
-        const flipPages = [];
-        for (let p = 0; p < 3; p++) {
-            const pg = craft.createCurvedPage(THREE, 0.64, 0.84, p === 1 ? M.flow : (p === 2 ? M.diag : M.paper));
-            pg.position.set(0, 0.125 + p * 0.008, 0);
-            bookGroup.add(pg);
-            flipPages.push(pg);
+        // 2. PROTAGONISTA CENTRAL DINÁMICO DESDE LA IDEA PRINCIPAL (CERO LIBRO FIJO)
+        const heroSpec = resolveDynamicCoverHeroSpec(config, texts);
+        if (global.ModularActorLibrary && typeof global.ModularActorLibrary.createActor === 'function') {
+            const heroBuilt = global.ModularActorLibrary.createActor(THREE, tex, heroSpec, palEfectiva);
+            if (heroBuilt && heroBuilt.group) {
+                root.add(heroBuilt.group);
+                if (typeof heroBuilt.update === 'function') registerUpdate(heroBuilt.update);
+            }
         }
-        // Prisma colorido y 2 aros de luz emergiendo del libro abierto
-        const heroPrismMat = new THREE.MeshPhysicalMaterial({ color: 0xfacc15, emissive: 0xf59e0b, emissiveIntensity: 0.75, roughness: 0.12, metalness: 0.25, clearcoat: 1.0 });
-        const heroPrism = new THREE.Mesh(new THREE.OctahedronGeometry(0.22, 0), heroPrismMat);
-        heroPrism.position.set(0, 0.56, 0);
-        const heroRing1 = new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.018, 10, 36), new THREE.MeshStandardMaterial({ color: 0x38bdf8, emissive: 0x38bdf8, emissiveIntensity: 0.85 }));
-        heroRing1.position.set(0, 0.56, 0);
-        const heroRing2 = new THREE.Mesh(new THREE.TorusGeometry(0.46, 0.014, 10, 36), new THREE.MeshStandardMaterial({ color: 0xf43f5e, emissive: 0xf43f5e, emissiveIntensity: 0.85 }));
-        heroRing2.position.set(0, 0.56, 0);
-        bookGroup.add(heroPrism, heroRing1, heroRing2);
-        root.add(bookGroup);
 
-        // 3. 6 Elementos Temáticos Coloridos extraídos del TÍTULO dispuestos en semicírculo festivo alrededor del libro
-        const propKinds = selectPropsFromTitle(texts.title + ' ' + texts.subtitle + ' ' + (config.idea_principal || ''));
+        // 3. 4 Elementos Temáticos Coloridos extraídos del TÍTULO flanqueando al protagonista central sin estorbarlo
+        const propKinds = selectPropsFromTitle(texts.title + ' ' + texts.subtitle + ' ' + (config.idea_principal || ''), varIdx);
         const vividPairs = [
             [0x38bdf8, 0x10b981],
             [0xf43f5e, 0xfacc15],
             [0xa855f7, 0x38bdf8],
-            [0x10b981, 0xfacc15],
-            [0xf97316, 0xec4899],
-            [0x06b6d4, 0xf59e0b]
+            [0xf97316, 0xec4899]
         ];
         const slots = [
-            [-1.38, -0.46, 0.36, 0.38, 0.86],
-            [1.38, -0.46, 0.36, -0.38, 0.86],
-            [-1.42, -0.46, -0.56, 0.52, 0.84],
-            [1.42, -0.46, -0.56, -0.52, 0.84],
-            [-0.70, -0.46, -1.16, 0.24, 0.82],
-            [0.70, -0.46, -1.16, -0.24, 0.82]
+            [-1.46, -0.46, 0.34, 0.42, 0.78],
+            [1.46, -0.46, 0.34, -0.42, 0.78],
+            [-1.32, -0.46, -0.78, 0.56, 0.74],
+            [1.32, -0.46, -0.78, -0.56, 0.74]
         ];
         const propUpdaters = [];
         propKinds.forEach((kind, i) => {
             const [px, py, pz, ry, sc] = slots[i];
-            const [cA, cB] = vividPairs[i % vividPairs.length];
+            const [cA, cB] = vividPairs[(i + varIdx) % vividPairs.length];
             const built = buildColorfulTitleProp(THREE, tex, craft, M, kind, cA, cB);
             built.group.position.set(px, py, pz);
             built.group.rotation.y = ry;
@@ -541,15 +584,15 @@
             propUpdaters.push({ fn: built.update, group: built.group, baseY: py, idx: i });
         });
 
-        // 4. Dos arcos festivos de cintas 3D coloridas rodeando la escena por detrás
+        // 4. Dos arcos festivos de cintas 3D coloridas detrás del escenario
         const ribbonArcs = [];
         [0, 1].forEach((idx) => {
             const pts = [];
             for (let s = 0; s <= 28; s++) {
                 const f = s / 28;
-                const a = Math.PI * 0.15 + f * Math.PI * 0.70;
+                const a = Math.PI * 0.14 + f * Math.PI * 0.72;
                 const r = 1.98 + idx * 0.18;
-                pts.push(new THREE.Vector3(Math.cos(a) * r, -0.36 + Math.sin(f * Math.PI) * (1.85 + idx * 0.25), -Math.sin(a) * r * 0.58 - 0.12));
+                pts.push(new THREE.Vector3(Math.cos(a) * r, -0.36 + Math.sin(f * Math.PI) * (1.88 + idx * 0.25), -Math.sin(a) * r * 0.58 - 0.14));
             }
             const arcMat = new THREE.MeshStandardMaterial({
                 color: idx === 0 ? 0x38bdf8 : 0xf43f5e,
@@ -563,47 +606,33 @@
         });
 
         // 5. Marquesina 3D Súper Animada y Colorida con el Título completo de la Portada
-        const marquee = createAnimatedMarquee(THREE, texts, craft, M);
-        marquee.group.position.set(0, 1.62, 0.18);
+        const marquee = createAnimatedMarquee(THREE, texts, craft, M, hueOffset, varIdx + (seed % 4));
+        marquee.group.position.set(0, 1.72, 0.18);
         root.add(marquee.group);
 
-        // 6. Luz puntual dinámica colorida bañando suavemente los objetos de la portada
-        const partyLightA = new THREE.PointLight(0x38bdf8, 1.2, 6.0); partyLightA.position.set(-1.6, 1.4, 1.4);
-        const partyLightB = new THREE.PointLight(0xf43f5e, 1.2, 6.0); partyLightB.position.set(1.6, 1.4, 1.4);
+        // 6. Luces puntuales dinámicas de colores
+        const partyLightA = new THREE.PointLight(0x38bdf8, 1.25, 6.0); partyLightA.position.set(-1.6, 1.4, 1.4);
+        const partyLightB = new THREE.PointLight(0xf43f5e, 1.25, 6.0); partyLightB.position.set(1.6, 1.4, 1.4);
         root.add(partyLightA, partyLightB);
 
         const tmpColA = new THREE.Color();
         const tmpColB = new THREE.Color();
 
         registerUpdate((t) => {
-            // Ciclo cromático vibrante en aro LED, prisma, cintas y luces de acento
-            tmpColA.setHSL((t * 0.11) % 1.0, 0.90, 0.58);
-            tmpColB.setHSL((t * 0.11 + 0.42) % 1.0, 0.90, 0.58);
+            const baseH = ((hueOffset / 360) + t * 0.11) % 1.0;
+            tmpColA.setHSL(baseH, 0.90, 0.58);
+            tmpColB.setHSL((baseH + 0.42) % 1.0, 0.90, 0.58);
             ledRingMat.color.copy(tmpColA); ledRingMat.emissive.copy(tmpColA);
-            heroPrismMat.color.copy(tmpColB); heroPrismMat.emissive.copy(tmpColB);
             ribbonArcs[0].color.copy(tmpColA); ribbonArcs[0].emissive.copy(tmpColA);
             ribbonArcs[1].color.copy(tmpColB); ribbonArcs[1].emissive.copy(tmpColB);
             partyLightA.color.copy(tmpColA);
             partyLightB.color.copy(tmpColB);
 
-            // Hojear las 3 páginas arqueadas y girar el prisma central
-            flipPages.forEach((pg, idx) => {
-                const cyc = ((t * 0.36 + idx * 0.33) % 1.0);
-                const sm = craft && craft.easeInOutCubic ? craft.easeInOutCubic(Math.min(1, cyc * 1.45)) : (0.5 - 0.5 * Math.cos(Math.min(1, cyc * 1.45) * Math.PI));
-                pg.rotation.z = 0.10 + sm * (Math.PI - 0.24);
-            });
-            heroPrism.rotation.y = t * 1.6;
-            heroPrism.position.y = 0.58 + Math.sin(t * 2.2) * 0.06;
-            heroRing1.rotation.x = t * 1.2; heroRing1.rotation.y = t * 0.8;
-            heroRing2.rotation.y = -t * 1.4; heroRing2.rotation.z = t * 0.7;
-
-            // Animar los 6 objetos temáticos del título con levitación sutil desfasada
             propUpdaters.forEach((p) => {
                 p.fn(t);
-                p.group.position.y = p.baseY + Math.sin(t * 2.0 + p.idx * 1.05) * 0.032;
+                p.group.position.y = p.baseY + Math.sin(t * 2.0 + p.idx * 1.1) * 0.032;
             });
 
-            // Animar la marquesina 3D multicolor
             marquee.update(t);
         });
 

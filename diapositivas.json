@@ -4,7 +4,7 @@
       "id": "1",
       "nombrePresentacion": "Unidad I_Fundamentos de Metodología",
       "nombreDiapositiva": "diapositiva1",
-      "codigoAnimacion": "<a-entity id=\"escena_modular_portada_0\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.16 0.16 0.16\">\n    <!-- PORTADA 3D SÚPER ANIMADA Y COLORIDA (MARQUESINA VIVA + ELEMENTOS DEL TÍTULO EN THREE.JS + GSAP 3) -->\n    <a-entity id=\"py_mod3d_portada_colorida_0\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__portada_colorida\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.22 0.32\"\n        scale=\"1.15 1.15 1.15\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkludHJvZHVjY2nDs24gYWNhZMOpbWljYSBhIEZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiBNw6l0b2RvcywgRW5mb3F1ZXMsIFRpcG9sb2fDrWFzIHkgQWxjYW5jZXMgQ2llbnTDrWZpY29zIChVbmlkYWQgSTogRmFzZXMgZGVsIG3DqXRvZG8gY2llbnTDrWZpY28pLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZXN0dWRpb19jbGFzaWNvX3BvcnRhZGEiLCAiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19jYW9iYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJsaWJyb19hYmllcnRvIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInZlbGEiLCAiYW5pbWFjaW9uIjogInBhcnBhZGVvX2ZsYW1hIn0sIHsidGlwbyI6ICJ0YXphX2NhZmUiLCAiYW5pbWFjaW9uIjogInZhcG9yX2FzY2VuZGVudGUifSwgeyJ0aXBvIjogInJlbG9qX2JvbHNpbGxvIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifSwgeyJ0aXBvIjogImxhbXBhcmEiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJwbHVtYV90aW50ZXJvIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX3N1dGlsIn0sIHsidGlwbyI6ICJsZW50ZXMiLCAiYW5pbWFjaW9uIjogIm1pY3JvX3ZpYnJhY2lvbiJ9LCB7InRpcG8iOiAicGlsYV9saWJyb3MiLCAiYW5pbWFjaW9uIjogInJlc3BpcmFjaW9uX3N1dGlsIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiBudWxsLCAicGFsZXRhX3Zpc3VhbCI6IFsiIzA5MDgyMSIsICIjMWExOTYxIiwgIiMyODI3OTQiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInRpdHVsb19wb3J0YWRhIjogIkZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiIsICJzdWJ0aXR1bG9fcG9ydGFkYSI6ICJNw6l0b2RvcywgRW5mb3F1ZXMsIFRpcG9sb2fDrWFzIHkgQWxjYW5jZXMgQ2llbnTDrWZpY29zIiwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIEk6IEZhc2VzIGRlbCBNw6l0b2RvIENpZW50w61maWNvIn0=\">\n    </a-entity>\n</a-entity>",
+      "codigoAnimacion": "<a-entity id=\"escena_modular_portada_0\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.16 0.16 0.16\">\n    <!-- PORTADA 3D SÚPER ANIMADA Y COLORIDA (MARQUESINA VIVA + ELEMENTOS DEL TÍTULO EN THREE.JS + GSAP 3) -->\n    <a-entity id=\"py_mod3d_portada_colorida_0\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__portada_colorida\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.22 0.32\"\n        scale=\"1.15 1.15 1.15\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkVsIG3DqXRvZG8gY2llbnTDrWZpY28geSBmdW5kYW1lbnRvcyBkZSBtZXRvZG9sb2fDrWEgZGUgbGEgaW52ZXN0aWdhY2nDs246IG3DqXRvZG9zLCBlbmZvcXVlcywgdGlwb2xvZ8OtYXMgeSBhbGNhbmNlcyBjaWVudMOtZmljb3MuIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImNhcnJ1c2VsX2NpZW50aWZpY29fcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX211ZXN0cmVvIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJjYXJydXNlbF9jaWVudGlmaWNvX3BiciIsICJhbmltYWNpb24iOiAiZW5mb3F1ZV9yZXZvbHZlciIsICJ2ZWxvY2lkYWQiOiAwLjg4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogIm1hdHJhel9lcmxlbm1leWVyIiwgImFuaW1hY2lvbiI6ICJ2YXBvcl9hc2NlbmRlbnRlIn0sIHsidGlwbyI6ICJncmFkaWxsYV90dWJvcyIsICJhbmltYWNpb24iOiAib25kYV9uaXZlbGVzIn0sIHsidGlwbyI6ICJsdXBhX21hbm8iLCAiYW5pbWFjaW9uIjogIm9zY2lsYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImJpdGFjb3JhX2xhYiIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMifSwgeyJ0aXBvIjogIm1lY2hlcm9fYnVuc2VuIiwgImFuaW1hY2lvbiI6ICJwYXJwYWRlb19mbGFtYSJ9LCB7InRpcG8iOiAicHJvYmV0YV9ncmFkdWFkYSIsICJhbmltYWNpb24iOiAicmVzcGlyYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImNyb25vbWV0cm9fbGFiIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fbXVlc3RyZW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiY2FycnVzZWxfNF9lc3RhY2lvbmVzIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjA0XSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDAuOTQsICJmcmVjdWVuY2lhIjogMS4xLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuNjJ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzExNzMxMiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiZXN0YWNpb25fbHVtaW5hcmlhX2VzdHVkaW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJtYXJmaWxfbGF0b25faW1wZXJpYWwiLCAicml0bW9fY2luZW1hdGljbyI6ICJvbGVhamVfb3JnYW5pY28iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTEsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTE3MzEyfSwgInBhbGV0YV92aXN1YWwiOiBbIiMwOTA4MjEiLCAiIzFhMTk2MSIsICIjMjgyNzk0Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJpbnNpZ25pYV9wb3J0YWRhIjogIlVuaWRhZCBJOiBGYXNlcyBkZWwgTcOpdG9kbyBDaWVudMOtZmljbyIsICJ0aXR1bG9fcG9ydGFkYSI6ICJGdW5kYW1lbnRvcyBkZSBNZXRvZG9sb2fDrWEgZGUgbGEgSW52ZXN0aWdhY2nDs24iLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiTcOpdG9kb3MsIEVuZm9xdWVzLCBUaXBvbG9nw61hcyB5IEFsY2FuY2VzIENpZW50w61maWNvcyJ9\">\n    </a-entity>\n</a-entity>",
       "foto": "Diapositivas/diapositiva1.png",
       "mindFile": "Modelos_AR/diapositiva1.mind",
       "usuarioCreador": "admin",
@@ -235,75 +235,104 @@
         "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
         "escenaModularJson": {
           "es_portada": true,
-          "idea_principal": "Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).",
-          "tema_catalogo": "estudio_clasico",
-          "escena_unica_id": "estudio_clasico_portada",
-          "base_tipo": "base_escritorio_caoba",
-          "iluminacion": "calida",
+          "idea_principal": "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "carrusel_cientifico_pbr",
+          "base_tipo": "base_podio_muestreo",
+          "iluminacion": "fria",
           "objeto_principal": {
-            "tipo": "libro_abierto",
-            "animacion": "hojear_paginas",
-            "velocidad": 0.85
+            "tipo": "carrusel_cientifico_pbr",
+            "animacion": "enfoque_revolver",
+            "velocidad": 0.88
           },
           "objetos_secundarios": [
             {
-              "tipo": "vela",
-              "animacion": "parpadeo_flama"
-            },
-            {
-              "tipo": "taza_cafe",
+              "tipo": "matraz_erlenmeyer",
               "animacion": "vapor_ascendente"
             },
             {
-              "tipo": "reloj_bolsillo",
-              "animacion": "segundero_continuo"
+              "tipo": "gradilla_tubos",
+              "animacion": "onda_niveles"
             },
             {
-              "tipo": "lampara",
-              "animacion": "micro_balanceo"
-            },
-            {
-              "tipo": "pluma_tintero",
+              "tipo": "lupa_mano",
               "animacion": "oscilacion_sutil"
             },
             {
-              "tipo": "lentes",
-              "animacion": "micro_vibracion"
+              "tipo": "bitacora_lab",
+              "animacion": "hojear_paginas"
             },
             {
-              "tipo": "pila_libros",
+              "tipo": "mechero_bunsen",
+              "animacion": "parpadeo_flama"
+            },
+            {
+              "tipo": "probeta_graduada",
               "animacion": "respiracion_sutil"
+            },
+            {
+              "tipo": "cronometro_lab",
+              "animacion": "segundero_continuo"
             }
           ],
           "particulas": "ninguna",
           "micro_movimiento_global": true,
-          "coreografia_desde_cero": null,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_podio_muestreo",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "carrusel_4_estaciones",
+                "pos": [
+                  0.0,
+                  -0.46,
+                  0.04
+                ],
+                "rotY": 0.0,
+                "scale": 0.94,
+                "frecuencia": 1.1,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_117312",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": 0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 117312
+          },
           "paleta_visual": [
             "#090821",
             "#1a1961",
             "#282794"
           ],
           "variante_index": 0,
+          "insignia_portada": "Unidad I: Fases del Método Científico",
           "titulo_portada": "Fundamentos de Metodología de la Investigación",
-          "subtitulo_portada": "Métodos, Enfoques, Tipologías y Alcances Científicos",
-          "insignia_portada": "Unidad I: Fases del Método Científico"
+          "subtitulo_portada": "Métodos, Enfoques, Tipologías y Alcances Científicos"
         },
         "motorJavaActivo": true,
         "cinematicaJava": {
           "barHeights": [
             0.766,
-            0.91,
+            0.893,
             1.029,
-            1.191
+            1.174
           ],
           "barCenterY": [
             -0.137,
-            -0.065,
+            -0.074,
             -0.006,
-            0.075
+            0.067
           ],
-          "trendAngleDeg": 16.443,
-          "trendLength": 1.741,
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
           "gearDurationsMs": [
             5200,
             4018,
@@ -314,8 +343,8 @@
             4615,
             5710
           ],
-          "pulseDurMs": 1064,
-          "sweepDurMs": 1709,
+          "pulseDurMs": 921,
+          "sweepDurMs": 1660,
           "phaseDelaysMs": [
             0,
             259,
@@ -323,182 +352,151 @@
             777
           ],
           "pendulumSwingDeg": 12.6,
-          "verticalLiftAmp": 0.166,
+          "verticalLiftAmp": 0.124,
           "studioLights": {
-            "keyPos": "3.074 5.400 4.904",
-            "rimPos": "-2.912 3.800 -3.400",
+            "keyPos": "3.324 5.400 4.430",
+            "rimPos": "-3.149 3.800 -3.400",
             "fillPos": "-2.800 1.900 4.200"
           }
         },
-        "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).",
+        "ideaPrincipal": "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.",
         "targetIndex": 0,
         "es_portada": true,
         "esPortada": true,
         "mostrarTextoEnAR": true,
         "textoAnimado": {
-          "tituloPrincipal": "Fundamentos de Metodología de la Investigación",
-          "subtituloBienvenida": "Métodos, Enfoques, Tipologías y Alcances Científicos",
-          "insigniaPortada": "Unidad I: Fases del Método Científico"
+          "tituloPrincipal": "El metodo cientifico y fundamentos de metodologia de l",
+          "subtituloBienvenida": "El metodo cientifico y fundamentos de metodologia de la investigacio",
+          "insigniaPortada": "DIAPOSITIVA1 - PORTADA"
         },
-        "tituloDetectadoEnImagen": "\"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\"",
-        "textoExtraidoOCR": "\"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\"\nTotal de bloques/líneas de texto leídos en la imagen: 6 línea(s) (5 bloque(s) de información):\n[1] \"Universidad Autónoma de Baja California\"\n[2] \"Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\"\n[3] \"Unidad I: Fases del método científico\"\n[4] \"Asignatura: Metodología de la Investigación\"\n[5] \"Profesor: Dr. Ricardo Rosales\"\n\"Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\"\n\"Unidad I_Fundamentos de Metodología\" (Diapositiva: \"diapositiva1\")\nFundamentos Académicos, Marco Conceptual y Educación\nEsta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\" (Asignatura: Metodología de la Investigación), enfocada en \"Unidad I: Fases del método científico\", impartida por Profesor: Dr. Ricardo Rosales.\nConceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Metodos\n1. Explicación central: Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\n2. Unidad I: Fases del método científico\n3. Asignatura: Metodología de la Investigación\n4. Profesor: Dr. Ricardo Rosales\n5. Sección / Eje temático: Universidad Autónoma de Baja California\nBase única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\"\nModelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
-        "deQueTrataLaDiapositiva": "Esta diapositiva corresponde a la presentación introductoria/portada de \"\"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\"\" (Total de bloques/líneas de texto leídos en la imagen: 6 línea(s) (5 bloque(s) de información):), enfocada en \"\"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\"\", impartida por [5] \"Profesor: Dr. Ricardo Rosales\".",
+        "tituloDetectadoEnImagen": "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.",
+        "textoExtraidoOCR": "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.\" dentro de \"Unidad I_Fundamentos de Metodología\". Desarrolla 1 puntos temáticos/definiciones clave (El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.).",
         "informacionQueProporciona": [
-          "Explicación central: [1] \"Universidad Autónoma de Baja California\"",
-          "Explicación central: [2] \"Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\"",
-          "Explicación central: \"Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\"",
-          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
-          "\"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\"",
-          "Total de bloques/líneas de texto leídos en la imagen: 6 línea(s) (5 bloque(s) de información):",
-          "[3] \"Unidad I: Fases del método científico\"",
-          "[4] \"Asignatura: Metodología de la Investigación\"",
-          "[5] \"Profesor: Dr. Ricardo Rosales\"",
-          "\"Unidad I_Fundamentos de Metodología\" (Diapositiva: \"diapositiva1\")",
-          "Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\" (Asignatura: Metodología de la Investigación), enfocada en \"Unidad I: Fases del método científico\", impartida por Profesor: Dr. Ricardo Rosales.",
-          "Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Metodos",
-          "1. Explicación central: Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos",
-          "2. Unidad I: Fases del método científico",
-          "3. Asignatura: Metodología de la Investigación",
-          "4. Profesor: Dr. Ricardo Rosales",
-          "5. Sección / Eje temático: Universidad Autónoma de Baja California",
-          "Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\"",
-          "Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)",
-          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
-          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)"
+          "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos."
         ],
         "subtemasDetectados": [
-          "\"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\"",
-          "Total de bloques/líneas de texto leídos en la imagen: 6 línea(s) (5 bloque(s) de información):",
-          "[3] \"Unidad I: Fases del método científico\"",
-          "[4] \"Asignatura: Metodología de la Investigación\"",
-          "[5] \"Profesor: Dr. Ricardo Rosales\""
+          "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos."
         ],
         "datosClaveDetectados": [
-          "Explicación central: [1] \"Universidad Autónoma de Baja California\"",
-          "Explicación central: [2] \"Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\"",
-          "Explicación central: \"Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos\"",
-          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
-          "\"Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).\""
+          "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos."
         ],
-        "categoriaTematica": "estrategia_educacion",
-        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
         "modoCoreografia": "conceptos_definiciones",
-        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
         "conceptosClave": [
+          "Metodo",
+          "Cientifico",
           "Fundamentos",
-          "Metodologia",
-          "Investigacion",
-          "Metodos"
+          "Metodologia"
         ],
         "cifrasDetectadas": [
           "43%",
-          "60%",
+          "58%",
           "74%",
-          "93%"
+          "91%"
         ],
         "valoresNumericos": [
-          43,
-          60,
-          74,
-          93
+          43.0,
+          58.0,
+          74.0,
+          91.0
         ],
         "descriptorEscenaCompuesta": {
-          "ideaPrincipalBase": "Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).",
+          "ideaPrincipalBase": "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.",
           "heroObject": {
-            "id": "estudio_clasico__libro_abierto",
-            "nombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
-            "categoriaId": "estrategia_educacion",
+            "id": "laboratorio__carrusel_cientifico_pbr",
+            "nombre": "Escena Modular PBR (laboratorio: carrusel_cientifico_pbr)",
+            "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0,
+              0.0,
               -0.32,
               0.35
             ]
           },
           "secondaryElements": [
             {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "alcances",
+                "enfoques",
+                "tipologias"
+              ]
+            },
+            {
               "id": "mod_pila_libros_fundamentos",
               "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
               "palabrasClave": [
                 "fundamentos",
-                "introduccion",
                 "metodologia"
               ]
             },
             {
-              "id": "mod_brujula_ruta_temario",
-              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
               "palabrasClave": [
-                "unidad",
-                "alcances",
-                "enfoques"
-              ]
-            },
-            {
-              "id": "mod_matraz_pipeta_tecnica",
-              "nombre": "Matraz y Pipeta de Laboratorio Experimental",
-              "palabrasClave": [
-                "fases del metodo",
-                "metodo cientifico"
+                "alcances"
               ]
             }
           ],
           "extraccionSemantica": {
-            "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).",
+            "ideaPrincipal": "El método científico y fundamentos de metodología de la investigación: métodos, enfoques, tipologías y alcances científicos.",
             "sustantivosClave": [
+              "Metodo",
+              "Cientifico",
               "Fundamentos",
-              "Metodologia",
-              "Investigacion",
-              "Metodos"
+              "Metodologia"
             ],
             "accionesDetectadas": [
               "analizar"
             ],
             "herramientasDetectadas": [
-              "fases",
               "alcances",
               "fundamentos"
             ],
-            "metaforaVisual": "Libro Académico de Conocimiento"
+            "metaforaVisual": "Microscopio de Investigación Científica"
           },
           "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
-          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
         },
-        "arquetipoId": "arq_6_comparativo",
-        "arquetipoIndice": 6,
-        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
-        "elementoVisualId": "estudio_clasico__libro_abierto",
-        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: carrusel_cientifico_pbr)",
+        "elementoVisualId": "laboratorio__carrusel_cientifico_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: carrusel_cientifico_pbr)",
         "secundariosIds": [
-          "mod_pila_libros_fundamentos",
           "mod_brujula_ruta_temario",
-          "mod_matraz_pipeta_tecnica"
+          "mod_pila_libros_fundamentos",
+          "mod_indice_temario_escalonado"
         ],
         "zonaElementoId": "centro_idea_principal",
-        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Brújula Señalizadora de Temario y Enfoques, Matraz y Pipeta de Laboratorio Experimental)",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Brújula Señalizadora de Temario y Enfoques, Pila de Libros de Fundamentos y Marco Teórico, Índice Modular de Temario y Bases Epistemológicas)",
         "paleta": {
-          "id": "pal_oro_azul_uabc",
-          "nombre": "Oro Institucional & Azul UABC",
-          "primario": "#f5b316",
-          "secundario": "#38bdf8",
-          "acento": "#22c55e",
-          "contraste": "#a855f7",
-          "hudBg": "#061539",
-          "badgeBg": "#00843d"
+          "id": "pal_indigo_aurora",
+          "nombre": "Índigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
         },
-        "direccionEntrada": "ascenso_vertical_progresivo",
-        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
         "disposicionEspacial": "centro_idea_principal",
         "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
         "patronMovimiento": "linear",
         "staggerMs": 300,
         "durBase": 2300,
-        "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|linear|pal_oro_azul_uabc|hero_libro_academico_abierto|solo_idea_principal",
+        "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_indigo_aurora|hero_ciclo_metodo_cientifico|solo_idea_principal",
         "recursoVisualPython": {
           "generadoCon": "procedural_3d_puro",
           "archivoRelativo": ""
         },
         "fragmentosAFrame": {
-          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_7544\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__libro_abierto\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkludHJvZHVjY2nDs24gYWNhZMOpbWljYSBhIEZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiBNw6l0b2RvcywgRW5mb3F1ZXMsIFRpcG9sb2fDrWFzIHkgQWxjYW5jZXMgQ2llbnTDrWZpY29zIChVbmlkYWQgSTogRmFzZXMgZGVsIG3DqXRvZG8gY2llbnTDrWZpY28pLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZXN0dWRpb19jbGFzaWNvX3BvcnRhZGEiLCAiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19jYW9iYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJsaWJyb19hYmllcnRvIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInZlbGEiLCAiYW5pbWFjaW9uIjogInBhcnBhZGVvX2ZsYW1hIn0sIHsidGlwbyI6ICJ0YXphX2NhZmUiLCAiYW5pbWFjaW9uIjogInZhcG9yX2FzY2VuZGVudGUifSwgeyJ0aXBvIjogInJlbG9qX2JvbHNpbGxvIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifSwgeyJ0aXBvIjogImxhbXBhcmEiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJwbHVtYV90aW50ZXJvIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX3N1dGlsIn0sIHsidGlwbyI6ICJsZW50ZXMiLCAiYW5pbWFjaW9uIjogIm1pY3JvX3ZpYnJhY2lvbiJ9LCB7InRpcG8iOiAicGlsYV9saWJyb3MiLCAiYW5pbWFjaW9uIjogInJlc3BpcmFjaW9uX3N1dGlsIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiBudWxsLCAicGFsZXRhX3Zpc3VhbCI6IFsiIzA5MDgyMSIsICIjMWExOTYxIiwgIiMyODI3OTQiXSwgInZhcmlhbnRlX2luZGV4IjogMH0=\">\n    </a-entity>",
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_7081\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__carrusel_cientifico_pbr\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkVsIG3DqXRvZG8gY2llbnTDrWZpY28geSBmdW5kYW1lbnRvcyBkZSBtZXRvZG9sb2fDrWEgZGUgbGEgaW52ZXN0aWdhY2nDs246IG3DqXRvZG9zLCBlbmZvcXVlcywgdGlwb2xvZ8OtYXMgeSBhbGNhbmNlcyBjaWVudMOtZmljb3MuIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImNhcnJ1c2VsX2NpZW50aWZpY29fcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX211ZXN0cmVvIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJjYXJydXNlbF9jaWVudGlmaWNvX3BiciIsICJhbmltYWNpb24iOiAiZW5mb3F1ZV9yZXZvbHZlciIsICJ2ZWxvY2lkYWQiOiAwLjg4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogIm1hdHJhel9lcmxlbm1leWVyIiwgImFuaW1hY2lvbiI6ICJ2YXBvcl9hc2NlbmRlbnRlIn0sIHsidGlwbyI6ICJncmFkaWxsYV90dWJvcyIsICJhbmltYWNpb24iOiAib25kYV9uaXZlbGVzIn0sIHsidGlwbyI6ICJsdXBhX21hbm8iLCAiYW5pbWFjaW9uIjogIm9zY2lsYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImJpdGFjb3JhX2xhYiIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMifSwgeyJ0aXBvIjogIm1lY2hlcm9fYnVuc2VuIiwgImFuaW1hY2lvbiI6ICJwYXJwYWRlb19mbGFtYSJ9LCB7InRpcG8iOiAicHJvYmV0YV9ncmFkdWFkYSIsICJhbmltYWNpb24iOiAicmVzcGlyYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImNyb25vbWV0cm9fbGFiIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fbXVlc3RyZW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiY2FycnVzZWxfNF9lc3RhY2lvbmVzIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjA0XSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDAuOTQsICJmcmVjdWVuY2lhIjogMS4xLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuNjJ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzExNzMxMiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiZXN0YWNpb25fbHVtaW5hcmlhX2VzdHVkaW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJtYXJmaWxfbGF0b25faW1wZXJpYWwiLCAicml0bW9fY2luZW1hdGljbyI6ICJvbGVhamVfb3JnYW5pY28iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTEsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTE3MzEyfSwgInBhbGV0YV92aXN1YWwiOiBbIiMwOTA4MjEiLCAiIzFhMTk2MSIsICIjMjgyNzk0Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJpbnNpZ25pYV9wb3J0YWRhIjogIlVuaWRhZCBJX0Z1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSIsICJ0aXR1bG9fcG9ydGFkYSI6ICJFbCBtw6l0b2RvIGNpZW50w61maWNvIHkgZnVuZGFtZW50b3MgZGUgbWV0b2RvbG9nw61hIGRlIGxhIGludmVzdGlnYWNpw7NuIiwgInN1YnRpdHVsb19wb3J0YWRhIjogIm3DqXRvZG9zLCBlbmZvcXVlcywgdGlwb2xvZ8OtYXMgeSBhbGNhbmNlcyBjaWVudMOtZmljb3MuIn0=\">\n    </a-entity>",
           "panelHolograficoPythonHtml": ""
         }
       },
@@ -6963,89 +6961,107 @@
       "id": "1796242624452",
       "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
       "nombreDiapositiva": "diapositiva 1",
-      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_10173\" data-anim-signature=\"arq_5_espiral|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_purpura_neon|hero_servidor_holografico_cloud|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_7488\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIlVuaXZlcnNpZGFkIEF1dMODwrNub21hIGRlIEJhamEgQ2FsaWZvcm5pYTogRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw4PCrWEgZGUgbGEgSW52ZXN0aWdhY2nDg8KzbiBVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJyZXN1bHRhZG9zX2NvbmNsdXNpb25lc19wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fYXN0cm9sYWJpb19maW5hbCIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJyZXN1bHRhZG9zX2NvbmNsdXNpb25lc19wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFt7InRpcG8iOiAicGx1bWFfdGludGVybyIsICJhbmltYWNpb24iOiAib3NjaWxhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAibGVudGVzIiwgImFuaW1hY2lvbiI6ICJtaWNyb192aWJyYWNpb24ifSwgeyJ0aXBvIjogInBpbGFfbGlicm9zIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAidmVsYSIsICJhbmltYWNpb24iOiAicGFycGFkZW9fZmxhbWEifSwgeyJ0aXBvIjogInRhemFfY2FmZSIsICJhbmltYWNpb24iOiAidmFwb3JfYXNjZW5kZW50ZSJ9LCB7InRpcG8iOiAicmVsb2pfYm9sc2lsbG8iLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAibGFtcGFyYSIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IG51bGwsICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzUyMTgwOSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3MjM1NzF9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMiwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIElJXyBQbGFudGVhbWllbnRvIGRlbCBQcm9ibGVtYSIsICJ0aXR1bG9fcG9ydGFkYSI6ICJVbml2ZXJzaWRhZCBBdXTDg8Kzbm9tYSBkZSBCYWphIENhbGlmb3JuaWEiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw4PCrWEgZGUgbGEgSW52ZXN0aWdhY2nDg8KzbiBVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIn0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_10173\" data-anim-signature=\"arq_5_espiral|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_purpura_neon|hero_servidor_holografico_cloud|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_7488\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIlBsYW50ZWFtaWVudG8gZGVsIHByb2JsZW1hOiBwcmVndW50YSBkZSBpbnZlc3RpZ2FjacOzbiwgb2JqZXRpdm9zIGdlbmVyYWxlcywgYW7DoWxpc2lzIGRlbCBjb250ZXh0byB5IGp1c3RpZmljYWNpw7NuLiIsICJ0ZW1hX2NhdGFsb2dvIjogInRlY25vbG9naWEiLCAiZXNjZW5hX3VuaWNhX2lkIjogInBsYW50ZWFtaWVudG9fcHJvYmxlbWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3Rvcm5hbWVzYV9jaXJjdWxhcl9jb2JyZSIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJwbGFudGVhbWllbnRvX3Byb2JsZW1hX3BiciIsICJhbmltYWNpb24iOiAiYmFycmlkb19sYXNlciIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogImVuZ3JhbmFqZV9hdXgiLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAidG9ycmVfc2Vydmlkb3IiLCAiYW5pbWFjaW9uIjogInB1bHNvX2RhdG9zIn0sIHsidGlwbyI6ICJvc2NpbG9zY29waW8iLCAiYW5pbWFjaW9uIjogIm9uZGFfY29udGludWEifSwgeyJ0aXBvIjogImJyYXpvX3NlbnNvciIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifSwgeyJ0aXBvIjogImN1Ym9zX2FuYWxpc2lzIiwgImFuaW1hY2lvbiI6ICJkZXNjb21wb3NpY2lvbl9yYWRpYWwifSwgeyJ0aXBvIjogInBhbmVsX3RlbGVtZXRyaWEiLCAiYW5pbWFjaW9uIjogInJlc3BpcmFjaW9uX3N1dGlsIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3Rvcm5hbWVzYV9jaXJjdWxhcl9jb2JyZSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicGxhbnRlYW1pZW50b19wcm9ibGVtYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wNF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAwLjk0LCAiZnJlY3VlbmNpYSI6IDEuNTIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4zMX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTE2NTcxIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJtdXNlb192aXRyaW5hX2FiaWVydGEiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJtYXJmaWxfbGF0b25faW1wZXJpYWwiLCAicml0bW9fY2luZW1hdGljbyI6ICJvcmJpdGFsX2NpbmVtYXRvZ3JhZmljbyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMDU1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDExNjU3MX0sICJwYWxldGFfdmlzdWFsIjogWyIjMGExOTJmIiwgIiMwYzFkMzQiLCAiIzQxNTQ2NyJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbml2ZXJzaWRhZCBBdXTDs25vbWEgZGUgQmFqYSBDYWxpZm9ybmlhIiwgInRpdHVsb19wb3J0YWRhIjogIlVuaWRhZCBJSTogUGxhbnRlYW1pZW50byBkZWwgUHJvYmxlbWEiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiQW7DoWxpc2lzIGRlbCBDb250ZXh0bywgT2JqZXRpdm9zLCBQcmVndW50YXMgeSBKdXN0aWZpY2FjacOzbiJ9\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
       "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 6 línea(s):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad II: Planteamiento del Problema\"\r\n     [4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\"\r\n     [5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\r\n     [6] \"| Profesor: Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Universidad Autónoma de Baja California\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Universidad Autónoma de Baja California\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Universidad Autónoma de Baja California Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Universidad • Autonoma • Baja • California • Fundamentos • Metodologia\r\n   1. Universidad Autónoma de Baja California\r\n   2. Fundamentos de Metodología de la Investigación\r\n   3. Unidad II: Planteamiento del Problema\r\n   4. Análisis del Contexto, Objetivos, Preguntas y Justificación\r\n   5. Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\r\n   6. | Profesor: Dr. Ricardo Rosales\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Universidad)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 400 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 47, Bordes FREAK: 12512)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Blanco / Gris Muy Claro (2%), Azul Marino Institucional (2%), Azul Celeste / Cian (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
       "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 6 línea(s):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad II: Planteamiento del Problema\"\r\n     [4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\"\r\n     [5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\r\n     [6] \"| Profesor: Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Universidad Autónoma de Baja California\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Universidad Autónoma de Baja California\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Universidad Autónoma de Baja California Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Universidad • Autonoma • Baja • California • Fundamentos • Metodologia\r\n   1. Universidad Autónoma de Baja California\r\n   2. Fundamentos de Metodología de la Investigación\r\n   3. Unidad II: Planteamiento del Problema\r\n   4. Análisis del Contexto, Objetivos, Preguntas y Justificación\r\n   5. Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\r\n   6. | Profesor: Dr. Ricardo Rosales\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Universidad)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 710 × 400 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 47, Bordes FREAK: 12512)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Blanco / Gris Muy Claro (2%), Azul Marino Institucional (2%), Azul Celeste / Cian (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
       "pythonCoreografia": {
         "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
         "escenaModularJson": {
           "es_portada": true,
-          "idea_principal": "Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
-          "tema_catalogo": "estudio_clasico",
-          "escena_unica_id": "resultados_conclusiones_pbr",
-          "base_tipo": "base_podio_astrolabio_final",
-          "iluminacion": "calida",
+          "idea_principal": "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "planteamiento_problema_pbr",
+          "base_tipo": "base_tornamesa_circular_cobre",
+          "iluminacion": "neutra",
           "objeto_principal": {
-            "tipo": "resultados_conclusiones_pbr",
-            "animacion": "hojear_paginas",
-            "velocidad": 0.78
+            "tipo": "planteamiento_problema_pbr",
+            "animacion": "barrido_laser",
+            "velocidad": 0.85
           },
           "objetos_secundarios": [
             {
-              "tipo": "pluma_tintero",
-              "animacion": "oscilacion_sutil"
-            },
-            {
-              "tipo": "lentes",
-              "animacion": "micro_vibracion"
-            },
-            {
-              "tipo": "pila_libros",
-              "animacion": "respiracion_sutil"
-            },
-            {
-              "tipo": "vela",
-              "animacion": "parpadeo_flama"
-            },
-            {
-              "tipo": "taza_cafe",
-              "animacion": "vapor_ascendente"
-            },
-            {
-              "tipo": "reloj_bolsillo",
+              "tipo": "engranaje_aux",
               "animacion": "segundero_continuo"
             },
             {
-              "tipo": "lampara",
+              "tipo": "torre_servidor",
+              "animacion": "pulso_datos"
+            },
+            {
+              "tipo": "osciloscopio",
+              "animacion": "onda_continua"
+            },
+            {
+              "tipo": "brazo_sensor",
               "animacion": "micro_balanceo"
+            },
+            {
+              "tipo": "cubos_analisis",
+              "animacion": "descomposicion_radial"
+            },
+            {
+              "tipo": "panel_telemetria",
+              "animacion": "respiracion_sutil"
             }
           ],
           "particulas": "ninguna",
           "micro_movimiento_global": true,
-          "coreografia_desde_cero": null,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tornamesa_circular_cobre",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "planteamiento_problema",
+                "pos": [
+                  0.0,
+                  -0.46,
+                  0.04
+                ],
+                "rotY": 0.0,
+                "scale": 0.94,
+                "frecuencia": 1.52,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
           "adn_originalidad": {
-            "firma_unica": "orig_521809",
+            "firma_unica": "orig_116571",
             "escenografia_cinetica": "museo_vitrina_abierta",
-            "acabado_material": "obsidiana_oro_rosa",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": -0.055,
             "es_actualizacion": false,
-            "semilla_creativa": 723571
+            "semilla_creativa": 116571
           },
           "paleta_visual": [
-            "#38bdf8",
-            "#10b981",
-            "#f5b316"
+            "#0a192f",
+            "#0c1d34",
+            "#415467"
           ],
-          "variante_index": 2,
-          "insignia_portada": "Unidad II_ Planteamiento del Problema",
-          "titulo_portada": "Universidad Autónoma de Baja California",
-          "subtitulo_portada": "Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema"
+          "variante_index": 1,
+          "insignia_portada": "Universidad Autónoma de Baja California",
+          "titulo_portada": "Unidad II: Planteamiento del Problema",
+          "subtitulo_portada": "Análisis del Contexto, Objetivos, Preguntas y Justificación"
         },
         "motorJavaActivo": true,
         "cinematicaJava": {
           "barHeights": [
-            0.766,
-            0.91,
-            1.029,
-            1.165
+            0.757,
+            0.936,
+            1.038,
+            1.191
           ],
           "barCenterY": [
-            -0.137,
-            -0.065,
-            -0.006,
-            0.063
+            -0.142,
+            -0.052,
+            -0.001,
+            0.075
           ],
-          "trendAngleDeg": 15.506,
-          "trendLength": 1.734,
+          "trendAngleDeg": 16.754,
+          "trendLength": 1.744,
           "gearDurationsMs": [
             5200,
             4018,
@@ -7056,197 +7072,156 @@
             4615,
             5710
           ],
-          "pulseDurMs": 1028,
-          "sweepDurMs": 1581,
+          "pulseDurMs": 1241,
+          "sweepDurMs": 1743,
           "phaseDelaysMs": [
             0,
             259,
             518,
             777
           ],
-          "pendulumSwingDeg": 12.6,
-          "verticalLiftAmp": 0.152,
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.124,
           "studioLights": {
-            "keyPos": "3.150 5.400 4.772",
-            "rimPos": "-2.985 3.800 -3.400",
+            "keyPos": "2.779 5.400 5.337",
+            "rimPos": "-2.633 3.800 -3.400",
             "fillPos": "-2.800 1.900 4.200"
           }
         },
-        "ideaPrincipal": "Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
+        "ideaPrincipal": "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.",
         "targetIndex": 23,
         "es_portada": true,
         "esPortada": true,
         "mostrarTextoEnAR": true,
         "textoAnimado": {
-          "tituloPrincipal": "Universidad AutA3noma de Baja California",
-          "subtituloBienvenida": "Universidad AutA3noma de Baja California: Fundamentos de MetodologA ",
+          "tituloPrincipal": "Planteamiento del problema",
+          "subtituloBienvenida": "Planteamiento del problema: pregunta de investigacion, objetivos gen",
           "insigniaPortada": "DIAPOSITIVA 1 - PORTADA"
         },
-        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 6 línea(s):\n[1] \"Universidad Autónoma de Baja California\"\n[2] \"Fundamentos de Metodología de la Investigación\"\n[3] \"Unidad II: Planteamiento del Problema\"\n[4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\"\n[5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"\n[6] \"| Profesor: Dr. Ricardo Rosales\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Universidad Autónoma de Baja California\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 1\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Universidad Autónoma de Baja California\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Universidad Autónoma de Baja California Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Universidad • Autonoma • Baja • California • Fundamentos • Metodologia\n1. Universidad Autónoma de Baja California\n2. Fundamentos de Metodología de la Investigación\n3. Unidad II: Planteamiento del Problema\n4. Análisis del Contexto, Objetivos, Preguntas y Justificación\n5. Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\n6. | Profesor: Dr. Ricardo Rosales\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Universidad)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 710 × 400 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 47, Bordes FREAK: 12512)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Blanco / Gris Muy Claro (2%), Azul Marino Institucional (2%), Azul Celeste / Cian (2%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
-        "deQueTrataLaDiapositiva": "Esta diapositiva corresponde a la presentaci�n introductoria/portada de \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" (⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA), enfocada en \"• Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"\", impartida por [6] \"| Profesor: Dr. Ricardo Rosales\".",
+        "tituloDetectadoEnImagen": "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.",
+        "textoExtraidoOCR": "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.\" dentro de \"Unidad II_ Planteamiento del Problema\". Desarrolla 1 puntos temáticos/definiciones clave (Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.).",
         "informacionQueProporciona": [
-          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
-          "Explicaci�n central: [1] \"Universidad Autónoma de Baja California\"",
-          "Explicaci�n central: [2] \"Fundamentos de Metodología de la Investigación\"",
-          "Explicaci�n central: [4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\"",
-          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
-          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
-          "Explicaci�n central: 1. Universidad Autónoma de Baja California",
-          "Explicaci�n central: 2. Fundamentos de Metodología de la Investigación",
-          "Explicaci�n central: 4. Análisis del Contexto, Objetivos, Preguntas y Justificación",
-          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
-          "• Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"",
-          "• Total de líneas de texto leídas en la imagen: 6 línea(s):",
-          "[3] \"Unidad II: Planteamiento del Problema\"",
-          "[5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"",
-          "[6] \"| Profesor: Dr. Ricardo Rosales\"",
-          "• Título / Tema central detectado: \"Universidad Autónoma de Baja California\"",
-          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 1\")",
-          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
-          "• Síntesis temática: La diapositiva aborda el tema \"Universidad Autónoma de Baja California\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Universidad Autónoma de Baja California Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
-          "• Conceptos nucleares identificados en el texto: Universidad • Autonoma • Baja • California • Fundamentos • Metodologia",
-          "3. Unidad II: Planteamiento del Problema",
-          "5. Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la",
-          "6. | Profesor: Dr. Ricardo Rosales",
-          "• Base única de generación: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"",
-          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Universidad)",
-          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
-          "• Dimensiones y formato: 710 × 400 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto",
-          "• Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR) (Desviación lumínica: 47, Bordes FREAK: 12512)",
-          "• Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Blanco / Gris Muy Claro (2%), Azul Marino Institucional (2%), Azul Celeste / Cian (2%)",
-          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
-          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
-          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual"
+          "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación."
         ],
         "subtemasDetectados": [
-          "• Idea principal de la diapositiva: \"Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema\"",
-          "• Total de líneas de texto leídas en la imagen: 6 línea(s):",
-          "[3] \"Unidad II: Planteamiento del Problema\"",
-          "[5] \"Competencia: Definir el planteamiento del problema, mediante el análisis del contexto del fenómeno de estudio y la\"",
-          "[6] \"| Profesor: Dr. Ricardo Rosales\""
+          "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación."
         ],
         "datosClaveDetectados": [
-          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
-          "Explicaci�n central: [1] \"Universidad Autónoma de Baja California\"",
-          "Explicaci�n central: [2] \"Fundamentos de Metodología de la Investigación\"",
-          "Explicaci�n central: [4] \"Análisis del Contexto, Objetivos, Preguntas y Justificación\""
+          "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación."
         ],
         "categoriaTematica": "estrategia_educacion",
-        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
         "modoCoreografia": "conceptos_definiciones",
-        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
         "conceptosClave": [
-          "Universidad",
-          "Noma",
-          "Baja",
-          "California"
+          "Planteamiento",
+          "Problema",
+          "Pregunta",
+          "Investigacion"
         ],
         "cifrasDetectadas": [
-          "43%",
-          "60%",
-          "74%",
-          "90%"
+          "42%",
+          "63%",
+          "75%",
+          "93%"
         ],
         "valoresNumericos": [
-          43,
-          60,
-          74,
-          90
+          42.0,
+          63.0,
+          75.0,
+          93.0
         ],
         "descriptorEscenaCompuesta": {
-          "ideaPrincipalBase": "Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
+          "ideaPrincipalBase": "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.",
           "heroObject": {
-            "id": "estudio_clasico__resultados_conclusiones_pbr",
-            "nombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
+            "id": "tecnologia__planteamiento_problema_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0,
+              0.0,
               -0.32,
               0.35
             ]
           },
           "secondaryElements": [
             {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            },
+            {
               "id": "mod_cubos_descomposicion_analitica",
-              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
               "palabrasClave": [
                 "problema"
               ]
             },
             {
-              "id": "mod_pila_libros_fundamentos",
-              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
               "palabrasClave": [
-                "fundamentos"
-              ]
-            },
-            {
-              "id": "mod_indice_temario_escalonado",
-              "nombre": "�ndice Modular de Temario y Bases Epistemol�gicas",
-              "palabrasClave": [
-                "unidad"
+                "general"
               ]
             }
           ],
           "extraccionSemantica": {
-            "ideaPrincipal": "Universidad Autónoma de Baja California: Fundamentos de Metodología de la Investigación Unidad II: Planteamiento del Problema",
+            "ideaPrincipal": "Planteamiento del problema: pregunta de investigación, objetivos generales, análisis del contexto y justificación.",
             "sustantivosClave": [
-              "Universidad",
-              "Noma",
-              "Baja",
-              "California"
+              "Planteamiento",
+              "Problema",
+              "Pregunta",
+              "Investigacion"
             ],
             "accionesDetectadas": [
               "analizar"
             ],
             "herramientasDetectadas": [
-              "fundamentos"
+              "estrategia_educacion"
             ],
-            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+            "metaforaVisual": "Libro Académico de Conocimiento"
           },
-          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
-          "anguloEntrada": "Expansi�n Radial desde el N�cleo del Marcador"
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
         },
-        "arquetipoId": "arq_5_espiral",
-        "arquetipoIndice": 5,
-        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
-        "elementoVisualId": "estudio_clasico__resultados_conclusiones_pbr",
-        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
+        "elementoVisualId": "tecnologia__planteamiento_problema_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: planteamiento_problema_pbr)",
         "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
           "mod_cubos_descomposicion_analitica",
-          "mod_pila_libros_fundamentos",
-          "mod_indice_temario_escalonado"
+          "mod_flujo_deductivo_inductivo"
         ],
         "zonaElementoId": "centro_idea_principal",
-        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, Pila de Libros de Fundamentos y Marco Te�rico, �ndice Modular de Temario y Bases Epistemol�gicas)",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de Síntesis y Objetivo Conceptual, Cubos de Descomposición Analítica en Partes, Cascada Lógica Deductiva (General a Particular))",
         "paleta": {
-          "id": "pal_purpura_neon",
-          "nombre": "P�rpura Cibern�tico & Cian",
-          "primario": "#a855f7",
-          "secundario": "#00f0ff",
-          "acento": "#f43f5e",
-          "contraste": "#fbbf24",
-          "hudBg": "#090418",
-          "badgeBg": "#3b0764"
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
         },
-        "direccionEntrada": "orbita_radial_expansiva",
-        "direccionEtiqueta": "Expansi�n Radial desde el N�cleo del Marcador",
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
         "disposicionEspacial": "centro_idea_principal",
         "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
-        "patronMovimiento": "easeInOutSine",
-        "staggerMs": 260,
-        "durBase": 2100,
-        "firma": "arq_5_espiral|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_purpura_neon|hero_servidor_holografico_cloud|solo_idea_principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeOutBack|pal_esmeralda_solar|hero_libro_academico_abierto|solo_idea_principal",
         "recursoVisualPython": {
           "generadoCon": "procedural_3d_puro",
           "archivoRelativo": ""
         },
         "fragmentosAFrame": {
-          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_7488\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIlVuaXZlcnNpZGFkIEF1dMODwrNub21hIGRlIEJhamEgQ2FsaWZvcm5pYTogRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw4PCrWEgZGUgbGEgSW52ZXN0aWdhY2nDg8KzbiBVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJyZXN1bHRhZG9zX2NvbmNsdXNpb25lc19wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fYXN0cm9sYWJpb19maW5hbCIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJyZXN1bHRhZG9zX2NvbmNsdXNpb25lc19wYnIiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFt7InRpcG8iOiAicGx1bWFfdGludGVybyIsICJhbmltYWNpb24iOiAib3NjaWxhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAibGVudGVzIiwgImFuaW1hY2lvbiI6ICJtaWNyb192aWJyYWNpb24ifSwgeyJ0aXBvIjogInBpbGFfbGlicm9zIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAidmVsYSIsICJhbmltYWNpb24iOiAicGFycGFkZW9fZmxhbWEifSwgeyJ0aXBvIjogInRhemFfY2FmZSIsICJhbmltYWNpb24iOiAidmFwb3JfYXNjZW5kZW50ZSJ9LCB7InRpcG8iOiAicmVsb2pfYm9sc2lsbG8iLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAibGFtcGFyYSIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IG51bGwsICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzUyMTgwOSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3MjM1NzF9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMiwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIElJXyBQbGFudGVhbWllbnRvIGRlbCBQcm9ibGVtYSIsICJ0aXR1bG9fcG9ydGFkYSI6ICJVbml2ZXJzaWRhZCBBdXTDg8Kzbm9tYSBkZSBCYWphIENhbGlmb3JuaWEiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw4PCrWEgZGUgbGEgSW52ZXN0aWdhY2nDg8KzbiBVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIn0=\">\n    </a-entity>",
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_1061\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__planteamiento_problema_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIlBsYW50ZWFtaWVudG8gZGVsIHByb2JsZW1hOiBwcmVndW50YSBkZSBpbnZlc3RpZ2FjacOzbiwgb2JqZXRpdm9zIGdlbmVyYWxlcywgYW7DoWxpc2lzIGRlbCBjb250ZXh0byB5IGp1c3RpZmljYWNpw7NuLiIsICJ0ZW1hX2NhdGFsb2dvIjogInRlY25vbG9naWEiLCAiZXNjZW5hX3VuaWNhX2lkIjogInBsYW50ZWFtaWVudG9fcHJvYmxlbWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3Rvcm5hbWVzYV9jaXJjdWxhcl9jb2JyZSIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJwbGFudGVhbWllbnRvX3Byb2JsZW1hX3BiciIsICJhbmltYWNpb24iOiAiYmFycmlkb19sYXNlciIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogImVuZ3JhbmFqZV9hdXgiLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAidG9ycmVfc2Vydmlkb3IiLCAiYW5pbWFjaW9uIjogInB1bHNvX2RhdG9zIn0sIHsidGlwbyI6ICJvc2NpbG9zY29waW8iLCAiYW5pbWFjaW9uIjogIm9uZGFfY29udGludWEifSwgeyJ0aXBvIjogImJyYXpvX3NlbnNvciIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifSwgeyJ0aXBvIjogImN1Ym9zX2FuYWxpc2lzIiwgImFuaW1hY2lvbiI6ICJkZXNjb21wb3NpY2lvbl9yYWRpYWwifSwgeyJ0aXBvIjogInBhbmVsX3RlbGVtZXRyaWEiLCAiYW5pbWFjaW9uIjogInJlc3BpcmFjaW9uX3N1dGlsIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3Rvcm5hbWVzYV9jaXJjdWxhcl9jb2JyZSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicGxhbnRlYW1pZW50b19wcm9ibGVtYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wNF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAwLjk0LCAiZnJlY3VlbmNpYSI6IDEuNTIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4zMX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTE2NTcxIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJtdXNlb192aXRyaW5hX2FiaWVydGEiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJtYXJmaWxfbGF0b25faW1wZXJpYWwiLCAicml0bW9fY2luZW1hdGljbyI6ICJvcmJpdGFsX2NpbmVtYXRvZ3JhZmljbyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMDU1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDExNjU3MX0sICJwYWxldGFfdmlzdWFsIjogWyIjMGExOTJmIiwgIiMwYzFkMzQiLCAiIzQxNTQ2NyJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbmlkYWQgSUlfIFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRpdHVsb19wb3J0YWRhIjogIlBsYW50ZWFtaWVudG8gZGVsIHByb2JsZW1hIiwgInN1YnRpdHVsb19wb3J0YWRhIjogInByZWd1bnRhIGRlIGludmVzdGlnYWNpw7NuLCBvYmpldGl2b3MgZ2VuZXJhbGVzLCBhbsOhbGlzaXMgZGVsIGNvbnRleHRvIHkganVzdGlmaWNhY2nDs24uIn0=\">\n    </a-entity>",
           "panelHolograficoPythonHtml": ""
         }
       },
@@ -14156,24 +14131,28 @@
       "id": "1796249319868",
       "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
       "nombreDiapositiva": "diapositiva 26",
-      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_39058\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_oro_azul_uabc|hero_escudo_multicapa_laser|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__libro_abierto\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_1124\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__libro_abierto\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkdyYWNpYXM6IHN1IGF0ZW5jacODwrNuLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZXN0dWRpb19jbGFzaWNvX3BvcnRhZGEiLCAiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19jYW9iYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJsaWJyb19hYmllcnRvIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInZlbGEiLCAiYW5pbWFjaW9uIjogInBhcnBhZGVvX2ZsYW1hIn0sIHsidGlwbyI6ICJ0YXphX2NhZmUiLCAiYW5pbWFjaW9uIjogInZhcG9yX2FzY2VuZGVudGUifSwgeyJ0aXBvIjogInJlbG9qX2JvbHNpbGxvIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifSwgeyJ0aXBvIjogImxhbXBhcmEiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJwbHVtYV90aW50ZXJvIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX3N1dGlsIn0sIHsidGlwbyI6ICJsZW50ZXMiLCAiYW5pbWFjaW9uIjogIm1pY3JvX3ZpYnJhY2lvbiJ9LCB7InRpcG8iOiAicGlsYV9saWJyb3MiLCAiYW5pbWFjaW9uIjogInJlc3BpcmFjaW9uX3N1dGlsIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiBudWxsLCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18xMTkzODEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm11c2VvX3ZpdHJpbmFfYWJpZXJ0YSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9yb192ZW5lY2lhbm9fY2FvYmEiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDMyMjEzM30sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbmlkYWQgSUlfIFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRpdHVsb19wb3J0YWRhIjogIkdyYWNpYXMiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAic3UgYXRlbmNpw4PCs24uIn0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_39058\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_oro_azul_uabc|hero_escudo_multicapa_laser|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__libro_abierto\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_1124\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__libro_abierto\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkdyYWNpYXMgcG9yIHN1IGF0ZW5jacOzbjogcmVzdWx0YWRvcywgY29uY2x1c2lvbmVzLCBjaWVycmUgeSBzw61udGVzaXMgZmluYWwgZGUgbGEgcHJlc2VudGFjacOzbi4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogInJlc3VsdGFkb3NfY29uY2x1c2lvbmVzX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9iYW5jb19leHBlcmltZW50YWwiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAicmVzdWx0YWRvc19jb25jbHVzaW9uZXNfcGJyIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInBpbGFfbGlicm9zIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAidmVsYSIsICJhbmltYWNpb24iOiAicGFycGFkZW9fZmxhbWEifSwgeyJ0aXBvIjogInRhemFfY2FmZSIsICJhbmltYWNpb24iOiAidmFwb3JfYXNjZW5kZW50ZSJ9LCB7InRpcG8iOiAicmVsb2pfYm9sc2lsbG8iLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAibGFtcGFyYSIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifSwgeyJ0aXBvIjogInBsdW1hX3RpbnRlcm8iLCAiYW5pbWFjaW9uIjogIm9zY2lsYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImxlbnRlcyIsICJhbmltYWNpb24iOiAibWljcm9fdmlicmFjaW9uIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicmVzdWx0YWRvc190cm9mZW9fc2ludGVzaXMiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMDRdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMC45NCwgImZyZWN1ZW5jaWEiOiAxLjEsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4wfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18xMTk0ODAiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImVzdGFjaW9uX2x1bWluYXJpYV9lc3R1ZGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IDAuMDU1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDExOTQ4MH0sICJwYWxldGFfdmlzdWFsIjogWyIjMGExOTJmIiwgIiMwZDFlMzUiLCAiIzBiMWIzMiJdLCAidmFyaWFudGVfaW5kZXgiOiAyLCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbml2ZXJzaWRhZCBBdXTDs25vbWEgZGUgQmFqYSBDYWxpZm9ybmlhIiwgInRpdHVsb19wb3J0YWRhIjogIsKhR3JhY2lhcyBwb3Igc3UgYXRlbmNpw7NuISIsICJzdWJ0aXR1bG9fcG9ydGFkYSI6ICJVbmlkYWQgSUk6IFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIOKAlCBDaWVycmUgeSBDb25jbHVzaW9uZXMifQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
       "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Gracias: su atención.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 2 línea(s):\r\n     [1] \"Gracias\"\r\n     [2] \"su atención.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Gracias\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Gracias\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Gracias su atención.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Gracias • Atencion • Planteamiento • Problema\r\n   1. Gracias\r\n   2. su atención.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Gracias: su atención.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Gracias)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 2759)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
       "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Gracias: su atención.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 2 línea(s):\r\n     [1] \"Gracias\"\r\n     [2] \"su atención.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Gracias\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Gracias\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Gracias su atención.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Gracias • Atencion • Planteamiento • Problema\r\n   1. Gracias\r\n   2. su atención.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Gracias: su atención.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Gracias)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 2759)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\r\n   • Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
       "pythonCoreografia": {
         "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
         "escenaModularJson": {
           "es_portada": true,
-          "idea_principal": "Gracias: su atención.",
+          "idea_principal": "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.",
           "tema_catalogo": "estudio_clasico",
-          "escena_unica_id": "estudio_clasico_portada",
-          "base_tipo": "base_escritorio_caoba",
+          "escena_unica_id": "resultados_conclusiones_pbr",
+          "base_tipo": "base_banco_experimental",
           "iluminacion": "calida",
           "objeto_principal": {
-            "tipo": "libro_abierto",
+            "tipo": "resultados_conclusiones_pbr",
             "animacion": "hojear_paginas",
             "velocidad": 0.85
           },
           "objetos_secundarios": [
+            {
+              "tipo": "pila_libros",
+              "animacion": "respiracion_sutil"
+            },
             {
               "tipo": "vela",
               "animacion": "parpadeo_flama"
@@ -14197,48 +14176,66 @@
             {
               "tipo": "lentes",
               "animacion": "micro_vibracion"
-            },
-            {
-              "tipo": "pila_libros",
-              "animacion": "respiracion_sutil"
             }
           ],
           "particulas": "ninguna",
           "micro_movimiento_global": true,
-          "coreografia_desde_cero": null,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_banco_experimental",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "resultados_trofeo_sintesis",
+                "pos": [
+                  0.0,
+                  -0.46,
+                  0.04
+                ],
+                "rotY": 0.0,
+                "scale": 0.94,
+                "frecuencia": 1.1,
+                "amplitud": 0.04,
+                "fase": 0.0
+              }
+            ]
+          },
           "adn_originalidad": {
-            "firma_unica": "orig_119381",
-            "escenografia_cinetica": "museo_vitrina_abierta",
-            "acabado_material": "oro_veneciano_caoba",
+            "firma_unica": "orig_119480",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "obsidiana_oro_rosa",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": 0.055,
             "es_actualizacion": false,
-            "semilla_creativa": 322133
+            "semilla_creativa": 119480
           },
           "paleta_visual": [
-            "#38bdf8",
-            "#10b981",
-            "#f5b316"
+            "#0a192f",
+            "#0d1e35",
+            "#0b1b32"
           ],
-          "variante_index": 1,
-          "insignia_portada": "Unidad II_ Planteamiento del Problema",
-          "titulo_portada": "Gracias",
-          "subtitulo_portada": "su atención."
+          "variante_index": 2,
+          "insignia_portada": "Universidad Autónoma de Baja California",
+          "titulo_portada": "¡Gracias por su atención!",
+          "subtitulo_portada": "Unidad II: Planteamiento del Problema — Cierre y Conclusiones"
         },
         "motorJavaActivo": true,
         "cinematicaJava": {
           "barHeights": [
-            0.808,
-            0.936,
-            1.038,
-            1.165
+            0.783,
+            0.944,
+            1.055,
+            1.182
           ],
           "barCenterY": [
-            -0.116,
-            -0.052,
-            -0.001,
-            0.063
+            -0.129,
+            -0.048,
+            0.007,
+            0.071
           ],
-          "trendAngleDeg": 13.924,
-          "trendLength": 1.724,
+          "trendAngleDeg": 15.506,
+          "trendLength": 1.734,
           "gearDurationsMs": [
             5200,
             4018,
@@ -14249,106 +14246,74 @@
             4615,
             5710
           ],
-          "pulseDurMs": 1024,
-          "sweepDurMs": 1614,
+          "pulseDurMs": 932,
+          "sweepDurMs": 1827,
           "phaseDelaysMs": [
             0,
             259,
             518,
             777
           ],
-          "pendulumSwingDeg": 18.1,
-          "verticalLiftAmp": 0.166,
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.138,
           "studioLights": {
-            "keyPos": "3.291 5.400 4.500",
-            "rimPos": "-3.118 3.800 -3.400",
+            "keyPos": "2.911 5.400 5.157",
+            "rimPos": "-2.758 3.800 -3.400",
             "fillPos": "-2.800 1.900 4.200"
           }
         },
-        "ideaPrincipal": "Gracias: su atención.",
+        "ideaPrincipal": "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.",
         "targetIndex": 48,
         "es_portada": true,
         "esPortada": true,
         "mostrarTextoEnAR": true,
         "textoAnimado": {
-          "tituloPrincipal": "Gracias",
-          "subtituloBienvenida": "Gracias: su atenciA3n.",
+          "tituloPrincipal": "Gracias por su atencion",
+          "subtituloBienvenida": "Gracias por su atencion: resultados, conclusiones, cierre y sintesis",
           "insigniaPortada": "DIAPOSITIVA 26 - PORTADA"
         },
-        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Gracias: su atención.\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 2 línea(s):\n[1] \"Gracias\"\n[2] \"su atención.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Gracias\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Gracias\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Gracias su atención.\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Gracias • Atencion • Planteamiento • Problema\n1. Gracias\n2. su atención.\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Gracias: su atención.\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Gracias)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 2759)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)\n• Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
-        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Gracias\", [2] \"su atención.\", 1. Gracias, 2. su atención.. Desarrolla 15 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Gracias: su atención.\"; • Total de líneas de texto leídas en la imagen: 2 línea(s):; • Título / Tema central detectado: \"Gracias\").",
+        "tituloDetectadoEnImagen": "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.",
+        "textoExtraidoOCR": "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.\" dentro de \"Unidad II_ Planteamiento del Problema\". Desarrolla 1 puntos temáticos/definiciones clave (Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.).",
         "informacionQueProporciona": [
-          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
-          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
-          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
-          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
-          "• Idea principal de la diapositiva: \"Gracias: su atención.\"",
-          "• Total de líneas de texto leídas en la imagen: 2 línea(s):",
-          "• Título / Tema central detectado: \"Gracias\"",
-          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")",
-          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
-          "• Síntesis temática: La diapositiva aborda el tema \"Gracias\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Gracias su atención.",
-          "• Conceptos nucleares identificados en el texto: Gracias • Atencion • Planteamiento • Problema",
-          "• Base única de generación: \"Gracias: su atención.\"",
-          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Gracias)",
-          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
-          "• Dimensiones y formato: 735 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
-          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 22, Bordes FREAK: 2759)",
-          "• Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (3%), Verde Neón / Menta (2%), Azul Corporativo (1%)",
-          "• Estructura visual: Composición central focalizada con listado de conceptos o esquema nuclear",
-          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
-          "Secci�n / Eje tem�tico: [1] \"Gracias\"",
-          "Secci�n / Eje tem�tico: [2] \"su atención.\"",
-          "Secci�n / Eje tem�tico: 1. Gracias",
-          "Secci�n / Eje tem�tico: 2. su atención."
+          "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación."
         ],
         "subtemasDetectados": [
-          "• Idea principal de la diapositiva: \"Gracias: su atención.\"",
-          "• Total de líneas de texto leídas en la imagen: 2 línea(s):",
-          "• Título / Tema central detectado: \"Gracias\"",
-          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 26\")",
-          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada"
+          "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación."
         ],
         "datosClaveDetectados": [
-          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
-          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
-          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
-          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA"
+          "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación."
         ],
         "categoriaTematica": "estrategia_educacion",
-        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
         "modoCoreografia": "conceptos_definiciones",
-        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
         "conceptosClave": [
           "Gracias",
-          "Atenci",
-          "Metodo",
-          "Sintesis"
+          "Atencion",
+          "Resultados",
+          "Conclusiones"
         ],
         "cifrasDetectadas": [
-          "48%",
-          "63%",
-          "75%",
-          "90%"
+          "45%",
+          "64%",
+          "77%",
+          "92%"
         ],
         "valoresNumericos": [
-          48,
-          63,
-          75,
-          90
+          45.0,
+          64.0,
+          77.0,
+          92.0
         ],
         "descriptorEscenaCompuesta": {
-          "ideaPrincipalBase": "Gracias: su atención.",
+          "ideaPrincipalBase": "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.",
           "heroObject": {
-            "id": "estudio_clasico__libro_abierto",
-            "nombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
+            "id": "estudio_clasico__resultados_conclusiones_pbr",
+            "nombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0,
+              0.0,
               -0.32,
               0.35
             ]
@@ -14356,27 +14321,31 @@
           "secondaryElements": [
             {
               "id": "mod_prisma_sintesis_objetivo",
-              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
-              "palabrasClave": []
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "conclusion",
+                "sintesis",
+                "resultado"
+              ]
             },
             {
               "id": "mod_cubos_descomposicion_analitica",
-              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
               "palabrasClave": []
             },
             {
               "id": "mod_pila_libros_fundamentos",
-              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
               "palabrasClave": []
             }
           ],
           "extraccionSemantica": {
-            "ideaPrincipal": "Gracias: su atención.",
+            "ideaPrincipal": "Gracias por su atención: resultados, conclusiones, cierre y síntesis final de la presentación.",
             "sustantivosClave": [
               "Gracias",
-              "Atenci",
-              "Metodo",
-              "Sintesis"
+              "Atencion",
+              "Resultados",
+              "Conclusiones"
             ],
             "accionesDetectadas": [
               "analizar"
@@ -14384,47 +14353,47 @@
             "herramientasDetectadas": [
               "estrategia_educacion"
             ],
-            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+            "metaforaVisual": "Libro Académico de Conocimiento"
           },
-          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
-          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
         },
-        "arquetipoId": "arq_6_comparativo",
-        "arquetipoIndice": 6,
-        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
-        "elementoVisualId": "estudio_clasico__libro_abierto",
-        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
+        "elementoVisualId": "estudio_clasico__resultados_conclusiones_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: resultados_conclusiones_pbr)",
         "secundariosIds": [
           "mod_prisma_sintesis_objetivo",
           "mod_cubos_descomposicion_analitica",
           "mod_pila_libros_fundamentos"
         ],
         "zonaElementoId": "centro_idea_principal",
-        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de S�ntesis y Objetivo Conceptual, Cubos de Descomposici�n Anal�tica en Partes, Pila de Libros de Fundamentos y Marco Te�rico)",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de Síntesis y Objetivo Conceptual, Cubos de Descomposición Analítica en Partes, Pila de Libros de Fundamentos y Marco Teórico)",
         "paleta": {
-          "id": "pal_oro_azul_uabc",
-          "nombre": "Oro Institucional & Azul UABC",
-          "primario": "#f5b316",
-          "secundario": "#38bdf8",
-          "acento": "#22c55e",
-          "contraste": "#a855f7",
-          "hudBg": "#061539",
-          "badgeBg": "#00843d"
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
         },
-        "direccionEntrada": "ejes_opuestos_alternados",
-        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
         "disposicionEspacial": "centro_idea_principal",
         "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
-        "patronMovimiento": "easeInOutQuad",
-        "staggerMs": 340,
-        "durBase": 1850,
-        "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_oro_azul_uabc|hero_escudo_multicapa_laser|solo_idea_principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_5_espiral|conceptos_definiciones|cascada_lateral_stagger|columnas_opuestas_duales|easeInOutSine|pal_cian_esmeralda|hero_servidor_holografico_cloud|solo_idea_principal",
         "recursoVisualPython": {
           "generadoCon": "procedural_3d_puro",
           "archivoRelativo": ""
         },
         "fragmentosAFrame": {
-          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_1124\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__libro_abierto\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkdyYWNpYXM6IHN1IGF0ZW5jacODwrNuLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZXN0dWRpb19jbGFzaWNvX3BvcnRhZGEiLCAiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19jYW9iYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJsaWJyb19hYmllcnRvIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInZlbGEiLCAiYW5pbWFjaW9uIjogInBhcnBhZGVvX2ZsYW1hIn0sIHsidGlwbyI6ICJ0YXphX2NhZmUiLCAiYW5pbWFjaW9uIjogInZhcG9yX2FzY2VuZGVudGUifSwgeyJ0aXBvIjogInJlbG9qX2JvbHNpbGxvIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifSwgeyJ0aXBvIjogImxhbXBhcmEiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJwbHVtYV90aW50ZXJvIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX3N1dGlsIn0sIHsidGlwbyI6ICJsZW50ZXMiLCAiYW5pbWFjaW9uIjogIm1pY3JvX3ZpYnJhY2lvbiJ9LCB7InRpcG8iOiAicGlsYV9saWJyb3MiLCAiYW5pbWFjaW9uIjogInJlc3BpcmFjaW9uX3N1dGlsIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiBudWxsLCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18xMTkzODEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm11c2VvX3ZpdHJpbmFfYWJpZXJ0YSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9yb192ZW5lY2lhbm9fY2FvYmEiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDMyMjEzM30sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbmlkYWQgSUlfIFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRpdHVsb19wb3J0YWRhIjogIkdyYWNpYXMiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAic3UgYXRlbmNpw4PCs24uIn0=\">\n    </a-entity>",
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_4292\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__resultados_conclusiones_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkdyYWNpYXMgcG9yIHN1IGF0ZW5jacOzbjogcmVzdWx0YWRvcywgY29uY2x1c2lvbmVzLCBjaWVycmUgeSBzw61udGVzaXMgZmluYWwgZGUgbGEgcHJlc2VudGFjacOzbi4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogInJlc3VsdGFkb3NfY29uY2x1c2lvbmVzX3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9iYW5jb19leHBlcmltZW50YWwiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAicmVzdWx0YWRvc19jb25jbHVzaW9uZXNfcGJyIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInBpbGFfbGlicm9zIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAidmVsYSIsICJhbmltYWNpb24iOiAicGFycGFkZW9fZmxhbWEifSwgeyJ0aXBvIjogInRhemFfY2FmZSIsICJhbmltYWNpb24iOiAidmFwb3JfYXNjZW5kZW50ZSJ9LCB7InRpcG8iOiAicmVsb2pfYm9sc2lsbG8iLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAibGFtcGFyYSIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifSwgeyJ0aXBvIjogInBsdW1hX3RpbnRlcm8iLCAiYW5pbWFjaW9uIjogIm9zY2lsYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImxlbnRlcyIsICJhbmltYWNpb24iOiAibWljcm9fdmlicmFjaW9uIn1dLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAicmVzdWx0YWRvc190cm9mZW9fc2ludGVzaXMiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMDRdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMC45NCwgImZyZWN1ZW5jaWEiOiAxLjEsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4wfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18xMTk0ODAiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImVzdGFjaW9uX2x1bWluYXJpYV9lc3R1ZGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IDAuMDU1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDExOTQ4MH0sICJwYWxldGFfdmlzdWFsIjogWyIjMGExOTJmIiwgIiMwZDFlMzUiLCAiIzBiMWIzMiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbmlkYWQgSUlfIFBsYW50ZWFtaWVudG8gZGVsIFByb2JsZW1hIiwgInRpdHVsb19wb3J0YWRhIjogIkdyYWNpYXMgcG9yIHN1IGF0ZW5jacOzbiIsICJzdWJ0aXR1bG9fcG9ydGFkYSI6ICJyZXN1bHRhZG9zLCBjb25jbHVzaW9uZXMsIGNpZXJyZSB5IHPDrW50ZXNpcyBmaW5hbCBkZSBsYSBwcmVzZW50YWNpw7NuLiJ9\">\n    </a-entity>",
           "panelHolograficoPythonHtml": ""
         }
       },

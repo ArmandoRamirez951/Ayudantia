@@ -353,7 +353,7 @@ ESCENAS_Y_BASES_UNICAS = [
     ("diseno_experimental_pbr", "base_banco_experimental", "laboratorio", "fria", "ninguna", ["diseno experimental", "grupo control", "grupo experimental", "cuasiexperimental", "no experimental", "manipulacion", "experimento", "disenos de investigacion"]),
     ("etica_investigacion_pbr", "base_pedestal_marmol_etica", "estudio_clasico", "calida", "ninguna", ["etica", "consentimiento informado", "confidencialidad", "plagio", "integridad", "normatividad", "derechos", "bioetica", "valores"]),
     ("cronograma_fases_pbr", "base_tarima_cronograma", "finanzas", "neutra", "ninguna", ["cronograma", "plan de trabajo", "gantt", "calendario", "tiempos", "presupuesto", "actividades", "programacion"]),
-    ("resultados_conclusiones_pbr", "base_podio_astrolabio_final", "estudio_clasico", "calida", "ninguna", ["resultados", "conclusiones", "discusion", "hallazgos", "recomendaciones", "informe final", "reporte", "cierre"]),
+    ("resultados_conclusiones_pbr", "base_podio_astrolabio_final", "estudio_clasico", "calida", "ninguna", ["resultados", "conclusiones", "discusion", "hallazgos", "recomendaciones", "informe final", "reporte", "cierre", "gracias", "atencion", "despedida", "agradecimiento"]),
     # === 12 NUEVAS ESCULTURAS ORIGINALES UNIVERSALES (41 ESCENAS ÚNICAS EN TOTAL) ===
     ("tourbillon_precision_pbr", "base_tornamesa_circular_cobre", "tecnologia", "calida", "ninguna", ["precision", "procesos", "sistemas", "eficiencia", "mecanismo", "calidad", "automatizacion", "control", "reloj"]),
     ("biolab_adn_pbr", "base_laboratorio_buretas", "naturaleza", "fria", "ninguna", ["biologia", "genetica", "adn", "celula", "salud", "medicina", "enfermedad", "organismo", "vida", "anatomia"]),
@@ -403,6 +403,69 @@ ACABADOS_AUTOR = [
 ]
 
 
+RITMOS_CINEMATICOS = [
+    "fluido_armonico",
+    "impulso_relojero",
+    "oleaje_organico",
+    "precision_escalonada",
+    "orbital_cinematografico",
+]
+
+# Familias semánticas por Idea Principal: garantizan que al crear, actualizar o pulsar
+# "Crear otra animación" se transforme TODO (escultura, base, escenografía, acabado, luz y ritmo)
+# manteniéndose SIEMPRE 100% fiel a la Idea Principal (tanto en portadas como en internas).
+FAMILIAS_SEMANTICAS_IDEA = [
+    (
+        "metodologia_cientifica",
+        ["metodologia", "metodo cientifico", "fases del metodo", "fundamentos", "temario", "tipos de metodos", "empiric", "evidencia", "autocorreccion", "investigacion cientifica"],
+        ["carrusel_cientifico_pbr", "mapa_temario_pbr", "microscopio_fases_pbr", "lupa_empirica_pbr", "arbol_taxonomico_pbr", "autocorreccion_engranajes_pbr", "prisma_optica_pbr", "tourbillon_precision_pbr"],
+        ["matraz_reactivo", "cuaderno_hojeo"]
+    ),
+    (
+        "cuantitativo_datos_medicion",
+        ["cuantitativo", "estadistica", "metricas", "medirse numericamente", "muestreo", "poblacion", "muestra", "correlacion", "encuesta", "cuestionario", "datos numericos", "enfoque mixto", "balanza"],
+        ["cuantitativo_metricas_pbr", "correlacional_puente_pbr", "poblacion_muestra_pbr", "instrumentos_encuesta_pbr", "mixto_balanza_pbr", "contraste_dual_pbr", "triada_enfoques_pbr", "globo_economia_pbr"],
+        ["histograma_barras", "balanza_clasica"]
+    ),
+    (
+        "cualitativo_dialogo_social",
+        ["cualitativo", "significados", "interpretaciones", "entrevista", "comunicacion", "sociedad", "psicologia", "cultura", "educacion", "pedagogia", "etica", "derechos"],
+        ["cualitativo_dialogo_pbr", "teatro_comunicacion_pbr", "instrumentos_encuesta_pbr", "etica_investigacion_pbr", "marco_teorico_pbr", "arbol_taxonomico_pbr", "contraste_dual_pbr"],
+        ["cuaderno_hojeo", "microfono_ondas"]
+    ),
+    (
+        "alcances_profundidad_causas",
+        ["alcance", "exploratorio", "descriptivo", "correlacional", "explicativo", "causas", "profundidad", "brechas", "perfiles", "fenomenos"],
+        ["explicativo_causa_efecto_pbr", "alcance_torre_pbr", "exploratorio_telescopio_pbr", "descriptivo_escaner_pbr", "correlacional_puente_pbr", "hipotesis_variables_pbr", "prisma_optica_pbr", "timon_innovacion_pbr"],
+        ["matraz_reactivo", "lupa_optica"]
+    ),
+    (
+        "razonamiento_problema_hipotesis",
+        ["deductivo", "inductivo", "razonado", "cognitivos", "descomponer", "analitico", "planteamiento", "problema", "pregunta", "objetivos", "hipotesis", "variables", "estrategia", "decisiones"],
+        ["deductivo_embudo_pbr", "cognitivo_descomposicion_pbr", "planteamiento_problema_pbr", "hipotesis_variables_pbr", "estrategia_ajedrez_pbr", "tourbillon_precision_pbr", "prisma_optica_pbr"],
+        ["matraz_reactivo", "cuaderno_hojeo"]
+    ),
+    (
+        "biologia_salud_ciencia_lab",
+        ["biologia", "genetica", "adn", "celula", "salud", "medicina", "anatomia", "quimica", "atomo", "molecula", "fisica", "experimento", "grupo control", "ecologia", "sostenibilidad", "energia"],
+        ["biolab_adn_pbr", "diseno_experimental_pbr", "atomo_molecular_pbr", "microscopio_fases_pbr", "energia_renovable_pbr", "hipotesis_variables_pbr", "prisma_optica_pbr"],
+        ["matraz_reactivo"]
+    ),
+    (
+        "tecnologia_ingenieria_innovacion",
+        ["inteligencia artificial", "machine learning", "red neuronal", "software", "algoritmo", "tecnologia", "digital", "programacion", "ingenieria", "arquitectura", "puente", "infraestructura", "innovacion", "sistemas", "procesos"],
+        ["red_neuronal_ia_pbr", "puente_ingenieria_pbr", "tourbillon_precision_pbr", "timon_innovacion_pbr", "autocorreccion_engranajes_pbr", "cognitivo_descomposicion_pbr"],
+        ["histograma_barras"]
+    ),
+    (
+        "gestion_documentacion_cierre",
+        ["marco teorico", "bibliografia", "antecedentes", "estado del arte", "literatura", "redaccion", "tesis", "publicacion", "historia", "libro", "cronograma", "gantt", "resultados", "conclusiones", "finanzas", "economia", "negocios", "gracias", "atencion", "despedida", "cierre"],
+        ["marco_teorico_pbr", "imprenta_editorial_pbr", "cronograma_fases_pbr", "resultados_conclusiones_pbr", "globo_economia_pbr", "estrategia_ajedrez_pbr", "etica_investigacion_pbr"],
+        ["cuaderno_hojeo"]
+    ),
+]
+
+
 def construir_json_escena_modular_estricto(
     es_portada: bool,
     idea_principal: str,
@@ -416,71 +479,117 @@ def construir_json_escena_modular_estricto(
     semilla_creativa: int = 0,
     adn_previo: dict = None,
     escena_previa_propia: str = "",
+    base_previa_propia: str = "",
+    ilum_previa_propia: str = "",
+    estilo_previo_propio: str = "",
+    escenas_evitadas_sesion: list = None,
     escenografias_usadas: list = None,
     acabados_usados: list = None
 ) -> dict:
     """
-    Construye el JSON estricto con 41 escenas únicas, 29 bases de museo y
-    motor de ADN de Originalidad (8 escenografías cinéticas x 6 acabados de autor)
-    con mutación garantizada al agregar o actualizar diapositivas.
+    Construye el JSON estricto con 40 esculturas físicas únicas, 29 bases de museo,
+    8 familias semánticas por Idea Principal y motor de ADN de Originalidad con
+    mutación TOTAL al crear, actualizar o cambiar variante (tanto en portadas —SIN
+    libro fijo— como en diapositivas internas).
     """
     vis = analisis_visual if isinstance(analisis_visual, dict) else {}
     usadas_esc = set(escenas_usadas or set())
     usadas_bas = set(bases_usadas or set())
+    evitadas_sesion = set(str(x) for x in (escenas_evitadas_sesion or []) if x)
+    if escena_previa_propia:
+        evitadas_sesion.add(str(escena_previa_propia))
     t = _norm(idea_principal)
     total_cat = len(ESCENAS_Y_BASES_UNICAS)
-    semilla_base = abs(int(semilla_creativa or 0)) + sum(ord(c) * (i + 1) for i, c in enumerate(t[:48]))
+    idea_hash = sum(ord(c) * (i + 1) for i, c in enumerate(t[:48]))
+    semilla_base = abs(int(semilla_creativa or 0)) + idea_hash
+    forzar_cambio = bool(es_actualizacion) or int(variante_index) > 0 or bool(evitadas_sesion)
 
-    # Puntuar cada una de las 41 escenas únicas contra la Idea Principal
+    # 1. Identificar la familia semántica más exacta de la Idea Principal
+    mejor_familia_miembros = set()
+    mejor_familia_comps = []
+    mejor_fam_sc = 0
+    for _, fam_kws, fam_miembros, fam_comps in FAMILIAS_SEMANTICAS_IDEA:
+        fsc = sum(24 if " " in k else 12 for k in fam_kws if k in t)
+        if fsc > mejor_fam_sc:
+            mejor_fam_sc = fsc
+            mejor_familia_miembros = set(fam_miembros)
+            mejor_familia_comps = list(fam_comps)
+
+    # 2. Puntuar todas las escenas físicas contra la Idea Principal (NUNCA forzar estudio_clasico_portada / libro fijo)
     candidatos = []
     for idx, (eid, btipo, tema_cat, ilum_def, part_def, kws) in enumerate(ESCENAS_Y_BASES_UNICAS):
         sc = 0
-        if es_portada and eid == "estudio_clasico_portada":
-            sc += 500
-        elif not es_portada and eid == "estudio_clasico_portada":
-            sc -= 900
+        if eid == "estudio_clasico_portada":
+            sc -= 50000
         kw_hits = 0
         for kw in kws:
             if kw in t:
-                sc += 38 if " " in kw else 18
+                sc += 90 if " " in kw else 45
                 kw_hits += 1
-        # Anti-repetición estricta contra las demás diapositivas (la base se reasigna automáticamente a una libre luego)
+        # Bonificar fuertemente todas las esculturas dentro de la misma familia semántica de la Idea Principal
+        if eid in mejor_familia_miembros:
+            sc += 160
+        # Anti-repetición contra las demás diapositivas (preferir no usadas dentro de la misma familia sin salirse de la idea)
         if eid in usadas_esc:
-            sc -= 2000
+            sc -= 120
         if btipo in usadas_bas:
             sc -= 2
-        # Al actualizar o pedir otra variante, penalizar la escena anterior propia para garantizar originalidad fresca
-        if escena_previa_propia and eid == escena_previa_propia and (int(variante_index) > 0 or (es_actualizacion and kw_hits == 0)):
-            sc -= 1500
-        # Desempate original variado por semilla creativa en diapositivas nuevas/actualizadas
-        desempate = ((idx * 13 + int(target_index) * 7 + (semilla_base % 29)) % total_cat)
-        sc += (total_cat - abs(idx - int(target_index))) if kw_hits > 0 else desempate
-        candidatos.append((sc, idx, eid, btipo, tema_cat, ilum_def, part_def))
+        # Al actualizar o pulsar "Crear otra animación", SIEMPRE cambiar a una escultura distinta de la misma idea
+        if forzar_cambio and eid in evitadas_sesion:
+            sc -= 900
+        # Desempate determinista por Idea + target (no salta aleatoriamente entre variantes)
+        desempate = ((idx * 13 + int(target_index) * 7 + (idea_hash % 31)) % total_cat)
+        sc += desempate
+        es_alineada = (eid in mejor_familia_miembros) or (kw_hits > 0)
+        candidatos.append((sc, idx, eid, btipo, tema_cat, ilum_def, part_def, es_alineada))
 
     candidatos.sort(key=lambda x: x[0], reverse=True)
-    # Al pulsar "Crear otra animación" (variante_index > 0), avanzar a otra escultura 3D distinta
-    pool = candidatos[:min(14, len(candidatos))]
-    _, _, eid, btipo, tema, ilum_def, _ = pool[int(variante_index) % len(pool)]
+    # Seleccionar dentro de las esculturas semánticamente alineadas y no repetidas en la sesión
+    cands_alineados = [c for c in candidatos if c[7] and c[0] > -400]
+    if cands_alineados:
+        if evitadas_sesion:
+            # Con historial de sesión o actualización, tomar la mejor opción aún no mostrada de la misma idea
+            chosen = cands_alineados[0]
+        else:
+            chosen = cands_alineados[int(variante_index) % len(cands_alineados)]
+    else:
+        # Si ya se recorrieron TODAS las esculturas de la familia en la sesión, volver a rotar dentro de la familia
+        # evitando únicamente la inmediatamente anterior (escena_previa_propia)
+        cands_fam_ciclo = [c for c in candidatos if c[7] and c[2] != "estudio_clasico_portada" and c[2] != escena_previa_propia]
+        if cands_fam_ciclo:
+            chosen = cands_fam_ciclo[int(variante_index) % len(cands_fam_ciclo)]
+        else:
+            pool_libre = [c for c in candidatos if c[2] != "estudio_clasico_portada" and c[2] != escena_previa_propia][:8]
+            chosen = pool_libre[int(variante_index) % len(pool_libre)] if pool_libre else candidatos[0]
 
-    # Si la base por defecto de la escena elegida ya fue usada, asignar automáticamente una base libre del catálogo de 29 bases
-    if not es_portada and btipo in usadas_bas:
-        bases_libres = [b for b in TODAS_LAS_BASES if b not in usadas_bas]
-        if bases_libres:
-            btipo = bases_libres[(semilla_base + int(variante_index) + int(target_index)) % len(bases_libres)]
+    _, _, eid, btipo, tema, ilum_def, _, _ = chosen
+
+    # 3. Elegir base arquitectónica única (y distinta a la base previa al actualizar/variar)
+    bases_prohibidas = set(usadas_bas)
+    if forzar_cambio and base_previa_propia:
+        bases_prohibidas.add(base_previa_propia)
+    if btipo in bases_prohibidas:
+        bases_libres = [b for b in TODAS_LAS_BASES if b not in bases_prohibidas]
+        if not bases_libres:
+            bases_libres = [b for b in TODAS_LAS_BASES if b != base_previa_propia] or list(TODAS_LAS_BASES)
+        btipo = bases_libres[(semilla_base + int(variante_index) * 3 + int(target_index)) % len(bases_libres)]
+
+    # 4. Mutar también iluminación al actualizar o variar
+    ilums = ["calida", "fria", "neutra"]
+    if forzar_cambio and ilum_previa_propia in ilums:
+        ilum_opts = [il for il in ilums if il != ilum_previa_propia]
+        ilum_def = ilum_opts[(semilla_base + int(variante_index)) % len(ilum_opts)]
 
     cfg_tema = CATALOGO_DEFINICIONES.get(tema, CATALOGO_DEFINICIONES["generico"])
     principales = cfg_tema["objetos_principales"]
     obj_principal = dict(principales[(int(target_index) + int(variante_index)) % len(principales)])
-    if es_portada and eid == "estudio_clasico_portada":
-        obj_principal = {"tipo": "libro_abierto", "animacion": "hojear_paginas", "velocidad": 0.85}
-    else:
-        obj_principal["tipo"] = eid
+    obj_principal["tipo"] = eid
 
     pool_sec = list(cfg_tema["secundarios_pool"])
     shift = (int(target_index) + int(variante_index)) % max(1, len(pool_sec))
     objetos_secundarios = [dict(s) for s in (pool_sec[shift:] + pool_sec[:shift])[:7]]
 
-    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: 39 ACTORES FÍSICOS ÚNICOS
+    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: 40 ACTORES FÍSICOS ÚNICOS (PARA PORTADAS E INTERNAS)
     mapa_actor_primario = {
         "mapa_temario_pbr": ("brujula_temario", []),
         "arbol_taxonomico_pbr": ("arbol_taxonomico", []),
@@ -533,25 +642,32 @@ def construir_json_escena_modular_estricto(
         "inclinacion_orbital"
     ]
 
-    # Selección de ADN de Originalidad (escenografía cinética + acabado de autor) con mutación forzada al actualizar
+    # 5. Mutación total de ADN de Originalidad (escenografía, acabado, ritmo cinemático y ángulo de escena)
     prev_adn = adn_previo if isinstance(adn_previo, dict) else {}
     prev_esc = str(prev_adn.get("escenografia_cinetica") or "")
     prev_acab = str(prev_adn.get("acabado_material") or "")
+    prev_ritmo = str(prev_adn.get("ritmo_cinematico") or "")
     cnt_esc = {e: (escenografias_usadas or []).count(e) for e in ESCENOGRAFIAS_CINETICAS}
     cnt_acab = {a: (acabados_usados or []).count(a) for a in ACABADOS_AUTOR}
 
-    esc_opts = [e for e in ESCENOGRAFIAS_CINETICAS if not (es_actualizacion and e == prev_esc)]
+    esc_opts = [e for e in ESCENOGRAFIAS_CINETICAS if not (forzar_cambio and e == prev_esc)]
     esc_opts.sort(key=lambda e: (cnt_esc.get(e, 0), (semilla_base + ESCENOGRAFIAS_CINETICAS.index(e) * 5) % 17))
     escenografia_elegida = esc_opts[int(variante_index) % len(esc_opts)] if esc_opts else ESCENOGRAFIAS_CINETICAS[0]
 
-    acab_opts = [a for a in ACABADOS_AUTOR if not (es_actualizacion and a == prev_acab)]
+    acab_opts = [a for a in ACABADOS_AUTOR if not (forzar_cambio and a == prev_acab)]
     acab_opts.sort(key=lambda a: (cnt_acab.get(a, 0), (semilla_base + ACABADOS_AUTOR.index(a) * 7) % 19))
     acabado_elegido = acab_opts[int(variante_index) % len(acab_opts)] if acab_opts else ACABADOS_AUTOR[0]
+
+    ritmo_opts = [r for r in RITMOS_CINEMATICOS if not (forzar_cambio and r == prev_ritmo)]
+    ritmo_elegido = ritmo_opts[(semilla_base + int(variante_index) + int(target_index)) % len(ritmo_opts)]
+    angulo_escena = round((((semilla_base + int(variante_index) * 11) % 9) - 4) * 0.055, 3)
 
     adn_originalidad = {
         "firma_unica": f"orig_{(semilla_base + int(variante_index) * 997) % 999999:06d}",
         "escenografia_cinetica": escenografia_elegida,
         "acabado_material": acabado_elegido,
+        "ritmo_cinematico": ritmo_elegido,
+        "angulo_escena": angulo_escena,
         "es_actualizacion": bool(es_actualizacion),
         "semilla_creativa": int(semilla_base % 1000000)
     }
@@ -559,88 +675,83 @@ def construir_json_escena_modular_estricto(
     prim_tipo, aux_tipos = mapa_actor_primario.get(eid, ("prisma_sintesis", []))
     aux_tipos = list(aux_tipos)
 
-    # Emparejamiento semántico automático para diapositivas nuevas que combinan 2 temas explícitos
-    if not aux_tipos and not es_portada:
-        reglas_comp = [
-            ("matraz_reactivo", ["experimento", "laboratorio", "quimica", "muestra biologica", "reactivo"]),
-            ("cuaderno_hojeo", ["entrevista", "diario de campo", "bitacora", "bibliografia", "lectura", "redaccion"]),
-            ("histograma_barras", ["estadistica", "grafica", "porcentaje", "encuesta", "metricas", "datos numericos"]),
-        ]
-        for comp_tipo, comp_kws in reglas_comp:
-            if comp_tipo != prim_tipo and any(k in t for k in comp_kws):
-                if prim_tipo in ("microscopio_optico", "microfono_ondas", "lupa_optica", "prisma_sintesis"):
-                    aux_tipos.append(comp_tipo)
-                    break
+    # Composición dinámica: en internas, variar entre protagonista solo y dúo temático de la misma familia en actualizaciones/variantes
+    if not es_portada and not aux_tipos:
+        actores_compactos = ("microscopio_optico", "microfono_ondas", "lupa_optica", "prisma_sintesis", "histograma_barras", "balanza_clasica", "telescopio_explorador")
+        if prim_tipo in actores_compactos and ((forzar_cambio and (int(variante_index) + (semilla_base % 2)) % 2 == 1) or any(k in t for k in ("experimento", "entrevista", "estadistica", "comparacion"))):
+            comp_cand = [c for c in mejor_familia_comps if c != prim_tipo]
+            if comp_cand:
+                aux_tipos.append(comp_cand[(semilla_base + int(variante_index)) % len(comp_cand)])
 
-    estilo_mov = estilos_coreo[(int(target_index) + int(variante_index) + (1 if es_actualizacion else 0)) % len(estilos_coreo)]
+    est_opts = [e for e in estilos_coreo if not (forzar_cambio and e == estilo_previo_propio)]
+    estilo_mov = est_opts[(int(target_index) + int(variante_index) + (semilla_base % len(est_opts))) % len(est_opts)]
 
-    coreografia_desde_cero = None
-    if not es_portada:
-        total_actores = 1 + len(aux_tipos[:2])
-        actores_lista = []
-        if total_actores == 1:
+    # Construir coreografia_desde_cero tanto para PORTADAS (protagonista central dinámico) como para INTERNAS
+    total_actores = 1 if es_portada else (1 + len(aux_tipos[:2]))
+    actores_lista = []
+    if total_actores == 1:
+        actores_lista.append({
+            "rol": "principal",
+            "tipo": prim_tipo,
+            "pos": [0.0, -0.46, 0.04 if es_portada else 0.0],
+            "rotY": angulo_escena if not es_portada else 0.0,
+            "scale": 0.94 if es_portada else 1.14,
+            "frecuencia": round(1.10 + ((int(target_index) + int(variante_index) + (semilla_base % 3)) % 5) * 0.14, 2),
+            "amplitud": 0.04,
+            "fase": round((semilla_base % 10) * 0.31, 2)
+        })
+    elif total_actores == 2:
+        actores_lista.append({
+            "rol": "principal",
+            "tipo": prim_tipo,
+            "pos": [-0.76, -0.46, 0.04],
+            "rotY": 0.22,
+            "scale": 0.78,
+            "frecuencia": round(1.10 + ((int(target_index) + int(variante_index)) % 5) * 0.14, 2),
+            "amplitud": 0.04,
+            "fase": 0.0
+        })
+        actores_lista.append({
+            "rol": "complemento_1",
+            "tipo": aux_tipos[0],
+            "pos": [0.84, -0.46, 0.06],
+            "rotY": -0.22,
+            "scale": 0.78,
+            "frecuencia": 1.32,
+            "amplitud": 0.04,
+            "fase": 1.1
+        })
+    else:
+        actores_lista.append({
+            "rol": "principal",
+            "tipo": prim_tipo,
+            "pos": [0.0, -0.46, -0.34],
+            "rotY": 0.0,
+            "scale": 0.76,
+            "frecuencia": round(1.10 + ((int(target_index) + int(variante_index)) % 5) * 0.14, 2),
+            "amplitud": 0.04,
+            "fase": 0.0
+        })
+        pos_tri = [([-0.94, -0.46, 0.42], 0.28), ([0.94, -0.46, 0.42], -0.28)]
+        for i_aux, a_tipo in enumerate(aux_tipos[:2]):
+            pos_a, rot_a = pos_tri[i_aux]
             actores_lista.append({
-                "rol": "principal",
-                "tipo": prim_tipo,
-                "pos": [0.0, -0.46, 0.0],
-                "rotY": 0.0,
-                "scale": 1.14,
-                "frecuencia": round(1.12 + ((int(target_index) + int(variante_index)) % 5) * 0.13, 2),
+                "rol": f"complemento_{i_aux + 1}",
+                "tipo": a_tipo,
+                "pos": pos_a,
+                "rotY": rot_a,
+                "scale": 0.62,
+                "frecuencia": round(1.30 + i_aux * 0.22, 2),
                 "amplitud": 0.04,
-                "fase": round((semilla_base % 10) * 0.31, 2)
+                "fase": 1.1 * (i_aux + 1)
             })
-        elif total_actores == 2:
-            actores_lista.append({
-                "rol": "principal",
-                "tipo": prim_tipo,
-                "pos": [-0.76, -0.46, 0.04],
-                "rotY": 0.22,
-                "scale": 0.78,
-                "frecuencia": round(1.12 + ((int(target_index) + int(variante_index)) % 5) * 0.13, 2),
-                "amplitud": 0.04,
-                "fase": 0.0
-            })
-            actores_lista.append({
-                "rol": "complemento_1",
-                "tipo": aux_tipos[0],
-                "pos": [0.84, -0.46, 0.06],
-                "rotY": -0.22,
-                "scale": 0.78,
-                "frecuencia": 1.32,
-                "amplitud": 0.04,
-                "fase": 1.1
-            })
-        else:
-            actores_lista.append({
-                "rol": "principal",
-                "tipo": prim_tipo,
-                "pos": [0.0, -0.46, -0.34],
-                "rotY": 0.0,
-                "scale": 0.76,
-                "frecuencia": round(1.12 + ((int(target_index) + int(variante_index)) % 5) * 0.13, 2),
-                "amplitud": 0.04,
-                "fase": 0.0
-            })
-            pos_tri = [([-0.94, -0.46, 0.42], 0.28), ([0.94, -0.46, 0.42], -0.28)]
-            for i_aux, a_tipo in enumerate(aux_tipos[:2]):
-                pos_a, rot_a = pos_tri[i_aux]
-                actores_lista.append({
-                    "rol": f"complemento_{i_aux + 1}",
-                    "tipo": a_tipo,
-                    "pos": pos_a,
-                    "rotY": rot_a,
-                    "scale": 0.62,
-                    "frecuencia": round(1.30 + i_aux * 0.22, 2),
-                    "amplitud": 0.04,
-                    "fase": 1.1 * (i_aux + 1)
-                })
 
-        coreografia_desde_cero = {
-            "base_tipo": btipo,
-            "estilo_movimiento": estilo_mov,
-            "velocidad_global": round(0.74 + ((int(target_index) * 7 + int(variante_index) * 3 + (semilla_base % 5)) % 5) * 0.07, 2),
-            "actores_3d": actores_lista
-        }
+    coreografia_desde_cero = {
+        "base_tipo": btipo,
+        "estilo_movimiento": estilo_mov,
+        "velocidad_global": round(0.74 + ((int(target_index) * 7 + int(variante_index) * 3 + (semilla_base % 5)) % 5) * 0.07, 2),
+        "actores_3d": actores_lista
+    }
 
     return {
         "es_portada": bool(es_portada),

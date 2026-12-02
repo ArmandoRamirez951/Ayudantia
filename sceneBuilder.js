@@ -289,31 +289,57 @@
         // 4. Sin partículas de relleno
         addAmbientParticles(THREE, tex, root, config.particulas || 'ninguna', registerUpdate);
 
-        // 5. Coreografía global diferenciada por diapositiva (suave y cinematográfica)
+        // 5. Coreografía global diferenciada por diapositiva (6 estilos x 5 ritmos cinemáticos + ángulo de autor)
         const globalMicro = config.micro_movimiento_global !== false;
         if (globalMicro) {
             const estiloMov = (coreo0 && coreo0.estilo_movimiento) || 'levitacion_suave';
             const velG = (coreo0 && Number(coreo0.velocidad_global)) || 0.85;
+            const adnCfg = (config && config.adn_originalidad) || {};
+            const ritmoCin = String(adnCfg.ritmo_cinematico || 'fluido_armonico');
+            const angBase = Number(adnCfg.angulo_escena || 0) * (config.es_portada ? 0.35 : 0.75);
             registerUpdate((t) => {
+                // Curva temporal según ritmo cinemático para que cada variante se sienta con cadencia propia
+                let phase = t;
+                if (ritmoCin === 'impulso_relojero') {
+                    // Pulso mecánico de relojería con pausas breves y micro-impulsos nítidos
+                    phase = t + Math.sin(t * 2.4) * 0.18;
+                } else if (ritmoCin === 'oleaje_organico') {
+                    // Doble armónico suave tipo marea orgánica
+                    phase = t + Math.sin(t * 0.75) * 0.32 + Math.cos(t * 1.5) * 0.08;
+                } else if (ritmoCin === 'precision_escalonada') {
+                    // Giro escalonado de plataforma expositiva con detenciones suaves
+                    phase = Math.floor(t * 0.5) * 2.0 + Math.pow((t * 0.5) % 1, 2) * (3 - 2 * ((t * 0.5) % 1)) * 2.0;
+                } else if (ritmoCin === 'orbital_cinematografico') {
+                    // Cadencia cinematográfica amplia
+                    phase = t * 1.08 + Math.sin(t * 0.45) * 0.22;
+                }
+
+                diorama.rotation.x = 0;
+                diorama.rotation.z = 0;
                 if (estiloMov === 'orbita_suave') {
-                    diorama.rotation.y = Math.sin(t * 0.34 * velG) * 0.34;
-                    diorama.position.y = Math.sin(t * 1.05) * 0.018;
+                    diorama.rotation.y = angBase + Math.sin(phase * 0.34 * velG) * 0.34;
+                    diorama.position.y = Math.sin(phase * 1.05) * 0.018;
                 } else if (estiloMov === 'balanceo_pendular') {
-                    diorama.rotation.z = Math.sin(t * 0.95 * velG) * 0.045;
-                    diorama.rotation.y = Math.cos(t * 0.45) * 0.14;
+                    diorama.rotation.z = Math.sin(phase * 0.95 * velG) * 0.045;
+                    diorama.rotation.y = angBase + Math.cos(phase * 0.45) * 0.14;
                 } else if (estiloMov === 'pulso_respiracion') {
-                    const s = 1.0 + Math.sin(t * 1.25 * velG) * 0.024;
+                    const s = 1.0 + Math.sin(phase * 1.25 * velG) * 0.024;
                     diorama.scale.set(s, s, s);
-                    diorama.rotation.y = Math.sin(t * 0.42) * 0.14;
+                    diorama.rotation.y = angBase + Math.sin(phase * 0.42) * 0.14;
                 } else if (estiloMov === 'barrido_panoramico') {
-                    diorama.rotation.y = Math.sin(t * 0.55 * velG) * 0.24;
-                    diorama.position.x = Math.sin(t * 0.55 * velG) * 0.032;
+                    diorama.rotation.y = angBase + Math.sin(phase * 0.55 * velG) * 0.24;
+                    diorama.position.x = Math.sin(phase * 0.55 * velG) * 0.032;
                 } else if (estiloMov === 'inclinacion_orbital') {
-                    diorama.rotation.x = Math.sin(t * 0.82 * velG) * 0.042;
-                    diorama.rotation.y = Math.cos(t * 0.45 * velG) * 0.18;
+                    diorama.rotation.x = Math.sin(phase * 0.82 * velG) * 0.042;
+                    diorama.rotation.y = angBase + Math.cos(phase * 0.45 * velG) * 0.18;
                 } else {
-                    diorama.position.y = Math.sin(t * 0.90 * velG) * 0.022;
-                    diorama.rotation.y = Math.sin(t * 0.38) * 0.12;
+                    diorama.position.y = Math.sin(phase * 0.90 * velG) * 0.022;
+                    diorama.rotation.y = angBase + Math.sin(phase * 0.38) * 0.12;
+                }
+
+                // Acento extra del ritmo orbital cinematográfico (sutil figura-8 en X/Z)
+                if (ritmoCin === 'orbital_cinematografico') {
+                    diorama.rotation.x += Math.sin(t * 0.62) * 0.018;
                 }
             });
         }

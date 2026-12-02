@@ -2872,10 +2872,17 @@
 
             registrarAnimacionEnHistorial(context, combinacion);
 
-            const elemNombre = combinacion.elementoVisual ? combinacion.elementoVisual.nombre : 'Modelo Principal 3D';
-            const etiquetaModoTexto = esPortada ? 'Portada con Texto Animado' : 'Diapositiva Interna • Cero Texto y Cero Relleno';
+            const elemNombre = (pythonCoreoOpcional && pythonCoreoOpcional.escenaModularJson && pythonCoreoOpcional.escenaModularJson.escena_unica_id)
+                ? pythonCoreoOpcional.escenaModularJson.escena_unica_id.replace(/_pbr$/i, '').replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase())
+                : (combinacion.elementoVisual ? combinacion.elementoVisual.nombre : 'Modelo Principal 3D');
+            const emMod = (pythonCoreoOpcional && pythonCoreoOpcional.escenaModularJson) || null;
+            const adnMod = (emMod && emMod.adn_originalidad) || null;
+            const etiquetaModoTexto = esPortada ? 'Portada Dinámica sin Libro Fijo' : 'Diapositiva Interna • Cero Texto y Cero Relleno';
+            const extraAdn = adnMod
+                ? ` • Escenografía: ${String(adnMod.escenografia_cinetica || '').replace(/_/g, ' ')} • Acabado: ${String(adnMod.acabado_material || '').replace(/_/g, ' ')} • Ritmo: ${String(adnMod.ritmo_cinematico || '').replace(/_/g, ' ')}`
+                : ` • Paleta: ${combinacion.paleta.nombre}`;
             const nombreCompuesto = `${elemNombre} — [${combinacion.etiquetaCoreografia}]`;
-            const descripcionCompuesta = `${etiquetaModoTexto} • Basada únicamente en la Idea Principal: "${ideaPrincipalActiva.slice(0, 110)}" • Paleta: ${combinacion.paleta.nombre}.`;
+            const descripcionCompuesta = `${etiquetaModoTexto} • Basada únicamente en la Idea Principal: "${ideaPrincipalActiva.slice(0, 110)}"${extraAdn}.`;
 
             return {
                 codigoAnimacion: codigo,
@@ -2903,6 +2910,18 @@
             const esPortada = esDiapositivaPortada(context, null);
             const targetIdx = (context && typeof context.targetIndex === 'number') ? context.targetIndex : (esPortada ? 0 : 1);
             const ideaPrincipalActiva = extraerIdeaPrincipalActivaJS(context, descripcionConfirmada);
+            const esAct = Boolean(context && (context.esActualizacion || context.id));
+
+            // Memoria de sesión para que cada clic en "Crear otra animación" o "Actualizar" mute TODO sin repetir esculturas previas
+            const claveSesion = `${(context && context.id) || 'nueva'}::${ideaPrincipalActiva.slice(0, 64)}::${esPortada ? 'P' : 'I'}`;
+            if (!SlideAnimationGenerator._previewSession || SlideAnimationGenerator._previewSession.key !== claveSesion || (offset === 0 && !esAct)) {
+                SlideAnimationGenerator._previewSession = {
+                    key: claveSesion,
+                    escenasEvitadas: [],
+                    ultimoPreview: null
+                };
+            }
+            const ses = SlideAnimationGenerator._previewSession;
             let pythonCoreo = null;
 
             try {
@@ -2916,12 +2935,27 @@
                     targetIndex: targetIdx,
                     es_portada: esPortada,
                     esPortada,
-                    esActualizacion: Boolean(context && (context.esActualizacion || context.id)),
+                    esActualizacion: esAct,
                     semillaCreativa: Number((context && context.semillaCreativa) || Date.now()),
-                    varianteIndex: offset
+                    varianteIndex: offset,
+                    escenasEvitadasSesion: ses.escenasEvitadas.slice(-7),
+                    ultimoPreview: ses.ultimoPreview
                 });
                 if (data && data.ok && data.coreografia) {
                     pythonCoreo = data.coreografia;
+                    const em = pythonCoreo.escenaModularJson || null;
+                    if (em && em.escena_unica_id) {
+                        if (!ses.escenasEvitadas.includes(em.escena_unica_id)) {
+                            ses.escenasEvitadas.push(em.escena_unica_id);
+                        }
+                        ses.ultimoPreview = {
+                            escena_unica_id: em.escena_unica_id,
+                            base_tipo: em.base_tipo || '',
+                            iluminacion: em.iluminacion || '',
+                            estilo_movimiento: (em.coreografia_desde_cero && em.coreografia_desde_cero.estilo_movimiento) || '',
+                            adn_originalidad: em.adn_originalidad || null
+                        };
+                    }
                 }
             } catch (ePy) {
                 // Fallback limpio al motor procedural local si se ejecuta offline en GitHub Pages

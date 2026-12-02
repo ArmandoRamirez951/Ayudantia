@@ -3999,9 +3999,13 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     acabados_usados = []
     adn_previo_propio = None
     escena_previa_propia = ""
+    base_previa_propia = ""
+    ilum_previa_propia = ""
+    estilo_previo_propio = ""
     id_actual_req = str(payload.get("id") or "").strip()
     es_actualizacion = bool(payload.get("esActualizacion")) or bool(id_actual_req)
     semilla_creativa = int(payload.get("semillaCreativa") or 0)
+    escenas_evitadas_sesion = list(payload.get("escenasEvitadasSesion") or [])
     if os.path.exists(DIAPOSITIVAS_JSON_PATH):
         try:
             with open(DIAPOSITIVAS_JSON_PATH, "r", encoding="utf-8") as f_db:
@@ -4012,6 +4016,9 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
                     if id_actual_req and str(it.get("id") or "") == id_actual_req:
                         adn_previo_propio = adn_it or None
                         escena_previa_propia = str(em_prev.get("escena_unica_id") or "")
+                        base_previa_propia = str(em_prev.get("base_tipo") or "")
+                        ilum_previa_propia = str(em_prev.get("iluminacion") or "")
+                        estilo_previo_propio = str((em_prev.get("coreografia_desde_cero") or {}).get("estilo_movimiento") or "")
                         continue
                     if em_prev.get("escena_unica_id"):
                         escenas_usadas.add(em_prev["escena_unica_id"])
@@ -4023,6 +4030,20 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
                         acabados_usados.append(adn_it["acabado_material"])
         except Exception:
             pass
+
+    # Si el usuario pulsa "Crear otra animación" repetidamente antes de guardar, usar el último preview como estado previo
+    ultimo_prev = payload.get("ultimoPreview")
+    if isinstance(ultimo_prev, dict):
+        if ultimo_prev.get("escena_unica_id"):
+            escena_previa_propia = str(ultimo_prev["escena_unica_id"])
+        if ultimo_prev.get("base_tipo"):
+            base_previa_propia = str(ultimo_prev["base_tipo"])
+        if ultimo_prev.get("iluminacion"):
+            ilum_previa_propia = str(ultimo_prev["iluminacion"])
+        if ultimo_prev.get("estilo_movimiento"):
+            estilo_previo_propio = str(ultimo_prev["estilo_movimiento"])
+        if isinstance(ultimo_prev.get("adn_originalidad"), dict):
+            adn_previo_propio = ultimo_prev["adn_originalidad"]
 
     escena_modular_json = vsa.construir_json_escena_modular_estricto(
         es_portada=es_portada,
@@ -4037,6 +4058,10 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
         semilla_creativa=semilla_creativa,
         adn_previo=adn_previo_propio,
         escena_previa_propia=escena_previa_propia,
+        base_previa_propia=base_previa_propia,
+        ilum_previa_propia=ilum_previa_propia,
+        estilo_previo_propio=estilo_previo_propio,
+        escenas_evitadas_sesion=escenas_evitadas_sesion,
         escenografias_usadas=escenografias_usadas,
         acabados_usados=acabados_usados
     )
@@ -4169,7 +4194,12 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
 
 def main():
     try:
-        raw_input = sys.stdin.read()
+        try:
+            sys.stdout.reconfigure(encoding="utf-8")
+        except Exception:
+            pass
+        raw_bytes = sys.stdin.buffer.read()
+        raw_input = raw_bytes.decode("utf-8", errors="replace")
         payload = json.loads(raw_input) if raw_input.strip() else {}
         if payload.get("action") == "analyze_slide":
             resultado = analizar_imagen_diapositiva_en_python(payload)
