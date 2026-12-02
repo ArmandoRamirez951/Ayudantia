@@ -1,18 +1,17 @@
 /**
  * sceneBuilder.js
  * ============================================================================
- * Arquitectura Modular JSON + Catálogo 3D PBR en Three.js (Opción A).
+ * Arquitectura Modular JSON + Catálogo 3D PBR en Three.js + GSAP 3:
  * - Lee el JSON estructurado emitido por Python (es_portada, idea_principal,
- *   tema_catalogo, iluminacion, objeto_principal, objetos_secundarios,
- *   particulas, micro_movimiento_global).
- * - Configura ACESFilmicToneMapping + PCFSoftShadowMap manteniendo alpha: true
- *   para transparencia WebAR (cámara visible detrás de los objetos 3D).
- * - Instancia el módulo correspondiente de window.ModularCatalog (con fallback
- *   automático a 'generico' si el tema no está registrado).
- * - Administra partículas orgánicas (polvo_iluminado, vapor, chispas) y el
- *   bucle update(elapsedTime, delta) en TODOS los elementos.
- * - Registra el componente A-Frame 'modular-three-scene' para funcionar sin
- *   romper MindAR (.mind) ni las vistas previas de programacion.html.
+ *   tema_catalogo, iluminacion, coreografia_desde_cero, paleta_visual).
+ * - Configura ACESFilmicToneMapping + PCFSoftShadowMap + PMREM Studio Softbox
+ *   manteniendo alpha: true para transparencia WebAR.
+ * - Balancea automáticamente composiciones multi-actor (2 o 3 actores) para
+ *   evitar solapamientos y lograr encuadre de galería.
+ * - Aplica entrada coreografiada escalonada con GSAP 3 (y respaldo nativo
+ *   offline) sin interferir con la coreografía continua.
+ * - Registra el componente A-Frame 'modular-three-scene' para camara.html y
+ *   programacion.html.
  * ============================================================================
  */
 (function (global) {
@@ -40,45 +39,151 @@
         }
     }
 
+    function configureKeyLightShadow(key) {
+        key.castShadow = true;
+        if (key.shadow) {
+            key.shadow.mapSize.width = 1024;
+            key.shadow.mapSize.height = 1024;
+            key.shadow.bias = -0.0004;
+            key.shadow.normalBias = 0.02;
+            if (key.shadow.camera) {
+                key.shadow.camera.near = 0.5;
+                key.shadow.camera.far = 16;
+                key.shadow.camera.left = -2.8;
+                key.shadow.camera.right = 2.8;
+                key.shadow.camera.top = 2.8;
+                key.shadow.camera.bottom = -2.2;
+            }
+        }
+    }
+
     function addStudioLighting(THREE, root, iluminacion) {
         const lightRig = new THREE.Group();
         if (iluminacion === 'calida') {
-            lightRig.add(new THREE.AmbientLight(0xfff5e6, 1.35));
-            lightRig.add(new THREE.HemisphereLight(0xfff0d4, 0x3b2a1e, 1.10));
-            const key = new THREE.DirectionalLight(0xffe8c2, 1.85);
-            key.position.set(2.6, 5.0, 5.2);
-            key.castShadow = true;
+            lightRig.add(new THREE.AmbientLight(0xfff5e6, 1.22));
+            lightRig.add(new THREE.HemisphereLight(0xfff1d6, 0x3b2a1e, 1.15));
+            const key = new THREE.DirectionalLight(0xffe6bd, 2.05);
+            key.position.set(2.8, 5.2, 4.8);
+            configureKeyLightShadow(key);
             lightRig.add(key);
-            const rim = new THREE.DirectionalLight(0xffbe76, 0.95);
-            rim.position.set(-2.8, 3.2, -3.4);
+            const fill = new THREE.DirectionalLight(0xcfe8ff, 0.55);
+            fill.position.set(-3.2, 2.2, 3.0);
+            lightRig.add(fill);
+            const rim = new THREE.DirectionalLight(0xffbe76, 1.05);
+            rim.position.set(-2.6, 3.4, -3.6);
             lightRig.add(rim);
         } else if (iluminacion === 'fria') {
-            lightRig.add(new THREE.AmbientLight(0xe8f4ff, 1.40));
-            lightRig.add(new THREE.HemisphereLight(0xdbeafe, 0x334155, 1.15));
-            const key = new THREE.DirectionalLight(0xffffff, 1.90);
-            key.position.set(2.8, 5.2, 5.4);
-            key.castShadow = true;
+            lightRig.add(new THREE.AmbientLight(0xe8f4ff, 1.25));
+            lightRig.add(new THREE.HemisphereLight(0xdbeafe, 0x334155, 1.18));
+            const key = new THREE.DirectionalLight(0xffffff, 2.10);
+            key.position.set(2.8, 5.4, 5.0);
+            configureKeyLightShadow(key);
             lightRig.add(key);
-            const rim = new THREE.DirectionalLight(0x7dd3fc, 0.95);
-            rim.position.set(-2.8, 3.4, -3.4);
+            const fill = new THREE.DirectionalLight(0xfde68a, 0.50);
+            fill.position.set(-3.2, 2.2, 2.8);
+            lightRig.add(fill);
+            const rim = new THREE.DirectionalLight(0x7dd3fc, 1.10);
+            rim.position.set(-2.6, 3.6, -3.6);
             lightRig.add(rim);
         } else {
-            lightRig.add(new THREE.AmbientLight(0xf8fafc, 1.40));
-            lightRig.add(new THREE.HemisphereLight(0xffffff, 0x334155, 1.15));
-            const key = new THREE.DirectionalLight(0xffffff, 1.85);
-            key.position.set(2.6, 5.0, 5.2);
-            key.castShadow = true;
+            lightRig.add(new THREE.AmbientLight(0xf8fafc, 1.25));
+            lightRig.add(new THREE.HemisphereLight(0xffffff, 0x334155, 1.18));
+            const key = new THREE.DirectionalLight(0xffffff, 2.05);
+            key.position.set(2.7, 5.2, 4.9);
+            configureKeyLightShadow(key);
             lightRig.add(key);
-            const rim = new THREE.DirectionalLight(0xfde68a, 0.90);
-            rim.position.set(-2.6, 3.2, -3.2);
+            const fill = new THREE.DirectionalLight(0xe0f2fe, 0.52);
+            fill.position.set(-3.0, 2.0, 3.0);
+            lightRig.add(fill);
+            const rim = new THREE.DirectionalLight(0xfde68a, 1.00);
+            rim.position.set(-2.6, 3.4, -3.4);
             lightRig.add(rim);
         }
         root.add(lightRig);
     }
 
     function addAmbientParticles() {
-        // Desactivado para mantener las escenas 3D 100% limpias, sin puntos luminosos ni brillos de relleno
+        // Desactivado para mantener escenas 3D 100% limpias, sin puntos luminosos ni brillos de relleno
         return;
+    }
+
+    /**
+     * Balancea posiciones y escalas cuando hay 2 o 3 actores para que nunca se encimen ni queden cargados a un solo lado.
+     */
+    function normalizeMultiActorSpecs(actoresRaw) {
+        const list = (actoresRaw || []).map((a) => Object.assign({}, a));
+        if (list.length === 2) {
+            // Dos actores: encuadre simétrico izquierda / derecha sin solapamiento
+            const isLegacyOverlap = list[0].pos && Math.abs(list[0].pos[0]) < 0.15;
+            if (isLegacyOverlap || !list[0].pos) {
+                list[0].pos = [-0.76, -0.46, 0.04];
+                list[0].rotY = 0.22;
+                list[0].scale = Math.min(Number(list[0].scale || 0.80), 0.78);
+                list[1].pos = [0.84, -0.46, 0.06];
+                list[1].rotY = -0.22;
+                list[1].scale = Math.min(Number(list[1].scale || 0.80), 0.78);
+            }
+        } else if (list.length >= 3) {
+            // Tres actores: triángulo de galería (principal centro-fondo, complementos frente-izq y frente-der)
+            const isLegacyFlat = list[0].pos && Math.abs(list[0].pos[2]) < 0.10;
+            if (isLegacyFlat || !list[0].pos) {
+                list[0].pos = [0.0, -0.46, -0.34];
+                list[0].rotY = 0.0;
+                list[0].scale = Math.min(Number(list[0].scale || 0.78), 0.76);
+                list[1].pos = [-0.94, -0.46, 0.42];
+                list[1].rotY = 0.28;
+                list[1].scale = Math.min(Number(list[1].scale || 0.64), 0.62);
+                list[2].pos = [0.94, -0.46, 0.42];
+                list[2].rotY = -0.28;
+                list[2].scale = Math.min(Number(list[2].scale || 0.64), 0.62);
+            }
+        }
+        return list;
+    }
+
+    /**
+     * Entrada escalonada cinematográfica con GSAP 3 (y respaldo nativo en tick si no hay conexión al CDN).
+     */
+    function animateEntrance(entryNodes, registerUpdate) {
+        if (!entryNodes || entryNodes.length === 0) return;
+        const gsapRef = global.gsap;
+        if (gsapRef && typeof gsapRef.fromTo === 'function') {
+            entryNodes.forEach((node, idx) => {
+                node.scale.setScalar(0.01);
+                node.position.y = -0.24;
+                gsapRef.to(node.scale, {
+                    x: 1, y: 1, z: 1,
+                    duration: idx === 0 ? 0.70 : 0.82,
+                    delay: idx * 0.13,
+                    ease: 'back.out(1.35)'
+                });
+                gsapRef.to(node.position, {
+                    y: 0,
+                    duration: idx === 0 ? 0.65 : 0.78,
+                    delay: idx * 0.13,
+                    ease: 'power3.out'
+                });
+            });
+            return;
+        }
+        // Respaldo nativo sin dependencias externas
+        const craft = global.ModularMaterialCraft;
+        entryNodes.forEach((node) => { node.scale.setScalar(0.01); node.position.y = -0.24; });
+        let done = false;
+        registerUpdate((t) => {
+            if (done) return;
+            let allDone = true;
+            entryNodes.forEach((node, idx) => {
+                const localT = (t - idx * 0.13) / 0.75;
+                if (localT < 1) allDone = false;
+                const p = Math.max(0, Math.min(1, localT));
+                const s = craft && craft.easeOutBack ? Math.max(0.01, craft.easeOutBack(p)) : (0.01 + p * 0.99);
+                const e = craft && craft.easeOutCubic ? craft.easeOutCubic(p) : p;
+                node.scale.setScalar(s);
+                node.position.y = -0.24 * (1 - e);
+            });
+            if (allDone) done = true;
+        });
     }
 
     function buildSceneFromJSON(configInput) {
@@ -87,6 +192,7 @@
 
         const config = (configInput && typeof configInput === 'object') ? configInput : {};
         const tex = global.ModularProceduralTextures;
+        const craft = global.ModularMaterialCraft;
         const catalog = global.ModularCatalog || {};
 
         const root = new THREE.Group();
@@ -95,63 +201,83 @@
             if (typeof fn === 'function') updaters.push(fn);
         };
 
-        // 1. Iluminación PBR realista según JSON (calida | fria | neutra)
+        // 1. Iluminación PBR de estudio con sombras suaves
         addStudioLighting(THREE, root, config.iluminacion || 'calida');
 
-        // 2. Construir escena DESDE CERO a partir de coreografia_desde_cero (actores PBR + base única + coreografía propia)
+        // 2. Construir escena modular de alto detalle
         const tema = String(config.tema_catalogo || 'generico').trim();
         const coreo0 = config.coreografia_desde_cero;
         const escenaUnicaId = String(config.escena_unica_id || '').trim();
         let diorama;
+        const entryNodes = [];
 
         if (!config.es_portada && coreo0 && Array.isArray(coreo0.actores_3d) && coreo0.actores_3d.length > 0 && global.ModularActorLibrary) {
             diorama = new THREE.Group();
             if (global.ModularUniqueBases && typeof global.ModularUniqueBases.buildUniqueBase === 'function') {
-                diorama.add(global.ModularUniqueBases.buildUniqueBase(THREE, tex, coreo0.base_tipo || config.base_tipo, config.paleta_visual));
+                const baseWrap = new THREE.Group();
+                baseWrap.add(global.ModularUniqueBases.buildUniqueBase(THREE, tex, coreo0.base_tipo || config.base_tipo, config.paleta_visual));
+                diorama.add(baseWrap);
+                entryNodes.push(baseWrap);
             }
-            coreo0.actores_3d.forEach((spec) => {
+            const balancedSpecs = normalizeMultiActorSpecs(coreo0.actores_3d);
+            balancedSpecs.forEach((spec) => {
                 const built = global.ModularActorLibrary.createActor(THREE, tex, spec, config.paleta_visual);
                 if (built && built.group) {
-                    diorama.add(built.group);
+                    const actorWrap = new THREE.Group();
+                    actorWrap.add(built.group);
+                    diorama.add(actorWrap);
+                    entryNodes.push(actorWrap);
                     if (typeof built.update === 'function') registerUpdate(built.update);
                 }
             });
         } else if (escenaUnicaId && escenaUnicaId !== 'estudio_clasico_portada' && global.ModularUniqueScenes && typeof global.ModularUniqueScenes.buildUniqueScene === 'function') {
             diorama = global.ModularUniqueScenes.buildUniqueScene(THREE, tex, config, registerUpdate);
+            entryNodes.push(diorama);
         } else {
             const builderFn = catalog[tema] || catalog.generico;
             diorama = builderFn ? builderFn(THREE, tex, config, registerUpdate) : new THREE.Group();
+            const wrap = new THREE.Group();
+            wrap.add(diorama);
+            diorama = wrap;
+            entryNodes.push(wrap.children[0]);
+        }
+
+        if (craft && typeof craft.enableShadows === 'function') {
+            craft.enableShadows(diorama);
         }
         root.add(diorama);
 
-        // 3. Partículas ambientales suaves compatibles con fondo transparente WebAR
-        addAmbientParticles(THREE, tex, root, config.particulas || 'polvo_iluminado', registerUpdate);
+        // 3. Entrada coreografiada escalonada (GSAP 3 + fallback nativo)
+        animateEntrance(entryNodes, registerUpdate);
 
-        // 4. Coreografía global diferenciada por diapositiva (para que no se muevan igual)
+        // 4. Sin partículas de relleno
+        addAmbientParticles(THREE, tex, root, config.particulas || 'ninguna', registerUpdate);
+
+        // 5. Coreografía global diferenciada por diapositiva (suave y cinematográfica)
         const globalMicro = config.micro_movimiento_global !== false;
         if (globalMicro) {
             const estiloMov = (coreo0 && coreo0.estilo_movimiento) || 'levitacion_suave';
             const velG = (coreo0 && Number(coreo0.velocidad_global)) || 0.85;
             registerUpdate((t) => {
                 if (estiloMov === 'orbita_suave') {
-                    diorama.rotation.y = t * 0.28 * velG;
-                    diorama.position.y = Math.sin(t * 1.1) * 0.022;
+                    diorama.rotation.y = Math.sin(t * 0.34 * velG) * 0.34;
+                    diorama.position.y = Math.sin(t * 1.05) * 0.018;
                 } else if (estiloMov === 'balanceo_pendular') {
-                    diorama.rotation.z = Math.sin(t * 1.15 * velG) * 0.065;
-                    diorama.rotation.y = Math.cos(t * 0.55) * 0.14;
+                    diorama.rotation.z = Math.sin(t * 0.95 * velG) * 0.045;
+                    diorama.rotation.y = Math.cos(t * 0.45) * 0.14;
                 } else if (estiloMov === 'pulso_respiracion') {
-                    const s = 1.0 + Math.sin(t * 1.45 * velG) * 0.032;
+                    const s = 1.0 + Math.sin(t * 1.25 * velG) * 0.024;
                     diorama.scale.set(s, s, s);
-                    diorama.rotation.y = Math.sin(t * 0.45) * 0.12;
+                    diorama.rotation.y = Math.sin(t * 0.42) * 0.14;
                 } else if (estiloMov === 'barrido_panoramico') {
-                    diorama.rotation.y = Math.sin(t * 0.65 * velG) * 0.26;
-                    diorama.position.x = Math.sin(t * 0.65 * velG) * 0.04;
+                    diorama.rotation.y = Math.sin(t * 0.55 * velG) * 0.24;
+                    diorama.position.x = Math.sin(t * 0.55 * velG) * 0.032;
                 } else if (estiloMov === 'inclinacion_orbital') {
-                    diorama.rotation.x = Math.sin(t * 0.9 * velG) * 0.055;
-                    diorama.rotation.y = Math.cos(t * 0.5 * velG) * 0.18;
+                    diorama.rotation.x = Math.sin(t * 0.82 * velG) * 0.042;
+                    diorama.rotation.y = Math.cos(t * 0.45 * velG) * 0.18;
                 } else {
-                    diorama.position.y = Math.sin(t * 0.95 * velG) * 0.030;
-                    diorama.rotation.y = Math.sin(t * 0.42) * 0.12;
+                    diorama.position.y = Math.sin(t * 0.90 * velG) * 0.022;
+                    diorama.rotation.y = Math.sin(t * 0.38) * 0.12;
                 }
             });
         }
@@ -170,6 +296,12 @@
                 }
             },
             dispose() {
+                if (global.gsap && typeof global.gsap.killTweensOf === 'function') {
+                    entryNodes.forEach((n) => {
+                        global.gsap.killTweensOf(n.scale);
+                        global.gsap.killTweensOf(n.position);
+                    });
+                }
                 root.traverse((obj) => {
                     if (obj.geometry && typeof obj.geometry.dispose === 'function') obj.geometry.dispose();
                     if (obj.material) {
@@ -183,7 +315,7 @@
         };
     }
 
-    // Configurar renderer de A-Frame/Three.js con ACESFilmicToneMapping + PCFSoftShadowMap + PMREM Studio EnvMap
+    // Configurar renderer de A-Frame/Three.js con ACESFilmicToneMapping + PCFSoftShadowMap + PMREM Studio Softbox 4 paneles
     function configureRendererPBR(sceneEl) {
         const THREE = getTHREE();
         if (!THREE || !sceneEl || !sceneEl.renderer) return;
@@ -191,43 +323,48 @@
             const renderer = sceneEl.renderer;
             if (typeof THREE.ACESFilmicToneMapping !== 'undefined') {
                 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-                renderer.toneMappingExposure = 1.18;
+                renderer.toneMappingExposure = 1.20;
             }
             if (renderer.shadowMap && typeof THREE.PCFSoftShadowMap !== 'undefined') {
                 renderer.shadowMap.enabled = true;
                 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
             }
-            // Mapa de entorno procedural tipo estudio fotográfico (PMREMGenerator) para reflejos reales en metal y vidrio
             if (sceneEl.object3D && !sceneEl.object3D.environment && typeof THREE.PMREMGenerator === 'function') {
                 const pmrem = new THREE.PMREMGenerator(renderer);
                 const envScene = new THREE.Scene();
-                envScene.background = new THREE.Color(0x1e293b);
+                envScene.background = new THREE.Color(0x1b273d);
                 const topPanel = new THREE.Mesh(
-                    new THREE.PlaneGeometry(14, 14),
+                    new THREE.PlaneGeometry(16, 16),
                     new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide })
                 );
-                topPanel.position.set(0, 6, 0);
+                topPanel.position.set(0, 6.5, 0);
                 topPanel.rotation.x = Math.PI / 2;
                 const warmStrip = new THREE.Mesh(
-                    new THREE.PlaneGeometry(10, 4),
-                    new THREE.MeshBasicMaterial({ color: 0xffe4b5, side: THREE.DoubleSide })
+                    new THREE.PlaneGeometry(11, 5),
+                    new THREE.MeshBasicMaterial({ color: 0xffe6b8, side: THREE.DoubleSide })
                 );
-                warmStrip.position.set(6, 2, 4);
+                warmStrip.position.set(6.5, 2.2, 4.2);
                 warmStrip.lookAt(0, 0, 0);
                 const coolStrip = new THREE.Mesh(
-                    new THREE.PlaneGeometry(10, 4),
+                    new THREE.PlaneGeometry(11, 5),
                     new THREE.MeshBasicMaterial({ color: 0xbae6fd, side: THREE.DoubleSide })
                 );
-                coolStrip.position.set(-6, 2, -4);
+                coolStrip.position.set(-6.5, 2.2, -4.0);
                 coolStrip.lookAt(0, 0, 0);
-                envScene.add(topPanel, warmStrip, coolStrip);
+                const frontBounce = new THREE.Mesh(
+                    new THREE.PlaneGeometry(10, 4),
+                    new THREE.MeshBasicMaterial({ color: 0xf1f5f9, side: THREE.DoubleSide })
+                );
+                frontBounce.position.set(0, 1.5, 7.0);
+                frontBounce.lookAt(0, 0, 0);
+                envScene.add(topPanel, warmStrip, coolStrip, frontBounce);
                 sceneEl.object3D.environment = pmrem.fromScene(envScene, 0.04).texture;
                 pmrem.dispose();
             }
         } catch (e) {}
     }
 
-    // Registro del componente A-Frame 'modular-three-scene' para camara.html y programacion.html
+    // Registro del componente A-Frame 'modular-three-scene'
     if (global.AFRAME && !global.AFRAME.components['modular-three-scene']) {
         global.AFRAME.registerComponent('modular-three-scene', {
             schema: {
@@ -247,7 +384,7 @@
                 const cfg = decodeConfigBase64(this.data.configB64) || {
                     tema_catalogo: 'estudio_clasico',
                     iluminacion: 'calida',
-                    particulas: 'polvo_iluminado',
+                    particulas: 'ninguna',
                     micro_movimiento_global: true
                 };
                 this.controller = buildSceneFromJSON(cfg);

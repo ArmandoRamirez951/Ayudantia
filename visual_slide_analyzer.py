@@ -324,25 +324,36 @@ def inferir_tema_catalogo_desde_texto(texto: str, tema_visual_fallback: str = "e
 
 
 ESCENAS_Y_BASES_UNICAS = [
-    ("estudio_clasico_portada", "base_escritorio_caoba", "estudio_clasico", "calida", "polvo_iluminado", ["introduccion academica", "fundamentos de metodologia", "portada", "unidad i"]),
-    ("mapa_temario_pbr", "base_brujula_octagonal", "estudio_clasico", "neutra", "polvo_iluminado", ["estructura y temario", "bases epistemologicas", "temario"]),
-    ("arbol_taxonomico_pbr", "base_pedestal_escalonado_madera", "naturaleza", "calida", "polvo_iluminado", ["tipos de metodos", "pasos ordenados", "conocimiento veraz", "clasificacion"]),
-    ("carrusel_cientifico_pbr", "base_tornamesa_circular_cobre", "laboratorio", "fria", "vapor", ["el metodo cientifico", "procedimiento riguroso", "reproducible"]),
-    ("microscopio_fases_pbr", "base_mesa_lab_acero", "laboratorio", "fria", "vapor", ["fases del metodo", "observacion y exploracion", "microscopio"]),
-    ("lupa_empirica_pbr", "base_atril_inclinado_vidrio", "laboratorio", "neutra", "polvo_iluminado", ["caracteristicas del metodo (1)", "fuente de informacion y referencia", "empiric"]),
-    ("autocorreccion_engranajes_pbr", "base_puente_industrial_rieles", "tecnologia", "fria", "chispas", ["caracteristicas del metodo (2)", "nuevos hallazgos", "corregir", "autocorreccion"]),
-    ("triada_enfoques_pbr", "base_triangulo_equilatero", "finanzas", "neutra", "polvo_iluminado", ["enfoques de investigacion", "tres grandes enfoques"]),
-    ("cuantitativo_metricas_pbr", "base_tarima_grafica_graduada", "finanzas", "fria", "chispas", ["enfoque cuantitativo", "medirse numericamente", "probanza", "logica deductiva"]),
-    ("cualitativo_dialogo_pbr", "base_mesa_redonda_nogal", "naturaleza", "calida", "polvo_iluminado", ["enfoque cualitativo", "significados", "interpretaciones", "flexibilidad"]),
-    ("contraste_dual_pbr", "base_plataforma_dual_dividida", "finanzas", "neutra", "polvo_iluminado", ["cuantitativo vs", "vs. cualitativo", "medir para generalizar", "palabras"]),
-    ("mixto_balanza_pbr", "base_arco_equilibrio", "finanzas", "calida", "polvo_iluminado", ["enfoque mixto", "integracion sistematica", "mixto"]),
-    ("deductivo_embudo_pbr", "base_cascada_3_niveles", "finanzas", "fria", "vapor", ["metodos razonado", "general a lo particular", "estructura analitica"]),
-    ("cognitivo_descomposicion_pbr", "base_matriz_hexagonal_flotante", "tecnologia", "fria", "chispas", ["metodos cognitivos", "partes o elementos", "constitutivos", "descomponer"]),
-    ("alcance_torre_pbr", "base_ziggurat_profundidad", "finanzas", "neutra", "polvo_iluminado", ["alcance de la investigacion", "nivel de profundidad", "determinantes del alcance"]),
-    ("exploratorio_telescopio_pbr", "base_observatorio_domo", "laboratorio", "fria", "polvo_iluminado", ["alcance exploratorio", "poco estudiados", "brechas de conocimiento"]),
-    ("descriptivo_escaner_pbr", "base_cruz_escaner", "tecnologia", "fria", "chispas", ["alcance descriptivo", "especificar las propiedades", "perfiles y dinamicas"]),
-    ("explicativo_causa_efecto_pbr", "base_pista_causal_lineal", "tecnologia", "calida", "chispas", ["alcance explicativo", "causas directas", "nivel mas profundo"]),
-    ("explicativo_astrolabio_pbr", "base_estrella_sintesis", "generico", "neutra", "polvo_iluminado", ["astrolabio", "sintesis profunda", "fenomenos fisicos o sociales"]),
+    ("estudio_clasico_portada", "base_escritorio_caoba", "estudio_clasico", "calida", "ninguna", ["introduccion academica", "fundamentos de metodologia", "portada", "unidad i"]),
+    ("mapa_temario_pbr", "base_brujula_octagonal", "estudio_clasico", "neutra", "ninguna", ["estructura y temario", "bases epistemologicas", "temario", "indice", "agenda"]),
+    ("arbol_taxonomico_pbr", "base_pedestal_escalonado_madera", "naturaleza", "calida", "ninguna", ["tipos de metodos", "pasos ordenados", "conocimiento veraz", "clasificacion", "tipologia"]),
+    ("carrusel_cientifico_pbr", "base_tornamesa_circular_cobre", "laboratorio", "fria", "ninguna", ["el metodo cientifico", "procedimiento riguroso", "reproducible", "ciclo cientifico"]),
+    ("microscopio_fases_pbr", "base_mesa_lab_acero", "laboratorio", "fria", "ninguna", ["fases del metodo", "observacion y exploracion", "microscopio", "etapas del metodo"]),
+    ("lupa_empirica_pbr", "base_atril_inclinado_vidrio", "laboratorio", "neutra", "ninguna", ["caracteristicas del metodo (1)", "fuente de informacion y referencia", "empiric", "evidencia"]),
+    ("autocorreccion_engranajes_pbr", "base_puente_industrial_rieles", "tecnologia", "fria", "ninguna", ["caracteristicas del metodo (2)", "nuevos hallazgos", "corregir", "autocorreccion", "verificable"]),
+    ("triada_enfoques_pbr", "base_triangulo_equilatero", "finanzas", "neutra", "ninguna", ["enfoques de investigacion", "tres grandes enfoques"]),
+    ("cuantitativo_metricas_pbr", "base_tarima_grafica_graduada", "finanzas", "fria", "ninguna", ["enfoque cuantitativo", "medirse numericamente", "probanza", "logica deductiva", "estadistica", "datos numericos"]),
+    ("cualitativo_dialogo_pbr", "base_mesa_redonda_nogal", "naturaleza", "calida", "ninguna", ["enfoque cualitativo", "significados", "interpretaciones", "flexibilidad", "cualitativo"]),
+    ("contraste_dual_pbr", "base_plataforma_dual_dividida", "finanzas", "neutra", "ninguna", ["cuantitativo vs", "vs. cualitativo", "medir para generalizar", "palabras", "diferencias", "comparacion"]),
+    ("mixto_balanza_pbr", "base_arco_equilibrio", "finanzas", "calida", "ninguna", ["enfoque mixto", "integracion sistematica", "mixto", "triangulacion"]),
+    ("deductivo_embudo_pbr", "base_cascada_3_niveles", "finanzas", "fria", "ninguna", ["metodos razonado", "general a lo particular", "estructura analitica", "deductivo", "inductivo"]),
+    ("cognitivo_descomposicion_pbr", "base_matriz_hexagonal_flotante", "tecnologia", "fria", "ninguna", ["metodos cognitivos", "partes o elementos", "constitutivos", "descomponer", "analitico", "sintetico"]),
+    ("alcance_torre_pbr", "base_ziggurat_profundidad", "finanzas", "neutra", "ninguna", ["alcance de la investigacion", "nivel de profundidad", "determinantes del alcance"]),
+    ("exploratorio_telescopio_pbr", "base_observatorio_domo", "laboratorio", "fria", "ninguna", ["alcance exploratorio", "poco estudiados", "brechas de conocimiento", "exploratorio"]),
+    ("descriptivo_escaner_pbr", "base_cruz_escaner", "tecnologia", "fria", "ninguna", ["alcance descriptivo", "especificar las propiedades", "perfiles y dinamicas", "descriptivo"]),
+    ("explicativo_causa_efecto_pbr", "base_pista_causal_lineal", "tecnologia", "calida", "ninguna", ["alcance explicativo", "causas directas", "nivel mas profundo", "causa y efecto", "explicativo"]),
+    ("explicativo_astrolabio_pbr", "base_estrella_sintesis", "generico", "neutra", "ninguna", ["astrolabio", "sintesis profunda", "epistemologia", "paradigma"]),
+    # === 10 NUEVAS ESCENAS Y BASES ÚNICAS PARA NUEVAS DIAPOSITIVAS (29 EN TOTAL) ===
+    ("correlacional_puente_pbr", "base_correlacion_puente", "finanzas", "fria", "ninguna", ["alcance correlacional", "correlacion", "relacion entre variables", "grado de asociacion", "covariacion", "asociacion"]),
+    ("hipotesis_variables_pbr", "base_laboratorio_buretas", "laboratorio", "fria", "ninguna", ["hipotesis", "variable independiente", "variable dependiente", "variables", "hipotesis nula", "contraste de hipotesis", "operacionalizacion"]),
+    ("poblacion_muestra_pbr", "base_podio_muestreo", "finanzas", "neutra", "ninguna", ["poblacion y muestra", "muestreo", "muestra", "universo", "probabilistico", "aleatorio", "participantes", "sujetos"]),
+    ("instrumentos_encuesta_pbr", "base_escritorio_encuesta", "estudio_clasico", "calida", "ninguna", ["instrumentos de recoleccion", "encuesta", "cuestionario", "entrevista", "recoleccion de datos", "escala likert", "confiabilidad", "validez"]),
+    ("marco_teorico_pbr", "base_biblioteca_arco", "estudio_clasico", "calida", "ninguna", ["marco teorico", "estado del arte", "antecedentes", "revision de literatura", "bibliografia", "referencias", "fuentes", "citas"]),
+    ("planteamiento_problema_pbr", "base_laberinto_problema", "tecnologia", "neutra", "ninguna", ["planteamiento del problema", "pregunta de investigacion", "objetivos", "objetivo general", "justificacion", "formulacion del problema", "viabilidad"]),
+    ("diseno_experimental_pbr", "base_banco_experimental", "laboratorio", "fria", "ninguna", ["diseno experimental", "grupo control", "grupo experimental", "cuasiexperimental", "no experimental", "manipulacion", "experimento", "disenos de investigacion"]),
+    ("etica_investigacion_pbr", "base_pedestal_marmol_etica", "estudio_clasico", "calida", "ninguna", ["etica", "consentimiento informado", "confidencialidad", "plagio", "integridad", "normatividad", "derechos", "bioetica", "valores"]),
+    ("cronograma_fases_pbr", "base_tarima_cronograma", "finanzas", "neutra", "ninguna", ["cronograma", "plan de trabajo", "gantt", "calendario", "tiempos", "presupuesto", "actividades", "programacion"]),
+    ("resultados_conclusiones_pbr", "base_podio_astrolabio_final", "estudio_clasico", "calida", "ninguna", ["resultados", "conclusiones", "discusion", "hallazgos", "recomendaciones", "informe final", "reporte", "cierre"]),
 ]
 
 
@@ -357,15 +368,17 @@ def construir_json_escena_modular_estricto(
     bases_usadas: set = None
 ) -> dict:
     """
-    Construye el JSON estricto con anti-repetición GARANTIZADA de escena Y base:
-    ninguna diapositiva dentro de la presentación repite escena_unica_id ni base_tipo.
+    Construye el JSON estricto con anti-repetición GARANTIZADA de escena Y base
+    (29 escenas y bases únicas + emparejamiento semántico de actores para nuevas
+    diapositivas): ninguna diapositiva repite escena_unica_id ni base_tipo.
     """
     vis = analisis_visual if isinstance(analisis_visual, dict) else {}
     usadas_esc = set(escenas_usadas or set())
     usadas_bas = set(bases_usadas or set())
     t = _norm(idea_principal)
+    total_cat = len(ESCENAS_Y_BASES_UNICAS)
 
-    # Puntuar cada una de las 19 escenas únicas contra la Idea Principal, penalizando fuertemente las ya usadas
+    # Puntuar cada una de las 29 escenas únicas contra la Idea Principal, penalizando fuertemente las ya usadas
     candidatos = []
     for idx, (eid, btipo, tema_cat, ilum_def, part_def, kws) in enumerate(ESCENAS_Y_BASES_UNICAS):
         sc = 0
@@ -375,20 +388,20 @@ def construir_json_escena_modular_estricto(
             sc -= 900
         for kw in kws:
             if kw in t:
-                sc += 30 if " " in kw else 14
+                sc += 34 if " " in kw else 16
         # Anti-repetición estricta: nunca repetir ni escena ni base en la misma presentación
         if eid in usadas_esc:
             sc -= 2000
         if btipo in usadas_bas:
             sc -= 2000
         # Desempate determinístico por target_index
-        sc += (19 - abs(idx - int(target_index)))
+        sc += (total_cat - abs(idx - int(target_index)))
         candidatos.append((sc, idx, eid, btipo, tema_cat, ilum_def, part_def))
 
     candidatos.sort(key=lambda x: x[0], reverse=True)
     # Al pulsar "Crear otra animación" (variante_index > 0), avanzar a otra escena + base distinta
-    pool = candidatos[:min(8, len(candidatos))]
-    _, _, eid, btipo, tema, ilum_def, part_def = pool[int(variante_index) % len(pool)]
+    pool = candidatos[:min(10, len(candidatos))]
+    _, _, eid, btipo, tema, ilum_def, _ = pool[int(variante_index) % len(pool)]
 
     cfg_tema = CATALOGO_DEFINICIONES.get(tema, CATALOGO_DEFINICIONES["generico"])
     principales = cfg_tema["objetos_principales"]
@@ -402,7 +415,7 @@ def construir_json_escena_modular_estricto(
     shift = (int(target_index) + int(variante_index)) % max(1, len(pool_sec))
     objetos_secundarios = [dict(s) for s in (pool_sec[shift:] + pool_sec[:shift])[:7]]
 
-    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: SOLO ACTORES EXACTOS DE LA IDEA PRINCIPAL (CERO RELLENO)
+    # SÍNTESIS DE COREOGRAFÍA 3D DESDE CERO: SOLO ACTORES EXACTOS DE LA IDEA PRINCIPAL (27 ACTORES FÍSICOS)
     mapa_actor_primario = {
         "mapa_temario_pbr": ("brujula_temario", []),
         "arbol_taxonomico_pbr": ("arbol_taxonomico", []),
@@ -422,6 +435,16 @@ def construir_json_escena_modular_estricto(
         "descriptivo_escaner_pbr": ("escaner_perfil", []),
         "explicativo_causa_efecto_pbr": ("cadena_causal", []),
         "explicativo_astrolabio_pbr": ("prisma_sintesis", []),
+        "correlacional_puente_pbr": ("correlacion_satelites", []),
+        "hipotesis_variables_pbr": ("hipotesis_laboratorio", []),
+        "poblacion_muestra_pbr": ("muestreo_poblacion", []),
+        "instrumentos_encuesta_pbr": ("encuesta_instrumentos", []),
+        "marco_teorico_pbr": ("marco_teorico_biblioteca", []),
+        "planteamiento_problema_pbr": ("planteamiento_problema", []),
+        "diseno_experimental_pbr": ("diseno_experimental", []),
+        "etica_investigacion_pbr": ("etica_justicia", []),
+        "cronograma_fases_pbr": ("cronograma_reloj", []),
+        "resultados_conclusiones_pbr": ("resultados_trofeo_sintesis", []),
     }
 
     estilos_coreo = [
@@ -434,35 +457,87 @@ def construir_json_escena_modular_estricto(
     ]
 
     prim_tipo, aux_tipos = mapa_actor_primario.get(eid, ("prisma_sintesis", []))
+    aux_tipos = list(aux_tipos)
+
+    # Emparejamiento semántico automático para diapositivas nuevas que combinan 2 temas explícitos
+    if not aux_tipos and not es_portada:
+        reglas_comp = [
+            ("matraz_reactivo", ["experimento", "laboratorio", "quimica", "muestra biologica", "reactivo"]),
+            ("cuaderno_hojeo", ["entrevista", "diario de campo", "bitacora", "bibliografia", "lectura", "redaccion"]),
+            ("histograma_barras", ["estadistica", "grafica", "porcentaje", "encuesta", "metricas", "datos numericos"]),
+        ]
+        for comp_tipo, comp_kws in reglas_comp:
+            if comp_tipo != prim_tipo and any(k in t for k in comp_kws):
+                # Solo complementar si el actor principal no es ya un diorama panorámico completo
+                if prim_tipo in ("microscopio_optico", "microfono_ondas", "lupa_optica", "prisma_sintesis"):
+                    aux_tipos.append(comp_tipo)
+                    break
+
     estilo_mov = estilos_coreo[(int(target_index) + int(variante_index)) % len(estilos_coreo)]
 
     coreografia_desde_cero = None
     if not es_portada:
-        actores_lista = [
-            {
+        total_actores = 1 + len(aux_tipos[:2])
+        actores_lista = []
+        if total_actores == 1:
+            actores_lista.append({
                 "rol": "principal",
                 "tipo": prim_tipo,
                 "pos": [0.0, -0.46, 0.0],
                 "rotY": 0.0,
-                "scale": 1.15 if not aux_tipos else 1.02,
-                "frecuencia": round(1.15 + (int(target_index) % 4) * 0.16, 2),
-                "amplitud": 0.05,
+                "scale": 1.14,
+                "frecuencia": round(1.15 + (int(target_index) % 4) * 0.14, 2),
+                "amplitud": 0.04,
                 "fase": 0.0
-            }
-        ]
-        posiciones_aux = [([-1.06, -0.46, 0.22], 0.28), ([1.06, -0.46, 0.22], -0.28)]
-        for i_aux, a_tipo in enumerate(aux_tipos[:2]):
-            pos_a, rot_a = posiciones_aux[i_aux]
-            actores_lista.append({
-                "rol": f"complemento_{i_aux + 1}",
-                "tipo": a_tipo,
-                "pos": pos_a,
-                "rotY": rot_a,
-                "scale": 0.78,
-                "frecuencia": round(1.30 + i_aux * 0.25, 2),
-                "amplitud": 0.05,
-                "fase": 1.1 * (i_aux + 1)
             })
+        elif total_actores == 2:
+            # Distribución simétrica balanceada izquierda / derecha (cero solapamiento)
+            actores_lista.append({
+                "rol": "principal",
+                "tipo": prim_tipo,
+                "pos": [-0.76, -0.46, 0.04],
+                "rotY": 0.22,
+                "scale": 0.78,
+                "frecuencia": round(1.15 + (int(target_index) % 4) * 0.14, 2),
+                "amplitud": 0.04,
+                "fase": 0.0
+            })
+            actores_lista.append({
+                "rol": "complemento_1",
+                "tipo": aux_tipos[0],
+                "pos": [0.84, -0.46, 0.06],
+                "rotY": -0.22,
+                "scale": 0.78,
+                "frecuencia": 1.32,
+                "amplitud": 0.04,
+                "fase": 1.1
+            })
+        else:
+            # Triángulo de galería (3 actores bien separados)
+            actores_lista.append({
+                "rol": "principal",
+                "tipo": prim_tipo,
+                "pos": [0.0, -0.46, -0.34],
+                "rotY": 0.0,
+                "scale": 0.76,
+                "frecuencia": round(1.15 + (int(target_index) % 4) * 0.14, 2),
+                "amplitud": 0.04,
+                "fase": 0.0
+            })
+            pos_tri = [([-0.94, -0.46, 0.42], 0.28), ([0.94, -0.46, 0.42], -0.28)]
+            for i_aux, a_tipo in enumerate(aux_tipos[:2]):
+                pos_a, rot_a = pos_tri[i_aux]
+                actores_lista.append({
+                    "rol": f"complemento_{i_aux + 1}",
+                    "tipo": a_tipo,
+                    "pos": pos_a,
+                    "rotY": rot_a,
+                    "scale": 0.62,
+                    "frecuencia": round(1.30 + i_aux * 0.22, 2),
+                    "amplitud": 0.04,
+                    "fase": 1.1 * (i_aux + 1)
+                })
+
         coreografia_desde_cero = {
             "base_tipo": btipo,
             "estilo_movimiento": estilo_mov,
