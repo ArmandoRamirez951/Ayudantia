@@ -120,6 +120,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796243015406",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 4",
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeOutBack|pal_oro_azul_uabc|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -598,5 +613,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeOutBack|pal_oro_azul_uabc|hero_arquitectura_estrategica|solo_idea_principal",
     "timestamp": 1796243006
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 5",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 5",
+    "targetIndex": 27,
+    "arquetipoId": "arq_1_cyber",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_tren_engranajes_industriales",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_1_cyber|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_tren_engranajes_industriales|solo_idea_principal",
+    "timestamp": 1796243110
   }
 ]

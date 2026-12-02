@@ -8110,6 +8110,296 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:23 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796243118578",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 5",
+      "codigoAnimacion": "<a-entity id=\"arq_1_cyber_17985\" data-anim-signature=\"arq_1_cyber|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_tren_engranajes_industriales|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"finanzas__estrategia_ajedrez_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_finanzas_2317\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"finanzas__estrategia_ajedrez_pbr\"\r\n        data-tema-catalogo=\"finanzas\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDYXJhY3RlcmlzdGljYXMgZGUgdW5hIEJ1ZW5hIElkZWE6IExhcyBidWVuYXMgaWRlYXMgaWljaWFsZXMgc3VlbGVuIHNlciB2YWdhcyB5IHJlcXVpZXJlbiBhbmFsaXphcnNlIGN1aWRhZG9zYW1lbnRlLCBwZXJvIGRlYmVuIGN1bXBsaXIgY2llcnRvcyByZXF1aXNpdG9zIHBhcmEgc2VyIGZydWNmZXJhczoiLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZXN0cmF0ZWdpYV9hamVkcmV6X3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9lc3RyZWxsYV9zaW50ZXNpcyIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJlc3RyYXRlZ2lhX2FqZWRyZXpfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9lc3RyZWxsYV9zaW50ZXNpcyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuNzQsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogInRhYmxlcm9fZXN0cmF0ZWdpYV9hamVkcmV6IiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjUxLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuNDh9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzAxMTk4MCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiY29yb25hX2VuZ3JhbmFqZXNfYmFzYWwiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvcm9fdmVuZWNpYW5vX2Nhb2JhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAyMTQ3Mzh9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzExMjI0MCIsICIjMmEzYzhhIiwgIiMyMzI3ODciXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 11 línea(s):\r\n     [1] \"Caracteristicas de una Buena Idea\"\r\n     [2] \"Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos\"\r\n     [3] \"para ser frucferas:\"\r\n     [4] \"Intrigante y Alentadora Novedosa Util para Resolver\"\r\n     [5] \"No necesariamente debe ser Problemas\"\r\n     [6] \"Debe intrigar, alentar y excitar completamente nueva, pero sí Las buenas ideas pueden\"\r\n     [7] \"al investigador de manera novedosa. Puede actualizar un servir para elaborar teorías,\"\r\n     [8] \"personal. Si el tema no estudio previo 0 adaptar un solucionar problemáticas\"\r\n     [9] \"apasiona, el proceso enfoque a un contexto sociales u organizacionales y\"\r\n     [10] \"investigativo se volverá diferente. formular nuevas interrogantes.\"\r\n     [11] \"tedioso.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Caracteristicas de una Buena Idea\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 5\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Caracteristicas de una Buena Idea\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Caracteristicas de una Buena Idea Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Caracteristicas • Buena • Idea • Buenas • Ideas • Iiciales\r\n   1. Caracteristicas de una Buena Idea\r\n   2. Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos\r\n   3. para ser frucferas:\r\n   4. Intrigante y Alentadora Novedosa Util para Resolver\r\n   5. No necesariamente debe ser Problemas\r\n   6. Debe intrigar, alentar y excitar completamente nueva, pero sí Las buenas ideas pueden\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Caracteristicas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9985)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (8%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 11 línea(s):\r\n     [1] \"Caracteristicas de una Buena Idea\"\r\n     [2] \"Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos\"\r\n     [3] \"para ser frucferas:\"\r\n     [4] \"Intrigante y Alentadora Novedosa Util para Resolver\"\r\n     [5] \"No necesariamente debe ser Problemas\"\r\n     [6] \"Debe intrigar, alentar y excitar completamente nueva, pero sí Las buenas ideas pueden\"\r\n     [7] \"al investigador de manera novedosa. Puede actualizar un servir para elaborar teorías,\"\r\n     [8] \"personal. Si el tema no estudio previo 0 adaptar un solucionar problemáticas\"\r\n     [9] \"apasiona, el proceso enfoque a un contexto sociales u organizacionales y\"\r\n     [10] \"investigativo se volverá diferente. formular nuevas interrogantes.\"\r\n     [11] \"tedioso.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Caracteristicas de una Buena Idea\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 5\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Caracteristicas de una Buena Idea\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Caracteristicas de una Buena Idea Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Caracteristicas • Buena • Idea • Buenas • Ideas • Iiciales\r\n   1. Caracteristicas de una Buena Idea\r\n   2. Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos\r\n   3. para ser frucferas:\r\n   4. Intrigante y Alentadora Novedosa Util para Resolver\r\n   5. No necesariamente debe ser Problemas\r\n   6. Debe intrigar, alentar y excitar completamente nueva, pero sí Las buenas ideas pueden\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Caracteristicas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9985)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (8%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:",
+          "tema_catalogo": "finanzas",
+          "escena_unica_id": "estrategia_ajedrez_pbr",
+          "base_tipo": "base_estrella_sintesis",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "estrategia_ajedrez_pbr",
+            "animacion": "oscilacion_balanza",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_estrella_sintesis",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "tablero_estrategia_ajedrez",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.51,
+                "amplitud": 0.04,
+                "fase": 2.48
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_011980",
+            "escenografia_cinetica": "corona_engranajes_basal",
+            "acabado_material": "oro_veneciano_caoba",
+            "es_actualizacion": false,
+            "semilla_creativa": 214738
+          },
+          "paleta_visual": [
+            "#112240",
+            "#2a3c8a",
+            "#232787"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.8,
+            0.902,
+            1.055,
+            1.216
+          ],
+          "barCenterY": [
+            -0.12,
+            -0.069,
+            0.007,
+            0.088
+          ],
+          "trendAngleDeg": 16.132,
+          "trendLength": 1.739,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 997,
+          "sweepDurMs": 1956,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 17,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "3.035 5.400 4.968",
+            "rimPos": "-2.875 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:",
+        "targetIndex": 27,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 11 línea(s):\n[1] \"Caracteristicas de una Buena Idea\"\n[2] \"Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos\"\n[3] \"para ser frucferas:\"\n[4] \"Intrigante y Alentadora Novedosa Util para Resolver\"\n[5] \"No necesariamente debe ser Problemas\"\n[6] \"Debe intrigar, alentar y excitar completamente nueva, pero sí Las buenas ideas pueden\"\n[7] \"al investigador de manera novedosa. Puede actualizar un servir para elaborar teorías,\"\n[8] \"personal. Si el tema no estudio previo 0 adaptar un solucionar problemáticas\"\n[9] \"apasiona, el proceso enfoque a un contexto sociales u organizacionales y\"\n[10] \"investigativo se volverá diferente. formular nuevas interrogantes.\"\n[11] \"tedioso.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Caracteristicas de una Buena Idea\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 5\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Caracteristicas de una Buena Idea\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Caracteristicas de una Buena Idea Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Caracteristicas • Buena • Idea • Buenas • Ideas • Iiciales\n1. Caracteristicas de una Buena Idea\n2. Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos\n3. para ser frucferas:\n4. Intrigante y Alentadora Novedosa Util para Resolver\n5. No necesariamente debe ser Problemas\n6. Debe intrigar, alentar y excitar completamente nueva, pero sí Las buenas ideas pueden\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Caracteristicas)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9985)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (8%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [11] \"tedioso.\". Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"; • Total de líneas de texto leídas en la imagen: 11 línea(s):; [3] \"para ser frucferas:\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Caracteristicas de una Buena Idea\"",
+          "Explicaci�n central: [2] \"Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos\"",
+          "Explicaci�n central: [4] \"Intrigante y Alentadora Novedosa Util para Resolver\"",
+          "Explicaci�n central: [5] \"No necesariamente debe ser Problemas\"",
+          "Explicaci�n central: [6] \"Debe intrigar, alentar y excitar completamente nueva, pero sí Las buenas ideas pueden\"",
+          "Explicaci�n central: [7] \"al investigador de manera novedosa. Puede actualizar un servir para elaborar teorías,\"",
+          "Explicaci�n central: [8] \"personal. Si el tema no estudio previo 0 adaptar un solucionar problemáticas\"",
+          "Explicaci�n central: [9] \"apasiona, el proceso enfoque a un contexto sociales u organizacionales y\"",
+          "Explicaci�n central: [10] \"investigativo se volverá diferente. formular nuevas interrogantes.\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Caracteristicas de una Buena Idea",
+          "Explicaci�n central: 2. Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos",
+          "Explicaci�n central: 4. Intrigante y Alentadora Novedosa Util para Resolver",
+          "Explicaci�n central: 5. No necesariamente debe ser Problemas",
+          "Explicaci�n central: 6. Debe intrigar, alentar y excitar completamente nueva, pero sí Las buenas ideas pueden",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"",
+          "• Total de líneas de texto leídas en la imagen: 11 línea(s):",
+          "[3] \"para ser frucferas:\"",
+          "• Título / Tema central detectado: \"Caracteristicas de una Buena Idea\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 5\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Caracteristicas de una Buena Idea\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Caracteristicas de una Buena Idea Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:",
+          "• Conceptos nucleares identificados en el texto: Caracteristicas • Buena • Idea • Buenas • Ideas • Iiciales",
+          "3. para ser frucferas:",
+          "• Base única de generación: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Caracteristicas)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9985)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (8%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [11] \"tedioso.\""
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:\"",
+          "• Total de líneas de texto leídas en la imagen: 11 línea(s):",
+          "[3] \"para ser frucferas:\"",
+          "• Título / Tema central detectado: \"Caracteristicas de una Buena Idea\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 5\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Caracteristicas de una Buena Idea\"",
+          "Explicaci�n central: [2] \"Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos\"",
+          "Explicaci�n central: [4] \"Intrigante y Alentadora Novedosa Util para Resolver\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Caracteristicas",
+          "Buena",
+          "Idea",
+          "Buenas"
+        ],
+        "cifrasDetectadas": [
+          "47%",
+          "59%",
+          "77%",
+          "96%"
+        ],
+        "valoresNumericos": [
+          47,
+          59,
+          77,
+          96
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:",
+          "heroObject": {
+            "id": "finanzas__estrategia_ajedrez_pbr",
+            "nombre": "Escena Modular PBR (finanzas: estrategia_ajedrez_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "analizar"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "caracteristicas"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Caracteristicas de una Buena Idea: Las buenas ideas iiciales suelen ser vagas y requieren analizarse cuidadosamente, pero deben cumplir ciertos requisitos para ser frucferas:",
+            "sustantivosClave": [
+              "Caracteristicas",
+              "Buena",
+              "Idea",
+              "Buenas"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansi�n Radial desde el N�cleo del Marcador"
+        },
+        "arquetipoId": "arq_1_cyber",
+        "arquetipoIndice": 1,
+        "arquetipoNombre": "Escena Modular PBR (finanzas: estrategia_ajedrez_pbr)",
+        "elementoVisualId": "finanzas__estrategia_ajedrez_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (finanzas: estrategia_ajedrez_pbr)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposici�n Anal�tica en Partes, Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energ�tico & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansi�n Radial desde el N�cleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_1_cyber|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_tren_engranajes_industriales|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_finanzas_2317\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"finanzas__estrategia_ajedrez_pbr\"\n        data-tema-catalogo=\"finanzas\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDYXJhY3RlcmlzdGljYXMgZGUgdW5hIEJ1ZW5hIElkZWE6IExhcyBidWVuYXMgaWRlYXMgaWljaWFsZXMgc3VlbGVuIHNlciB2YWdhcyB5IHJlcXVpZXJlbiBhbmFsaXphcnNlIGN1aWRhZG9zYW1lbnRlLCBwZXJvIGRlYmVuIGN1bXBsaXIgY2llcnRvcyByZXF1aXNpdG9zIHBhcmEgc2VyIGZydWNmZXJhczoiLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZXN0cmF0ZWdpYV9hamVkcmV6X3BiciIsICJiYXNlX3RpcG8iOiAiYmFzZV9lc3RyZWxsYV9zaW50ZXNpcyIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJlc3RyYXRlZ2lhX2FqZWRyZXpfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9lc3RyZWxsYV9zaW50ZXNpcyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuNzQsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogInRhYmxlcm9fZXN0cmF0ZWdpYV9hamVkcmV6IiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjUxLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuNDh9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzAxMTk4MCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiY29yb25hX2VuZ3JhbmFqZXNfYmFzYWwiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvcm9fdmVuZWNpYW5vX2Nhb2JhIiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAyMTQ3Mzh9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzExMjI0MCIsICIjMmEzYzhhIiwgIiMyMzI3ODciXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_5_1796243118541.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_5.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:25 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:25 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
