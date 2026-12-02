@@ -150,6 +150,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796243345583",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 6",
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "metricas_datos",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_grafica_barras_tendencia",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_0_lab|metricas_datos|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -660,5 +675,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_0_lab|metricas_datos|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
     "timestamp": 1796243338
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 7",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 7",
+    "targetIndex": 29,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796243598
   }
 ]

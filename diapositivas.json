@@ -8690,6 +8690,291 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 12:29 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796243614891",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 7",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_57298\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"finanzas__poblacion_muestra_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_finanzas_8124\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"finanzas__poblacion_muestra_pbr\"\r\n        data-tema-catalogo=\"finanzas\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDcml0ZXJpb3MgUHLDg8KhY3RpY29zIHBhcmEgbGEgRWxlY2Npw4PCs246IEFjY2VzbyBhbGEgSW5mb3JtYWNpw4PCs24gRGlzcG9uaWJpbGlkYWQgZGUgVGllbXBvIMOCwr9UZW5nbyBhY2Nlc28gYWwgbHVnYXIsIGEgbG9zIHN1amV0b3MgZGUgZXN0dWRpbyB5IGEgRWwgYWxjYW5jZSBkZWwgdGVtYSBkZWJlIGFqdXN0YXJzZSBhbCB0aWVtcG8iLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAicG9ibGFjaW9uX211ZXN0cmFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX211ZXN0cmVvIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInBvYmxhY2lvbl9tdWVzdHJhX3BiciIsICJhbmltYWNpb24iOiAiY2FzY2FkYV9mbHVqbyIsICJ2ZWxvY2lkYWQiOiAwLjg4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wb2Rpb19tdWVzdHJlbyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJpbmNsaW5hY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjgxLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJtdWVzdHJlb19wb2JsYWNpb24iLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuNjQsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC45M31dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNDk5Mjk4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogImJyb25jZV9ib3Rhbmljb19ub2dhbCIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNzAzMDUzfSwgInBhbGV0YV92aXN1YWwiOiBbIiMxOTFjNWMiLCAiIzM5NTM4NiIsICIjMDkwOTIzIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 8 línea(s):\r\n     [1] \"Criterios Prácticos para la Elección\"\r\n     [2] \"Acceso ala Información Disponibilidad de Tiempo\"\r\n     [3] \"¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\r\n     [4] \"los datos necesarios? Sin acceso, la investigación disponible para la investigación (semanas, meses o\"\r\n     [5] \"es inviable. años)\"\r\n     [6] \"Capacidad Intelectual Recursos Financieros\"\r\n     [7] \"El investigador debe contar con los conocimientos Considerar el presupuesto requerido para\"\r\n     [8] \"técnicos y teóricos requeridos para abordar el tema traslados, materiales, software, encuestas y\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Criterios Prácticos para la Elección\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 7\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Criterios Prácticos para la Elección\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Criterios Prácticos para la Elección Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Criterios • Practicos • Eleccion • Acceso • Disponibilidad • Tiempo\r\n   1. Criterios Prácticos para la Elección\r\n   2. Acceso ala Información Disponibilidad de Tiempo\r\n   3. ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\r\n   4. los datos necesarios? Sin acceso, la investigación disponible para la investigación (semanas, meses o\r\n   5. es inviable. años)\r\n   6. Capacidad Intelectual Recursos Financieros\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Criterios)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 416 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 27, Bordes FREAK: 9405)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (7%), Gris Pizarra (3%), Azul Celeste / Cian (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 8 línea(s):\r\n     [1] \"Criterios Prácticos para la Elección\"\r\n     [2] \"Acceso ala Información Disponibilidad de Tiempo\"\r\n     [3] \"¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\r\n     [4] \"los datos necesarios? Sin acceso, la investigación disponible para la investigación (semanas, meses o\"\r\n     [5] \"es inviable. años)\"\r\n     [6] \"Capacidad Intelectual Recursos Financieros\"\r\n     [7] \"El investigador debe contar con los conocimientos Considerar el presupuesto requerido para\"\r\n     [8] \"técnicos y teóricos requeridos para abordar el tema traslados, materiales, software, encuestas y\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Criterios Prácticos para la Elección\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 7\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Criterios Prácticos para la Elección\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Criterios Prácticos para la Elección Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Criterios • Practicos • Eleccion • Acceso • Disponibilidad • Tiempo\r\n   1. Criterios Prácticos para la Elección\r\n   2. Acceso ala Información Disponibilidad de Tiempo\r\n   3. ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\r\n   4. los datos necesarios? Sin acceso, la investigación disponible para la investigación (semanas, meses o\r\n   5. es inviable. años)\r\n   6. Capacidad Intelectual Recursos Financieros\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Criterios)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 416 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 27, Bordes FREAK: 9405)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (7%), Gris Pizarra (3%), Azul Celeste / Cian (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo",
+          "tema_catalogo": "finanzas",
+          "escena_unica_id": "poblacion_muestra_pbr",
+          "base_tipo": "base_podio_muestreo",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "poblacion_muestra_pbr",
+            "animacion": "cascada_flujo",
+            "velocidad": 0.88
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_podio_muestreo",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "muestreo_poblacion",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 0.93
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_499298",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "bronce_botanico_nogal",
+            "es_actualizacion": false,
+            "semilla_creativa": 703053
+          },
+          "paleta_visual": [
+            "#191c5c",
+            "#395386",
+            "#090923"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.927,
+            1.08,
+            1.216
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.056,
+            0.02,
+            0.088
+          ],
+          "trendAngleDeg": 17.064,
+          "trendLength": 1.746,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1184,
+          "sweepDurMs": 1706,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.234 5.400 5.921",
+            "rimPos": "-2.116 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo",
+        "targetIndex": 29,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 8 línea(s):\n[1] \"Criterios Prácticos para la Elección\"\n[2] \"Acceso ala Información Disponibilidad de Tiempo\"\n[3] \"¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\n[4] \"los datos necesarios? Sin acceso, la investigación disponible para la investigación (semanas, meses o\"\n[5] \"es inviable. años)\"\n[6] \"Capacidad Intelectual Recursos Financieros\"\n[7] \"El investigador debe contar con los conocimientos Considerar el presupuesto requerido para\"\n[8] \"técnicos y teóricos requeridos para abordar el tema traslados, materiales, software, encuestas y\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Criterios Prácticos para la Elección\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 7\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Criterios Prácticos para la Elección\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Criterios Prácticos para la Elección Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Criterios • Practicos • Eleccion • Acceso • Disponibilidad • Tiempo\n1. Criterios Prácticos para la Elección\n2. Acceso ala Información Disponibilidad de Tiempo\n3. ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\n4. los datos necesarios? Sin acceso, la investigación disponible para la investigación (semanas, meses o\n5. es inviable. años)\n6. Capacidad Intelectual Recursos Financieros\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Criterios)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 738 × 416 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 27, Bordes FREAK: 9405)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (7%), Gris Pizarra (3%), Azul Celeste / Cian (2%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [5] \"es inviable. años)\", [6] \"Capacidad Intelectual Recursos Financieros\", 5. es inviable. años), 6. Capacidad Intelectual Recursos Financieros. Desarrolla 17 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"; • Total de líneas de texto leídas en la imagen: 8 línea(s):; • Título / Tema central detectado: \"Criterios Prácticos para la Elección\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Criterios Prácticos para la Elección\"",
+          "Explicaci�n central: [2] \"Acceso ala Información Disponibilidad de Tiempo\"",
+          "Explicaci�n central: [3] \"¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"",
+          "Explicaci�n central: [4] \"los datos necesarios? Sin acceso, la investigación disponible para la investigación (semanas, meses o\"",
+          "Explicaci�n central: [7] \"El investigador debe contar con los conocimientos Considerar el presupuesto requerido para\"",
+          "Explicaci�n central: [8] \"técnicos y teóricos requeridos para abordar el tema traslados, materiales, software, encuestas y\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Criterios Prácticos para la Elección",
+          "Explicaci�n central: 2. Acceso ala Información Disponibilidad de Tiempo",
+          "Explicaci�n central: 3. ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo",
+          "Explicaci�n central: 4. los datos necesarios? Sin acceso, la investigación disponible para la investigación (semanas, meses o",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"",
+          "• Total de líneas de texto leídas en la imagen: 8 línea(s):",
+          "• Título / Tema central detectado: \"Criterios Prácticos para la Elección\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 7\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Criterios Prácticos para la Elección\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Criterios Prácticos para la Elección Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo",
+          "• Conceptos nucleares identificados en el texto: Criterios • Practicos • Eleccion • Acceso • Disponibilidad • Tiempo",
+          "• Base única de generación: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Criterios)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 738 × 416 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 27, Bordes FREAK: 9405)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (7%), Gris Pizarra (3%), Azul Celeste / Cian (2%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [5] \"es inviable. años)\"",
+          "Secci�n / Eje tem�tico: [6] \"Capacidad Intelectual Recursos Financieros\"",
+          "Secci�n / Eje tem�tico: 5. es inviable. años)",
+          "Secci�n / Eje tem�tico: 6. Capacidad Intelectual Recursos Financieros"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\"",
+          "• Total de líneas de texto leídas en la imagen: 8 línea(s):",
+          "• Título / Tema central detectado: \"Criterios Prácticos para la Elección\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 7\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Criterios Prácticos para la Elección\"",
+          "Explicaci�n central: [2] \"Acceso ala Información Disponibilidad de Tiempo\"",
+          "Explicaci�n central: [3] \"¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Criterios",
+          "Cticos",
+          "Elecci",
+          "Acceso"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "62%",
+          "80%",
+          "96%"
+        ],
+        "valoresNumericos": [
+          44,
+          62,
+          80,
+          96
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo",
+          "heroObject": {
+            "id": "finanzas__poblacion_muestra_pbr",
+            "nombre": "Escena Modular PBR (finanzas: poblacion_muestra_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": [
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Criterios Prácticos para la Elección: Acceso ala Información Disponibilidad de Tiempo ¿Tengo acceso al lugar, a los sujetos de estudio y a El alcance del tema debe ajustarse al tiempo",
+            "sustantivosClave": [
+              "Criterios",
+              "Cticos",
+              "Elecci",
+              "Acceso"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (finanzas: poblacion_muestra_pbr)",
+        "elementoVisualId": "finanzas__poblacion_muestra_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (finanzas: poblacion_muestra_pbr)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Te�rico, Cubos de Descomposici�n Anal�tica en Partes, Prisma de S�ntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "P�rpura Cibern�tico & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_finanzas_8124\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"finanzas__poblacion_muestra_pbr\"\n        data-tema-catalogo=\"finanzas\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDcml0ZXJpb3MgUHLDg8KhY3RpY29zIHBhcmEgbGEgRWxlY2Npw4PCs246IEFjY2VzbyBhbGEgSW5mb3JtYWNpw4PCs24gRGlzcG9uaWJpbGlkYWQgZGUgVGllbXBvIMOCwr9UZW5nbyBhY2Nlc28gYWwgbHVnYXIsIGEgbG9zIHN1amV0b3MgZGUgZXN0dWRpbyB5IGEgRWwgYWxjYW5jZSBkZWwgdGVtYSBkZWJlIGFqdXN0YXJzZSBhbCB0aWVtcG8iLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAicG9ibGFjaW9uX211ZXN0cmFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX211ZXN0cmVvIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInBvYmxhY2lvbl9tdWVzdHJhX3BiciIsICJhbmltYWNpb24iOiAiY2FzY2FkYV9mbHVqbyIsICJ2ZWxvY2lkYWQiOiAwLjg4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wb2Rpb19tdWVzdHJlbyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJpbmNsaW5hY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjgxLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJtdWVzdHJlb19wb2JsYWNpb24iLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuNjQsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC45M31dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNDk5Mjk4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogImJyb25jZV9ib3Rhbmljb19ub2dhbCIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNzAzMDUzfSwgInBhbGV0YV92aXN1YWwiOiBbIiMxOTFjNWMiLCAiIzM5NTM4NiIsICIjMDkwOTIzIl0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_7_1796243614826.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_7.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 12:33 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 12:33 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
