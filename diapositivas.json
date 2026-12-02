@@ -391,10 +391,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          43.0,
-          60.0,
-          74.0,
-          93.0
+          43,
+          60,
+          74,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).",
@@ -403,7 +403,7 @@
             "nombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               -0.32,
               0.35
             ]
@@ -668,10 +668,10 @@
           "90%"
         ],
         "valoresNumericos": [
-          44.0,
-          58.0,
-          74.0,
-          90.0
+          44,
+          58,
+          74,
+          90
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
@@ -680,7 +680,7 @@
             "nombre": "Escena Modular PBR (estudio_clasico: atril_manuscrito)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -959,10 +959,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          43.0,
-          61.0,
-          78.0,
-          96.0
+          43,
+          61,
+          78,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Tipos de Métodos: Es el conjunto de pasos ordenados y estructurados que orientan la indagación para alcanzar un conocimiento veraz (Bernal, 2016) (Metodología, Método, Técnica, Empíricos).",
@@ -971,7 +971,7 @@
             "nombre": "Escena Modular PBR (estudio_clasico: globo_academico)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -1481,10 +1481,10 @@
           "90%"
         ],
         "valoresNumericos": [
-          43.0,
-          60.0,
-          74.0,
-          90.0
+          43,
+          60,
+          74,
+          90
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "El Método Científico: Procedimiento riguroso, lógico y reproducible que",
@@ -1493,7 +1493,7 @@
             "nombre": "Escena Modular PBR (laboratorio: microscopio_optico)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -1674,7 +1674,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.124,
           "studioLights": {
             "keyPos": "3.187 5.400 4.705",
@@ -1762,10 +1762,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          47.0,
-          59.0,
-          77.0,
-          96.0
+          47,
+          59,
+          77,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Fases del Método Científico: Fases del Método Científico — 1-. Observación y Exploración.",
@@ -1774,7 +1774,7 @@
             "nombre": "Escena Modular PBR (laboratorio: estacion_matraces)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -2043,10 +2043,10 @@
           "95%"
         ],
         "valoresNumericos": [
-          43.0,
-          63.0,
-          75.0,
-          95.0
+          43,
+          63,
+          75,
+          95
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Características del Método (1): Su fuente de información y referencia es la",
@@ -2055,7 +2055,7 @@
             "nombre": "Escena Modular PBR (tecnologia: escaner_volumetrico)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -2330,10 +2330,10 @@
           "95%"
         ],
         "valoresNumericos": [
-          44.0,
-          63.0,
-          80.0,
-          95.0
+          44,
+          63,
+          80,
+          95
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Características del Método (2): Permite incorporar nuevos hallazgos y corregir",
@@ -2342,7 +2342,7 @@
             "nombre": "Escena Modular PBR (laboratorio: microscopio_optico)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -2539,7 +2539,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.11,
           "studioLights": {
             "keyPos": "2.014 5.400 6.101",
@@ -2625,10 +2625,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          47.0,
-          64.0,
-          77.0,
-          96.0
+          47,
+          64,
+          77,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Enfoques de Investigación: La investigación científica moderna se organiza a través de tres grandes enfoques",
@@ -2637,7 +2637,7 @@
             "nombre": "Escena Modular PBR (tecnologia: tren_engranajes)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -2901,10 +2901,10 @@
           "92%"
         ],
         "valoresNumericos": [
-          68.0,
-          60.0,
-          76.0,
-          92.0
+          68,
+          60,
+          76,
+          92
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Enfoque Cuantitativo: La realidad es objetiva y puede medirse numéricamente para su estudio (Creswell & Creswell, 2018) (Secuencial y Probanza, Lógica Deductiva, Técnicas de Recolección, Muestreo).",
@@ -2913,7 +2913,7 @@
             "nombre": "Escena Modular PBR (finanzas: embudo_analitico)",
             "categoriaId": "finanzas_metricas",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -3105,7 +3105,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.138,
           "studioLights": {
             "keyPos": "2.687 5.400 5.453",
@@ -3177,10 +3177,10 @@
           "95%"
         ],
         "valoresNumericos": [
-          47.0,
-          62.0,
-          76.0,
-          95.0
+          47,
+          62,
+          76,
+          95
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Enfoque Cualitativo: La realidad se construye social e interactivamente; busca comprender significados e interpretaciones (Denzin & Lincoln, Características Clave Circular e De los datos observados emergen las perspectivas y categorías teóricas (Flexibilidad, Técnicas de Recolección, Muestreo).",
@@ -3189,7 +3189,7 @@
             "nombre": "Escena Modular PBR (naturaleza: arbol_conceptual)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -3455,10 +3455,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          42.0,
-          63.0,
-          75.0,
-          93.0
+          42,
+          63,
+          75,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Cuantitativo vs. Cualitativo: El cuantitativo busca medir para generalizar, mientras que el cualitativo busca comprender para profundizar (Enfoque Cuantitativo (Números), Enfoque Cualitativo (Palabras)).",
@@ -3467,7 +3467,7 @@
             "nombre": "Escena Modular PBR (finanzas: balanza_precision)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -3660,7 +3660,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.11,
           "studioLights": {
             "keyPos": "2.687 5.400 5.453",
@@ -3745,10 +3745,10 @@
           "95%"
         ],
         "valoresNumericos": [
-          47.0,
-          59.0,
-          76.0,
-          95.0
+          47,
+          59,
+          76,
+          95
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Enfoque Mixto: Integración sistemática de métodos cuantitativos y",
@@ -3757,7 +3757,7 @@
             "nombre": "Escena Modular PBR (finanzas: embudo_analitico)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -4036,10 +4036,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          42.0,
-          58.0,
-          74.0,
-          93.0
+          42,
+          58,
+          74,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Métodos Razonado: De lo general a lo particular (Bernal, (Estructura Analítica, Estructura Analítica, Aplicación, se aplica).",
@@ -4048,7 +4048,7 @@
             "nombre": "Escena Modular PBR (finanzas: grafica_barras_pbr)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -4236,7 +4236,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.124,
           "studioLights": {
             "keyPos": "2.340 5.400 5.825",
@@ -4320,10 +4320,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          47.0,
-          61.0,
-          78.0,
-          96.0
+          47,
+          61,
+          78,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Métodos Cognitivos: problema en sus partes o elementos constitutivos para (Concepto, Concepto, Ejemplo, Ejemplo).",
@@ -4332,7 +4332,7 @@
             "nombre": "Escena Modular PBR (tecnologia: tren_engranajes)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -4614,10 +4614,10 @@
           "92%"
         ],
         "valoresNumericos": [
-          68.0,
-          61.0,
-          76.0,
-          92.0
+          68,
+          61,
+          76,
+          92
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Alcance de la Investigación: Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación empírica (Hernández-Sampieri & Mendoza, 2018) (Determinantes del Alcance).",
@@ -4626,7 +4626,7 @@
             "nombre": "Escena Modular PBR (finanzas: embudo_analitico)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -4901,10 +4901,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          45.0,
-          64.0,
-          79.0,
-          93.0
+          45,
+          64,
+          79,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Alcance Exploratorio: Investigar problemas poco estudiados, innovadores o sobre los cuales existen marcadas dudas o brechas de conocimiento científico.",
@@ -4913,7 +4913,7 @@
             "nombre": "Escena Modular PBR (laboratorio: microscopio_optico)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -5163,10 +5163,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          44.0,
-          62.0,
-          78.0,
-          96.0
+          44,
+          62,
+          78,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Alcance Descriptivo: Especificar las propiedades, características, perfiles y dinámicas de personas, grupos, comunidades o fenómenos sometidos a análisis empírico (Responder a preguntas como).",
@@ -5175,7 +5175,7 @@
             "nombre": "Escena Modular PBR (tecnologia: tren_engranajes)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -5437,10 +5437,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          43.0,
-          58.0,
-          74.0,
-          93.0
+          43,
+          58,
+          74,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).",
@@ -5449,7 +5449,7 @@
             "nombre": "Escena Modular PBR (tecnologia: escaner_volumetrico)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -5545,279 +5545,6 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "01/12/26, 3:59 p.m.",
       "ultimoEstado": "Creado",
-      "ideaPrincipal": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo)."
-    },
-    {
-      "id": "1796169686598",
-      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-      "nombreDiapositiva": "diapositiva 19",
-      "codigoAnimacion": "<a-entity id=\"escena_modular_slide_18\" position=\"0 0 0\" scale=\"0.16 0.16 0.16\">\n    \n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_6601\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__nucleo_procesador\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbGNhbmNlIEV4cGxpY2F0aXZvOiBSZXNwb25kZXIgYSBsYXMgY2F1c2FzIGRpcmVjdGFzIG8gaW5kaXJlY3RhcyBkZSBsb3MgZXZlbnRvcywgZmVuw7NtZW5vcyBmw61zaWNvcyBvIHNvY2lhbGVzLiBFcyBlbCBuaXZlbCBtw6FzIHByb2Z1bmRvIGRlIGludmVzdGlnYWNpw7NuIChFamVtcGxvKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJudWNsZW9fcHJvY2VzYWRvciIsICJhbmltYWNpb24iOiAicm90YWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWQiOiAwLjk1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInRvcnJlX3NlcnZpZG9yIiwgImFuaW1hY2lvbiI6ICJwdWxzb19kYXRvcyJ9LCB7InRpcG8iOiAib3NjaWxvc2NvcGlvIiwgImFuaW1hY2lvbiI6ICJvbmRhX2NvbnRpbnVhIn0sIHsidGlwbyI6ICJicmF6b19zZW5zb3IiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJjdWJvc19hbmFsaXNpcyIsICJhbmltYWNpb24iOiAiZGVzY29tcG9zaWNpb25fcmFkaWFsIn0sIHsidGlwbyI6ICJwYW5lbF90ZWxlbWV0cmlhIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAiZW5ncmFuYWplX2F1eCIsICJhbmltYWNpb24iOiAic2VndW5kZXJvX2NvbnRpbnVvIn1dLCAicGFydGljdWxhcyI6ICJjaGlzcGFzIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgInBhbGV0YV92aXN1YWwiOiBbIiMyZjJkYjEiLCAiIzQ0NzQ5MSIsICIjMWYyNjg2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>\n</a-entity>",
-      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Idea principal de la diapositiva: \"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"\n\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n   • Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (8 bloque(s) de información):\n     [1] \"Alcance Explicativo\"\n     [2] \"Propósito Principal\"\n     [3] \"Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\"\n     [4] \"Objetivos\"\n     [5] \"ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.\"\n     [6] \"Generar relaciones de causalidad con alto rigor\"\n     [7] \"Causa (X) Efecto (Y)\"\n     [8] \"Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\"\n\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n   • Título / Tema central detectado: \"Alcance Explicativo\"\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Alcance Explicativo\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación. Organiza su contenido en torno a: Propósito Principal, Objetivos, Causa (X) Efecto (Y). Desarrolla 1 puntos temáticos/definiciones clave (Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.).\n\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n   • Conceptos nucleares identificados en el texto: Alcance • Explicativo • Responder • Causas\n   1. Explicación central: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\n   2. Explicación central: ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.\n   3. Explicación central: Generar relaciones de causalidad con alto rigor\n   4. Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\n   5. Sección / Eje temático: Propósito Principal\n   6. Sección / Eje temático: Objetivos\n   7. Sección / Eje temático: Causa (X) Efecto (Y)\n\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Base única de generación: \"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"\n   • Modelo 3D principal seleccionado: Brazo Robótico Articulado de Precisión Operativa (hero_celda_manufactura_robotica)\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n   • Dimensiones y formato: 1280 × 720 px (Relación 1.78:1) sobre fondo de alta legibilidad\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\n   • Paleta cromática dominante: Azul Institucional, Blanco, Verde Esmeralda",
-      "foto": "Diapositivas/diapositiva_18.png",
-      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_19.mind",
-      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Idea principal de la diapositiva: \"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"\n\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n   • Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (8 bloque(s) de información):\n     [1] \"Alcance Explicativo\"\n     [2] \"Propósito Principal\"\n     [3] \"Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\"\n     [4] \"Objetivos\"\n     [5] \"ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.\"\n     [6] \"Generar relaciones de causalidad con alto rigor\"\n     [7] \"Causa (X) Efecto (Y)\"\n     [8] \"Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\"\n\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n   • Título / Tema central detectado: \"Alcance Explicativo\"\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Alcance Explicativo\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación. Organiza su contenido en torno a: Propósito Principal, Objetivos, Causa (X) Efecto (Y). Desarrolla 1 puntos temáticos/definiciones clave (Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.).\n\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n   • Conceptos nucleares identificados en el texto: Alcance • Explicativo • Responder • Causas\n   1. Explicación central: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\n   2. Explicación central: ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.\n   3. Explicación central: Generar relaciones de causalidad con alto rigor\n   4. Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\n   5. Sección / Eje temático: Propósito Principal\n   6. Sección / Eje temático: Objetivos\n   7. Sección / Eje temático: Causa (X) Efecto (Y)\n\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n   • Base única de generación: \"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"\n   • Modelo 3D principal seleccionado: Brazo Robótico Articulado de Precisión Operativa (hero_celda_manufactura_robotica)\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n   • Dimensiones y formato: 1280 × 720 px (Relación 1.78:1) sobre fondo de alta legibilidad\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\n   • Paleta cromática dominante: Azul Institucional, Blanco, Verde Esmeralda",
-      "pythonCoreografia": {
-        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
-        "escenaModularJson": {
-          "es_portada": false,
-          "idea_principal": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).",
-          "tema_catalogo": "tecnologia",
-          "iluminacion": "fria",
-          "objeto_principal": {
-            "tipo": "nucleo_procesador",
-            "animacion": "rotacion_orbital",
-            "velocidad": 0.95
-          },
-          "objetos_secundarios": [
-            {
-              "tipo": "torre_servidor",
-              "animacion": "pulso_datos"
-            },
-            {
-              "tipo": "osciloscopio",
-              "animacion": "onda_continua"
-            },
-            {
-              "tipo": "brazo_sensor",
-              "animacion": "micro_balanceo"
-            },
-            {
-              "tipo": "cubos_analisis",
-              "animacion": "descomposicion_radial"
-            },
-            {
-              "tipo": "panel_telemetria",
-              "animacion": "respiracion_sutil"
-            },
-            {
-              "tipo": "engranaje_aux",
-              "animacion": "segundero_continuo"
-            }
-          ],
-          "particulas": "chispas",
-          "micro_movimiento_global": true,
-          "paleta_visual": [
-            "#2f2db1",
-            "#447491",
-            "#1f2686"
-          ],
-          "variante_index": 0
-        },
-        "motorJavaActivo": true,
-        "cinematicaJava": {
-          "barHeights": [
-            0.766,
-            0.893,
-            1.029,
-            1.191
-          ],
-          "barCenterY": [
-            -0.137,
-            -0.074,
-            -0.006,
-            0.075
-          ],
-          "trendAngleDeg": 16.443,
-          "trendLength": 1.741,
-          "gearDurationsMs": [
-            5200,
-            4018,
-            2954
-          ],
-          "keplerOrbitDurationsMs": [
-            3600,
-            4615,
-            5710
-          ],
-          "pulseDurMs": 1101,
-          "sweepDurMs": 1900,
-          "phaseDelaysMs": [
-            0,
-            259,
-            518,
-            777
-          ],
-          "pendulumSwingDeg": 12.6,
-          "verticalLiftAmp": 0.124,
-          "studioLights": {
-            "keyPos": "2.953 5.400 5.095",
-            "rimPos": "-2.798 3.800 -3.400",
-            "fillPos": "-2.800 1.900 4.200"
-          }
-        },
-        "ideaPrincipal": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).",
-        "targetIndex": 18,
-        "es_portada": false,
-        "esPortada": false,
-        "mostrarTextoEnAR": false,
-        "textoAnimado": null,
-        "tituloDetectadoEnImagen": "\"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"",
-        "textoExtraidoOCR": "\"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"\nTotal de bloques/líneas de texto leídos en la imagen: 12 línea(s) (8 bloque(s) de información):\n[1] \"Alcance Explicativo\"\n[2] \"Propósito Principal\"\n[3] \"Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\"\n[4] \"Objetivos\"\n[5] \"ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.\"\n[6] \"Generar relaciones de causalidad con alto rigor\"\n[7] \"Causa (X) Efecto (Y)\"\n[8] \"Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\"\n\"Alcance Explicativo\"\n\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")\nEstructura, Temario, Fases y Pasos Secuenciales\nLa diapositiva aborda de forma central el tema \"Alcance Explicativo\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación. Organiza su contenido en torno a: Propósito Principal, Objetivos, Causa (X) Efecto (Y). Desarrolla 1 puntos temáticos/definiciones clave (Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.).\nConceptos nucleares identificados en el texto: Alcance • Explicativo • Responder • Causas\n1. Explicación central: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\n2. Explicación central: ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.\n3. Explicación central: Generar relaciones de causalidad con alto rigor\n4. Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\n5. Sección / Eje temático: Propósito Principal\n6. Sección / Eje temático: Objetivos\n7. Sección / Eje temático: Causa (X) Efecto (Y)\nBase única de generación: \"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"\nModelo 3D principal seleccionado: Brazo Robótico Articulado de Precisión Operativa (hero_celda_manufactura_robotica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
-        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: [3] \"Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\" Organiza su contenido en torno a: [1] \"Alcance Explicativo\", [2] \"Propósito Principal\", [4] \"Objetivos\", [7] \"Causa (X) Efecto (Y)\". Desarrolla 17 puntos temáticos/definiciones clave (\"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"; Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (8 bloque(s) de información):; [8] \"Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\").",
-        "informacionQueProporciona": [
-          "Explicación central: [3] \"Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\"",
-          "Explicación central: [5] \"ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.\"",
-          "Explicación central: [6] \"Generar relaciones de causalidad con alto rigor\"",
-          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
-          "\"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"",
-          "Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (8 bloque(s) de información):",
-          "[8] \"Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\"",
-          "\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")",
-          "La diapositiva aborda de forma central el tema \"Alcance Explicativo\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación. Organiza su contenido en torno a: Propósito Principal, Objetivos, Causa (X) Efecto (Y). Desarrolla 1 puntos temáticos/definiciones clave (Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.).",
-          "Conceptos nucleares identificados en el texto: Alcance • Explicativo • Responder • Causas",
-          "1. Explicación central: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.",
-          "2. Explicación central: ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.",
-          "3. Explicación central: Generar relaciones de causalidad con alto rigor",
-          "4. Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.",
-          "5. Sección / Eje temático: Propósito Principal",
-          "6. Sección / Eje temático: Objetivos",
-          "7. Sección / Eje temático: Causa (X) Efecto (Y)",
-          "Base única de generación: \"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"",
-          "Modelo 3D principal seleccionado: Brazo Robótico Articulado de Precisión Operativa (hero_celda_manufactura_robotica)",
-          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
-          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
-          "Sección / Eje temático: [1] \"Alcance Explicativo\"",
-          "Sección / Eje temático: [2] \"Propósito Principal\"",
-          "Sección / Eje temático: [4] \"Objetivos\"",
-          "Sección / Eje temático: [7] \"Causa (X) Efecto (Y)\""
-        ],
-        "subtemasDetectados": [
-          "\"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\"",
-          "Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (8 bloque(s) de información):",
-          "[8] \"Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.\"",
-          "\"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")",
-          "La diapositiva aborda de forma central el tema \"Alcance Explicativo\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone específicamente que: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación. Organiza su contenido en torno a: Propósito Principal, Objetivos, Causa (X) Efecto (Y). Desarrolla 1 puntos temáticos/definiciones clave (Ejemplo: Determinación de los factores socioeconómicos que causan la deserción escolar rural.)."
-        ],
-        "datosClaveDetectados": [
-          "Explicación central: [3] \"Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación.\"",
-          "Explicación central: [5] \"ExpEcar porqué ocurre un fenómeno, bajo qué condiciones se manifiesta y por qué las variables están vinculadas.\"",
-          "Explicación central: [6] \"Generar relaciones de causalidad con alto rigor\"",
-          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
-          "\"Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).\""
-        ],
-        "categoriaTematica": "estructura_pasos",
-        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
-        "modoCoreografia": "procesos_secuencias",
-        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
-        "conceptosClave": [
-          "Alcance",
-          "Explicativo",
-          "Responder",
-          "Causas"
-        ],
-        "cifrasDetectadas": [
-          "43%",
-          "58%",
-          "74%",
-          "93%"
-        ],
-        "valoresNumericos": [
-          43.0,
-          58.0,
-          74.0,
-          93.0
-        ],
-        "descriptorEscenaCompuesta": {
-          "ideaPrincipalBase": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).",
-          "heroObject": {
-            "id": "tecnologia__nucleo_procesador",
-            "nombre": "Escena Modular PBR (tecnologia: nucleo_procesador)",
-            "categoriaId": "estructura_pasos",
-            "posicion": [
-              0.0,
-              0.08,
-              0.35
-            ]
-          },
-          "secondaryElements": [
-            {
-              "id": "mod_telescopio_observacion",
-              "nombre": "Visor Óptico de Observación y Exploración",
-              "palabrasClave": [
-                "fenomeno"
-              ]
-            },
-            {
-              "id": "mod_grabadora_entrevista_cualitativa",
-              "nombre": "Consola de Entrevista y Ondas de Diálogo Cualitativo",
-              "palabrasClave": [
-                "social"
-              ]
-            },
-            {
-              "id": "mod_tarjetas_dialogo_cualitativo",
-              "nombre": "Paneles de Diálogo, Significados y Perspectivas",
-              "palabrasClave": [
-                "social"
-              ]
-            }
-          ],
-          "extraccionSemantica": {
-            "ideaPrincipal": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).",
-            "sustantivosClave": [
-              "Alcance",
-              "Explicativo",
-              "Responder",
-              "Causas"
-            ],
-            "accionesDetectadas": [
-              "analizar"
-            ],
-            "herramientasDetectadas": [
-              "estructura_pasos"
-            ],
-            "metaforaVisual": "Escalera Secuencial de Etapas"
-          },
-          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
-          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
-        },
-        "arquetipoId": "arq_4_observatorio",
-        "arquetipoIndice": 4,
-        "arquetipoNombre": "Escena Modular PBR (tecnologia: nucleo_procesador)",
-        "elementoVisualId": "tecnologia__nucleo_procesador",
-        "elementoVisualNombre": "Escena Modular PBR (tecnologia: nucleo_procesador)",
-        "secundariosIds": [
-          "mod_telescopio_observacion",
-          "mod_grabadora_entrevista_cualitativa",
-          "mod_tarjetas_dialogo_cualitativo"
-        ],
-        "zonaElementoId": "centro_idea_principal",
-        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Visor Óptico de Observación y Exploración, Consola de Entrevista y Ondas de Diálogo Cualitativo, Paneles de Diálogo, Significados y Perspectivas)",
-        "paleta": {
-          "id": "pal_coral_cobalto",
-          "nombre": "Coral Energético & Cobalto",
-          "primario": "#f43f5e",
-          "secundario": "#38bdf8",
-          "acento": "#fbbf24",
-          "contraste": "#10b981",
-          "hudBg": "#160612",
-          "badgeBg": "#881337"
-        },
-        "direccionEntrada": "cascada_lateral_stagger",
-        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
-        "disposicionEspacial": "centro_idea_principal",
-        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
-        "patronMovimiento": "easeInOutCubic",
-        "staggerMs": 420,
-        "durBase": 2500,
-        "firma": "arq_4_observatorio|procesos_secuencias|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_celda_manufactura_robotica|solo_idea_principal",
-        "recursoVisualPython": {
-          "generadoCon": "procedural_3d_puro",
-          "archivoRelativo": ""
-        },
-        "fragmentosAFrame": {
-          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_6601\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__nucleo_procesador\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbGNhbmNlIEV4cGxpY2F0aXZvOiBSZXNwb25kZXIgYSBsYXMgY2F1c2FzIGRpcmVjdGFzIG8gaW5kaXJlY3RhcyBkZSBsb3MgZXZlbnRvcywgZmVuw7NtZW5vcyBmw61zaWNvcyBvIHNvY2lhbGVzLiBFcyBlbCBuaXZlbCBtw6FzIHByb2Z1bmRvIGRlIGludmVzdGlnYWNpw7NuIChFamVtcGxvKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJudWNsZW9fcHJvY2VzYWRvciIsICJhbmltYWNpb24iOiAicm90YWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWQiOiAwLjk1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogInRvcnJlX3NlcnZpZG9yIiwgImFuaW1hY2lvbiI6ICJwdWxzb19kYXRvcyJ9LCB7InRpcG8iOiAib3NjaWxvc2NvcGlvIiwgImFuaW1hY2lvbiI6ICJvbmRhX2NvbnRpbnVhIn0sIHsidGlwbyI6ICJicmF6b19zZW5zb3IiLCAiYW5pbWFjaW9uIjogIm1pY3JvX2JhbGFuY2VvIn0sIHsidGlwbyI6ICJjdWJvc19hbmFsaXNpcyIsICJhbmltYWNpb24iOiAiZGVzY29tcG9zaWNpb25fcmFkaWFsIn0sIHsidGlwbyI6ICJwYW5lbF90ZWxlbWV0cmlhIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAiZW5ncmFuYWplX2F1eCIsICJhbmltYWNpb24iOiAic2VndW5kZXJvX2NvbnRpbnVvIn1dLCAicGFydGljdWxhcyI6ICJjaGlzcGFzIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgInBhbGV0YV92aXN1YWwiOiBbIiMyZjJkYjEiLCAiIzQ0NzQ5MSIsICIjMWYyNjg2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>",
-          "panelHolograficoPythonHtml": ""
-        }
-      },
-      "es_portada": false,
-      "esPortada": false,
-      "usuarioCreador": "admin",
-      "creadoPor": "Administrador General (@admin)",
-      "fechaCreacion": "01/12/26, 4:01 p.m.",
-      "actualizadoPor": "Administrador General (@admin)",
-      "fechaActualizacion": "01/12/26, 4:01 p.m.",
-      "ultimoEstado": "Actualizado",
       "ideaPrincipal": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo)."
     }
   ]
