@@ -2726,7 +2726,9 @@
             : construirElementoVisualTematico3D(datos, combinacion, esPortada);
 
         const elementoVisualTematicoHtml = eliminarTodoTextoDeEscenaAFrame(elementoVisualRaw);
-        const encabezadoPortadaHtml = esPortada
+        const usaEscenaModular3D = elementoVisualTematicoHtml.indexOf('modular-three-scene') !== -1;
+        // Si es portada modular Three.js, portadaAnimada.js ya renderiza la marquesina 3D multicolor animada sin recortes
+        const encabezadoPortadaHtml = (esPortada && !usaEscenaModular3D)
             ? construirPanelHUDPortadaLimpia(datos, combinacion, pythonCoreo)
             : '';
 

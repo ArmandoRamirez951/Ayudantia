@@ -4022,6 +4022,32 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
         bases_usadas=bases_usadas
     )
 
+    if es_portada:
+        nombre_pres = str(payload.get("nombrePresentacion") or "Presentación Interactiva").strip()
+        titulo_ocr = str(sintesis_info.get("tituloDetectadoEnImagen") or "").strip()
+        es_titulo_generico = bool(re.match(r"^(portada|diapositiva\s*\d*|slide\s*\d*|presentaci[oó]n)$", titulo_ocr, flags=re.IGNORECASE))
+        idea_limpia = re.sub(r"^Introducci[oó]n acad[eé]mica a\s+", "", str(idea_principal or "").strip(), flags=re.IGNORECASE).strip()
+        m_par = re.search(r"\(([^)]{4,70})\)\.?\s*$", idea_limpia)
+        if m_par:
+            escena_modular_json["insignia_portada"] = m_par.group(1).strip()
+            idea_sin_par = idea_limpia[:m_par.start()].strip()
+        else:
+            escena_modular_json["insignia_portada"] = nombre_pres[:44]
+            idea_sin_par = idea_limpia
+
+        if ":" in idea_sin_par:
+            p_tit, p_sub = idea_sin_par.split(":", 1)
+            escena_modular_json["titulo_portada"] = p_tit.strip()[:84]
+            escena_modular_json["subtitulo_portada"] = p_sub.strip()[:96]
+        elif titulo_ocr and len(titulo_ocr) >= 6 and not es_titulo_generico:
+            escena_modular_json["titulo_portada"] = titulo_ocr[:84]
+            if idea_sin_par and idea_sin_par.lower() != titulo_ocr.lower():
+                escena_modular_json["subtitulo_portada"] = idea_sin_par[:96]
+        elif idea_sin_par:
+            escena_modular_json["titulo_portada"] = idea_sin_par[:84]
+        else:
+            escena_modular_json["titulo_portada"] = nombre_pres[:84]
+
     elemento_3d_html = construir_elemento_3d_tematico_html(
         semantica, combinacion, es_portada, java_precision, offset, escena_modular_json=escena_modular_json
     )

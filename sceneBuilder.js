@@ -211,7 +211,15 @@
         let diorama;
         const entryNodes = [];
 
-        if (!config.es_portada && coreo0 && Array.isArray(coreo0.actores_3d) && coreo0.actores_3d.length > 0 && global.ModularActorLibrary) {
+        if (config.es_portada && global.ModularPortadaAnimada && typeof global.ModularPortadaAnimada.buildPortadaAnimada === 'function') {
+            // PORTADA CON TEXTO: Escenario súper animado y colorido con marquesina 3D viva y elementos del título
+            const coverRoot = global.ModularPortadaAnimada.buildPortadaAnimada(THREE, tex, config, registerUpdate);
+            diorama = new THREE.Group();
+            const coverWrap = new THREE.Group();
+            coverWrap.add(coverRoot);
+            diorama.add(coverWrap);
+            entryNodes.push(coverWrap);
+        } else if (!config.es_portada && coreo0 && Array.isArray(coreo0.actores_3d) && coreo0.actores_3d.length > 0 && global.ModularActorLibrary) {
             diorama = new THREE.Group();
             if (global.ModularUniqueBases && typeof global.ModularUniqueBases.buildUniqueBase === 'function') {
                 const baseWrap = new THREE.Group();
@@ -230,6 +238,20 @@
                     if (typeof built.update === 'function') registerUpdate(built.update);
                 }
             });
+            // Agregar capa de micro-elementos temáticos de alto detalle fieles a la Idea Principal
+            if (global.ModularThemeDetailProps && typeof global.ModularThemeDetailProps.buildThemeDetailProps === 'function') {
+                const primSpec = balancedSpecs[0] || {};
+                const tiposAll = balancedSpecs.map((s) => s.tipo);
+                const propsGroup = global.ModularThemeDetailProps.buildThemeDetailProps(
+                    THREE, tex, primSpec.tipo, tiposAll, config.paleta_visual, registerUpdate, primSpec.frecuencia
+                );
+                if (propsGroup) {
+                    const propsWrap = new THREE.Group();
+                    propsWrap.add(propsGroup);
+                    diorama.add(propsWrap);
+                    entryNodes.push(propsWrap);
+                }
+            }
         } else if (escenaUnicaId && escenaUnicaId !== 'estudio_clasico_portada' && global.ModularUniqueScenes && typeof global.ModularUniqueScenes.buildUniqueScene === 'function') {
             diorama = global.ModularUniqueScenes.buildUniqueScene(THREE, tex, config, registerUpdate);
             entryNodes.push(diorama);
