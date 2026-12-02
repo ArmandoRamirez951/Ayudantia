@@ -397,10 +397,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          43.0,
-          60.0,
-          74.0,
-          93.0
+          43,
+          60,
+          74,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Introducción académica a Fundamentos de Metodología de la Investigación Métodos, Enfoques, Tipologías y Alcances Científicos (Unidad I: Fases del método científico).",
@@ -409,7 +409,7 @@
             "nombre": "Escena Modular PBR (estudio_clasico: libro_abierto)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               -0.32,
               0.35
             ]
@@ -539,15 +539,15 @@
                 "rol": "principal",
                 "tipo": "brujula_temario",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.31,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -668,10 +668,10 @@
           "90%"
         ],
         "valoresNumericos": [
-          44.0,
-          58.0,
-          74.0,
-          90.0
+          44,
+          58,
+          74,
+          90
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Estructura y Temario: Comprender las bases epistemológicas, metódicas y operativas para el diseño de investigaciones científicas rigurosas (Métodos).",
@@ -680,7 +680,7 @@
             "nombre": "Escena Modular PBR (estudio_clasico: mapa_temario_pbr)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -824,15 +824,15 @@
                 "rol": "principal",
                 "tipo": "arbol_taxonomico",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.47,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -953,10 +953,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          43.0,
-          61.0,
-          78.0,
-          96.0
+          43,
+          61,
+          78,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Tipos de Métodos: Es el conjunto de pasos ordenados y estructurados que orientan la indagación para alcanzar un conocimiento veraz (Bernal, 2016) (Metodología, Método, Técnica, Empíricos).",
@@ -965,7 +965,7 @@
             "nombre": "Escena Modular PBR (naturaleza: arbol_taxonomico_pbr)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -1337,15 +1337,15 @@
                 "rol": "principal",
                 "tipo": "carrusel_4_estaciones",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.63,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -1469,10 +1469,10 @@
           "90%"
         ],
         "valoresNumericos": [
-          43.0,
-          60.0,
-          74.0,
-          90.0
+          43,
+          60,
+          74,
+          90
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "El Método Científico: Procedimiento riguroso, lógico y reproducible que",
@@ -1481,7 +1481,7 @@
             "nombre": "Escena Modular PBR (laboratorio: carrusel_cientifico_pbr)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -1603,15 +1603,15 @@
                 "rol": "principal",
                 "tipo": "microscopio_optico",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.02,
                 "frecuencia": 1.15,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -1670,7 +1670,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.124,
           "studioLights": {
             "keyPos": "3.187 5.400 4.705",
@@ -1758,10 +1758,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          47.0,
-          59.0,
-          77.0,
-          96.0
+          47,
+          59,
+          77,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Fases del Método Científico: Fases del Método Científico — 1-. Observación y Exploración.",
@@ -1770,7 +1770,7 @@
             "nombre": "Escena Modular PBR (laboratorio: microscopio_fases_pbr)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -1903,15 +1903,15 @@
                 "rol": "principal",
                 "tipo": "lupa_optica",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.31,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -2037,10 +2037,10 @@
           "95%"
         ],
         "valoresNumericos": [
-          43.0,
-          63.0,
-          75.0,
-          95.0
+          43,
+          63,
+          75,
+          95
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Características del Método (1): Su fuente de información y referencia es la",
@@ -2049,7 +2049,7 @@
             "nombre": "Escena Modular PBR (laboratorio: lupa_empirica_pbr)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -2181,15 +2181,15 @@
                 "rol": "principal",
                 "tipo": "engranajes_sincronizados",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.47,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -2318,10 +2318,10 @@
           "95%"
         ],
         "valoresNumericos": [
-          44.0,
-          63.0,
-          80.0,
-          95.0
+          44,
+          63,
+          80,
+          95
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Características del Método (2): Permite incorporar nuevos hallazgos y corregir",
@@ -2330,7 +2330,7 @@
             "nombre": "Escena Modular PBR (tecnologia: autocorreccion_engranajes_pbr)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -2472,15 +2472,15 @@
                 "rol": "principal",
                 "tipo": "balanza_clasica",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.02,
                 "frecuencia": 1.63,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -2553,7 +2553,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.11,
           "studioLights": {
             "keyPos": "2.014 5.400 6.101",
@@ -2639,10 +2639,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          47.0,
-          64.0,
-          77.0,
-          96.0
+          47,
+          64,
+          77,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Enfoques de Investigación: La investigación científica moderna se organiza a través de tres grandes enfoques",
@@ -2651,7 +2651,7 @@
             "nombre": "Escena Modular PBR (finanzas: triada_enfoques_pbr)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -2784,15 +2784,15 @@
                 "rol": "principal",
                 "tipo": "histograma_barras",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.15,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -2913,10 +2913,10 @@
           "92%"
         ],
         "valoresNumericos": [
-          68.0,
-          60.0,
-          76.0,
-          92.0
+          68,
+          60,
+          76,
+          92
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Enfoque Cuantitativo: La realidad es objetiva y puede medirse numéricamente para su estudio (Creswell & Creswell, 2018) (Secuencial y Probanza, Lógica Deductiva, Técnicas de Recolección, Muestreo).",
@@ -2925,7 +2925,7 @@
             "nombre": "Escena Modular PBR (finanzas: cuantitativo_metricas_pbr)",
             "categoriaId": "finanzas_metricas",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -3062,15 +3062,15 @@
                 "rol": "principal",
                 "tipo": "microfono_ondas",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.02,
                 "frecuencia": 1.31,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -3129,7 +3129,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.138,
           "studioLights": {
             "keyPos": "2.687 5.400 5.453",
@@ -3201,10 +3201,10 @@
           "95%"
         ],
         "valoresNumericos": [
-          47.0,
-          62.0,
-          76.0,
-          95.0
+          47,
+          62,
+          76,
+          95
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Enfoque Cualitativo: La realidad se construye social e interactivamente; busca comprender significados e interpretaciones (Denzin & Lincoln, Características Clave Circular e De los datos observados emergen las perspectivas y categorías teóricas (Flexibilidad, Técnicas de Recolección, Muestreo).",
@@ -3213,7 +3213,7 @@
             "nombre": "Escena Modular PBR (naturaleza: cualitativo_dialogo_pbr)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -3339,15 +3339,15 @@
                 "rol": "principal",
                 "tipo": "histograma_barras",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.02,
                 "frecuencia": 1.47,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -3491,10 +3491,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          42.0,
-          63.0,
-          75.0,
-          93.0
+          42,
+          63,
+          75,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Cuantitativo vs. Cualitativo: El cuantitativo busca medir para generalizar, mientras que el cualitativo busca comprender para profundizar (Enfoque Cuantitativo (Números), Enfoque Cualitativo (Palabras)).",
@@ -3503,7 +3503,7 @@
             "nombre": "Escena Modular PBR (finanzas: contraste_dual_pbr)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -3641,15 +3641,15 @@
                 "rol": "principal",
                 "tipo": "balanza_clasica",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.63,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -3694,7 +3694,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.11,
           "studioLights": {
             "keyPos": "2.687 5.400 5.453",
@@ -3779,10 +3779,10 @@
           "95%"
         ],
         "valoresNumericos": [
-          47.0,
-          59.0,
-          76.0,
-          95.0
+          47,
+          59,
+          76,
+          95
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Enfoque Mixto: Integración sistemática de métodos cuantitativos y",
@@ -3791,7 +3791,7 @@
             "nombre": "Escena Modular PBR (finanzas: mixto_balanza_pbr)",
             "categoriaId": "clasificacion_comparativa",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -3925,15 +3925,15 @@
                 "rol": "principal",
                 "tipo": "embudo_deductivo",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.15,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -4068,10 +4068,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          42.0,
-          58.0,
-          74.0,
-          93.0
+          42,
+          58,
+          74,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Métodos Razonado: De lo general a lo particular (Bernal, (Estructura Analítica, Estructura Analítica, Aplicación, se aplica).",
@@ -4080,7 +4080,7 @@
             "nombre": "Escena Modular PBR (finanzas: deductivo_embudo_pbr)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -4213,15 +4213,15 @@
                 "rol": "principal",
                 "tipo": "cubo_descomposicion",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.31,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -4266,7 +4266,7 @@
             518,
             777
           ],
-          "pendulumSwingDeg": 17.0,
+          "pendulumSwingDeg": 17,
           "verticalLiftAmp": 0.124,
           "studioLights": {
             "keyPos": "2.340 5.400 5.825",
@@ -4350,10 +4350,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          47.0,
-          61.0,
-          78.0,
-          96.0
+          47,
+          61,
+          78,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Métodos Cognitivos: problema en sus partes o elementos constitutivos para (Concepto, Concepto, Ejemplo, Ejemplo).",
@@ -4362,7 +4362,7 @@
             "nombre": "Escena Modular PBR (tecnologia: cognitivo_descomposicion_pbr)",
             "categoriaId": "ciencia_investigacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -4493,15 +4493,15 @@
                 "rol": "principal",
                 "tipo": "torre_niveles",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.47,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -4642,10 +4642,10 @@
           "92%"
         ],
         "valoresNumericos": [
-          68.0,
-          61.0,
-          76.0,
-          92.0
+          68,
+          61,
+          76,
+          92
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Alcance de la Investigación: Define el nivel de profundidad, la estrategia metodológica y los objetivos esperados en una investigación empírica (Hernández-Sampieri & Mendoza, 2018) (Determinantes del Alcance).",
@@ -4654,7 +4654,7 @@
             "nombre": "Escena Modular PBR (finanzas: alcance_torre_pbr)",
             "categoriaId": "estrategia_educacion",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -4794,15 +4794,15 @@
                 "rol": "principal",
                 "tipo": "telescopio_explorador",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.63,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -4923,10 +4923,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          45.0,
-          64.0,
-          79.0,
-          93.0
+          45,
+          64,
+          79,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Alcance Exploratorio: Investigar problemas poco estudiados, innovadores o sobre los cuales existen marcadas dudas o brechas de conocimiento científico.",
@@ -4935,7 +4935,7 @@
             "nombre": "Escena Modular PBR (laboratorio: exploratorio_telescopio_pbr)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -5053,15 +5053,15 @@
                 "rol": "principal",
                 "tipo": "escaner_perfil",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.15,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -5183,10 +5183,10 @@
           "96%"
         ],
         "valoresNumericos": [
-          44.0,
-          62.0,
-          78.0,
-          96.0
+          44,
+          62,
+          78,
+          96
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Alcance Descriptivo: Especificar las propiedades, características, perfiles y dinámicas de personas, grupos, comunidades o fenómenos sometidos a análisis empírico (Responder a preguntas como).",
@@ -5195,7 +5195,7 @@
             "nombre": "Escena Modular PBR (tecnologia: descriptivo_escaner_pbr)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -5327,15 +5327,15 @@
                 "rol": "principal",
                 "tipo": "cadena_causal",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.15,
                 "frecuencia": 1.31,
                 "amplitud": 0.05,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -5455,10 +5455,10 @@
           "93%"
         ],
         "valoresNumericos": [
-          43.0,
-          58.0,
-          74.0,
-          93.0
+          43,
+          58,
+          74,
+          93
         ],
         "descriptorEscenaCompuesta": {
           "ideaPrincipalBase": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo).",
@@ -5467,7 +5467,7 @@
             "nombre": "Escena Modular PBR (tecnologia: explicativo_causa_efecto_pbr)",
             "categoriaId": "estructura_pasos",
             "posicion": [
-              0.0,
+              0,
               0.08,
               0.35
             ]
@@ -5564,6 +5564,275 @@
       "fechaActualizacion": "01/12/26, 3:59 p.m.",
       "ultimoEstado": "Creado",
       "ideaPrincipal": "Alcance Explicativo: Responder a las causas directas o indirectas de los eventos, fenómenos físicos o sociales. Es el nivel más profundo de investigación (Ejemplo)."
+    },
+    {
+      "id": "1796191431584",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 19",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_28126\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_purpura_neon|hero_mecanismo_autocorreccion|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"finanzas__correlacional_puente_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_finanzas_4338\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"finanzas__correlacional_puente_pbr\"\r\n        data-tema-catalogo=\"finanzas\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDb21wb3NpY2nDs24gdmlzdWFsIHRlbcOhdGljYSBkZSBhbsOhbGlzaXMgY29uY2VwdHVhbCB5IHPDrW50ZXNpcyB0cmlkaW1lbnNpb25hbC4iLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiY29ycmVsYWNpb25hbF9wdWVudGVfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2NvcnJlbGFjaW9uX3B1ZW50ZSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiY29ycmVsYWNpb25hbF9wdWVudGVfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9jb3JyZWxhY2lvbl9wdWVudGUiLCAiZXN0aWxvX21vdmltaWVudG8iOiAib3JiaXRhX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAxLjAyLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJjb3JyZWxhY2lvbl9zYXRlbGl0ZXMiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuNDMsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4wfV19LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\r\n   1. Planteamiento del problema y delimitación del objeto de estudio\r\n   2. Formulación de hipótesis y definición de variables de investigación\r\n   3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\r\n   4. Recolección de datos, validación empírica y conclusiones científicas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 709 × 395 px (Relación 1.79:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 84, Bordes FREAK: 12614)\r\n   • Paleta cromática dominante: Verde Neón / Menta (44%), Negro / Azul Noche Profundo (32%), Azul Marino Institucional (19%), Gris Plata (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Título y contexto identificados: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\r\n   1. Planteamiento del problema y delimitación del objeto de estudio\r\n   2. Formulación de hipótesis y definición de variables de investigación\r\n   3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\r\n   4. Recolección de datos, validación empírica y conclusiones científicas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 709 × 395 px (Relación 1.79:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 84, Bordes FREAK: 12614)\r\n   • Paleta cromática dominante: Verde Neón / Menta (44%), Negro / Azul Noche Profundo (32%), Azul Marino Institucional (19%), Gris Plata (2%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Composici�n visual tem�tica de an�lisis conceptual y s�ntesis tridimensional.",
+          "tema_catalogo": "finanzas",
+          "escena_unica_id": "correlacional_puente_pbr",
+          "base_tipo": "base_correlacion_puente",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "correlacional_puente_pbr",
+            "animacion": "oscilacion_balanza",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_correlacion_puente",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "correlacion_satelites",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.43,
+                "amplitud": 0.04,
+                "fase": 0
+              }
+            ]
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.927,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.056,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 21.285,
+          "trendLength": 1.785,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1238,
+          "sweepDurMs": 1902,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.911 5.400 5.157",
+            "rimPos": "-2.758 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Composici�n visual tem�tica de an�lisis conceptual y s�ntesis tridimensional.",
+        "targetIndex": 18,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Título y contexto identificados: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"\n• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"\n• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis\n1. Planteamiento del problema y delimitación del objeto de estudio\n2. Formulación de hipótesis y definición de variables de investigación\n3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto\n4. Recolección de datos, validación empírica y conclusiones científicas\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 709 × 395 px (Relación 1.79:1) sobre fondo intermedio contrastado\n• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 84, Bordes FREAK: 12614)\n• Paleta cromática dominante: Verde Neón / Menta (44%), Negro / Azul Noche Profundo (32%), Azul Marino Institucional (19%), Gris Plata (2%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"; • Título y contexto identificados: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"; • Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis).",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Planteamiento del problema y delimitación del objeto de estudio",
+          "Explicaci�n central: 2. Formulación de hipótesis y definición de variables de investigación",
+          "Explicaci�n central: 4. Recolección de datos, validación empírica y conclusiones científicas",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Título y contexto identificados: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis",
+          "• Título / Tema central detectado: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: Exponer de manera estructurada los fundamentos del método científico, las fases de validación empírica, la clasificación metodológica y el análisis riguroso de evidencia dentro del proceso de investigación.",
+          "• Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Observacion • Hipotesis",
+          "3. Diseño metodológico: enfoque cuantitativo, cualitativo y mixto",
+          "• Base única de generación: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Fundamentos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 709 × 395 px (Relación 1.79:1) sobre fondo intermedio contrastado",
+          "• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 84, Bordes FREAK: 12614)",
+          "• Paleta cromática dominante: Verde Neón / Menta (44%), Negro / Azul Noche Profundo (32%), Azul Marino Institucional (19%), Gris Plata (2%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada): Fundamentos, Metodologia, Observacion.\"",
+          "• Título y contexto identificados: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Conceptos detectados: Fundamentos, Metodologia, Observacion, Hipotesis",
+          "• Título / Tema central detectado: \"diapositiva 19 (Unidad I_Fundamentos de Metodología_Actualizada)\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 19\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Planteamiento del problema y delimitación del objeto de estudio"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Acad�micos, Marco Conceptual y Educaci�n",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Acad�mico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Diapositiva",
+          "Unidad",
+          "Fundamentos",
+          "Metodolog"
+        ],
+        "cifrasDetectadas": [
+          "19",
+          "62%",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          24,
+          62,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Composici�n visual tem�tica de an�lisis conceptual y s�ntesis tridimensional.",
+          "heroObject": {
+            "id": "finanzas__correlacional_puente_pbr",
+            "nombre": "Escena Modular PBR (finanzas: correlacional_puente_pbr)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "sintesis"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Te�rico",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Composici�n visual tem�tica de an�lisis conceptual y s�ntesis tridimensional.",
+            "sustantivosClave": [
+              "Diapositiva",
+              "Unidad",
+              "Fundamentos",
+              "Metodolog"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "fundamentos"
+            ],
+            "metaforaVisual": "Libro Acad�mico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (finanzas: correlacional_puente_pbr)",
+        "elementoVisualId": "finanzas__correlacional_puente_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (finanzas: correlacional_puente_pbr)",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de S�ntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Te�rico, Cubos de Descomposici�n Anal�tica en Partes)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "P�rpura Cibern�tico & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_purpura_neon|hero_mecanismo_autocorreccion|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_finanzas_4338\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"finanzas__correlacional_puente_pbr\"\n        data-tema-catalogo=\"finanzas\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDb21wb3NpY2nDs24gdmlzdWFsIHRlbcOhdGljYSBkZSBhbsOhbGlzaXMgY29uY2VwdHVhbCB5IHPDrW50ZXNpcyB0cmlkaW1lbnNpb25hbC4iLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiY29ycmVsYWNpb25hbF9wdWVudGVfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2NvcnJlbGFjaW9uX3B1ZW50ZSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiY29ycmVsYWNpb25hbF9wdWVudGVfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9jb3JyZWxhY2lvbl9wdWVudGUiLCAiZXN0aWxvX21vdmltaWVudG8iOiAib3JiaXRhX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAxLjAyLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJjb3JyZWxhY2lvbl9zYXRlbGl0ZXMiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuNDMsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4wfV19LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_19.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_19.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "01/12/26, 10:03 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "01/12/26, 10:03 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
