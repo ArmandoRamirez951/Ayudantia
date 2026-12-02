@@ -5295,6 +5295,294 @@
       "ideaPrincipal": "Alcance Descriptivo: Especificar las propiedades, características, perfiles y dinámicas de personas, grupos, comunidades o fenómenos sometidos a análisis empírico (Responder a preguntas como)."
     },
     {
+      "id": "1796196927228",
+      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
+      "nombreDiapositiva": "diapositiva 18",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_50471\" data-anim-signature=\"arq_5_espiral|procesos_secuencias|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_coral_cobalto|hero_escalera_etapas|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"finanzas__cronograma_fases_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_finanzas_3913\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"finanzas__cronograma_fases_pbr\"\r\n        data-tema-catalogo=\"finanzas\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbGNhbmNlIENvcnJlbGFjaW9uYWw6IFByb3DDg8Kzc2l0byBQcmluY2lwYWwgRXZhbHVhciBybGPDg8KzbiByYWQgZCBzYWluIiwgInRlbWFfY2F0YWxvZ28iOiAiZmluYW56YXMiLCAiZXNjZW5hX3VuaWNhX2lkIjogImNyb25vZ3JhbWFfZmFzZXNfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9jcm9ub2dyYW1hIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImNyb25vZ3JhbWFfZmFzZXNfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImNyb25vZ3JhbWFfcmVsb2oiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMzgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi40OH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODI1Mjc2IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYnJlX2luZHVzdHJpYWxfYWNlcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDI5MDc4fSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Alcance Correlacional\"\r\n     [2] \"Propósito Principal\"\r\n     [3] \"Evaluar rlcón rad d sain\"\r\n     [4] \"estadistica/conceptual entre dos o más variables en un vw,\"\r\n     [5] \"Contrt deteminado [a\"\r\n     [6] \"Objetivos e\"\r\n     [7] \"= Predecir el comportamiento aproximado de una variable BD\"\r\n     [8] \"con base en los valores observados de otra. A\"\r\n     [9] \"Identificar patrones de asociación (positiva, negativa o e\"\r\n     [10] \"nula). [\"\r\n     [11] \"Ejemplo: Análisis de la relación entre el número de horas\"\r\n     [12] \"de estudio semanal y el desempeño académico en\"\r\n     [13] \"universitarios.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Alcance Correlacional\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\r\n   1. Alcance Correlacional\r\n   2. Propósito Principal\r\n   3. Evaluar rlcón rad d sain\r\n   4. estadistica/conceptual entre dos o más variables en un vw,\r\n   5. Contrt deteminado [a\r\n   6. Objetivos e\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Alcance Correlacional\"\r\n     [2] \"Propósito Principal\"\r\n     [3] \"Evaluar rlcón rad d sain\"\r\n     [4] \"estadistica/conceptual entre dos o más variables en un vw,\"\r\n     [5] \"Contrt deteminado [a\"\r\n     [6] \"Objetivos e\"\r\n     [7] \"= Predecir el comportamiento aproximado de una variable BD\"\r\n     [8] \"con base en los valores observados de otra. A\"\r\n     [9] \"Identificar patrones de asociación (positiva, negativa o e\"\r\n     [10] \"nula). [\"\r\n     [11] \"Ejemplo: Análisis de la relación entre el número de horas\"\r\n     [12] \"de estudio semanal y el desempeño académico en\"\r\n     [13] \"universitarios.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Alcance Correlacional\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\r\n   1. Alcance Correlacional\r\n   2. Propósito Principal\r\n   3. Evaluar rlcón rad d sain\r\n   4. estadistica/conceptual entre dos o más variables en un vw,\r\n   5. Contrt deteminado [a\r\n   6. Objetivos e\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
+          "tema_catalogo": "finanzas",
+          "escena_unica_id": "cronograma_fases_pbr",
+          "base_tipo": "base_tarima_cronograma",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "cronograma_fases_pbr",
+            "animacion": "oscilacion_balanza",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tarima_cronograma",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "cronograma_reloj",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.38,
+                "amplitud": 0.04,
+                "fase": 2.48
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_825276",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "cobre_industrial_acero",
+            "es_actualizacion": false,
+            "semilla_creativa": 29078
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.91,
+            1.063,
+            1.182
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.065,
+            0.012,
+            0.071
+          ],
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1073,
+          "sweepDurMs": 1893,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.687 5.400 5.453",
+            "rimPos": "-2.546 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
+        "targetIndex": 22,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"Alcance Correlacional\"\n[2] \"Propósito Principal\"\n[3] \"Evaluar rlcón rad d sain\"\n[4] \"estadistica/conceptual entre dos o más variables en un vw,\"\n[5] \"Contrt deteminado [a\"\n[6] \"Objetivos e\"\n[7] \"= Predecir el comportamiento aproximado de una variable BD\"\n[8] \"con base en los valores observados de otra. A\"\n[9] \"Identificar patrones de asociación (positiva, negativa o e\"\n[10] \"nula). [\"\n[11] \"Ejemplo: Análisis de la relación entre el número de horas\"\n[12] \"de estudio semanal y el desempeño académico en\"\n[13] \"universitarios.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Alcance Correlacional\"\n• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\n1. Alcance Correlacional\n2. Propósito Principal\n3. Evaluar rlcón rad d sain\n4. estadistica/conceptual entre dos o más variables en un vw,\n5. Contrt deteminado [a\n6. Objetivos e\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\n• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Alcance Correlacional\", [2] \"Propósito Principal\", [5] \"Contrt deteminado [a\", [6] \"Objetivos e\". Desarrolla 18 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [11] \"Ejemplo: Análisis de la relación entre el número de horas\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Evaluar rlcón rad d sain\"",
+          "Explicaci�n central: [4] \"estadistica/conceptual entre dos o más variables en un vw,\"",
+          "Explicaci�n central: [7] \"= Predecir el comportamiento aproximado de una variable BD\"",
+          "Explicaci�n central: [8] \"con base en los valores observados de otra. A\"",
+          "Explicaci�n central: [9] \"Identificar patrones de asociación (positiva, negativa o e\"",
+          "Explicaci�n central: [12] \"de estudio semanal y el desempeño académico en\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 3. Evaluar rlcón rad d sain",
+          "Explicaci�n central: 4. estadistica/conceptual entre dos o más variables en un vw,",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[11] \"Ejemplo: Análisis de la relación entre el número de horas\"",
+          "• Título / Tema central detectado: \"Alcance Correlacional\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain",
+          "• Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon",
+          "• Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado",
+          "• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Alcance Correlacional\"",
+          "Secci�n / Eje tem�tico: [2] \"Propósito Principal\"",
+          "Secci�n / Eje tem�tico: [5] \"Contrt deteminado [a\"",
+          "Secci�n / Eje tem�tico: [6] \"Objetivos e\"",
+          "Secci�n / Eje tem�tico: [10] \"nula). [\"",
+          "Secci�n / Eje tem�tico: [13] \"universitarios.\"",
+          "Secci�n / Eje tem�tico: 1. Alcance Correlacional",
+          "Secci�n / Eje tem�tico: 2. Propósito Principal",
+          "Secci�n / Eje tem�tico: 5. Contrt deteminado [a",
+          "Secci�n / Eje tem�tico: 6. Objetivos e"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
+          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
+          "[11] \"Ejemplo: Análisis de la relación entre el número de horas\"",
+          "• Título / Tema central detectado: \"Alcance Correlacional\"",
+          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [3] \"Evaluar rlcón rad d sain\"",
+          "Explicaci�n central: [4] \"estadistica/conceptual entre dos o más variables en un vw,\"",
+          "Explicaci�n central: [7] \"= Predecir el comportamiento aproximado de una variable BD\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Alcance",
+          "Correlacional",
+          "Prop",
+          "Sito"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "60%",
+          "78%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          44,
+          60,
+          78,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
+          "heroObject": {
+            "id": "finanzas__cronograma_fases_pbr",
+            "nombre": "Escena Modular PBR (finanzas: cronograma_fases_pbr)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_reloj_ciclo_circular",
+              "nombre": "Dial Din�mico de Ciclo y Fases Continuas",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada L�gica Deductiva (General a Particular)",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
+            "sustantivosClave": [
+              "Alcance",
+              "Correlacional",
+              "Prop",
+              "Sito"
+            ],
+            "accionesDetectadas": [
+              "evaluar"
+            ],
+            "herramientasDetectadas": [
+              "estructura_pasos"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (finanzas: cronograma_fases_pbr)",
+        "elementoVisualId": "finanzas__cronograma_fases_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (finanzas: cronograma_fases_pbr)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_reloj_ciclo_circular",
+          "mod_flujo_deductivo_inductivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Br�jula Se�alizadora de Temario y Enfoques, Dial Din�mico de Ciclo y Fases Continuas, Cascada L�gica Deductiva (General a Particular))",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energ�tico & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_5_espiral|procesos_secuencias|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_coral_cobalto|hero_escalera_etapas|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_finanzas_3913\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"finanzas__cronograma_fases_pbr\"\n        data-tema-catalogo=\"finanzas\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbGNhbmNlIENvcnJlbGFjaW9uYWw6IFByb3DDg8Kzc2l0byBQcmluY2lwYWwgRXZhbHVhciBybGPDg8KzbiByYWQgZCBzYWluIiwgInRlbWFfY2F0YWxvZ28iOiAiZmluYW56YXMiLCAiZXNjZW5hX3VuaWNhX2lkIjogImNyb25vZ3JhbWFfZmFzZXNfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9jcm9ub2dyYW1hIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImNyb25vZ3JhbWFfZmFzZXNfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImNyb25vZ3JhbWFfcmVsb2oiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMzgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi40OH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODI1Mjc2IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYnJlX2luZHVzdHJpYWxfYWNlcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDI5MDc4fSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_18.png",
+      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_18.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "01/12/26, 11:35 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "01/12/26, 11:35 p.m.",
+      "ultimoEstado": "Creado"
+    },
+    {
       "id": "1796169566651",
       "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
       "nombreDiapositiva": "diapositiva 19",
@@ -6669,294 +6957,6 @@
       "fechaCreacion": "01/12/26, 11:21 p.m.",
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "01/12/26, 11:21 p.m.",
-      "ultimoEstado": "Creado"
-    },
-    {
-      "id": "1796196927228",
-      "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-      "nombreDiapositiva": "diapositiva 18",
-      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_50471\" data-anim-signature=\"arq_5_espiral|procesos_secuencias|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_coral_cobalto|hero_escalera_etapas|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"finanzas__cronograma_fases_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_finanzas_3913\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"finanzas__cronograma_fases_pbr\"\r\n        data-tema-catalogo=\"finanzas\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbGNhbmNlIENvcnJlbGFjaW9uYWw6IFByb3DDg8Kzc2l0byBQcmluY2lwYWwgRXZhbHVhciBybGPDg8KzbiByYWQgZCBzYWluIiwgInRlbWFfY2F0YWxvZ28iOiAiZmluYW56YXMiLCAiZXNjZW5hX3VuaWNhX2lkIjogImNyb25vZ3JhbWFfZmFzZXNfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9jcm9ub2dyYW1hIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImNyb25vZ3JhbWFfZmFzZXNfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImNyb25vZ3JhbWFfcmVsb2oiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMzgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi40OH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODI1Mjc2IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYnJlX2luZHVzdHJpYWxfYWNlcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDI5MDc4fSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
-      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Alcance Correlacional\"\r\n     [2] \"Propósito Principal\"\r\n     [3] \"Evaluar rlcón rad d sain\"\r\n     [4] \"estadistica/conceptual entre dos o más variables en un vw,\"\r\n     [5] \"Contrt deteminado [a\"\r\n     [6] \"Objetivos e\"\r\n     [7] \"= Predecir el comportamiento aproximado de una variable BD\"\r\n     [8] \"con base en los valores observados de otra. A\"\r\n     [9] \"Identificar patrones de asociación (positiva, negativa o e\"\r\n     [10] \"nula). [\"\r\n     [11] \"Ejemplo: Análisis de la relación entre el número de horas\"\r\n     [12] \"de estudio semanal y el desempeño académico en\"\r\n     [13] \"universitarios.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Alcance Correlacional\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\r\n   1. Alcance Correlacional\r\n   2. Propósito Principal\r\n   3. Evaluar rlcón rad d sain\r\n   4. estadistica/conceptual entre dos o más variables en un vw,\r\n   5. Contrt deteminado [a\r\n   6. Objetivos e\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
-      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 13 línea(s):\r\n     [1] \"Alcance Correlacional\"\r\n     [2] \"Propósito Principal\"\r\n     [3] \"Evaluar rlcón rad d sain\"\r\n     [4] \"estadistica/conceptual entre dos o más variables en un vw,\"\r\n     [5] \"Contrt deteminado [a\"\r\n     [6] \"Objetivos e\"\r\n     [7] \"= Predecir el comportamiento aproximado de una variable BD\"\r\n     [8] \"con base en los valores observados de otra. A\"\r\n     [9] \"Identificar patrones de asociación (positiva, negativa o e\"\r\n     [10] \"nula). [\"\r\n     [11] \"Ejemplo: Análisis de la relación entre el número de horas\"\r\n     [12] \"de estudio semanal y el desempeño académico en\"\r\n     [13] \"universitarios.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Alcance Correlacional\"\r\n   • Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\r\n   1. Alcance Correlacional\r\n   2. Propósito Principal\r\n   3. Evaluar rlcón rad d sain\r\n   4. estadistica/conceptual entre dos o más variables en un vw,\r\n   5. Contrt deteminado [a\r\n   6. Objetivos e\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
-      "pythonCoreografia": {
-        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
-        "escenaModularJson": {
-          "es_portada": false,
-          "idea_principal": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
-          "tema_catalogo": "finanzas",
-          "escena_unica_id": "cronograma_fases_pbr",
-          "base_tipo": "base_tarima_cronograma",
-          "iluminacion": "neutra",
-          "objeto_principal": {
-            "tipo": "cronograma_fases_pbr",
-            "animacion": "oscilacion_balanza",
-            "velocidad": 0.8
-          },
-          "objetos_secundarios": [],
-          "particulas": "ninguna",
-          "micro_movimiento_global": true,
-          "coreografia_desde_cero": {
-            "base_tipo": "base_tarima_cronograma",
-            "estilo_movimiento": "barrido_panoramico",
-            "velocidad_global": 0.88,
-            "actores_3d": [
-              {
-                "rol": "principal",
-                "tipo": "cronograma_reloj",
-                "pos": [
-                  0,
-                  -0.46,
-                  0
-                ],
-                "rotY": 0,
-                "scale": 1.14,
-                "frecuencia": 1.38,
-                "amplitud": 0.04,
-                "fase": 2.48
-              }
-            ]
-          },
-          "adn_originalidad": {
-            "firma_unica": "orig_825276",
-            "escenografia_cinetica": "estacion_luminaria_estudio",
-            "acabado_material": "cobre_industrial_acero",
-            "es_actualizacion": false,
-            "semilla_creativa": 29078
-          },
-          "paleta_visual": [
-            "#38bdf8",
-            "#10b981",
-            "#f5b316"
-          ],
-          "variante_index": 0
-        },
-        "motorJavaActivo": true,
-        "cinematicaJava": {
-          "barHeights": [
-            0.774,
-            0.91,
-            1.063,
-            1.182
-          ],
-          "barCenterY": [
-            -0.133,
-            -0.065,
-            0.012,
-            0.071
-          ],
-          "trendAngleDeg": 15.819,
-          "trendLength": 1.737,
-          "gearDurationsMs": [
-            5200,
-            4018,
-            2954
-          ],
-          "keplerOrbitDurationsMs": [
-            3600,
-            4615,
-            5710
-          ],
-          "pulseDurMs": 1073,
-          "sweepDurMs": 1893,
-          "phaseDelaysMs": [
-            0,
-            259,
-            518,
-            777
-          ],
-          "pendulumSwingDeg": 13.7,
-          "verticalLiftAmp": 0.152,
-          "studioLights": {
-            "keyPos": "2.687 5.400 5.453",
-            "rimPos": "-2.546 3.800 -3.400",
-            "fillPos": "-2.800 1.900 4.200"
-          }
-        },
-        "ideaPrincipal": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
-        "targetIndex": 22,
-        "es_portada": false,
-        "esPortada": false,
-        "mostrarTextoEnAR": false,
-        "textoAnimado": null,
-        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 13 línea(s):\n[1] \"Alcance Correlacional\"\n[2] \"Propósito Principal\"\n[3] \"Evaluar rlcón rad d sain\"\n[4] \"estadistica/conceptual entre dos o más variables en un vw,\"\n[5] \"Contrt deteminado [a\"\n[6] \"Objetivos e\"\n[7] \"= Predecir el comportamiento aproximado de una variable BD\"\n[8] \"con base en los valores observados de otra. A\"\n[9] \"Identificar patrones de asociación (positiva, negativa o e\"\n[10] \"nula). [\"\n[11] \"Ejemplo: Análisis de la relación entre el número de horas\"\n[12] \"de estudio semanal y el desempeño académico en\"\n[13] \"universitarios.\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Alcance Correlacional\"\n• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon\n1. Alcance Correlacional\n2. Propósito Principal\n3. Evaluar rlcón rad d sain\n4. estadistica/conceptual entre dos o más variables en un vw,\n5. Contrt deteminado [a\n6. Objetivos e\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado\n• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
-        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Alcance Correlacional\", [2] \"Propósito Principal\", [5] \"Contrt deteminado [a\", [6] \"Objetivos e\". Desarrolla 18 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"; • Total de líneas de texto leídas en la imagen: 13 línea(s):; [11] \"Ejemplo: Análisis de la relación entre el número de horas\").",
-        "informacionQueProporciona": [
-          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
-          "Explicaci�n central: [3] \"Evaluar rlcón rad d sain\"",
-          "Explicaci�n central: [4] \"estadistica/conceptual entre dos o más variables en un vw,\"",
-          "Explicaci�n central: [7] \"= Predecir el comportamiento aproximado de una variable BD\"",
-          "Explicaci�n central: [8] \"con base en los valores observados de otra. A\"",
-          "Explicaci�n central: [9] \"Identificar patrones de asociación (positiva, negativa o e\"",
-          "Explicaci�n central: [12] \"de estudio semanal y el desempeño académico en\"",
-          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
-          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
-          "Explicaci�n central: 3. Evaluar rlcón rad d sain",
-          "Explicaci�n central: 4. estadistica/conceptual entre dos o más variables en un vw,",
-          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
-          "• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
-          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
-          "[11] \"Ejemplo: Análisis de la relación entre el número de horas\"",
-          "• Título / Tema central detectado: \"Alcance Correlacional\"",
-          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")",
-          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
-          "• Síntesis temática: La diapositiva aborda el tema \"Alcance Correlacional\" dentro de \"Unidad I_Fundamentos de Metodología_Actualizada\", exponiendo: Alcance Correlacional Propósito Principal Evaluar rlcón rad d sain",
-          "• Conceptos nucleares identificados en el texto: Alcance • Correlacional • Proposito • Principal • Evaluar • Rlcon",
-          "• Base única de generación: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
-          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Alcance)",
-          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
-          "• Dimensiones y formato: 708 × 401 px (Relación 1.77:1) sobre fondo intermedio contrastado",
-          "• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 80, Bordes FREAK: 14267)",
-          "• Paleta cromática dominante: Negro / Azul Noche Profundo (43%), Azul Celeste / Cian (31%), Azul Corporativo (6%), Azul Marino Institucional (6%)",
-          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
-          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
-          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
-          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
-          "Secci�n / Eje tem�tico: [1] \"Alcance Correlacional\"",
-          "Secci�n / Eje tem�tico: [2] \"Propósito Principal\"",
-          "Secci�n / Eje tem�tico: [5] \"Contrt deteminado [a\"",
-          "Secci�n / Eje tem�tico: [6] \"Objetivos e\"",
-          "Secci�n / Eje tem�tico: [10] \"nula). [\"",
-          "Secci�n / Eje tem�tico: [13] \"universitarios.\"",
-          "Secci�n / Eje tem�tico: 1. Alcance Correlacional",
-          "Secci�n / Eje tem�tico: 2. Propósito Principal",
-          "Secci�n / Eje tem�tico: 5. Contrt deteminado [a",
-          "Secci�n / Eje tem�tico: 6. Objetivos e"
-        ],
-        "subtemasDetectados": [
-          "• Idea principal de la diapositiva: \"Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain\"",
-          "• Total de líneas de texto leídas en la imagen: 13 línea(s):",
-          "[11] \"Ejemplo: Análisis de la relación entre el número de horas\"",
-          "• Título / Tema central detectado: \"Alcance Correlacional\"",
-          "• Presentación / Unidad: \"Unidad I_Fundamentos de Metodología_Actualizada\" (Diapositiva: \"diapositiva 18\")"
-        ],
-        "datosClaveDetectados": [
-          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
-          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
-          "Explicaci�n central: [3] \"Evaluar rlcón rad d sain\"",
-          "Explicaci�n central: [4] \"estadistica/conceptual entre dos o más variables en un vw,\"",
-          "Explicaci�n central: [7] \"= Predecir el comportamiento aproximado de una variable BD\""
-        ],
-        "categoriaTematica": "estructura_pasos",
-        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
-        "modoCoreografia": "procesos_secuencias",
-        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
-        "conceptosClave": [
-          "Alcance",
-          "Correlacional",
-          "Prop",
-          "Sito"
-        ],
-        "cifrasDetectadas": [
-          "44%",
-          "60%",
-          "78%",
-          "92%"
-        ],
-        "valoresNumericos": [
-          44,
-          60,
-          78,
-          92
-        ],
-        "descriptorEscenaCompuesta": {
-          "ideaPrincipalBase": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
-          "heroObject": {
-            "id": "finanzas__cronograma_fases_pbr",
-            "nombre": "Escena Modular PBR (finanzas: cronograma_fases_pbr)",
-            "categoriaId": "estructura_pasos",
-            "posicion": [
-              0,
-              0.08,
-              0.35
-            ]
-          },
-          "secondaryElements": [
-            {
-              "id": "mod_brujula_ruta_temario",
-              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
-              "palabrasClave": []
-            },
-            {
-              "id": "mod_reloj_ciclo_circular",
-              "nombre": "Dial Din�mico de Ciclo y Fases Continuas",
-              "palabrasClave": []
-            },
-            {
-              "id": "mod_flujo_deductivo_inductivo",
-              "nombre": "Cascada L�gica Deductiva (General a Particular)",
-              "palabrasClave": []
-            }
-          ],
-          "extraccionSemantica": {
-            "ideaPrincipal": "Alcance Correlacional: Propósito Principal Evaluar rlcón rad d sain",
-            "sustantivosClave": [
-              "Alcance",
-              "Correlacional",
-              "Prop",
-              "Sito"
-            ],
-            "accionesDetectadas": [
-              "evaluar"
-            ],
-            "herramientasDetectadas": [
-              "estructura_pasos"
-            ],
-            "metaforaVisual": "Escalera Secuencial de Etapas"
-          },
-          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
-          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
-        },
-        "arquetipoId": "arq_5_espiral",
-        "arquetipoIndice": 5,
-        "arquetipoNombre": "Escena Modular PBR (finanzas: cronograma_fases_pbr)",
-        "elementoVisualId": "finanzas__cronograma_fases_pbr",
-        "elementoVisualNombre": "Escena Modular PBR (finanzas: cronograma_fases_pbr)",
-        "secundariosIds": [
-          "mod_brujula_ruta_temario",
-          "mod_reloj_ciclo_circular",
-          "mod_flujo_deductivo_inductivo"
-        ],
-        "zonaElementoId": "centro_idea_principal",
-        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Br�jula Se�alizadora de Temario y Enfoques, Dial Din�mico de Ciclo y Fases Continuas, Cascada L�gica Deductiva (General a Particular))",
-        "paleta": {
-          "id": "pal_coral_cobalto",
-          "nombre": "Coral Energ�tico & Cobalto",
-          "primario": "#f43f5e",
-          "secundario": "#38bdf8",
-          "acento": "#fbbf24",
-          "contraste": "#10b981",
-          "hudBg": "#160612",
-          "badgeBg": "#881337"
-        },
-        "direccionEntrada": "ejes_opuestos_alternados",
-        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
-        "disposicionEspacial": "centro_idea_principal",
-        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
-        "patronMovimiento": "easeInOutQuad",
-        "staggerMs": 340,
-        "durBase": 1850,
-        "firma": "arq_5_espiral|procesos_secuencias|ejes_opuestos_alternados|arco_panoramico|easeInOutQuad|pal_coral_cobalto|hero_escalera_etapas|solo_idea_principal",
-        "recursoVisualPython": {
-          "generadoCon": "procedural_3d_puro",
-          "archivoRelativo": ""
-        },
-        "fragmentosAFrame": {
-          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_finanzas_3913\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"finanzas__cronograma_fases_pbr\"\n        data-tema-catalogo=\"finanzas\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbGNhbmNlIENvcnJlbGFjaW9uYWw6IFByb3DDg8Kzc2l0byBQcmluY2lwYWwgRXZhbHVhciBybGPDg8KzbiByYWQgZCBzYWluIiwgInRlbWFfY2F0YWxvZ28iOiAiZmluYW56YXMiLCAiZXNjZW5hX3VuaWNhX2lkIjogImNyb25vZ3JhbWFfZmFzZXNfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9jcm9ub2dyYW1hIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImNyb25vZ3JhbWFfZmFzZXNfcGJyIiwgImFuaW1hY2lvbiI6ICJvc2NpbGFjaW9uX2JhbGFuemEiLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImNyb25vZ3JhbWFfcmVsb2oiLCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjE0LCAiZnJlY3VlbmNpYSI6IDEuMzgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi40OH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODI1Mjc2IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYnJlX2luZHVzdHJpYWxfYWNlcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDI5MDc4fSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDB9\">\n    </a-entity>",
-          "panelHolograficoPythonHtml": ""
-        }
-      },
-      "es_portada": false,
-      "esPortada": false,
-      "foto": "Diapositivas/diapositiva_18.png",
-      "mindFile": "Modelos_AR/Unidad_I_Fundamentos_de_Metodologia_Actualizada_diapositiva_18.mind",
-      "usuarioCreador": "admin",
-      "creadoPor": "Administrador General (@admin)",
-      "fechaCreacion": "01/12/26, 11:35 p.m.",
-      "actualizadoPor": "Administrador General (@admin)",
-      "fechaActualizacion": "01/12/26, 11:35 p.m.",
       "ultimoEstado": "Creado"
     }
   ]
