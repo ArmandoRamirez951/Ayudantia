@@ -345,6 +345,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796248606565",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 19",
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_balanza_comparativa",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_balanza_comparativa|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -1063,5 +1078,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_balanza_comparativa|solo_idea_principal",
     "timestamp": 1796248598
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 20",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 20",
+    "targetIndex": 42,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_mesa_dialogo_cualitativo",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|easeInOutCubic|pal_oro_azul_uabc|hero_mesa_dialogo_cualitativo|solo_idea_principal",
+    "timestamp": 1796248669
   }
 ]
