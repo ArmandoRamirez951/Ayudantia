@@ -285,6 +285,21 @@
     "timestamp": 1
   },
   {
+    "idDiapositiva": "1796248226050",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositva 15",
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_mapa_temario_modular",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_mapa_temario_modular|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -939,5 +954,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_mapa_temario_modular|solo_idea_principal",
     "timestamp": 1796248217
+  },
+  {
+    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 16",
+    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+    "nombreDiapositiva": "diapositiva 16",
+    "targetIndex": 38,
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_matriz_descomposicion_cognitiva",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
+    "timestamp": 1796248318
   }
 ]

@@ -11280,6 +11280,292 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 1:50 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796248325261",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 16",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_58474\" data-anim-signature=\"arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_matriz_descomposicion_cognitiva|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"estudio_clasico__marco_teorico_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_6718\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__marco_teorico_pbr\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIHkgVmVyYm9zIChUYXhvbm9tw4PCrWEgZGUgQmxvb20pOiBMYSByZWRhY2Npw4PCs24gZGUgdW4gb2JqZXRpdm8gZGViZSBjb250ZW5lciB0cmVzIGVsZW1lbnRvcyBzaW50w4PCoWN0aWNvcyBiw4PCoXNpY29zOiBWZXJibyAow4LCv1F1w4PCqSBoYWNlcj8pICsgRmVuw4PCs21lbm8gKMOCwr9FbiBxdWnDg8KpbiAvIHNvYnJlIHF1w4PCqT8pICsgQ29udGV4dG8gKMOCwr9Ew4PCs25kZSAvIGN1w4PCoW5kbz8pLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAibWFyY29fdGVvcmljb19wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfYmlibGlvdGVjYV9hcmNvIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogIm1hcmNvX3Rlb3JpY29fcGJyIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWQiOiAwLjcyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9iaWJsaW90ZWNhX2FyY28iLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogIm1hcmNvX3Rlb3JpY29fYmlibGlvdGVjYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS41MSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjE3fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18yMTk3NDciLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInB1ZW50ZV9jaW5ldGljbyIsICJhY2FiYWRvX21hdGVyaWFsIjogInBsYXRpbm9fY3Jpc3RhbF96YWZpcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDQyMzQ5N30sICJwYWxldGFfdmlzdWFsIjogWyIjMGIwYTI4IiwgIiMyYzJjYTIiLCAiIzIyMWY3NSJdLCAidmFyaWFudGVfaW5kZXgiOiAwfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 5 línea(s):\r\n     [1] \"Estructura y Verbos (Taxonomía de Bloom)\"\r\n     [2] \"La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\"\r\n     [3] \"quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\r\n     [4] \"Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos\"\r\n     [5] \"Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructura y Verbos (Taxonomía de Bloom)\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 16\")\r\n   • Área / Clasificación disciplinar: Sistemas de Información, Arquitectura de Software y Tecnología\r\n   • Síntesis temática: La diapositiva aborda el tema \"Estructura y Verbos (Taxonomía de Bloom)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Estructura y Verbos (Taxonomía de Bloom) La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Verbos • Taxonomia • Bloom • Redaccion • Objetivo • Debe\r\n   1. Estructura y Verbos (Taxonomía de Bloom)\r\n   2. La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\r\n   3. quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\r\n   4. Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos\r\n   5. Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\r\n   • Modelo 3D principal seleccionado: Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos (Verbos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 417 px (Relación 1.76:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 89, Bordes FREAK: 11216)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (46%), Gris Plata (21%), Blanco / Gris Muy Claro (15%), Azul Marino Institucional (13%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 5 línea(s):\r\n     [1] \"Estructura y Verbos (Taxonomía de Bloom)\"\r\n     [2] \"La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\"\r\n     [3] \"quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\r\n     [4] \"Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos\"\r\n     [5] \"Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructura y Verbos (Taxonomía de Bloom)\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 16\")\r\n   • Área / Clasificación disciplinar: Sistemas de Información, Arquitectura de Software y Tecnología\r\n   • Síntesis temática: La diapositiva aborda el tema \"Estructura y Verbos (Taxonomía de Bloom)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Estructura y Verbos (Taxonomía de Bloom) La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Verbos • Taxonomia • Bloom • Redaccion • Objetivo • Debe\r\n   1. Estructura y Verbos (Taxonomía de Bloom)\r\n   2. La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\r\n   3. quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\r\n   4. Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos\r\n   5. Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\r\n   • Modelo 3D principal seleccionado: Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos (Verbos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 417 px (Relación 1.76:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 89, Bordes FREAK: 11216)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (46%), Gris Plata (21%), Blanco / Gris Muy Claro (15%), Azul Marino Institucional (13%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "marco_teorico_pbr",
+          "base_tipo": "base_biblioteca_arco",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "marco_teorico_pbr",
+            "animacion": "rotacion_suave",
+            "velocidad": 0.72
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_biblioteca_arco",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "marco_teorico_biblioteca",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.51,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_219747",
+            "escenografia_cinetica": "puente_cinetico",
+            "acabado_material": "platino_cristal_zafiro",
+            "es_actualizacion": false,
+            "semilla_creativa": 423497
+          },
+          "paleta_visual": [
+            "#0b0a28",
+            "#2c2ca2",
+            "#221f75"
+          ],
+          "variante_index": 0
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.757,
+            0.919,
+            1.029,
+            1.165
+          ],
+          "barCenterY": [
+            -0.142,
+            -0.061,
+            -0.006,
+            0.063
+          ],
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1258,
+          "sweepDurMs": 1934,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "1.900 5.400 6.184",
+            "rimPos": "-1.800 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).",
+        "targetIndex": 38,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 5 línea(s):\n[1] \"Estructura y Verbos (Taxonomía de Bloom)\"\n[2] \"La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\"\n[3] \"quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\n[4] \"Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos\"\n[5] \"Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Estructura y Verbos (Taxonomía de Bloom)\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 16\")\n• Área / Clasificación disciplinar: Sistemas de Información, Arquitectura de Software y Tecnología\n• Síntesis temática: La diapositiva aborda el tema \"Estructura y Verbos (Taxonomía de Bloom)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Estructura y Verbos (Taxonomía de Bloom) La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Verbos • Taxonomia • Bloom • Redaccion • Objetivo • Debe\n1. Estructura y Verbos (Taxonomía de Bloom)\n2. La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\n3. quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\n4. Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos\n5. Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"\n• Modelo 3D principal seleccionado: Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos (Verbos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 735 × 417 px (Relación 1.76:1) sobre fondo intermedio contrastado\n• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 89, Bordes FREAK: 11216)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (46%), Gris Plata (21%), Blanco / Gris Muy Claro (15%), Azul Marino Institucional (13%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Desarrolla 21 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"; • Total de líneas de texto leídas en la imagen: 5 línea(s):; [2] \"La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Estructura y Verbos (Taxonomía de Bloom)\"",
+          "Explicaci�n central: [3] \"quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"",
+          "Explicaci�n central: [4] \"Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 1. Estructura y Verbos (Taxonomía de Bloom)",
+          "Explicaci�n central: 3. quién / sobre qué?) + Contexto (¿Dónde / cuándo?).",
+          "Explicaci�n central: 4. Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"",
+          "• Total de líneas de texto leídas en la imagen: 5 línea(s):",
+          "[2] \"La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\"",
+          "[5] \"Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror\"",
+          "• Título / Tema central detectado: \"Estructura y Verbos (Taxonomía de Bloom)\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 16\")",
+          "• Área / Clasificación disciplinar: Sistemas de Información, Arquitectura de Software y Tecnología",
+          "• Síntesis temática: La diapositiva aborda el tema \"Estructura y Verbos (Taxonomía de Bloom)\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Estructura y Verbos (Taxonomía de Bloom) La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).",
+          "• Conceptos nucleares identificados en el texto: Verbos • Taxonomia • Bloom • Redaccion • Objetivo • Debe",
+          "2. La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En",
+          "5. Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror",
+          "• Base única de generación: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"",
+          "• Modelo 3D principal seleccionado: Red Neuronal de Nodos Interconectados con Pulsos de Energía y Esfera de Datos (Verbos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 735 × 417 px (Relación 1.76:1) sobre fondo intermedio contrastado",
+          "• Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR) (Desviación lumínica: 89, Bordes FREAK: 11216)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (46%), Gris Plata (21%), Blanco / Gris Muy Claro (15%), Azul Marino Institucional (13%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"",
+          "• Total de líneas de texto leídas en la imagen: 5 línea(s):",
+          "[2] \"La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En\"",
+          "[5] \"Mota: Evitar verbos ambiguos o que impliquen actividades procedimentales (ej. Buscar , Leer\", *Mejoror\"",
+          "• Título / Tema central detectado: \"Estructura y Verbos (Taxonomía de Bloom)\""
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [1] \"Estructura y Verbos (Taxonomía de Bloom)\"",
+          "Explicaci�n central: [3] \"quién / sobre qué?) + Contexto (¿Dónde / cuándo?).\"",
+          "Explicaci�n central: [4] \"Nivel Cognitivo (Alcance) Verbos Sugeridos para Objetivos\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Estructura",
+          "Verbos",
+          "Taxonom",
+          "Bloom"
+        ],
+        "cifrasDetectadas": [
+          "42%",
+          "61%",
+          "74%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          42,
+          61,
+          74,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).",
+          "heroObject": {
+            "id": "estudio_clasico__marco_teorico_pbr",
+            "nombre": "Escena Modular PBR (estudio_clasico: marco_teorico_pbr)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Br�jula Se�alizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposici�n Anal�tica en Partes",
+              "palabrasClave": [
+                "elementos"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de S�ntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Estructura y Verbos (Taxonomía de Bloom): La redacción de un objetivo debe contener tres elementos sintácticos básicos: Verbo (¿Qué hacer?) + Fenómeno (¿En quién / sobre qué?) + Contexto (¿Dónde / cuándo?).",
+            "sustantivosClave": [
+              "Estructura",
+              "Verbos",
+              "Taxonom",
+              "Bloom"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura",
+              "red"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansi�n Radial desde el N�cleo del Marcador"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: marco_teorico_pbr)",
+        "elementoVisualId": "estudio_clasico__marco_teorico_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: marco_teorico_pbr)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Br�jula Se�alizadora de Temario y Enfoques, Cubos de Descomposici�n Anal�tica en Partes, Prisma de S�ntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energ�tico & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansi�n Radial desde el N�cleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_6718\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__marco_teorico_pbr\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIHkgVmVyYm9zIChUYXhvbm9tw4PCrWEgZGUgQmxvb20pOiBMYSByZWRhY2Npw4PCs24gZGUgdW4gb2JqZXRpdm8gZGViZSBjb250ZW5lciB0cmVzIGVsZW1lbnRvcyBzaW50w4PCoWN0aWNvcyBiw4PCoXNpY29zOiBWZXJibyAow4LCv1F1w4PCqSBoYWNlcj8pICsgRmVuw4PCs21lbm8gKMOCwr9FbiBxdWnDg8KpbiAvIHNvYnJlIHF1w4PCqT8pICsgQ29udGV4dG8gKMOCwr9Ew4PCs25kZSAvIGN1w4PCoW5kbz8pLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAibWFyY29fdGVvcmljb19wYnIiLCAiYmFzZV90aXBvIjogImJhc2VfYmlibGlvdGVjYV9hcmNvIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogIm1hcmNvX3Rlb3JpY29fcGJyIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWQiOiAwLjcyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9iaWJsaW90ZWNhX2FyY28iLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogIm1hcmNvX3Rlb3JpY29fYmlibGlvdGVjYSIsICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMTQsICJmcmVjdWVuY2lhIjogMS41MSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjE3fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18yMTk3NDciLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInB1ZW50ZV9jaW5ldGljbyIsICJhY2FiYWRvX21hdGVyaWFsIjogInBsYXRpbm9fY3Jpc3RhbF96YWZpcm8iLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDQyMzQ5N30sICJwYWxldGFfdmlzdWFsIjogWyIjMGIwYTI4IiwgIiMyYzJjYTIiLCAiIzIyMWY3NSJdLCAidmFyaWFudGVfaW5kZXgiOiAwfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_16_1796248324787.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_16.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:52 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:52 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
