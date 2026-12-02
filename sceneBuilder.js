@@ -141,10 +141,16 @@
         // 1. Iluminación PBR realista según JSON (calida | fria | neutra)
         addStudioLighting(THREE, root, config.iluminacion || 'calida');
 
-        // 2. Instanciar escena del catálogo modular (con Fallback automático a 'generico')
+        // 2. Instanciar escena única irrepetible (con su propia base única) o catálogo por tema / fallback 'generico'
         const tema = String(config.tema_catalogo || 'generico').trim();
-        const builderFn = catalog[tema] || catalog.generico;
-        const diorama = builderFn ? builderFn(THREE, tex, config, registerUpdate) : new THREE.Group();
+        const escenaUnicaId = String(config.escena_unica_id || '').trim();
+        let diorama;
+        if (escenaUnicaId && escenaUnicaId !== 'estudio_clasico_portada' && global.ModularUniqueScenes && typeof global.ModularUniqueScenes.buildUniqueScene === 'function') {
+            diorama = global.ModularUniqueScenes.buildUniqueScene(THREE, tex, config, registerUpdate);
+        } else {
+            const builderFn = catalog[tema] || catalog.generico;
+            diorama = builderFn ? builderFn(THREE, tex, config, registerUpdate) : new THREE.Group();
+        }
         root.add(diorama);
 
         // 3. Partículas ambientales suaves compatibles con fondo transparente WebAR

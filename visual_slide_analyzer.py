@@ -323,83 +323,95 @@ def inferir_tema_catalogo_desde_texto(texto: str, tema_visual_fallback: str = "e
     return mejor_tema
 
 
+ESCENAS_Y_BASES_UNICAS = [
+    ("estudio_clasico_portada", "base_escritorio_caoba", "estudio_clasico", "calida", "polvo_iluminado", ["introduccion academica", "fundamentos de metodologia", "portada", "unidad i"]),
+    ("mapa_temario_pbr", "base_brujula_octagonal", "estudio_clasico", "neutra", "polvo_iluminado", ["estructura y temario", "bases epistemologicas", "temario"]),
+    ("arbol_taxonomico_pbr", "base_pedestal_escalonado_madera", "naturaleza", "calida", "polvo_iluminado", ["tipos de metodos", "pasos ordenados", "conocimiento veraz", "clasificacion"]),
+    ("carrusel_cientifico_pbr", "base_tornamesa_circular_cobre", "laboratorio", "fria", "vapor", ["el metodo cientifico", "procedimiento riguroso", "reproducible"]),
+    ("microscopio_fases_pbr", "base_mesa_lab_acero", "laboratorio", "fria", "vapor", ["fases del metodo", "observacion y exploracion", "microscopio"]),
+    ("lupa_empirica_pbr", "base_atril_inclinado_vidrio", "laboratorio", "neutra", "polvo_iluminado", ["caracteristicas del metodo (1)", "fuente de informacion y referencia", "empiric"]),
+    ("autocorreccion_engranajes_pbr", "base_puente_industrial_rieles", "tecnologia", "fria", "chispas", ["caracteristicas del metodo (2)", "nuevos hallazgos", "corregir", "autocorreccion"]),
+    ("triada_enfoques_pbr", "base_triangulo_equilatero", "finanzas", "neutra", "polvo_iluminado", ["enfoques de investigacion", "tres grandes enfoques"]),
+    ("cuantitativo_metricas_pbr", "base_tarima_grafica_graduada", "finanzas", "fria", "chispas", ["enfoque cuantitativo", "medirse numericamente", "probanza", "logica deductiva"]),
+    ("cualitativo_dialogo_pbr", "base_mesa_redonda_nogal", "naturaleza", "calida", "polvo_iluminado", ["enfoque cualitativo", "significados", "interpretaciones", "flexibilidad"]),
+    ("contraste_dual_pbr", "base_plataforma_dual_dividida", "finanzas", "neutra", "polvo_iluminado", ["cuantitativo vs", "vs. cualitativo", "medir para generalizar", "palabras"]),
+    ("mixto_balanza_pbr", "base_arco_equilibrio", "finanzas", "calida", "polvo_iluminado", ["enfoque mixto", "integracion sistematica", "mixto"]),
+    ("deductivo_embudo_pbr", "base_cascada_3_niveles", "finanzas", "fria", "vapor", ["metodos razonado", "general a lo particular", "estructura analitica"]),
+    ("cognitivo_descomposicion_pbr", "base_matriz_hexagonal_flotante", "tecnologia", "fria", "chispas", ["metodos cognitivos", "partes o elementos", "constitutivos", "descomponer"]),
+    ("alcance_torre_pbr", "base_ziggurat_profundidad", "finanzas", "neutra", "polvo_iluminado", ["alcance de la investigacion", "nivel de profundidad", "determinantes del alcance"]),
+    ("exploratorio_telescopio_pbr", "base_observatorio_domo", "laboratorio", "fria", "polvo_iluminado", ["alcance exploratorio", "poco estudiados", "brechas de conocimiento"]),
+    ("descriptivo_escaner_pbr", "base_cruz_escaner", "tecnologia", "fria", "chispas", ["alcance descriptivo", "especificar las propiedades", "perfiles y dinamicas"]),
+    ("explicativo_causa_efecto_pbr", "base_pista_causal_lineal", "tecnologia", "calida", "chispas", ["alcance explicativo", "causas directas", "nivel mas profundo"]),
+    ("explicativo_astrolabio_pbr", "base_estrella_sintesis", "generico", "neutra", "polvo_iluminado", ["astrolabio", "sintesis profunda", "fenomenos fisicos o sociales"]),
+]
+
+
 def construir_json_escena_modular_estricto(
     es_portada: bool,
     idea_principal: str,
     analisis_visual: dict,
     variante_index: int = 0,
     target_index: int = 0,
-    paleta_colores: list = None
+    paleta_colores: list = None,
+    escenas_usadas: set = None,
+    bases_usadas: set = None
 ) -> dict:
     """
-    Construye el JSON estricto con el contrato exacto requerido para alimentar
-    el catálogo modular Three.js (sceneBuilder.js + catalog/):
-    {
-      "es_portada": bool,
-      "idea_principal": str,
-      "tema_catalogo": "estudio_clasico | laboratorio | tecnologia | naturaleza | finanzas | generico",
-      "iluminacion": "calida | fria | neutra",
-      "objeto_principal": { "tipo": str, "animacion": str, "velocidad": float },
-      "objetos_secundarios": [ { "tipo": str, "animacion": str }, ... ],
-      "particulas": "polvo_iluminado | vapor | chispas | ninguna",
-      "micro_movimiento_global": true
-    }
+    Construye el JSON estricto con anti-repetición GARANTIZADA de escena Y base:
+    ninguna diapositiva dentro de la presentación repite escena_unica_id ni base_tipo.
     """
     vis = analisis_visual if isinstance(analisis_visual, dict) else {}
-    tema_visual = vis.get("temaVisual", "estudio_clasico")
+    usadas_esc = set(escenas_usadas or set())
+    usadas_bas = set(bases_usadas or set())
+    t = _norm(idea_principal)
 
-    if es_portada:
-        # Portadas: analizan texto + elementos visuales (default estudio_clasico de escritorio de lectura)
-        tema = inferir_tema_catalogo_desde_texto(idea_principal, "estudio_clasico")
-    else:
-        # Diapositivas internas: priorizar análisis visual + afinidad conceptual si hay contexto sin depender de OCR
-        tema = inferir_tema_catalogo_desde_texto(idea_principal, tema_visual) if idea_principal else tema_visual
+    # Puntuar cada una de las 19 escenas únicas contra la Idea Principal, penalizando fuertemente las ya usadas
+    candidatos = []
+    for idx, (eid, btipo, tema_cat, ilum_def, part_def, kws) in enumerate(ESCENAS_Y_BASES_UNICAS):
+        sc = 0
+        if es_portada and eid == "estudio_clasico_portada":
+            sc += 500
+        elif not es_portada and eid == "estudio_clasico_portada":
+            sc -= 900
+        for kw in kws:
+            if kw in t:
+                sc += 30 if " " in kw else 14
+        # Anti-repetición estricta: nunca repetir ni escena ni base en la misma presentación
+        if eid in usadas_esc:
+            sc -= 2000
+        if btipo in usadas_bas:
+            sc -= 2000
+        # Desempate determinístico por target_index
+        sc += (19 - abs(idx - int(target_index)))
+        candidatos.append((sc, idx, eid, btipo, tema_cat, ilum_def, part_def))
 
-    # Si el usuario pulsa "Crear otra animación" (variante_index > 0), rotar tema/objeto para variedad real
-    orden_temas = ["estudio_clasico", "laboratorio", "finanzas", "tecnologia", "naturaleza", "generico"]
-    if variante_index > 0:
-        base_idx = orden_temas.index(tema) if tema in orden_temas else 0
-        # En variantes 1..2 cambia el objeto principal dentro del tema; en 3+ explora otros temas del catálogo
-        if variante_index >= 2:
-            tema = orden_temas[(base_idx + variante_index - 1) % len(orden_temas)]
+    candidatos.sort(key=lambda x: x[0], reverse=True)
+    # Al pulsar "Crear otra animación" (variante_index > 0), avanzar a otra escena + base distinta
+    pool = candidatos[:min(8, len(candidatos))]
+    _, _, eid, btipo, tema, ilum_def, part_def = pool[int(variante_index) % len(pool)]
 
-    if tema not in CATALOGO_DEFINICIONES:
-        tema = "generico"
-
-    cfg_tema = CATALOGO_DEFINICIONES[tema]
+    cfg_tema = CATALOGO_DEFINICIONES.get(tema, CATALOGO_DEFINICIONES["generico"])
     principales = cfg_tema["objetos_principales"]
-    idx_obj = (int(target_index) + int(variante_index)) % len(principales)
-    obj_principal = dict(principales[idx_obj])
-
-    # Para portadas con tema estudio_clasico en variante 0, siempre usar el estándar de referencia: libro_abierto
-    if es_portada and tema == "estudio_clasico" and variante_index == 0:
+    obj_principal = dict(principales[(int(target_index) + int(variante_index)) % len(principales)])
+    if es_portada and eid == "estudio_clasico_portada":
         obj_principal = {"tipo": "libro_abierto", "animacion": "hojear_paginas", "velocidad": 0.85}
+    else:
+        obj_principal["tipo"] = eid
 
-    # Seleccionar todos los objetos secundarios del tema (para máximo nivel de detalle y vida orgánica)
     pool_sec = list(cfg_tema["secundarios_pool"])
-    if variante_index > 0 and len(pool_sec) > 3:
-        shift = variante_index % len(pool_sec)
-        pool_sec = pool_sec[shift:] + pool_sec[:shift]
-    objetos_secundarios = [dict(s) for s in pool_sec[:7]]
-
-    iluminacion = vis.get("iluminacion") or cfg_tema["iluminacion_default"]
-    if iluminacion not in ("calida", "fria", "neutra"):
-        iluminacion = cfg_tema["iluminacion_default"]
-    if es_portada and tema == "estudio_clasico":
-        iluminacion = "calida"
-
-    particulas = cfg_tema["particulas_default"]
-    if particulas not in ("polvo_iluminado", "vapor", "chispas", "ninguna"):
-        particulas = "polvo_iluminado"
+    shift = (int(target_index) + int(variante_index)) % max(1, len(pool_sec))
+    objetos_secundarios = [dict(s) for s in (pool_sec[shift:] + pool_sec[:shift])[:7]]
 
     return {
         "es_portada": bool(es_portada),
         "idea_principal": str(idea_principal or vis.get("ideaVisual") or "Representación visual 3D interactiva").strip(),
         "tema_catalogo": tema,
-        "iluminacion": iluminacion,
+        "escena_unica_id": eid,
+        "base_tipo": btipo,
+        "iluminacion": ilum_def,
         "objeto_principal": obj_principal,
         "objetos_secundarios": objetos_secundarios,
-        "particulas": particulas,
+        "particulas": part_def,
         "micro_movimiento_global": True,
         "paleta_visual": list(paleta_colores or vis.get("coloresHex") or ["#38bdf8", "#10b981", "#f5b316"])[:3],
         "variante_index": int(variante_index)

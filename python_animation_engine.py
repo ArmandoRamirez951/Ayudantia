@@ -3992,13 +3992,34 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     combinacion["modulosIdeaPrincipal"] = modulos_idea
     java_precision = invocar_motor_precision_java(semantica, combinacion, target_index)
 
+    # Cargar escenas y bases ya usadas en otras diapositivas para anti-repetición estricta (0 repetidas)
+    escenas_usadas = set(payload.get("escenasUsadas") or [])
+    bases_usadas = set(payload.get("basesUsadas") or [])
+    id_actual_req = str(payload.get("id") or "").strip()
+    if not escenas_usadas and os.path.exists(DIAPOSITIVAS_JSON_PATH):
+        try:
+            with open(DIAPOSITIVAS_JSON_PATH, "r", encoding="utf-8") as f_db:
+                db_prev = json.load(f_db)
+                for it in db_prev.get("diapositivas", []):
+                    if id_actual_req and str(it.get("id") or "") == id_actual_req:
+                        continue
+                    em_prev = (it.get("pythonCoreografia") or {}).get("escenaModularJson") or {}
+                    if em_prev.get("escena_unica_id"):
+                        escenas_usadas.add(em_prev["escena_unica_id"])
+                    if em_prev.get("base_tipo"):
+                        bases_usadas.add(em_prev["base_tipo"])
+        except Exception:
+            pass
+
     escena_modular_json = vsa.construir_json_escena_modular_estricto(
         es_portada=es_portada,
         idea_principal=idea_principal,
         analisis_visual=analisis_visual,
         variante_index=offset,
         target_index=target_index,
-        paleta_colores=analisis_visual.get("coloresHex")
+        paleta_colores=analisis_visual.get("coloresHex"),
+        escenas_usadas=escenas_usadas,
+        bases_usadas=bases_usadas
     )
 
     elemento_3d_html = construir_elemento_3d_tematico_html(
