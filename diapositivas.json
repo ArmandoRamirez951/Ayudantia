@@ -12135,6 +12135,293 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 1:55 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796248606565",
+      "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
+      "nombreDiapositiva": "diapositiva 19",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_29241\" data-anim-signature=\"arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_balanza_comparativa|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__red_neuronal_ia_pbr\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_3955\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__red_neuronal_ia_pbr\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZXF1aXNpdG9zIGRlIGxhcyBQcmVndW50YXM6IEVzcGVjw4PCrWZpY2FzIHkgQ2xhcmFzIENvbnRlc3RhYmxlcyBjb24gRXZpZGVuY2lhIE5vIGRlYmVuIHVzYXIgdMODwqlybWlub3MgYW1iaWd1b3MgbyBhYnN0cmFjdG9zLiBEZWJlbiBwb2RlciByZXNwb25kZXJzZSByZWNvbGVjdGFuZG8gZGF0b3MiLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJyZWRfbmV1cm9uYWxfaWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX21hdHJpel9oZXhhZ29uYWxfZmxvdGFudGUiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInJlZF9uZXVyb25hbF9pYV9wYnIiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkIjogMC45NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbWF0cml6X2hleGFnb25hbF9mbG90YW50ZSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJsZXZpdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJyZWRfbmV1cm9uYWxfYXJxdWl0ZWN0dXJhIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjM4LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuMTd9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzUwNjIzNCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiY29yb25hX2VuZ3JhbmFqZXNfYmFzYWwiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJicm9uY2VfYm90YW5pY29fbm9nYWwiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDcwODk4N30sICJwYWxldGFfdmlzdWFsIjogWyIjMmYyZGIxIiwgIiM0NDc0OTEiLCAiIzFmMjY4NiJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 8 línea(s):\r\n     [1] \"Requisitos de las Preguntas\"\r\n     [2] \"Específicas y Claras Contestables con Evidencia\"\r\n     [3] \"No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\r\n     [4] \"Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante\"\r\n     [5] \"medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\"\r\n     [6] \"Aportan Conocimiento Nuevo Éticas\"\r\n     [7] \"La respuesta a la pregunta no debe conocerse Las preguntas no deben sugerir procedimientos\"\r\n     [8] \"previamente; si la respuesta es obvia o se halla con que violen la dignidad humana, la privacidad, o\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Requisitos de las Preguntas\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 19\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Requisitos de las Preguntas\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Requisitos de las Preguntas Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Requisitos • Preguntas • Especificas • Claras • Contestables • Evidencia\r\n   1. Requisitos de las Preguntas\r\n   2. Específicas y Claras Contestables con Evidencia\r\n   3. No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\r\n   4. Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante\r\n   5. medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\r\n   6. Aportan Conocimiento Nuevo Éticas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Requisitos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9748)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (7%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de líneas de texto leídas en la imagen: 8 línea(s):\r\n     [1] \"Requisitos de las Preguntas\"\r\n     [2] \"Específicas y Claras Contestables con Evidencia\"\r\n     [3] \"No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\r\n     [4] \"Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante\"\r\n     [5] \"medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\"\r\n     [6] \"Aportan Conocimiento Nuevo Éticas\"\r\n     [7] \"La respuesta a la pregunta no debe conocerse Las preguntas no deben sugerir procedimientos\"\r\n     [8] \"previamente; si la respuesta es obvia o se halla con que violen la dignidad humana, la privacidad, o\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Requisitos de las Preguntas\"\r\n   • Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 19\")\r\n   • Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\r\n   • Síntesis temática: La diapositiva aborda el tema \"Requisitos de las Preguntas\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Requisitos de las Preguntas Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Requisitos • Preguntas • Especificas • Claras • Contestables • Evidencia\r\n   1. Requisitos de las Preguntas\r\n   2. Específicas y Claras Contestables con Evidencia\r\n   3. No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\r\n   4. Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante\r\n   5. medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\r\n   6. Aportan Conocimiento Nuevo Éticas\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\r\n   • Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Requisitos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9748)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (7%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)\r\n   • Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\r\n   • Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\r\n   • Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\r\n   • Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "red_neuronal_ia_pbr",
+          "base_tipo": "base_matriz_hexagonal_flotante",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "red_neuronal_ia_pbr",
+            "animacion": "rotacion_orbital",
+            "velocidad": 0.95
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_matriz_hexagonal_flotante",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "red_neuronal_arquitectura",
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.14,
+                "frecuencia": 1.38,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_506234",
+            "escenografia_cinetica": "corona_engranajes_basal",
+            "acabado_material": "bronce_botanico_nogal",
+            "es_actualizacion": false,
+            "semilla_creativa": 708987
+          },
+          "paleta_visual": [
+            "#2f2db1",
+            "#447491",
+            "#1f2686"
+          ],
+          "variante_index": 1
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.783,
+            0.893,
+            1.055,
+            1.216
+          ],
+          "barCenterY": [
+            -0.129,
+            -0.074,
+            0.007,
+            0.088
+          ],
+          "trendAngleDeg": 16.754,
+          "trendLength": 1.744,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 975,
+          "sweepDurMs": 1796,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.493 5.400 5.672",
+            "rimPos": "-2.362 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos",
+        "targetIndex": 41,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+        "textoExtraidoOCR": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Idea principal de la diapositiva: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\n• Total de líneas de texto leídas en la imagen: 8 línea(s):\n[1] \"Requisitos de las Preguntas\"\n[2] \"Específicas y Claras Contestables con Evidencia\"\n[3] \"No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\n[4] \"Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante\"\n[5] \"medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\"\n[6] \"Aportan Conocimiento Nuevo Éticas\"\n[7] \"La respuesta a la pregunta no debe conocerse Las preguntas no deben sugerir procedimientos\"\n[8] \"previamente; si la respuesta es obvia o se halla con que violen la dignidad humana, la privacidad, o\"\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\n• Título / Tema central detectado: \"Requisitos de las Preguntas\"\n• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 19\")\n• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada\n• Síntesis temática: La diapositiva aborda el tema \"Requisitos de las Preguntas\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Requisitos de las Preguntas Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\n• Conceptos nucleares identificados en el texto: Requisitos • Preguntas • Especificas • Claras • Contestables • Evidencia\n1. Requisitos de las Preguntas\n2. Específicas y Claras Contestables con Evidencia\n3. No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\n4. Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante\n5. medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\n6. Aportan Conocimiento Nuevo Éticas\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\n• Base única de generación: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"\n• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Requisitos)\n• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\n• Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\n• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9748)\n• Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (7%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)\n• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado\n• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha\n• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual\n• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\" dentro de \"Unidad II_ Planteamiento del Problema\". Expone espec�ficamente que: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA Organiza su contenido en torno a: [1] \"Requisitos de las Preguntas\", [6] \"Aportan Conocimiento Nuevo Éticas\", 1. Requisitos de las Preguntas, 6. Aportan Conocimiento Nuevo Éticas. Desarrolla 19 puntos tem�ticos/definiciones clave (• Idea principal de la diapositiva: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"; • Total de líneas de texto leídas en la imagen: 8 línea(s):; [5] \"medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\").",
+        "informacionQueProporciona": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Específicas y Claras Contestables con Evidencia\"",
+          "Explicaci�n central: [3] \"No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"",
+          "Explicaci�n central: [4] \"Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante\"",
+          "Explicaci�n central: [7] \"La respuesta a la pregunta no debe conocerse Las preguntas no deben sugerir procedimientos\"",
+          "Explicaci�n central: [8] \"previamente; si la respuesta es obvia o se halla con que violen la dignidad humana, la privacidad, o\"",
+          "Explicaci�n central: 📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)",
+          "Explicaci�n central: 💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA",
+          "Explicaci�n central: 2. Específicas y Claras Contestables con Evidencia",
+          "Explicaci�n central: 3. No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos",
+          "Explicaci�n central: 4. Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante",
+          "Explicaci�n central: 🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)",
+          "• Idea principal de la diapositiva: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"",
+          "• Total de líneas de texto leídas en la imagen: 8 línea(s):",
+          "[5] \"medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\"",
+          "• Título / Tema central detectado: \"Requisitos de las Preguntas\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 19\")",
+          "• Área / Clasificación disciplinar: Metodología de la Investigación y Ciencia Aplicada",
+          "• Síntesis temática: La diapositiva aborda el tema \"Requisitos de las Preguntas\" dentro de \"Unidad II_ Planteamiento del Problema\", exponiendo: Requisitos de las Preguntas Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos",
+          "• Conceptos nucleares identificados en el texto: Requisitos • Preguntas • Especificas • Claras • Contestables • Evidencia",
+          "5. medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.",
+          "• Base única de generación: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"",
+          "• Modelo 3D principal seleccionado: Estructura Orbital Atómica/Molecular 3D con Capas Desplegables en Eje Z (Requisitos)",
+          "• Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "• Dimensiones y formato: 736 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto",
+          "• Contraste y calidad de rastreo AR: Moderado (Desviación lumínica: 25, Bordes FREAK: 9748)",
+          "• Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (7%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+          "• Estructura visual: Franja superior con título principal y encabezado jerárquico resaltado",
+          "• Estructura visual: Retícula de 3 bloques o matriz conceptual distribuida en izquierda, centro y derecha",
+          "• Estructura visual: Presencia de diagramas cromáticos, recuadros ilustrados, iconos o gráficos de apoyo visual",
+          "• Estructura visual: Franja inferior con notas de cierre, referencias o indicadores de pie de lámina",
+          "Secci�n / Eje tem�tico: [1] \"Requisitos de las Preguntas\"",
+          "Secci�n / Eje tem�tico: [6] \"Aportan Conocimiento Nuevo Éticas\"",
+          "Secci�n / Eje tem�tico: 1. Requisitos de las Preguntas",
+          "Secci�n / Eje tem�tico: 6. Aportan Conocimiento Nuevo Éticas"
+        ],
+        "subtemasDetectados": [
+          "• Idea principal de la diapositiva: \"Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"",
+          "• Total de líneas de texto leídas en la imagen: 8 línea(s):",
+          "[5] \"medir. (Evitar: \"¿Por qué el mundo es injusto?\") apreciaciones filosóficas o morales.\"",
+          "• Título / Tema central detectado: \"Requisitos de las Preguntas\"",
+          "• Presentación / Unidad: \"Unidad II_ Planteamiento del Problema\" (Diapositiva: \"diapositiva 19\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicaci�n central: ⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA",
+          "Explicaci�n central: 📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)",
+          "Explicaci�n central: [2] \"Específicas y Claras Contestables con Evidencia\"",
+          "Explicaci�n central: [3] \"No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos\"",
+          "Explicaci�n central: [4] \"Deben dejar claro qué variables se van a observar o empíricos (observables o medibles), no mediante\""
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentaci�n y M�todo Cient�fico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio �ptico Articulado 3D de Investigaci�n",
+        "conceptosClave": [
+          "Requisitos",
+          "Preguntas",
+          "Espec",
+          "Ficas"
+        ],
+        "cifrasDetectadas": [
+          "45%",
+          "58%",
+          "77%",
+          "96%"
+        ],
+        "valoresNumericos": [
+          45,
+          58,
+          77,
+          96
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos",
+          "heroObject": {
+            "id": "tecnologia__red_neuronal_ia_pbr",
+            "nombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor �ptico de Observaci�n y Exploraci�n",
+              "palabrasClave": [
+                "evidencia"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "datos"
+              ]
+            },
+            {
+              "id": "mod_matraz_pipeta_tecnica",
+              "nombre": "Matraz y Pipeta de Laboratorio Experimental",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Requisitos de las Preguntas: Específicas y Claras Contestables con Evidencia No deben usar términos ambiguos o abstractos. Deben poder responderse recolectando datos",
+            "sustantivosClave": [
+              "Requisitos",
+              "Preguntas",
+              "Espec",
+              "Ficas"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "ciencia_investigacion"
+            ],
+            "metaforaVisual": "Microscopio de Investigaci�n Cient�fica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 M�dulos Tem�ticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+        "elementoVisualId": "tecnologia__red_neuronal_ia_pbr",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: red_neuronal_ia_pbr)",
+        "secundariosIds": [
+          "mod_telescopio_observacion",
+          "mod_carpeta_muestreo_datos",
+          "mod_matraz_pipeta_tecnica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Visor �ptico de Observaci�n y Exploraci�n, Portapapeles de Muestreo y Registro de Datos, Matraz y Pipeta de Laboratorio Experimental)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cu�ntico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_balanza_comparativa|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CAT�LOGO DETALLADO + MICRO-ANIMACIONES ORG�NICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_3955\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__red_neuronal_ia_pbr\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZXF1aXNpdG9zIGRlIGxhcyBQcmVndW50YXM6IEVzcGVjw4PCrWZpY2FzIHkgQ2xhcmFzIENvbnRlc3RhYmxlcyBjb24gRXZpZGVuY2lhIE5vIGRlYmVuIHVzYXIgdMODwqlybWlub3MgYW1iaWd1b3MgbyBhYnN0cmFjdG9zLiBEZWJlbiBwb2RlciByZXNwb25kZXJzZSByZWNvbGVjdGFuZG8gZGF0b3MiLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJyZWRfbmV1cm9uYWxfaWFfcGJyIiwgImJhc2VfdGlwbyI6ICJiYXNlX21hdHJpel9oZXhhZ29uYWxfZmxvdGFudGUiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogInJlZF9uZXVyb25hbF9pYV9wYnIiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkIjogMC45NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbWF0cml6X2hleGFnb25hbF9mbG90YW50ZSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJsZXZpdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJyZWRfbmV1cm9uYWxfYXJxdWl0ZWN0dXJhIiwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4xNCwgImZyZWN1ZW5jaWEiOiAxLjM4LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuMTd9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzUwNjIzNCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiY29yb25hX2VuZ3JhbmFqZXNfYmFzYWwiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJicm9uY2VfYm90YW5pY29fbm9nYWwiLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDcwODk4N30sICJwYWxldGFfdmlzdWFsIjogWyIjMmYyZGIxIiwgIiM0NDc0OTEiLCAiIzFmMjY4NiJdLCAidmFyaWFudGVfaW5kZXgiOiAxfQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_19_1796248606382.png",
+      "mindFile": "Modelos_AR/Unidad_II__Planteamiento_del_Problema_diapositiva_19.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 1:56 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 1:56 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
