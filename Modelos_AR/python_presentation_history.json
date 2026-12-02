@@ -1,35 +1,5 @@
 [
   {
-    "idDiapositiva": "1796249003329",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 23",
-    "arquetipoId": "arq_2_ejecutivo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_indigo_aurora",
-    "elementoVisualId": "hero_arbol_taxonomico_metodos",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
-    "idDiapositiva": "1796249078636",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 24",
-    "arquetipoId": "arq_4_observatorio",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_purpura_neon",
-    "elementoVisualId": "hero_escalera_etapas",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_4_observatorio|procesos_secuencias|ejes_opuestos_alternados|diamante_orbital|easeInOutQuad|pal_purpura_neon|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
     "idDiapositiva": "1796249217035",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 25",
@@ -177,6 +147,21 @@
     "elementoVisualId": "hero_matriz_descomposicion_cognitiva",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutCubic|pal_indigo_aurora|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
+    "idDiapositiva": "1796251493155",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 10",
+    "arquetipoId": "arq_5_espiral",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_triada_enfoques_3d",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_5_espiral|procesos_secuencias|ejes_opuestos_alternados|arco_panoramico|linear|pal_coral_cobalto|hero_triada_enfoques_3d|solo_idea_principal",
     "timestamp": 1
   },
   {
@@ -1266,5 +1251,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_5_espiral|procesos_secuencias|ejes_opuestos_alternados|arco_panoramico|linear|pal_coral_cobalto|hero_triada_enfoques_3d|solo_idea_principal",
     "timestamp": 1796251483
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 11",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 11",
+    "targetIndex": 59,
+    "arquetipoId": "arq_1_cyber",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_mesa_dialogo_cualitativo",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_1_cyber|procesos_secuencias|eje_z_profundidad|diamante_orbital|easeOutBack|pal_oro_azul_uabc|hero_mesa_dialogo_cualitativo|solo_idea_principal",
+    "timestamp": 1796251562
   }
 ]
