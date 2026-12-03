@@ -122,9 +122,10 @@
     function resolveDynamicCoverHeroSpec(config, texts) {
         const coreo0 = config && config.coreografia_desde_cero;
         if (coreo0 && Array.isArray(coreo0.actores_3d) && coreo0.actores_3d.length > 0 && coreo0.actores_3d[0].tipo) {
+            const isProc = coreo0.actores_3d[0].tipo === 'escultura_desde_cero';
             return Object.assign({}, coreo0.actores_3d[0], {
                 pos: [0, -0.46, 0.04],
-                scale: 0.86
+                scale: isProc ? 0.80 : 0.86
             });
         }
 

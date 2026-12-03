@@ -245,9 +245,26 @@
             // Agregar capa de micro-elementos temáticos de alto detalle fieles a la Idea Principal
             if (global.ModularThemeDetailProps && typeof global.ModularThemeDetailProps.buildThemeDetailProps === 'function') {
                 const primSpec = balancedSpecs[0] || {};
-                const tiposAll = balancedSpecs.map((s) => s.tipo);
+                const nucleoMap = {
+                    lente_investigacion: 'lupa_optica',
+                    prisma_teoria_espectro: 'prisma_sintesis',
+                    balanza_equilibrio_dual: 'balanza_clasica',
+                    engranaje_planetario: 'engranajes_sincronizados',
+                    matriz_datos_viva: 'histograma_barras',
+                    helice_genoma_organica: 'microscopio_optico',
+                    red_nodos_sinapsis: 'microfono_ondas',
+                    orbe_cartografico_meridianos: 'brujula_temario',
+                    volante_interrogante_problema: 'planteamiento_problema',
+                    reloj_astrolabio_temporal: 'cronograma_reloj',
+                    flor_loto_sintesis: 'resultados_trofeo_sintesis',
+                    prensa_pergamino_academico: 'marco_teorico_biblioteca'
+                };
+                const tipoProps = (primSpec.tipo === 'escultura_desde_cero' && primSpec.plano_desde_cero)
+                    ? (nucleoMap[primSpec.plano_desde_cero.nucleo_tematico] || 'prisma_sintesis')
+                    : primSpec.tipo;
+                const tiposAll = balancedSpecs.map((s) => (s.tipo === 'escultura_desde_cero' ? tipoProps : s.tipo));
                 const propsGroup = global.ModularThemeDetailProps.buildThemeDetailProps(
-                    THREE, tex, primSpec.tipo, tiposAll, palEfectiva, registerUpdate, primSpec.frecuencia
+                    THREE, tex, tipoProps, tiposAll, palEfectiva, registerUpdate, primSpec.frecuencia
                 );
                 if (propsGroup) {
                     const propsWrap = new THREE.Group();

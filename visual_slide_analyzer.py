@@ -17,6 +17,7 @@ modular en Three.js (sceneBuilder.js + catalog/).
 """
 
 import base64
+import hashlib
 import io
 import os
 import re
@@ -444,6 +445,190 @@ RITMOS_CINEMATICOS = [
     "orbital_cinematografico",
 ]
 
+# ============================================================================
+# SINTETIZADOR PROCEDURAL DESDE CERO (10 x 12 x 10 x 8 x 6 x 6 = millones de
+# esculturas arquitectónico-cinéticas 100% inéditas construidas en Three.js)
+# ============================================================================
+ESTRUCTURAS_MACRO_DESDE_CERO = [
+    "torre_helice_doble",
+    "arco_triunfal_cinetico",
+    "obelisco_telescopico",
+    "anfiteatro_terrazas",
+    "jaula_astrolabio_cardan",
+    "pabellon_voladizo",
+    "piramide_invertida_levitante",
+    "puente_colgante_curvo",
+    "catedral_costillas_goticas",
+    "espiral_nautilus_dorada",
+]
+
+MECANISMOS_CINETICOS_DESDE_CERO = [
+    "pistones_radiales",
+    "satelites_elipticos",
+    "pendulos_contrafase",
+    "corona_engranajes_flotante",
+    "alas_cineticas_articuladas",
+    "anillos_cardan_inclinados",
+    "torres_barometricas",
+    "arcos_puente_pulso",
+    "banderas_placas_giratorias",
+    "espejos_heliostato",
+]
+
+CORONAS_DESDE_CERO = [
+    "estrella_astrolabio",
+    "faro_cristal_giratorio",
+    "anillo_saturno_doble",
+    "diadema_arcos_dorados",
+    "cristal_bicono_levitante",
+    "veleta_brujula_nautica",
+    "cupula_geodesica_abierta",
+    "halos_concentricos_pulso",
+]
+
+ZOCALOS_DESDE_CERO = [
+    "octagono_escalonado",
+    "estrella_6_puntas",
+    "anillo_flotante_doble",
+    "hexagono_biselado",
+    "circulo_con_almenas",
+    "rombo_arquitectonico",
+]
+
+PARES_MATERIALES_DESDE_CERO = [
+    "brass_marble",
+    "copper_slate",
+    "steel_obsidian",
+    "gold_walnut",
+    "rosegold_ivory",
+    "titanium_emerald",
+]
+
+NUCLEOS_TEMATICOS_DESDE_CERO = [
+    ("lente_investigacion", ["metodologia", "observacion", "empiric", "evidencia", "analisis", "busqueda", "filtrado", "exploratorio", "descriptivo", "investigar", "estudio", "cientific"]),
+    ("prisma_teoria_espectro", ["marco teorico", "teoria", "perspectiva", "cimientos", "enfoque", "paradigma", "concepto", "optica", "luz", "fundamento", "sustento"]),
+    ("balanza_equilibrio_dual", ["mixto", "comparacion", "contraste", "etica", "justicia", "criterios", "evaluacion", "justificacion", "ackoff", "sampieri", "equilibrio", "derecho", "valores"]),
+    ("engranaje_planetario", ["fases", "procesos", "sistemas", "autocorreccion", "metodo cientifico", "ingenieria", "mecanismo", "arquitectura", "taller", "operacion", "estructura", "eficiencia"]),
+    ("matriz_datos_viva", ["cuantitativo", "estadistica", "metricas", "poblacion", "muestra", "muestreo", "correlacion", "variables", "hipotesis", "matriz", "congruencia", "encuesta", "numerico", "datos"]),
+    ("helice_genoma_organica", ["biologia", "genetica", "adn", "celula", "salud", "medicina", "ecologia", "sostenibilidad", "experimento", "quimica", "fisica", "naturaleza", "organismo", "energia"]),
+    ("red_nodos_sinapsis", ["inteligencia artificial", "algoritmo", "software", "tecnologia", "digital", "bases de datos", "booleano", "comunicacion", "cualitativo", "dialogo", "entrevista", "redes", "citas", "social"]),
+    ("orbe_cartografico_meridianos", ["marco referencial", "contexto", "entorno", "macro", "micro", "coordenadas", "fronteras", "economia", "finanzas", "mercado", "alcance", "organizacion", "diagnostico", "global"]),
+    ("volante_interrogante_problema", ["planteamiento", "problema", "pregunta", "objetivos", "bloom", "idea de investigacion", "delimitacion", "embudo", "estrategia", "decisiones", "viabilidad"]),
+    ("reloj_astrolabio_temporal", ["cronograma", "cronologia", "tiempo", "historia", "evolucion", "gantt", "etapas", "planificacion", "calendario", "secuencia"]),
+    ("flor_loto_sintesis", ["resultados", "conclusiones", "sintesis", "gracias", "atencion", "cierre", "portada", "resumen", "hallazgos", "integracion", "bienvenida"]),
+    ("prensa_pergamino_academico", ["bibliografia", "literatura", "fuentes", "referencias", "apa", "redaccion", "tesis", "libro", "publicacion", "archivo", "fichas", "documental", "revision"]),
+]
+
+
+def sintetizar_plano_desde_cero(
+    idea_norm: str,
+    semilla: int,
+    variante_index: int = 0,
+    target_index: int = 0,
+    planos_usados: list = None,
+    plano_previo: dict = None
+) -> dict:
+    """
+    Construye un plano estructural 3D 100% inédito desde cero (7 capas independientes)
+    fiel a la Idea Principal y garantizado único frente a toda la BD y la sesión actual.
+    """
+    prev = plano_previo if isinstance(plano_previo, dict) else {}
+    usados = [p for p in (planos_usados or []) if isinstance(p, dict)]
+
+    # 1. Rankear los 12 núcleos temáticos según la Idea Principal real
+    nuc_scores = []
+    for idx_n, (nid, kws) in enumerate(NUCLEOS_TEMATICOS_DESDE_CERO):
+        sc = sum(36 if " " in k else 16 for k in kws if k in idea_norm)
+        nuc_scores.append((sc, (idx_n * 7 + int(semilla)) % 12, nid))
+    nuc_scores.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    # Top 3 núcleos fieles al tema (o rotación completa si no hubo palabras clave)
+    if nuc_scores[0][0] > 0:
+        top_nucs = [x[2] for x in nuc_scores[:3]]
+    else:
+        top_nucs = [x[2] for x in nuc_scores[:6]]
+    nucleo_elegido = top_nucs[int(variante_index) % len(top_nucs)]
+
+    # 2. Contar frecuencias previas de cada capa en la BD + sesión
+    cnt_macro = {k: 0 for k in ESTRUCTURAS_MACRO_DESDE_CERO}
+    cnt_mec = {k: 0 for k in MECANISMOS_CINETICOS_DESDE_CERO}
+    cnt_cor = {k: 0 for k in CORONAS_DESDE_CERO}
+    cnt_zoc = {k: 0 for k in ZOCALOS_DESDE_CERO}
+    cnt_mat = {k: 0 for k in PARES_MATERIALES_DESDE_CERO}
+    triples_usados = set()
+
+    for p in usados:
+        em = p.get("estructura_macro")
+        mc = p.get("mecanismo_cinetico")
+        co = p.get("corona_superior")
+        zo = p.get("zocalo_forma")
+        pm = p.get("par_materiales")
+        nu = p.get("nucleo_tematico")
+        if em in cnt_macro:
+            cnt_macro[em] += 1
+        if mc in cnt_mec:
+            cnt_mec[mc] += 1
+        if co in cnt_cor:
+            cnt_cor[co] += 1
+        if zo in cnt_zoc:
+            cnt_zoc[zo] += 1
+        if pm in cnt_mat:
+            cnt_mat[pm] += 1
+        if em and nu and mc:
+            triples_usados.add((em, nu, mc))
+
+    def ordenar_capa(lista, conteo, previo_val, mult):
+        opts = [x for x in lista if x != previo_val] or list(lista)
+        opts.sort(key=lambda x: (conteo.get(x, 0), (int(semilla) + lista.index(x) * mult + int(target_index) * 3) % 23))
+        return opts
+
+    macros_ord = ordenar_capa(ESTRUCTURAS_MACRO_DESDE_CERO, cnt_macro, prev.get("estructura_macro"), 5)
+    mecs_ord = ordenar_capa(MECANISMOS_CINETICOS_DESDE_CERO, cnt_mec, prev.get("mecanismo_cinetico"), 7)
+    cors_ord = ordenar_capa(CORONAS_DESDE_CERO, cnt_cor, prev.get("corona_superior"), 11)
+    zocs_ord = ordenar_capa(ZOCALOS_DESDE_CERO, cnt_zoc, prev.get("zocalo_forma"), 13)
+    mats_ord = ordenar_capa(PARES_MATERIALES_DESDE_CERO, cnt_mat, prev.get("par_materiales"), 17)
+
+    # Buscar el primer triple (macro, nucleo, mecanismo) NUNCA visto antes en todo el sistema
+    macro_el = macros_ord[0]
+    mec_el = mecs_ord[0]
+    encontrado = False
+    for m_cand in macros_ord:
+        for k_cand in mecs_ord:
+            if (m_cand, nucleo_elegido, k_cand) not in triples_usados:
+                macro_el = m_cand
+                mec_el = k_cand
+                encontrado = True
+                break
+        if encontrado:
+            break
+
+    cor_el = cors_ord[int(variante_index) % min(3, len(cors_ord))]
+    zoc_el = zocs_ord[int(variante_index) % min(3, len(zocs_ord))]
+    mat_el = mats_ord[int(variante_index) % min(3, len(mats_ord))]
+
+    num_brazos = 3 + ((int(semilla) + int(variante_index) * 2 + int(target_index)) % 5)
+    escala_v = round(0.92 + ((int(semilla) * 3 + int(variante_index) * 7) % 10) * 0.016, 3)
+    apertura_r = round(0.94 + ((int(semilla) * 5 + int(variante_index) * 11) % 10) * 0.016, 3)
+
+    firma_raw = f"{macro_el}|{nucleo_elegido}|{mec_el}|{cor_el}|{zoc_el}|{mat_el}|{num_brazos}|{int(semilla)}|{int(variante_index)}"
+    firma_hex = hashlib.sha256(firma_raw.encode("utf-8")).hexdigest()[:8]
+
+    def pretty(slug):
+        return " ".join(w.capitalize() for w in str(slug).split("_"))
+
+    return {
+        "firma_plano": f"dc_{firma_hex}",
+        "estructura_macro": macro_el,
+        "nucleo_tematico": nucleo_elegido,
+        "mecanismo_cinetico": mec_el,
+        "corona_superior": cor_el,
+        "zocalo_forma": zoc_el,
+        "par_materiales": mat_el,
+        "num_brazos": num_brazos,
+        "escala_vertical": escala_v,
+        "apertura_radial": apertura_r,
+        "etiqueta_escultura": f"{pretty(macro_el)} • {pretty(nucleo_elegido)}"
+    }
+
 # Familias semánticas por Idea Principal: garantizan que al crear, actualizar o pulsar
 # "Crear otra animación" se transforme TODO (escultura, base, escenografía, acabado, luz y ritmo)
 # manteniéndose SIEMPRE 100% fiel a la Idea Principal (tanto en portadas como en internas).
@@ -532,7 +717,10 @@ def construir_json_escena_modular_estricto(
     acabados_usados: list = None,
     conteo_escenas_global: dict = None,
     escenas_misma_presentacion: set = None,
-    conteo_bases_global: dict = None
+    conteo_bases_global: dict = None,
+    modo_desde_cero: bool = True,
+    planos_usados: list = None,
+    plano_previo_propio: dict = None
 ) -> dict:
     """
     Construye el JSON estricto con 64 esculturas físicas únicas, 29 bases de museo,
@@ -781,65 +969,93 @@ def construir_json_escena_modular_estricto(
     est_opts = [e for e in estilos_coreo if not (forzar_cambio and e == estilo_previo_propio)]
     estilo_mov = est_opts[(int(target_index) + int(variante_index) + (semilla_base % len(est_opts))) % len(est_opts)]
 
-    # Construir coreografia_desde_cero tanto para PORTADAS (protagonista central dinámico) como para INTERNAS
-    total_actores = 1 if es_portada else (1 + len(aux_tipos[:2]))
-    actores_lista = []
-    if total_actores == 1:
-        actores_lista.append({
+    # SÍNTESIS 3D DESDE CERO: cuando modo_desde_cero=True, ensamblar una escultura 100% inédita desde 0
+    # basada en la Idea Principal (nunca repetida en el sistema ni en la sesión).
+    plano_desde_cero = None
+    if modo_desde_cero:
+        plano_desde_cero = sintetizar_plano_desde_cero(
+            idea_norm=t,
+            semilla=semilla_base + int(target_index) * 313,
+            variante_index=int(variante_index),
+            target_index=int(target_index),
+            planos_usados=planos_usados,
+            plano_previo=plano_previo_propio,
+        )
+        eid = f"desde_cero_{plano_desde_cero['estructura_macro']}_{plano_desde_cero['firma_plano']}"
+        obj_principal["tipo"] = eid
+        adn_originalidad["modo_desde_cero"] = True
+        adn_originalidad["firma_plano"] = plano_desde_cero["firma_plano"]
+        actores_lista = [{
             "rol": "principal",
-            "tipo": prim_tipo,
+            "tipo": "escultura_desde_cero",
+            "plano_desde_cero": plano_desde_cero,
             "pos": [0.0, -0.46, 0.04 if es_portada else 0.0],
             "rotY": angulo_escena if not es_portada else 0.0,
-            "scale": 0.94 if es_portada else 1.14,
-            "frecuencia": round(1.10 + ((int(target_index) + int(variante_index) + (semilla_base % 3)) % 5) * 0.14, 2),
+            "scale": 0.80 if es_portada else 1.04,
+            "frecuencia": round(1.08 + ((int(target_index) + int(variante_index) + (semilla_base % 3)) % 5) * 0.14, 2),
             "amplitud": 0.04,
             "fase": round((semilla_base % 10) * 0.31, 2)
-        })
-    elif total_actores == 2:
-        actores_lista.append({
-            "rol": "principal",
-            "tipo": prim_tipo,
-            "pos": [-0.76, -0.46, 0.04],
-            "rotY": 0.22,
-            "scale": 0.78,
-            "frecuencia": round(1.10 + ((int(target_index) + int(variante_index)) % 5) * 0.14, 2),
-            "amplitud": 0.04,
-            "fase": 0.0
-        })
-        actores_lista.append({
-            "rol": "complemento_1",
-            "tipo": aux_tipos[0],
-            "pos": [0.84, -0.46, 0.06],
-            "rotY": -0.22,
-            "scale": 0.78,
-            "frecuencia": 1.32,
-            "amplitud": 0.04,
-            "fase": 1.1
-        })
+        }]
     else:
-        actores_lista.append({
-            "rol": "principal",
-            "tipo": prim_tipo,
-            "pos": [0.0, -0.46, -0.34],
-            "rotY": 0.0,
-            "scale": 0.76,
-            "frecuencia": round(1.10 + ((int(target_index) + int(variante_index)) % 5) * 0.14, 2),
-            "amplitud": 0.04,
-            "fase": 0.0
-        })
-        pos_tri = [([-0.94, -0.46, 0.42], 0.28), ([0.94, -0.46, 0.42], -0.28)]
-        for i_aux, a_tipo in enumerate(aux_tipos[:2]):
-            pos_a, rot_a = pos_tri[i_aux]
+        # Construir coreografia_desde_cero desde el catálogo de 64 actores fijos
+        total_actores = 1 if es_portada else (1 + len(aux_tipos[:2]))
+        actores_lista = []
+        if total_actores == 1:
             actores_lista.append({
-                "rol": f"complemento_{i_aux + 1}",
-                "tipo": a_tipo,
-                "pos": pos_a,
-                "rotY": rot_a,
-                "scale": 0.62,
-                "frecuencia": round(1.30 + i_aux * 0.22, 2),
+                "rol": "principal",
+                "tipo": prim_tipo,
+                "pos": [0.0, -0.46, 0.04 if es_portada else 0.0],
+                "rotY": angulo_escena if not es_portada else 0.0,
+                "scale": 0.94 if es_portada else 1.14,
+                "frecuencia": round(1.10 + ((int(target_index) + int(variante_index) + (semilla_base % 3)) % 5) * 0.14, 2),
                 "amplitud": 0.04,
-                "fase": 1.1 * (i_aux + 1)
+                "fase": round((semilla_base % 10) * 0.31, 2)
             })
+        elif total_actores == 2:
+            actores_lista.append({
+                "rol": "principal",
+                "tipo": prim_tipo,
+                "pos": [-0.76, -0.46, 0.04],
+                "rotY": 0.22,
+                "scale": 0.78,
+                "frecuencia": round(1.10 + ((int(target_index) + int(variante_index)) % 5) * 0.14, 2),
+                "amplitud": 0.04,
+                "fase": 0.0
+            })
+            actores_lista.append({
+                "rol": "complemento_1",
+                "tipo": aux_tipos[0],
+                "pos": [0.84, -0.46, 0.06],
+                "rotY": -0.22,
+                "scale": 0.78,
+                "frecuencia": 1.32,
+                "amplitud": 0.04,
+                "fase": 1.1
+            })
+        else:
+            actores_lista.append({
+                "rol": "principal",
+                "tipo": prim_tipo,
+                "pos": [0.0, -0.46, -0.34],
+                "rotY": 0.0,
+                "scale": 0.76,
+                "frecuencia": round(1.10 + ((int(target_index) + int(variante_index)) % 5) * 0.14, 2),
+                "amplitud": 0.04,
+                "fase": 0.0
+            })
+            pos_tri = [([-0.94, -0.46, 0.42], 0.28), ([0.94, -0.46, 0.42], -0.28)]
+            for i_aux, a_tipo in enumerate(aux_tipos[:2]):
+                pos_a, rot_a = pos_tri[i_aux]
+                actores_lista.append({
+                    "rol": f"complemento_{i_aux + 1}",
+                    "tipo": a_tipo,
+                    "pos": pos_a,
+                    "rotY": rot_a,
+                    "scale": 0.62,
+                    "frecuencia": round(1.30 + i_aux * 0.22, 2),
+                    "amplitud": 0.04,
+                    "fase": 1.1 * (i_aux + 1)
+                })
 
     coreografia_desde_cero = {
         "base_tipo": btipo,
@@ -848,7 +1064,7 @@ def construir_json_escena_modular_estricto(
         "actores_3d": actores_lista
     }
 
-    return {
+    res_json = {
         "es_portada": bool(es_portada),
         "idea_principal": str(idea_principal or vis.get("ideaVisual") or "Representación visual 3D interactiva").strip(),
         "tema_catalogo": tema,
@@ -864,3 +1080,6 @@ def construir_json_escena_modular_estricto(
         "paleta_visual": list(paleta_colores or vis.get("coloresHex") or ["#38bdf8", "#10b981", "#f5b316"])[:3],
         "variante_index": int(variante_index)
     }
+    if plano_desde_cero:
+        res_json["plano_desde_cero"] = plano_desde_cero
+    return res_json

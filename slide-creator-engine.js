@@ -2872,14 +2872,20 @@
 
             registrarAnimacionEnHistorial(context, combinacion);
 
-            const elemNombre = (pythonCoreoOpcional && pythonCoreoOpcional.escenaModularJson && pythonCoreoOpcional.escenaModularJson.escena_unica_id)
-                ? pythonCoreoOpcional.escenaModularJson.escena_unica_id.replace(/_pbr$/i, '').replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase())
-                : (combinacion.elementoVisual ? combinacion.elementoVisual.nombre : 'Modelo Principal 3D');
             const emMod = (pythonCoreoOpcional && pythonCoreoOpcional.escenaModularJson) || null;
+            const planoMod = (emMod && emMod.plano_desde_cero) || null;
+            const elemNombre = (planoMod && planoMod.etiqueta_escultura)
+                ? `Escultura Inédita Desde 0: ${planoMod.etiqueta_escultura}`
+                : ((emMod && emMod.escena_unica_id)
+                    ? emMod.escena_unica_id.replace(/_pbr$/i, '').replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase())
+                    : (combinacion.elementoVisual ? combinacion.elementoVisual.nombre : 'Modelo Principal 3D'));
             const adnMod = (emMod && emMod.adn_originalidad) || null;
-            const etiquetaModoTexto = esPortada ? 'Portada Dinámica sin Libro Fijo' : 'Diapositiva Interna • Cero Texto y Cero Relleno';
+            const etiquetaModoTexto = esPortada ? 'Portada Construida Desde 0 (Sin Libro Fijo)' : 'Escultura 3D Construida Desde 0 • Cero Texto';
+            const extraPlano = planoMod
+                ? ` • Mecanismo: ${String(planoMod.mecanismo_cinetico || '').replace(/_/g, ' ')} • Corona: ${String(planoMod.corona_superior || '').replace(/_/g, ' ')}`
+                : '';
             const extraAdn = adnMod
-                ? ` • Escenografía: ${String(adnMod.escenografia_cinetica || '').replace(/_/g, ' ')} • Acabado: ${String(adnMod.acabado_material || '').replace(/_/g, ' ')} • Ritmo: ${String(adnMod.ritmo_cinematico || '').replace(/_/g, ' ')}`
+                ? `${extraPlano} • Escenografía: ${String(adnMod.escenografia_cinetica || '').replace(/_/g, ' ')} • Acabado: ${String(adnMod.acabado_material || '').replace(/_/g, ' ')} • Ritmo: ${String(adnMod.ritmo_cinematico || '').replace(/_/g, ' ')}`
                 : ` • Paleta: ${combinacion.paleta.nombre}`;
             const nombreCompuesto = `${elemNombre} — [${combinacion.etiquetaCoreografia}]`;
             const descripcionCompuesta = `${etiquetaModoTexto} • Basada únicamente en la Idea Principal: "${ideaPrincipalActiva.slice(0, 110)}"${extraAdn}.`;
@@ -2912,12 +2918,13 @@
             const ideaPrincipalActiva = extraerIdeaPrincipalActivaJS(context, descripcionConfirmada);
             const esAct = Boolean(context && (context.esActualizacion || context.id));
 
-            // Memoria de sesión para que cada clic en "Crear otra animación" o "Actualizar" mute TODO sin repetir esculturas previas
+            // Memoria de sesión para que cada clic en "Crear otra animación" o "Actualizar" construya un plano 3D inédito desde 0
             const claveSesion = `${(context && context.id) || 'nueva'}::${ideaPrincipalActiva.slice(0, 64)}::${esPortada ? 'P' : 'I'}`;
             if (!SlideAnimationGenerator._previewSession || SlideAnimationGenerator._previewSession.key !== claveSesion || (offset === 0 && !esAct)) {
                 SlideAnimationGenerator._previewSession = {
                     key: claveSesion,
                     escenasEvitadas: [],
+                    planosEvitados: [],
                     ultimoPreview: null
                 };
             }
@@ -2938,7 +2945,8 @@
                     esActualizacion: esAct,
                     semillaCreativa: Number((context && context.semillaCreativa) || Date.now()),
                     varianteIndex: offset,
-                    escenasEvitadasSesion: ses.escenasEvitadas.slice(-7),
+                    escenasEvitadasSesion: ses.escenasEvitadas.slice(-10),
+                    planosEvitadosSesion: ses.planosEvitados.slice(-16),
                     ultimoPreview: ses.ultimoPreview
                 });
                 if (data && data.ok && data.coreografia) {
@@ -2948,12 +2956,16 @@
                         if (!ses.escenasEvitadas.includes(em.escena_unica_id)) {
                             ses.escenasEvitadas.push(em.escena_unica_id);
                         }
+                        if (em.plano_desde_cero && typeof em.plano_desde_cero === 'object') {
+                            ses.planosEvitados.push(em.plano_desde_cero);
+                        }
                         ses.ultimoPreview = {
                             escena_unica_id: em.escena_unica_id,
                             base_tipo: em.base_tipo || '',
                             iluminacion: em.iluminacion || '',
                             estilo_movimiento: (em.coreografia_desde_cero && em.coreografia_desde_cero.estilo_movimiento) || '',
-                            adn_originalidad: em.adn_originalidad || null
+                            adn_originalidad: em.adn_originalidad || null,
+                            plano_desde_cero: em.plano_desde_cero || null
                         };
                     }
                 }

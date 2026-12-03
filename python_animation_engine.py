@@ -3883,12 +3883,13 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
             "conceptosClaveExtraidos": [analisis_visual.get("temaVisual", "generico"), analisis_visual.get("iluminacion", "neutra"), "Visual", "PBR"]
         }
 
-    # Cargar conteos globales y de la misma presentación para evitar repeticiones desde el análisis inicial
+    # Cargar conteos globales, planos desde cero usados y escenas de la misma presentación
     cnt_esc_an = {}
     cnt_bas_an = {}
     misma_pres_an = set()
     escenos_an = []
     acabs_an = []
+    planos_usados_an = []
     pres_norm_an = vsa._norm(nombre_pres)
     if os.path.exists(DIAPOSITIVAS_JSON_PATH):
         try:
@@ -3909,6 +3910,9 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
                         escenos_an.append(adn_it["escenografia_cinetica"])
                     if adn_it.get("acabado_material"):
                         acabs_an.append(adn_it["acabado_material"])
+                    pl_it = em_it.get("plano_desde_cero")
+                    if isinstance(pl_it, dict):
+                        planos_usados_an.append(pl_it)
         except Exception:
             pass
 
@@ -3925,7 +3929,9 @@ def analizar_imagen_diapositiva_en_python(payload: dict) -> dict:
         acabados_usados=acabs_an,
         conteo_escenas_global=cnt_esc_an,
         escenas_misma_presentacion=misma_pres_an,
-        conteo_bases_global=cnt_bas_an
+        conteo_bases_global=cnt_bas_an,
+        modo_desde_cero=True,
+        planos_usados=planos_usados_an
     )
 
     payload_enriquecido = dict(payload)
@@ -4040,7 +4046,7 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     combinacion["modulosIdeaPrincipal"] = modulos_idea
     java_precision = invocar_motor_precision_java(semantica, combinacion, target_index)
 
-    # Cargar escenas, bases, conteos globales, escenas de la misma presentación y ADN ya usados
+    # Cargar escenas, bases, conteos globales, planos desde cero, escenas de la misma presentación y ADN ya usados
     escenas_usadas = set(payload.get("escenasUsadas") or [])
     bases_usadas = set(payload.get("basesUsadas") or [])
     conteo_escenas_global = {}
@@ -4048,7 +4054,9 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
     escenas_misma_presentacion = set()
     escenografias_usadas = []
     acabados_usados = []
+    planos_usados = [p for p in (payload.get("planosEvitadosSesion") or []) if isinstance(p, dict)]
     adn_previo_propio = None
+    plano_previo_propio = None
     escena_previa_propia = ""
     base_previa_propia = ""
     ilum_previa_propia = ""
@@ -4065,8 +4073,10 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
                 for it in db_prev.get("diapositivas", []):
                     em_prev = (it.get("pythonCoreografia") or {}).get("escenaModularJson") or {}
                     adn_it = em_prev.get("adn_originalidad") or {}
+                    pl_it = em_prev.get("plano_desde_cero")
                     if id_actual_req and str(it.get("id") or "") == id_actual_req:
                         adn_previo_propio = adn_it or None
+                        plano_previo_propio = pl_it if isinstance(pl_it, dict) else None
                         escena_previa_propia = str(em_prev.get("escena_unica_id") or "")
                         base_previa_propia = str(em_prev.get("base_tipo") or "")
                         ilum_previa_propia = str(em_prev.get("iluminacion") or "")
@@ -4086,6 +4096,8 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
                         escenografias_usadas.append(adn_it["escenografia_cinetica"])
                     if adn_it.get("acabado_material"):
                         acabados_usados.append(adn_it["acabado_material"])
+                    if isinstance(pl_it, dict):
+                        planos_usados.append(pl_it)
         except Exception:
             pass
 
@@ -4102,6 +4114,8 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
             estilo_previo_propio = str(ultimo_prev["estilo_movimiento"])
         if isinstance(ultimo_prev.get("adn_originalidad"), dict):
             adn_previo_propio = ultimo_prev["adn_originalidad"]
+        if isinstance(ultimo_prev.get("plano_desde_cero"), dict):
+            plano_previo_propio = ultimo_prev["plano_desde_cero"]
 
     escena_modular_json = vsa.construir_json_escena_modular_estricto(
         es_portada=es_portada,
@@ -4124,7 +4138,10 @@ def procesar_diapositiva_en_python(payload: dict) -> dict:
         acabados_usados=acabados_usados,
         conteo_escenas_global=conteo_escenas_global,
         escenas_misma_presentacion=escenas_misma_presentacion,
-        conteo_bases_global=conteo_bases_global
+        conteo_bases_global=conteo_bases_global,
+        modo_desde_cero=True,
+        planos_usados=planos_usados,
+        plano_previo_propio=plano_previo_propio
     )
 
     if es_portada:

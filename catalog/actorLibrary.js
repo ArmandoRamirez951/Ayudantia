@@ -84,6 +84,10 @@
         const M = makePalette(THREE, tex, palColors, craft);
         const tipo = actorSpec.tipo || 'prisma_sintesis';
 
+        // Delegar primero al sintetizador 3D procedural DESDE CERO si el actor es inédito ('escultura_desde_cero')
+        if (global.ModularProceduralFromScratch && typeof global.ModularProceduralFromScratch.hasProceduralActor === 'function' && global.ModularProceduralFromScratch.hasProceduralActor(tipo)) {
+            return global.ModularProceduralFromScratch.createProceduralFromScratchActor(THREE, tex, actorSpec, M, craft);
+        }
         // Delegar a los 10 actores de actorExtensions.js, las 12 esculturas de bespokeIdeaSynthesizer.js y las 24 obras maestras de actorMasterpieces.js (64 actores físicos únicos)
         if (global.ModularActorExtensions && typeof global.ModularActorExtensions.hasActor === 'function' && global.ModularActorExtensions.hasActor(tipo)) {
             return global.ModularActorExtensions.createExtendedActor(THREE, tex, actorSpec, M, craft, palColors);
