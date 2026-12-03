@@ -20705,6 +20705,322 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:45 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796269584743",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 22",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_70248\" data-anim-signature=\"arq_3_aula|procesos_secuencias|cascada_lateral_stagger|columnas_opuestas_duales|easeInOutCubic|pal_cian_esmeralda|hero_doble_helice_adn|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"naturaleza__desde_cero_pabellon_voladizo_dc_d43edaaa\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_1142\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_pabellon_voladizo_dc_d43edaaa\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJTw61udGVzaXM6IEVzdHJ1Y3R1cmEgZGVsIiwgInRlbWFfY2F0YWxvZ28iOiAibmF0dXJhbGV6YSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wYWJlbGxvbl92b2xhZGl6b19kY19kNDNlZGFhYSIsICJiYXNlX3RpcG8iOiAiYmFzZV9jcnV6X2VzY2FuZXIiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcGFiZWxsb25fdm9sYWRpem9fZGNfZDQzZWRhYWEiLCAiYW5pbWFjaW9uIjogIm9uZGFzX2RpYWxvZ28iLCAidmVsb2NpZGFkIjogMC44NH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfY3J1el9lc2NhbmVyIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZDQzZWRhYWEiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwYWJlbGxvbl92b2xhZGl6byIsICJudWNsZW9fdGVtYXRpY28iOiAiZmxvcl9sb3RvX3NpbnRlc2lzIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhcmNvc19wdWVudGVfcHVsc28iLCAiY29yb25hX3N1cGVyaW9yIjogInZlbGV0YV9icnVqdWxhX25hdXRpY2EiLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMTYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBGbG9yIExvdG8gU2ludGVzaXMifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjIyLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC42Mn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNDAyOTAzIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJtdXNlb192aXRyaW5hX2FiaWVydGEiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJtYXJmaWxfbGF0b25faW1wZXJpYWwiLCAicml0bW9fY2luZW1hdGljbyI6ICJvbGVhamVfb3JnYW5pY28iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDYwNjYzMiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19kNDNlZGFhYSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2Q0M2VkYWFhIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGFiZWxsb25fdm9sYWRpem8iLCAibnVjbGVvX3RlbWF0aWNvIjogImZsb3JfbG90b19zaW50ZXNpcyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYXJjb3NfcHVlbnRlX3B1bHNvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJ2ZWxldGFfYnJ1anVsYV9uYXV0aWNhIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogImNvcHBlcl9zbGF0ZSIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQYWJlbGxvbiBWb2xhZGl6byDigKIgRmxvciBMb3RvIFNpbnRlc2lzIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (16 bloque(s) de información):\r\n     [1] \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"\r\n     [2] \"Pregunta que Responde\"\r\n     [3] \"Contenido Principal\"\r\n     [4] \"M. Referencial\"\r\n     [5] \"¿Dónde y bajo qué reglas?\"\r\n     [6] \"Contexto histórico, leyes, demografía, perfil institucional.\"\r\n     [7] \"¿Cuáles son las teorías y\"\r\n     [8] \"Teorías base, definición de variables y sus dimensiones\"\r\n     [9] \"M. Teórico I Conceptual\"\r\n     [10] \"variables?\"\r\n     [11] \"operacionales.\"\r\n     [12] \"mplrlco (Estado del\"\r\n     [13] \"¿Quién más 10 ha investigado?\"\r\n     [14] \"M. Metodológico\"\r\n     [15] \"proceder?\"\r\n     [16] \"sobre las técnicas.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 22\")\r\n   • Área / Clasificación disciplinar: Seguridad, Normatividad y Auditoría\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Contexto histórico, leyes, demografía, perfil institucional. Organiza su contenido en torno a: Pregunta que Responde, Contenido Principal, M. Referencial, ¿Dónde y bajo qué reglas?. Desarrolla 1 puntos temáticos/definiciones clave (Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Sintesis • Estructura • Capitulo • Tradicional\r\n   1. Explicación central: Contexto histórico, leyes, demografía, perfil institucional.\r\n   2. Explicación central: Teorías base, definición de variables y sus dimensiones\r\n   3. Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\r\n   4. Sección / Eje temático: Pregunta que Responde\r\n   5. Sección / Eje temático: Contenido Principal\r\n   6. Sección / Eje temático: M. Referencial\r\n   7. Sección / Eje temático: ¿Dónde y bajo qué reglas?\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"\r\n   • Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 815 × 456 px (Relación 1.79:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (35%), Gris Plata (28%), Blanco / Gris Muy Claro (19%), Azul Marino Institucional (13%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (16 bloque(s) de información):\r\n     [1] \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"\r\n     [2] \"Pregunta que Responde\"\r\n     [3] \"Contenido Principal\"\r\n     [4] \"M. Referencial\"\r\n     [5] \"¿Dónde y bajo qué reglas?\"\r\n     [6] \"Contexto histórico, leyes, demografía, perfil institucional.\"\r\n     [7] \"¿Cuáles son las teorías y\"\r\n     [8] \"Teorías base, definición de variables y sus dimensiones\"\r\n     [9] \"M. Teórico I Conceptual\"\r\n     [10] \"variables?\"\r\n     [11] \"operacionales.\"\r\n     [12] \"mplrlco (Estado del\"\r\n     [13] \"¿Quién más 10 ha investigado?\"\r\n     [14] \"M. Metodológico\"\r\n     [15] \"proceder?\"\r\n     [16] \"sobre las técnicas.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 22\")\r\n   • Área / Clasificación disciplinar: Seguridad, Normatividad y Auditoría\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Contexto histórico, leyes, demografía, perfil institucional. Organiza su contenido en torno a: Pregunta que Responde, Contenido Principal, M. Referencial, ¿Dónde y bajo qué reglas?. Desarrolla 1 puntos temáticos/definiciones clave (Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Sintesis • Estructura • Capitulo • Tradicional\r\n   1. Explicación central: Contexto histórico, leyes, demografía, perfil institucional.\r\n   2. Explicación central: Teorías base, definición de variables y sus dimensiones\r\n   3. Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\r\n   4. Sección / Eje temático: Pregunta que Responde\r\n   5. Sección / Eje temático: Contenido Principal\r\n   6. Sección / Eje temático: M. Referencial\r\n   7. Sección / Eje temático: ¿Dónde y bajo qué reglas?\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"\r\n   • Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 815 × 456 px (Relación 1.79:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (35%), Gris Plata (28%), Blanco / Gris Muy Claro (19%), Azul Marino Institucional (13%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Síntesis: Estructura del",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_pabellon_voladizo_dc_d43edaaa",
+          "base_tipo": "base_cruz_escaner",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_pabellon_voladizo_dc_d43edaaa",
+            "animacion": "ondas_dialogo",
+            "velocidad": 0.84
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_cruz_escaner",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_d43edaaa",
+                  "estructura_macro": "pabellon_voladizo",
+                  "nucleo_tematico": "flor_loto_sintesis",
+                  "mecanismo_cinetico": "arcos_puente_pulso",
+                  "corona_superior": "veleta_brujula_nautica",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "copper_slate",
+                  "num_brazos": 5,
+                  "escala_vertical": 1.016,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Pabellon Voladizo • Flor Loto Sintesis"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.22,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_402903",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": -0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 606632,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_d43edaaa"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_d43edaaa",
+            "estructura_macro": "pabellon_voladizo",
+            "nucleo_tematico": "flor_loto_sintesis",
+            "mecanismo_cinetico": "arcos_puente_pulso",
+            "corona_superior": "veleta_brujula_nautica",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "copper_slate",
+            "num_brazos": 5,
+            "escala_vertical": 1.016,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Pabellon Voladizo • Flor Loto Sintesis"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.783,
+            0.91,
+            1.046,
+            1.165
+          ],
+          "barCenterY": [
+            -0.129,
+            -0.065,
+            0.003,
+            0.063
+          ],
+          "trendAngleDeg": 14.876,
+          "trendLength": 1.73,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 942,
+          "sweepDurMs": 1617,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.443 5.400 5.724",
+            "rimPos": "-2.314 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Síntesis: Estructura del",
+        "targetIndex": 70,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"",
+        "textoExtraidoOCR": "\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"\nTotal de bloques/líneas de texto leídos en la imagen: 19 línea(s) (16 bloque(s) de información):\n[1] \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"\n[2] \"Pregunta que Responde\"\n[3] \"Contenido Principal\"\n[4] \"M. Referencial\"\n[5] \"¿Dónde y bajo qué reglas?\"\n[6] \"Contexto histórico, leyes, demografía, perfil institucional.\"\n[7] \"¿Cuáles son las teorías y\"\n[8] \"Teorías base, definición de variables y sus dimensiones\"\n[9] \"M. Teórico I Conceptual\"\n[10] \"variables?\"\n[11] \"operacionales.\"\n[12] \"mplrlco (Estado del\"\n[13] \"¿Quién más 10 ha investigado?\"\n[14] \"M. Metodológico\"\n[15] \"proceder?\"\n[16] \"sobre las técnicas.\"\n\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 22\")\nSeguridad, Normatividad y Auditoría\nLa diapositiva aborda de forma central el tema \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Contexto histórico, leyes, demografía, perfil institucional. Organiza su contenido en torno a: Pregunta que Responde, Contenido Principal, M. Referencial, ¿Dónde y bajo qué reglas?. Desarrolla 1 puntos temáticos/definiciones clave (Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco).\nConceptos nucleares identificados en el texto: Sintesis • Estructura • Capitulo • Tradicional\n1. Explicación central: Contexto histórico, leyes, demografía, perfil institucional.\n2. Explicación central: Teorías base, definición de variables y sus dimensiones\n3. Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\n4. Sección / Eje temático: Pregunta que Responde\n5. Sección / Eje temático: Contenido Principal\n6. Sección / Eje temático: M. Referencial\n7. Sección / Eje temático: ¿Dónde y bajo qué reglas?\nBase única de generación: \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"\nModelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [5] \"¿Dónde y bajo qué reglas?\" Organiza su contenido en torno a: [2] \"Pregunta que Responde\", [3] \"Contenido Principal\", [4] \"M. Referencial\", [9] \"M. Teórico I Conceptual\". Desarrolla 18 puntos temáticos/definiciones clave (\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"; Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (16 bloque(s) de información):; [1] \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\").",
+        "informacionQueProporciona": [
+          "Explicación central: [5] \"¿Dónde y bajo qué reglas?\"",
+          "Explicación central: [6] \"Contexto histórico, leyes, demografía, perfil institucional.\"",
+          "Explicación central: [7] \"¿Cuáles son las teorías y\"",
+          "Explicación central: [8] \"Teorías base, definición de variables y sus dimensiones\"",
+          "Explicación central: [13] \"¿Quién más 10 ha investigado?\"",
+          "\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (16 bloque(s) de información):",
+          "[1] \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"",
+          "\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 22\")",
+          "La diapositiva aborda de forma central el tema \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Contexto histórico, leyes, demografía, perfil institucional. Organiza su contenido en torno a: Pregunta que Responde, Contenido Principal, M. Referencial, ¿Dónde y bajo qué reglas?. Desarrolla 1 puntos temáticos/definiciones clave (Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco).",
+          "Conceptos nucleares identificados en el texto: Sintesis • Estructura • Capitulo • Tradicional",
+          "1. Explicación central: Contexto histórico, leyes, demografía, perfil institucional.",
+          "2. Explicación central: Teorías base, definición de variables y sus dimensiones",
+          "3. Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco",
+          "4. Sección / Eje temático: Pregunta que Responde",
+          "5. Sección / Eje temático: Contenido Principal",
+          "6. Sección / Eje temático: M. Referencial",
+          "7. Sección / Eje temático: ¿Dónde y bajo qué reglas?",
+          "Base única de generación: \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"",
+          "Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+          "Sección / Eje temático: [2] \"Pregunta que Responde\"",
+          "Sección / Eje temático: [3] \"Contenido Principal\"",
+          "Sección / Eje temático: [4] \"M. Referencial\"",
+          "Sección / Eje temático: [9] \"M. Teórico I Conceptual\"",
+          "Sección / Eje temático: [10] \"variables?\"",
+          "Sección / Eje temático: [11] \"operacionales.\"",
+          "Sección / Eje temático: [12] \"mplrlco (Estado del\"",
+          "Sección / Eje temático: [14] \"M. Metodológico\"",
+          "Sección / Eje temático: [15] \"proceder?\"",
+          "Sección / Eje temático: [16] \"sobre las técnicas.\"",
+          "Sección / Eje temático: Seguridad, Normatividad y Auditoría"
+        ],
+        "subtemasDetectados": [
+          "\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco: Contexto histórico, leyes, demografía, perfil institucional (Síntesis).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (16 bloque(s) de información):",
+          "[1] \"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"",
+          "\"Síntesis: Estructura del \"Capítulo 2\" En la estructura tradicional de una tesis o reporte (Normas APA / Formato IMRyD), la Unidad III completa conforma el bloque teórico. Así se integra: Sección del Marco\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 22\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [5] \"¿Dónde y bajo qué reglas?\"",
+          "Explicación central: [6] \"Contexto histórico, leyes, demografía, perfil institucional.\"",
+          "Explicación central: [7] \"¿Cuáles son las teorías y\"",
+          "Explicación central: [8] \"Teorías base, definición de variables y sus dimensiones\"",
+          "Explicación central: [13] \"¿Quién más 10 ha investigado?\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Sintesis",
+          "Estructura",
+          "Metodo",
+          "Eje 4"
+        ],
+        "cifrasDetectadas": [
+          "45%",
+          "60%",
+          "76%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          45,
+          60,
+          76,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Síntesis: Estructura del",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_pabellon_voladizo_dc_d43edaaa",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_pabellon_voladizo_dc_d43edaaa)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "sintesis"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Síntesis: Estructura del",
+            "sustantivosClave": [
+              "Sintesis",
+              "Estructura",
+              "Metodo",
+              "Eje 4"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_pabellon_voladizo_dc_d43edaaa)",
+        "elementoVisualId": "naturaleza__desde_cero_pabellon_voladizo_dc_d43edaaa",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_pabellon_voladizo_dc_d43edaaa)",
+        "secundariosIds": [
+          "mod_indice_temario_escalonado",
+          "mod_brujula_ruta_temario",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Índice Modular de Temario y Bases Epistemológicas, Brújula Señalizadora de Temario y Enfoques, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_3_aula|procesos_secuencias|cascada_lateral_stagger|columnas_opuestas_duales|easeInOutCubic|pal_cian_esmeralda|hero_doble_helice_adn|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_1142\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_pabellon_voladizo_dc_d43edaaa\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJTw61udGVzaXM6IEVzdHJ1Y3R1cmEgZGVsIiwgInRlbWFfY2F0YWxvZ28iOiAibmF0dXJhbGV6YSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wYWJlbGxvbl92b2xhZGl6b19kY19kNDNlZGFhYSIsICJiYXNlX3RpcG8iOiAiYmFzZV9jcnV6X2VzY2FuZXIiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcGFiZWxsb25fdm9sYWRpem9fZGNfZDQzZWRhYWEiLCAiYW5pbWFjaW9uIjogIm9uZGFzX2RpYWxvZ28iLCAidmVsb2NpZGFkIjogMC44NH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfY3J1el9lc2NhbmVyIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZDQzZWRhYWEiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwYWJlbGxvbl92b2xhZGl6byIsICJudWNsZW9fdGVtYXRpY28iOiAiZmxvcl9sb3RvX3NpbnRlc2lzIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhcmNvc19wdWVudGVfcHVsc28iLCAiY29yb25hX3N1cGVyaW9yIjogInZlbGV0YV9icnVqdWxhX25hdXRpY2EiLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMTYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBGbG9yIExvdG8gU2ludGVzaXMifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjIyLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC42Mn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNDAyOTAzIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJtdXNlb192aXRyaW5hX2FiaWVydGEiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJtYXJmaWxfbGF0b25faW1wZXJpYWwiLCAicml0bW9fY2luZW1hdGljbyI6ICJvbGVhamVfb3JnYW5pY28iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDYwNjYzMiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19kNDNlZGFhYSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2Q0M2VkYWFhIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGFiZWxsb25fdm9sYWRpem8iLCAibnVjbGVvX3RlbWF0aWNvIjogImZsb3JfbG90b19zaW50ZXNpcyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYXJjb3NfcHVlbnRlX3B1bHNvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJ2ZWxldGFfYnJ1anVsYV9uYXV0aWNhIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogImNvcHBlcl9zbGF0ZSIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQYWJlbGxvbiBWb2xhZGl6byDigKIgRmxvciBMb3RvIFNpbnRlc2lzIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_22.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_22.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:46 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:46 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

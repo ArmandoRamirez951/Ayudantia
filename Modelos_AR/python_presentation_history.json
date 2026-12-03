@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Test__Prueba",
-    "nombrePresentacion": "Test",
-    "nombreDiapositiva": "Prueba",
-    "targetIndex": 0,
-    "arquetipoId": "arq_6_comparativo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_libro_academico_abierto",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|linear|pal_oro_azul_uabc|hero_libro_academico_abierto|solo_idea_principal",
-    "timestamp": 1796174840
-  },
-  {
     "idDiapositiva": "1796063362593",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 3",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_7_multicapa_z|conceptos_definiciones|ascenso_vertical_progresivo|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_lupa_evidencia_empirica|solo_idea_principal",
     "timestamp": 1796269519
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 22",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 22",
+    "targetIndex": 70,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_doble_helice_adn",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|procesos_secuencias|cascada_lateral_stagger|columnas_opuestas_duales|easeInOutCubic|pal_cian_esmeralda|hero_doble_helice_adn|solo_idea_principal",
+    "timestamp": 1796269578
   }
 ]
