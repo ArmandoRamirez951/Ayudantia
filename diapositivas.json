@@ -25351,6 +25351,310 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:48 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277177106",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 12",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_58579\" data-anim-signature=\"arq_7_multicapa_z|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutSine|pal_cian_esmeralda|hero_matriz_descomposicion_cognitiva|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_torre_helice_doble_dc_f893f683\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_4924\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_torre_helice_doble_dc_f893f683\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjYgVW5pdmVyc28geSBNdWVzdHJhOiBFcyBlbCBjb25qdW50byBkZSB0b2RvcyBsb3MgY2Fzb3MgcXVlIGNvbmN1ZXJkYW4gY29uIGRldGVybWluYWRhcyBlc3BlY2lmaWNhY2lvbmVzIG1ldG9kb2zDs2dpY2FzLiBFcyBsYSB0b3RhbGlkYWQgZGVsIGZlbsOzbWVubyBhIGVzdHVkaWFyIChFaiwgRWopLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb190b3JyZV9oZWxpY2VfZG9ibGVfZGNfZjg5M2Y2ODMiLCAiYmFzZV90aXBvIjogImJhc2VfdGFyaW1hX2dyYWZpY2FfZ3JhZHVhZGEiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb190b3JyZV9oZWxpY2VfZG9ibGVfZGNfZjg5M2Y2ODMiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9ncmFmaWNhX2dyYWR1YWRhIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZjg5M2Y2ODMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJ0b3JyZV9oZWxpY2VfZG9ibGUiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDQ4LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4zMX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMDcyMjQwIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwYWJlbGxvbl9jb2x1bW5hc19jbGFzaWNhcyIsICJhY2FiYWRvX21hdGVyaWFsIjogImVzbWVyYWxkYV9vcm9fbWF0ZSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTEsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMjc1OTYxLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2Y4OTNmNjgzIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZjg5M2Y2ODMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJ0b3JyZV9oZWxpY2VfZG9ibGUiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDQ4LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (7 bloque(s) de información):\r\n     [1] \"4.6 Universo y Muestra\"\r\n     [2] \"Población (Universo)\"\r\n     [3] \"Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\"\r\n     [4] \"Ej: Todos los empleados del sector maquilador en Tijuana.\"\r\n     [5] \"La Muestra\"\r\n     [6] \"Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.\"\r\n     [7] \"Ej: 350 empleados operativos seleccionados de 5 plantas.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.6 Universo y Muestra\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 12\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.6 Universo y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar. Organiza su contenido en torno a: Población (Universo), La Muestra. Desarrolla 3 puntos temáticos/definiciones clave (4.6 Universo y Muestra; Ej: Todos los empleados del sector maquilador en Tijuana.; Ej: 350 empleados operativos seleccionados de 5 plantas.).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Universo • Muestra • Conjunto • Todos\r\n   1. Explicación central: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\r\n   2. Explicación central: Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.\r\n   3. 4.6 Universo y Muestra\r\n   4. Ej: Todos los empleados del sector maquilador en Tijuana.\r\n   5. Ej: 350 empleados operativos seleccionados de 5 plantas.\r\n   6. Sección / Eje temático: Población (Universo)\r\n   7. Sección / Eje temático: La Muestra\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"\r\n   • Modelo 3D principal seleccionado: Matriz Cognitiva 3D de Descomposición Analítica en Partes (hero_matriz_descomposicion_cognitiva)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (80%), Azul Marino Institucional (12%), Azul Celeste / Cian (3%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (7 bloque(s) de información):\r\n     [1] \"4.6 Universo y Muestra\"\r\n     [2] \"Población (Universo)\"\r\n     [3] \"Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\"\r\n     [4] \"Ej: Todos los empleados del sector maquilador en Tijuana.\"\r\n     [5] \"La Muestra\"\r\n     [6] \"Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.\"\r\n     [7] \"Ej: 350 empleados operativos seleccionados de 5 plantas.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.6 Universo y Muestra\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 12\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.6 Universo y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar. Organiza su contenido en torno a: Población (Universo), La Muestra. Desarrolla 3 puntos temáticos/definiciones clave (4.6 Universo y Muestra; Ej: Todos los empleados del sector maquilador en Tijuana.; Ej: 350 empleados operativos seleccionados de 5 plantas.).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Universo • Muestra • Conjunto • Todos\r\n   1. Explicación central: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\r\n   2. Explicación central: Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.\r\n   3. 4.6 Universo y Muestra\r\n   4. Ej: Todos los empleados del sector maquilador en Tijuana.\r\n   5. Ej: 350 empleados operativos seleccionados de 5 plantas.\r\n   6. Sección / Eje temático: Población (Universo)\r\n   7. Sección / Eje temático: La Muestra\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"\r\n   • Modelo 3D principal seleccionado: Matriz Cognitiva 3D de Descomposición Analítica en Partes (hero_matriz_descomposicion_cognitiva)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (80%), Azul Marino Institucional (12%), Azul Celeste / Cian (3%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_torre_helice_doble_dc_f893f683",
+          "base_tipo": "base_tarima_grafica_graduada",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_torre_helice_doble_dc_f893f683",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tarima_grafica_graduada",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_f893f683",
+                  "estructura_macro": "torre_helice_doble",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "pistones_radiales",
+                  "corona_superior": "cristal_bicono_levitante",
+                  "zocalo_forma": "hexagono_biselado",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 4,
+                  "escala_vertical": 1.048,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Torre Helice Doble • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.11,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_072240",
+            "escenografia_cinetica": "pabellon_columnas_clasicas",
+            "acabado_material": "esmeralda_oro_mate",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": 0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 275961,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_f893f683"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_f893f683",
+            "estructura_macro": "torre_helice_doble",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "pistones_radiales",
+            "corona_superior": "cristal_bicono_levitante",
+            "zocalo_forma": "hexagono_biselado",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 4,
+            "escala_vertical": 1.048,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Torre Helice Doble • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.902,
+            1.055,
+            1.199
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.069,
+            0.007,
+            0.079
+          ],
+          "trendAngleDeg": 22.45,
+          "trendLength": 1.798,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 944,
+          "sweepDurMs": 1780,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.340 5.400 5.825",
+            "rimPos": "-2.216 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).",
+        "targetIndex": 85,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"",
+        "textoExtraidoOCR": "\"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"\nTotal de bloques/líneas de texto leídos en la imagen: 13 línea(s) (7 bloque(s) de información):\n[1] \"4.6 Universo y Muestra\"\n[2] \"Población (Universo)\"\n[3] \"Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\"\n[4] \"Ej: Todos los empleados del sector maquilador en Tijuana.\"\n[5] \"La Muestra\"\n[6] \"Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.\"\n[7] \"Ej: 350 empleados operativos seleccionados de 5 plantas.\"\n\"4.6 Universo y Muestra\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 12\")\nCiencia, Experimentación y Método Científico\nLa diapositiva aborda de forma central el tema \"4.6 Universo y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar. Organiza su contenido en torno a: Población (Universo), La Muestra. Desarrolla 3 puntos temáticos/definiciones clave (4.6 Universo y Muestra; Ej: Todos los empleados del sector maquilador en Tijuana.; Ej: 350 empleados operativos seleccionados de 5 plantas.).\nConceptos nucleares identificados en el texto: Universo • Muestra • Conjunto • Todos\n1. Explicación central: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\n2. Explicación central: Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.\n3. 4.6 Universo y Muestra\n4. Ej: Todos los empleados del sector maquilador en Tijuana.\n5. Ej: 350 empleados operativos seleccionados de 5 plantas.\n6. Sección / Eje temático: Población (Universo)\n7. Sección / Eje temático: La Muestra\nBase única de generación: \"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"\nModelo 3D principal seleccionado: Matriz Cognitiva 3D de Descomposición Analítica en Partes (hero_matriz_descomposicion_cognitiva)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [3] \"Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\" Organiza su contenido en torno a: [1] \"4.6 Universo y Muestra\", [2] \"Población (Universo)\", [5] \"La Muestra\", \"4.6 Universo y Muestra\". Desarrolla 17 puntos temáticos/definiciones clave (\"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"; Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (7 bloque(s) de información):; [4] \"Ej: Todos los empleados del sector maquilador en Tijuana.\").",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\"",
+          "Explicación central: [6] \"Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.\"",
+          "\"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (7 bloque(s) de información):",
+          "[4] \"Ej: Todos los empleados del sector maquilador en Tijuana.\"",
+          "[7] \"Ej: 350 empleados operativos seleccionados de 5 plantas.\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 12\")",
+          "La diapositiva aborda de forma central el tema \"4.6 Universo y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar. Organiza su contenido en torno a: Población (Universo), La Muestra. Desarrolla 3 puntos temáticos/definiciones clave (4.6 Universo y Muestra; Ej: Todos los empleados del sector maquilador en Tijuana.; Ej: 350 empleados operativos seleccionados de 5 plantas.).",
+          "Conceptos nucleares identificados en el texto: Universo • Muestra • Conjunto • Todos",
+          "1. Explicación central: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.",
+          "2. Explicación central: Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.",
+          "4. Ej: Todos los empleados del sector maquilador en Tijuana.",
+          "5. Ej: 350 empleados operativos seleccionados de 5 plantas.",
+          "6. Sección / Eje temático: Población (Universo)",
+          "7. Sección / Eje temático: La Muestra",
+          "Base única de generación: \"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"",
+          "Modelo 3D principal seleccionado: Matriz Cognitiva 3D de Descomposición Analítica en Partes (hero_matriz_descomposicion_cognitiva)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"4.6 Universo y Muestra\"",
+          "Sección / Eje temático: [2] \"Población (Universo)\"",
+          "Sección / Eje temático: [5] \"La Muestra\"",
+          "Sección / Eje temático: Ciencia, Experimentación y Método Científico",
+          "Sección / Eje temático: 3. 4.6 Universo y Muestra"
+        ],
+        "subtemasDetectados": [
+          "\"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (7 bloque(s) de información):",
+          "[4] \"Ej: Todos los empleados del sector maquilador en Tijuana.\"",
+          "[7] \"Ej: 350 empleados operativos seleccionados de 5 plantas.\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 12\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar.\"",
+          "Explicación central: [6] \"Es un subgrupo representativo de la población del cual se recolectan los datos y que debe reflejar las características del universo.\"",
+          "\"4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (7 bloque(s) de información):",
+          "[4] \"Ej: Todos los empleados del sector maquilador en Tijuana.\""
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+        "conceptosClave": [
+          "Universo",
+          "Muestra",
+          "Conjunto",
+          "Todos"
+        ],
+        "cifrasDetectadas": [
+          "4.6",
+          "59%",
+          "77%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          24,
+          59,
+          77,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_torre_helice_doble_dc_f893f683",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_torre_helice_doble_dc_f893f683)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor Óptico de Observación y Exploración",
+              "palabrasClave": [
+                "fenomeno"
+              ]
+            },
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
+              "palabrasClave": [
+                "logica"
+              ]
+            },
+            {
+              "id": "mod_matraz_pipeta_tecnica",
+              "nombre": "Matraz y Pipeta de Laboratorio Experimental",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.6 Universo y Muestra: Es el conjunto de todos los casos que concuerdan con determinadas especificaciones metodológicas. Es la totalidad del fenómeno a estudiar (Ej, Ej).",
+            "sustantivosClave": [
+              "Universo",
+              "Muestra",
+              "Conjunto",
+              "Todos"
+            ],
+            "accionesDetectadas": [
+              "estudiar"
+            ],
+            "herramientasDetectadas": [
+              "ciencia_investigacion"
+            ],
+            "metaforaVisual": "Microscopio de Investigación Científica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_torre_helice_doble_dc_f893f683)",
+        "elementoVisualId": "estudio_clasico__desde_cero_torre_helice_doble_dc_f893f683",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_torre_helice_doble_dc_f893f683)",
+        "secundariosIds": [
+          "mod_telescopio_observacion",
+          "mod_flujo_deductivo_inductivo",
+          "mod_matraz_pipeta_tecnica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Visor Óptico de Observación y Exploración, Cascada Lógica Deductiva (General a Particular), Matraz y Pipeta de Laboratorio Experimental)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_7_multicapa_z|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutSine|pal_cian_esmeralda|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_4924\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_torre_helice_doble_dc_f893f683\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjYgVW5pdmVyc28geSBNdWVzdHJhOiBFcyBlbCBjb25qdW50byBkZSB0b2RvcyBsb3MgY2Fzb3MgcXVlIGNvbmN1ZXJkYW4gY29uIGRldGVybWluYWRhcyBlc3BlY2lmaWNhY2lvbmVzIG1ldG9kb2zDs2dpY2FzLiBFcyBsYSB0b3RhbGlkYWQgZGVsIGZlbsOzbWVubyBhIGVzdHVkaWFyIChFaiwgRWopLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb190b3JyZV9oZWxpY2VfZG9ibGVfZGNfZjg5M2Y2ODMiLCAiYmFzZV90aXBvIjogImJhc2VfdGFyaW1hX2dyYWZpY2FfZ3JhZHVhZGEiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb190b3JyZV9oZWxpY2VfZG9ibGVfZGNfZjg5M2Y2ODMiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9ncmFmaWNhX2dyYWR1YWRhIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZjg5M2Y2ODMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJ0b3JyZV9oZWxpY2VfZG9ibGUiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDQ4LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4zMX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMDcyMjQwIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwYWJlbGxvbl9jb2x1bW5hc19jbGFzaWNhcyIsICJhY2FiYWRvX21hdGVyaWFsIjogImVzbWVyYWxkYV9vcm9fbWF0ZSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTEsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMjc1OTYxLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2Y4OTNmNjgzIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZjg5M2Y2ODMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJ0b3JyZV9oZWxpY2VfZG9ibGUiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDQ4LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_12_1796277176984.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_12.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:52 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:52 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

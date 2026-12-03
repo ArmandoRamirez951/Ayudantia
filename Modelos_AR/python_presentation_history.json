@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "1796169441885",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 17",
-    "targetIndex": 16,
-    "arquetipoId": "arq_5_espiral",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_estacion_matraces_lab",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_5_espiral|procesos_secuencias|cascada_lateral_stagger|columnas_opuestas_duales|easeOutBack|pal_cian_esmeralda|hero_estacion_matraces_lab|solo_idea_principal",
-    "timestamp": 1796179234
-  },
-  {
     "idDiapositiva": "Biologia Celular__Portada",
     "nombrePresentacion": "Biologia Celular",
     "nombreDiapositiva": "Portada",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_1_cyber|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_esmeralda_solar|hero_lupa_evidencia_empirica|solo_idea_principal",
     "timestamp": 1796276897
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 12",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 12",
+    "targetIndex": 85,
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_matriz_descomposicion_cognitiva",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutSine|pal_cian_esmeralda|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
+    "timestamp": 1796277170
   }
 ]
