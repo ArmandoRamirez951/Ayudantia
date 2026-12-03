@@ -23189,6 +23189,322 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:30 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796275913016",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 5",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_89004\" data-anim-signature=\"arq_5_espiral|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|easeInOutCubic|pal_purpura_neon|hero_piramide_deductiva_inductiva|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_a52ce626\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_9235\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_a52ce626\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjIgQ2FyYWN0ZXLDrXN0aWNhcyBkZSB1bmEgSGlww7N0ZXNpcyBQYXJhIHF1ZSB1bmEgaGlww7N0ZXNpcyBzZWEgY2llbnTDrWZpY2FtZW50ZSB2w6FsaWRhLCBkZWJlIGN1bXBsaXIgY29uIGNpbmNvIHJlcXVpc2l0b3MgZXN0cnVjdHVyYWxlcyBlc2VuY2lhbGVzOjogRGViZSByZWZlcmlyc2UgYSB1bmEgc2l0dWFjacOzbiByZWFsIHkgY29tcHJvYmFibGUgKENhcmFjdGVyw61zdGljYXMgZGUgdW5hIEhpcMOzdGVzaXMgUGFyYSBxdWUgdW5hIGhpcMOzdGVzaXMgc2VhIGNpZW50w61maWNhbWVudGUgdsOhbGlkYSwgZGViZSBjdW1wbGlyIGNvbiBjaW5jbyByZXF1aXNpdG9zIGVzdHJ1Y3R1cmFsZXMgZXNlbmNpYWxlcykuIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2E1MmNlNjI2IiwgImJhc2VfdGlwbyI6ICJiYXNlX29ic2VydmF0b3Jpb19kb21vIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2E1MmNlNjI2IiwgImFuaW1hY2lvbiI6ICJlYnVsbGljaW9uX3JlYWN0aXZhIiwgInZlbG9jaWRhZCI6IDAuOTJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX29ic2VydmF0b3Jpb19kb21vIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhbGFuY2VvX3BlbmR1bGFyIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNTJjZTYyNiIsICJlc3RydWN0dXJhX21hY3JvIjogInRvcnJlX2hlbGljZV9kb2JsZSIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImNvcm9uYV9lbmdyYW5hamVzX2Zsb3RhbnRlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4wOCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjQ4fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ184MTMyMTIiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm9yYml0YV9hc3Ryb2xhYmlvX2RvYmxlIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYW1hdGlzdGFfcGxhdGFfbHVuYXIiLCAicml0bW9fY2luZW1hdGljbyI6ICJpbXB1bHNvX3JlbG9qZXJvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4wNTUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTU5MzgsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfYTUyY2U2MjYifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNTJjZTYyNiIsICJlc3RydWN0dXJhX21hY3JvIjogInRvcnJlX2hlbGljZV9kb2JsZSIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImNvcm9uYV9lbmdyYW5hamVzX2Zsb3RhbnRlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (15 bloque(s) de información):\r\n     [1] \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"\r\n     [2] \"Situación Real\"\r\n     [3] \"Variables Comprensibles\"\r\n     [4] \"Debe referirse a una situación real y comprobable\"\r\n     [5] \"Los términos o variables de la hipótesis deben ser\"\r\n     [6] \"(Ej. No podemos probar empíricamente fenómenos\"\r\n     [7] \"comprensibles, precisos y 10 más concretos\"\r\n     [8] \"paranormales abstractos).\"\r\n     [9] \"posible. Evitar ambigüedades.\"\r\n     [10] \"Relación Clara\"\r\n     [11] \"Observables y Medibles\"\r\n     [12] \"La relación propuesta entre las variables (Ej. \"A\"\r\n     [13] \"Las variables y su relación deben poder observarse\"\r\n     [14] \"mayor X, menor Y\") debe ser clara y lógica, basada\"\r\n     [15] \"en la realidad y medirse mediante técnicas\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 5\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Debe referirse a una situación real y comprobable Organiza su contenido en torno a: Situación Real, Variables Comprensibles, paranormales abstractos)., posible. Evitar ambigüedades.. Desarrolla 1 puntos temáticos/definiciones clave (4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Caracteristicas • Hipotesis • Cientificamente • Valida\r\n   1. Explicación central: Debe referirse a una situación real y comprobable\r\n   2. Explicación central: Los términos o variables de la hipótesis deben ser\r\n   3. Explicación central: (Ej. No podemos probar empíricamente fenómenos\r\n   4. Explicación central: comprensibles, precisos y 10 más concretos\r\n   5. Explicación central: La relación propuesta entre las variables (Ej. \"A\r\n   6. Explicación central: Las variables y su relación deben poder observarse\r\n   7. Explicación central: mayor X, menor Y\") debe ser clara y lógica, basada\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (15 bloque(s) de información):\r\n     [1] \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"\r\n     [2] \"Situación Real\"\r\n     [3] \"Variables Comprensibles\"\r\n     [4] \"Debe referirse a una situación real y comprobable\"\r\n     [5] \"Los términos o variables de la hipótesis deben ser\"\r\n     [6] \"(Ej. No podemos probar empíricamente fenómenos\"\r\n     [7] \"comprensibles, precisos y 10 más concretos\"\r\n     [8] \"paranormales abstractos).\"\r\n     [9] \"posible. Evitar ambigüedades.\"\r\n     [10] \"Relación Clara\"\r\n     [11] \"Observables y Medibles\"\r\n     [12] \"La relación propuesta entre las variables (Ej. \"A\"\r\n     [13] \"Las variables y su relación deben poder observarse\"\r\n     [14] \"mayor X, menor Y\") debe ser clara y lógica, basada\"\r\n     [15] \"en la realidad y medirse mediante técnicas\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 5\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Debe referirse a una situación real y comprobable Organiza su contenido en torno a: Situación Real, Variables Comprensibles, paranormales abstractos)., posible. Evitar ambigüedades.. Desarrolla 1 puntos temáticos/definiciones clave (4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Caracteristicas • Hipotesis • Cientificamente • Valida\r\n   1. Explicación central: Debe referirse a una situación real y comprobable\r\n   2. Explicación central: Los términos o variables de la hipótesis deben ser\r\n   3. Explicación central: (Ej. No podemos probar empíricamente fenómenos\r\n   4. Explicación central: comprensibles, precisos y 10 más concretos\r\n   5. Explicación central: La relación propuesta entre las variables (Ej. \"A\r\n   6. Explicación central: Las variables y su relación deben poder observarse\r\n   7. Explicación central: mayor X, menor Y\") debe ser clara y lógica, basada\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_torre_helice_doble_dc_a52ce626",
+          "base_tipo": "base_observatorio_domo",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "desde_cero_torre_helice_doble_dc_a52ce626",
+            "animacion": "ebullicion_reactiva",
+            "velocidad": 0.92
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_observatorio_domo",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_a52ce626",
+                  "estructura_macro": "torre_helice_doble",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "corona_engranajes_flotante",
+                  "corona_superior": "anillo_saturno_doble",
+                  "zocalo_forma": "rombo_arquitectonico",
+                  "par_materiales": "copper_slate",
+                  "num_brazos": 5,
+                  "escala_vertical": 0.968,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Torre Helice Doble • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.055,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 2.48
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_813212",
+            "escenografia_cinetica": "orbita_astrolabio_doble",
+            "acabado_material": "amatista_plata_lunar",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": -0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 15938,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_a52ce626"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_a52ce626",
+            "estructura_macro": "torre_helice_doble",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "corona_engranajes_flotante",
+            "corona_superior": "anillo_saturno_doble",
+            "zocalo_forma": "rombo_arquitectonico",
+            "par_materiales": "copper_slate",
+            "num_brazos": 5,
+            "escala_vertical": 0.968,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Torre Helice Doble • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.893,
+            1.029,
+            1.165
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.074,
+            -0.006,
+            0.063
+          ],
+          "trendAngleDeg": 21.285,
+          "trendLength": 1.785,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1215,
+          "sweepDurMs": 1676,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.391 5.400 5.775",
+            "rimPos": "-2.266 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).",
+        "targetIndex": 78,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"",
+        "textoExtraidoOCR": "\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"\nTotal de bloques/líneas de texto leídos en la imagen: 16 línea(s) (15 bloque(s) de información):\n[1] \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"\n[2] \"Situación Real\"\n[3] \"Variables Comprensibles\"\n[4] \"Debe referirse a una situación real y comprobable\"\n[5] \"Los términos o variables de la hipótesis deben ser\"\n[6] \"(Ej. No podemos probar empíricamente fenómenos\"\n[7] \"comprensibles, precisos y 10 más concretos\"\n[8] \"paranormales abstractos).\"\n[9] \"posible. Evitar ambigüedades.\"\n[10] \"Relación Clara\"\n[11] \"Observables y Medibles\"\n[12] \"La relación propuesta entre las variables (Ej. \"A\"\n[13] \"Las variables y su relación deben poder observarse\"\n[14] \"mayor X, menor Y\") debe ser clara y lógica, basada\"\n[15] \"en la realidad y medirse mediante técnicas\"\n\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 5\")\nEstructura, Temario, Fases y Pasos Secuenciales\nLa diapositiva aborda de forma central el tema \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Debe referirse a una situación real y comprobable Organiza su contenido en torno a: Situación Real, Variables Comprensibles, paranormales abstractos)., posible. Evitar ambigüedades.. Desarrolla 1 puntos temáticos/definiciones clave (4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:).\nConceptos nucleares identificados en el texto: Caracteristicas • Hipotesis • Cientificamente • Valida\n1. Explicación central: Debe referirse a una situación real y comprobable\n2. Explicación central: Los términos o variables de la hipótesis deben ser\n3. Explicación central: (Ej. No podemos probar empíricamente fenómenos\n4. Explicación central: comprensibles, precisos y 10 más concretos\n5. Explicación central: La relación propuesta entre las variables (Ej. \"A\n6. Explicación central: Las variables y su relación deben poder observarse\n7. Explicación central: mayor X, menor Y\") debe ser clara y lógica, basada\nBase única de generación: \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"\nModelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [4] \"Debe referirse a una situación real y comprobable\" Organiza su contenido en torno a: [2] \"Situación Real\", [3] \"Variables Comprensibles\", [8] \"paranormales abstractos).\", [9] \"posible. Evitar ambigüedades.\". Desarrolla 18 puntos temáticos/definiciones clave (\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"; Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (15 bloque(s) de información):; [1] \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\").",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Debe referirse a una situación real y comprobable\"",
+          "Explicación central: [5] \"Los términos o variables de la hipótesis deben ser\"",
+          "Explicación central: [6] \"(Ej. No podemos probar empíricamente fenómenos\"",
+          "Explicación central: [7] \"comprensibles, precisos y 10 más concretos\"",
+          "Explicación central: [12] \"La relación propuesta entre las variables (Ej. \"A\"",
+          "Explicación central: [13] \"Las variables y su relación deben poder observarse\"",
+          "Explicación central: [14] \"mayor X, menor Y\") debe ser clara y lógica, basada\"",
+          "Explicación central: [15] \"en la realidad y medirse mediante técnicas\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (15 bloque(s) de información):",
+          "[1] \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"",
+          "\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 5\")",
+          "La diapositiva aborda de forma central el tema \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Debe referirse a una situación real y comprobable Organiza su contenido en torno a: Situación Real, Variables Comprensibles, paranormales abstractos)., posible. Evitar ambigüedades.. Desarrolla 1 puntos temáticos/definiciones clave (4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:).",
+          "Conceptos nucleares identificados en el texto: Caracteristicas • Hipotesis • Cientificamente • Valida",
+          "1. Explicación central: Debe referirse a una situación real y comprobable",
+          "2. Explicación central: Los términos o variables de la hipótesis deben ser",
+          "3. Explicación central: (Ej. No podemos probar empíricamente fenómenos",
+          "4. Explicación central: comprensibles, precisos y 10 más concretos",
+          "5. Explicación central: La relación propuesta entre las variables (Ej. \"A",
+          "6. Explicación central: Las variables y su relación deben poder observarse",
+          "7. Explicación central: mayor X, menor Y\") debe ser clara y lógica, basada",
+          "Base única de generación: \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"",
+          "Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [2] \"Situación Real\"",
+          "Sección / Eje temático: [3] \"Variables Comprensibles\"",
+          "Sección / Eje temático: [8] \"paranormales abstractos).\"",
+          "Sección / Eje temático: [9] \"posible. Evitar ambigüedades.\"",
+          "Sección / Eje temático: [10] \"Relación Clara\"",
+          "Sección / Eje temático: [11] \"Observables y Medibles\""
+        ],
+        "subtemasDetectados": [
+          "\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (15 bloque(s) de información):",
+          "[1] \"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"",
+          "\"4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 5\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Debe referirse a una situación real y comprobable\"",
+          "Explicación central: [5] \"Los términos o variables de la hipótesis deben ser\"",
+          "Explicación central: [6] \"(Ej. No podemos probar empíricamente fenómenos\"",
+          "Explicación central: [7] \"comprensibles, precisos y 10 más concretos\"",
+          "Explicación central: [12] \"La relación propuesta entre las variables (Ej. \"A\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Caracteristicas",
+          "Hipotesis",
+          "Cientificamente",
+          "Valida"
+        ],
+        "cifrasDetectadas": [
+          "4.2",
+          "58%",
+          "74%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          24,
+          58,
+          74,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_torre_helice_doble_dc_a52ce626",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_a52ce626)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "caracteristicas"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.2 Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales:: Debe referirse a una situación real y comprobable (Características de una Hipótesis Para que una hipótesis sea científicamente válida, debe cumplir con cinco requisitos estructurales esenciales).",
+            "sustantivosClave": [
+              "Caracteristicas",
+              "Hipotesis",
+              "Cientificamente",
+              "Valida"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "hipotesis",
+              "estructura"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_a52ce626)",
+        "elementoVisualId": "laboratorio__desde_cero_torre_helice_doble_dc_a52ce626",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_a52ce626)",
+        "secundariosIds": [
+          "mod_indice_temario_escalonado",
+          "mod_prisma_sintesis_objetivo",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Índice Modular de Temario y Bases Epistemológicas, Prisma de Síntesis y Objetivo Conceptual, Brújula Señalizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_5_espiral|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|easeInOutCubic|pal_purpura_neon|hero_piramide_deductiva_inductiva|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_9235\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_a52ce626\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjIgQ2FyYWN0ZXLDrXN0aWNhcyBkZSB1bmEgSGlww7N0ZXNpcyBQYXJhIHF1ZSB1bmEgaGlww7N0ZXNpcyBzZWEgY2llbnTDrWZpY2FtZW50ZSB2w6FsaWRhLCBkZWJlIGN1bXBsaXIgY29uIGNpbmNvIHJlcXVpc2l0b3MgZXN0cnVjdHVyYWxlcyBlc2VuY2lhbGVzOjogRGViZSByZWZlcmlyc2UgYSB1bmEgc2l0dWFjacOzbiByZWFsIHkgY29tcHJvYmFibGUgKENhcmFjdGVyw61zdGljYXMgZGUgdW5hIEhpcMOzdGVzaXMgUGFyYSBxdWUgdW5hIGhpcMOzdGVzaXMgc2VhIGNpZW50w61maWNhbWVudGUgdsOhbGlkYSwgZGViZSBjdW1wbGlyIGNvbiBjaW5jbyByZXF1aXNpdG9zIGVzdHJ1Y3R1cmFsZXMgZXNlbmNpYWxlcykuIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2E1MmNlNjI2IiwgImJhc2VfdGlwbyI6ICJiYXNlX29ic2VydmF0b3Jpb19kb21vIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2E1MmNlNjI2IiwgImFuaW1hY2lvbiI6ICJlYnVsbGljaW9uX3JlYWN0aXZhIiwgInZlbG9jaWRhZCI6IDAuOTJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX29ic2VydmF0b3Jpb19kb21vIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhbGFuY2VvX3BlbmR1bGFyIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNTJjZTYyNiIsICJlc3RydWN0dXJhX21hY3JvIjogInRvcnJlX2hlbGljZV9kb2JsZSIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImNvcm9uYV9lbmdyYW5hamVzX2Zsb3RhbnRlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4wOCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjQ4fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ184MTMyMTIiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm9yYml0YV9hc3Ryb2xhYmlvX2RvYmxlIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYW1hdGlzdGFfcGxhdGFfbHVuYXIiLCAicml0bW9fY2luZW1hdGljbyI6ICJpbXB1bHNvX3JlbG9qZXJvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4wNTUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTU5MzgsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfYTUyY2U2MjYifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNTJjZTYyNiIsICJlc3RydWN0dXJhX21hY3JvIjogInRvcnJlX2hlbGljZV9kb2JsZSIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImNvcm9uYV9lbmdyYW5hamVzX2Zsb3RhbnRlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_5_1796275912785.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_5.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:31 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:31 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
