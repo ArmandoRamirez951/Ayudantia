@@ -21335,6 +21335,312 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:47 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796269859041",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 24",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_41600\" data-anim-signature=\"arq_2_ejecutivo|metricas_datos|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_esmeralda_solar|hero_grafica_barras_tendencia|solo_idea_principal\" data-choreography=\"metricas_datos\" data-visual-element=\"naturaleza__desde_cero_espiral_nautilus_dorada_dc_615eb274\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_3852\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_espiral_nautilus_dorada_dc_615eb274\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZWZlcmVuY2lhcyBCaWJsaW9ncsOhZmljYXM6IE1hcnTDrW5leiBNaWd1w6lsZXosIE0uICgyMDA2KS4gQ2llbmNpYSB5IGFydGUgZW4gbGEgbWV0b2RvSm9naWEgY3VhZnRhdGl2YS4gVHJpbGFzIChBbmRlci1FZ2csIEUuICgyMDExKS4gQXByZW5kZXIgYSBpbnZlc3RpZ2FyLCBCZXJuYWwsIEMuIEEgKDIwMTYpLiBNZXRvZG9sb2fDrWEgaW52ZXN0aWdhY2nDs24sIEJ1bmdlLCBNLiAoMjAxNCkuIExhIGNpZW5jaWEsIENyZXN3ZWxsLCBKLiBXLCAmIENyZXN3ZWxsLCBKLiBELiAoMjAxOCkuIFJlc2VhcmNoIGRlc2lnbikuIiwgInRlbWFfY2F0YWxvZ28iOiAibmF0dXJhbGV6YSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19lc3BpcmFsX25hdXRpbHVzX2RvcmFkYV9kY182MTVlYjI3NCIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX3JlZG9uZGFfbm9nYWwiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fZXNwaXJhbF9uYXV0aWx1c19kb3JhZGFfZGNfNjE1ZWIyNzQiLCAiYW5pbWFjaW9uIjogImJyaXNhX29yZ2FuaWNhIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX21lc2FfcmVkb25kYV9ub2dhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJpbmNsaW5hY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjgxLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182MTVlYjI3NCIsICJlc3RydWN0dXJhX21hY3JvIjogImVzcGlyYWxfbmF1dGlsdXNfZG9yYWRhIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJvY3RhZ29ub19lc2NhbG9uYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkVzcGlyYWwgTmF1dGlsdXMgRG9yYWRhIOKAoiBMZW50ZSBJbnZlc3RpZ2FjaW9uIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjIyLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNjQsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi4xN31dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNzU5ODc4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhbmlsbG9zX2dpcm9zY29waW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJwbGF0aW5vX2NyaXN0YWxfemFmaXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib3JiaXRhbF9jaW5lbWF0b2dyYWZpY28iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMjIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogOTYzNjA3LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzYxNWViMjc0In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfNjE1ZWIyNzQiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJlc3BpcmFsX25hdXRpbHVzX2RvcmFkYSIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGlzdG9uZXNfcmFkaWFsZXMiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJFc3BpcmFsIE5hdXRpbHVzIERvcmFkYSDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):\r\n     [1] \"Referencias Bibliográficas\"\r\n     [2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"\r\n     [3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.\"\r\n     [4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\"\r\n     [5] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\"\r\n     [6] \"N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la invest@ación ctnlitativa. Editorial Geósa.\"\r\n     [7] \"Hernández-Sampieri, R., & Mendoza, C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericüia.\"\r\n     [8] \"Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\"\r\n     [9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Referencias Bibliográficas\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 24\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Referencias Bibliográficas\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas. Desarrolla 6 puntos temáticos/definiciones clave (Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.; Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.; Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Martinez • Miguelez\r\n   1. Explicación central: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\r\n   2. Explicación central: Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\r\n   3. Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\r\n   4. Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.\r\n   5. Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\r\n   6. Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\r\n   7. N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la invest@ación ctnlitativa. Editorial Geósa.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"\r\n   • Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (10%), Azul Corporativo (1%), Azul Celeste / Cian (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):\r\n     [1] \"Referencias Bibliográficas\"\r\n     [2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"\r\n     [3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.\"\r\n     [4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\"\r\n     [5] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\"\r\n     [6] \"N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la invest@ación ctnlitativa. Editorial Geósa.\"\r\n     [7] \"Hernández-Sampieri, R., & Mendoza, C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericüia.\"\r\n     [8] \"Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\"\r\n     [9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Referencias Bibliográficas\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 24\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Referencias Bibliográficas\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas. Desarrolla 6 puntos temáticos/definiciones clave (Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.; Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.; Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Martinez • Miguelez\r\n   1. Explicación central: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\r\n   2. Explicación central: Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\r\n   3. Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\r\n   4. Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.\r\n   5. Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\r\n   6. Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\r\n   7. N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la invest@ación ctnlitativa. Editorial Geósa.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"\r\n   • Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (10%), Azul Corporativo (1%), Azul Celeste / Cian (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_espiral_nautilus_dorada_dc_615eb274",
+          "base_tipo": "base_mesa_redonda_nogal",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_espiral_nautilus_dorada_dc_615eb274",
+            "animacion": "brisa_organica",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_mesa_redonda_nogal",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_615eb274",
+                  "estructura_macro": "espiral_nautilus_dorada",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "pistones_radiales",
+                  "corona_superior": "cristal_bicono_levitante",
+                  "zocalo_forma": "octagono_escalonado",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 3,
+                  "escala_vertical": 1.064,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Espiral Nautilus Dorada • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.22,
+                "scale": 1.04,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_759878",
+            "escenografia_cinetica": "anillos_giroscopio",
+            "acabado_material": "platino_cristal_zafiro",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": 0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 963607,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_615eb274"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_615eb274",
+            "estructura_macro": "espiral_nautilus_dorada",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "pistones_radiales",
+            "corona_superior": "cristal_bicono_levitante",
+            "zocalo_forma": "octagono_escalonado",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 3,
+            "escala_vertical": 1.064,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Espiral Nautilus Dorada • Lente Investigacion"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.876,
+            0.919,
+            0.944,
+            0.978
+          ],
+          "barCenterY": [
+            -0.082,
+            -0.061,
+            -0.048,
+            -0.031
+          ],
+          "trendAngleDeg": 4.052,
+          "trendLength": 1.684,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1232,
+          "sweepDurMs": 1884,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "3.150 5.400 4.772",
+            "rimPos": "-2.985 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).",
+        "targetIndex": 72,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"",
+        "textoExtraidoOCR": "\"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"\nTotal de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):\n[1] \"Referencias Bibliográficas\"\n[2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"\n[3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.\"\n[4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\"\n[5] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\"\n[6] \"N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la invest@ación ctnlitativa. Editorial Geósa.\"\n[7] \"Hernández-Sampieri, R., & Mendoza, C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericüia.\"\n[8] \"Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\"\n[9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"\n\"Referencias Bibliográficas\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 24\")\nFinanzas, Métricas y Estadística\nLa diapositiva aborda de forma central el tema \"Referencias Bibliográficas\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas. Desarrolla 6 puntos temáticos/definiciones clave (Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.; Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.; Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.).\nConceptos nucleares identificados en el texto: Referencias • Bibliograficas • Martinez • Miguelez\n1. Explicación central: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\n2. Explicación central: Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\n3. Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\n4. Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.\n5. Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\n6. Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\n7. N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la invest@ación ctnlitativa. Editorial Geósa.\nBase única de generación: \"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"\nModelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [8] \"Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\" Organiza su contenido en torno a: [1] \"Referencias Bibliográficas\", \"Referencias Bibliográficas\", Finanzas, Métricas y Estadística. Desarrolla 22 puntos temáticos/definiciones clave (\"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"; Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):; [2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\").",
+        "informacionQueProporciona": [
+          "Explicación central: [8] \"Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\"",
+          "Explicación central: [9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"",
+          "\"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):",
+          "[2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"",
+          "[3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.\"",
+          "[4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\"",
+          "[5] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\"",
+          "[6] \"N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la invest@ación ctnlitativa. Editorial Geósa.\"",
+          "[7] \"Hernández-Sampieri, R., & Mendoza, C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericüia.\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 24\")",
+          "La diapositiva aborda de forma central el tema \"Referencias Bibliográficas\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas. Desarrolla 6 puntos temáticos/definiciones clave (Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.; Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.; Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.).",
+          "Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Martinez • Miguelez",
+          "1. Explicación central: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.",
+          "2. Explicación central: Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.",
+          "3. Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.",
+          "4. Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.",
+          "5. Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.",
+          "6. Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.",
+          "7. N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la invest@ación ctnlitativa. Editorial Geósa.",
+          "Base única de generación: \"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"",
+          "Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Referencias Bibliográficas\"",
+          "Sección / Eje temático: Finanzas, Métricas y Estadística"
+        ],
+        "subtemasDetectados": [
+          "\"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):",
+          "[2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"",
+          "[3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanãa±s y ciencias sociales C4.a ed.). Pearson Educación.\"",
+          "[4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [8] \"Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas.\"",
+          "Explicación central: [9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"",
+          "\"Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):",
+          "[2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\""
+        ],
+        "categoriaTematica": "finanzas_metricas",
+        "etiquetaTema": "Finanzas, Métricas y Estadística",
+        "modoCoreografia": "metricas_datos",
+        "etiquetaCoreografia": "Gráfica de Barras 3D en Crecimiento y Flecha de Tendencia",
+        "conceptosClave": [
+          "Referencias",
+          "Bibliograficas",
+          "Martinez",
+          "Miguelez"
+        ],
+        "cifrasDetectadas": [
+          "2006",
+          "2011",
+          "2014",
+          "2018"
+        ],
+        "valoresNumericos": [
+          56,
+          61,
+          64,
+          68
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_espiral_nautilus_dorada_dc_615eb274",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_espiral_nautilus_dorada_dc_615eb274)",
+            "categoriaId": "finanzas_metricas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "metodologia"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "referencia"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Referencias Bibliográficas: Martínez Miguélez, M. (2006). Ciencia y arte en la metodoJogia cuaftativa. Trilas (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W, & Creswell, J. D. (2018). Research design).",
+            "sustantivosClave": [
+              "Referencias",
+              "Bibliograficas",
+              "Martinez",
+              "Miguelez"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "grafica"
+            ],
+            "metaforaVisual": "Gráfica Cuantitativa 3D"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_espiral_nautilus_dorada_dc_615eb274)",
+        "elementoVisualId": "naturaleza__desde_cero_espiral_nautilus_dorada_dc_615eb274",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_espiral_nautilus_dorada_dc_615eb274)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_carpeta_muestreo_datos",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Portapapeles de Muestreo y Registro de Datos, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_2_ejecutivo|metricas_datos|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_esmeralda_solar|hero_grafica_barras_tendencia|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_3852\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_espiral_nautilus_dorada_dc_615eb274\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZWZlcmVuY2lhcyBCaWJsaW9ncsOhZmljYXM6IE1hcnTDrW5leiBNaWd1w6lsZXosIE0uICgyMDA2KS4gQ2llbmNpYSB5IGFydGUgZW4gbGEgbWV0b2RvSm9naWEgY3VhZnRhdGl2YS4gVHJpbGFzIChBbmRlci1FZ2csIEUuICgyMDExKS4gQXByZW5kZXIgYSBpbnZlc3RpZ2FyLCBCZXJuYWwsIEMuIEEgKDIwMTYpLiBNZXRvZG9sb2fDrWEgaW52ZXN0aWdhY2nDs24sIEJ1bmdlLCBNLiAoMjAxNCkuIExhIGNpZW5jaWEsIENyZXN3ZWxsLCBKLiBXLCAmIENyZXN3ZWxsLCBKLiBELiAoMjAxOCkuIFJlc2VhcmNoIGRlc2lnbikuIiwgInRlbWFfY2F0YWxvZ28iOiAibmF0dXJhbGV6YSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19lc3BpcmFsX25hdXRpbHVzX2RvcmFkYV9kY182MTVlYjI3NCIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX3JlZG9uZGFfbm9nYWwiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fZXNwaXJhbF9uYXV0aWx1c19kb3JhZGFfZGNfNjE1ZWIyNzQiLCAiYW5pbWFjaW9uIjogImJyaXNhX29yZ2FuaWNhIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX21lc2FfcmVkb25kYV9ub2dhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJpbmNsaW5hY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjgxLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182MTVlYjI3NCIsICJlc3RydWN0dXJhX21hY3JvIjogImVzcGlyYWxfbmF1dGlsdXNfZG9yYWRhIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJvY3RhZ29ub19lc2NhbG9uYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkVzcGlyYWwgTmF1dGlsdXMgRG9yYWRhIOKAoiBMZW50ZSBJbnZlc3RpZ2FjaW9uIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjIyLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNjQsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi4xN31dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNzU5ODc4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhbmlsbG9zX2dpcm9zY29waW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJwbGF0aW5vX2NyaXN0YWxfemFmaXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib3JiaXRhbF9jaW5lbWF0b2dyYWZpY28iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMjIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogOTYzNjA3LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzYxNWViMjc0In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfNjE1ZWIyNzQiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJlc3BpcmFsX25hdXRpbHVzX2RvcmFkYSIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGlzdG9uZXNfcmFkaWFsZXMiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJFc3BpcmFsIE5hdXRpbHVzIERvcmFkYSDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_24_1796269858818.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_24.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:50 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:50 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
