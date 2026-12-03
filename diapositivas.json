@@ -34018,6 +34018,309 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:39 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796280355439",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 16",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_62370\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutQuad|pal_purpura_neon|hero_arquitectura_estrategica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__desde_cero_puente_colgante_curvo_dc_a7536b3f\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_4271\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__desde_cero_puente_colgante_curvo_dc_a7536b3f\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDaGVja2xpc3QgZGUgQ2FsaWRhZCBGaW5hbDogQW50ZXMgZGUgZW50cmVnYXIgdHUgcHJveWVjdG86OyBDb25ncnVlbmNpYTogwr9FbCBvYmpldGl2byBnZW5lcmFsIGNvaW5jaWRlIGV4YWN0YW1lbnRlIGNvbiBsYSBwcmVndW50YSBkZSBpbnZlc3RpZ2FjacOzbiB5IGxhcyBjb25jbHVzaW9uZXM/OyBGb3JtYXRvOiDCv0VsIHRleHRvIGVzdMOhIGp1c3RpZmljYWRvLCBjb24gbcOhcmdlbmVzIGNvcnJlY3RvcyB5IHRpcG9ncmFmw61hIHVuaWZvcm1lPy4iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3B1ZW50ZV9jb2xnYW50ZV9jdXJ2b19kY19hNzUzNmIzZiIsICJiYXNlX3RpcG8iOiAiYmFzZV9vYnNlcnZhdG9yaW9fZG9tbyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfYTc1MzZiM2YiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkIjogMC45NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2Vfb2JzZXJ2YXRvcmlvX2RvbW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAib3JiaXRhX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjgxLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNzUzNmIzZiIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUHVlbnRlIENvbGdhbnRlIEN1cnZvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjE3fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18yNDc5MDYiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm1hcmNvX3BlcnNwZWN0aXZhX2NpbmVtYXRpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvYnNpZGlhbmFfb3JvX3Jvc2EiLCAicml0bW9fY2luZW1hdGljbyI6ICJpbXB1bHNvX3JlbG9qZXJvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjA1NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA0NTA2MjcsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfYTc1MzZiM2YifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNzUzNmIzZiIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUHVlbnRlIENvbGdhbnRlIEN1cnZvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (6 bloque(s) de información):\r\n     [1] \"Checklist de Calidad Final\"\r\n     [2] \"Antes de entregar tu proyecto:\"\r\n     [3] \"Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\"\r\n     [4] \"Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?\"\r\n     [5] \"Originalidad: ¿Pasaste el documento por algún filtro anti-plagio?\"\r\n     [6] \"Creatividad: ¿Tus recomendaciones finales aportan valor real a la organización o campo de estudio?\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Checklist de Calidad Final\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 16\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Checklist de Calidad Final\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Desarrolla 5 puntos temáticos/definiciones clave (Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Checklist • Calidad • Final • Antes\r\n   1. Antes de entregar tu proyecto:\r\n   2. Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\r\n   3. Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?\r\n   4. Originalidad: ¿Pasaste el documento por algún filtro anti-plagio?\r\n   5. Creatividad: ¿Tus recomendaciones finales aportan valor real a la organización o campo de estudio?\r\n   6. Checklist de Calidad Final\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (74%), Blanco / Gris Muy Claro (13%), Azul Marino Institucional (4%), Azul Celeste / Cian (3%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (6 bloque(s) de información):\r\n     [1] \"Checklist de Calidad Final\"\r\n     [2] \"Antes de entregar tu proyecto:\"\r\n     [3] \"Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\"\r\n     [4] \"Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?\"\r\n     [5] \"Originalidad: ¿Pasaste el documento por algún filtro anti-plagio?\"\r\n     [6] \"Creatividad: ¿Tus recomendaciones finales aportan valor real a la organización o campo de estudio?\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Checklist de Calidad Final\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 16\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Checklist de Calidad Final\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Desarrolla 5 puntos temáticos/definiciones clave (Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Checklist • Calidad • Final • Antes\r\n   1. Antes de entregar tu proyecto:\r\n   2. Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\r\n   3. Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?\r\n   4. Originalidad: ¿Pasaste el documento por algún filtro anti-plagio?\r\n   5. Creatividad: ¿Tus recomendaciones finales aportan valor real a la organización o campo de estudio?\r\n   6. Checklist de Calidad Final\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (74%), Blanco / Gris Muy Claro (13%), Azul Marino Institucional (4%), Azul Celeste / Cian (3%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "desde_cero_puente_colgante_curvo_dc_a7536b3f",
+          "base_tipo": "base_observatorio_domo",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_puente_colgante_curvo_dc_a7536b3f",
+            "animacion": "rotacion_orbital",
+            "velocidad": 0.95
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_observatorio_domo",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_a7536b3f",
+                  "estructura_macro": "puente_colgante_curvo",
+                  "nucleo_tematico": "volante_interrogante_problema",
+                  "mecanismo_cinetico": "satelites_elipticos",
+                  "corona_superior": "halos_concentricos_pulso",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 4,
+                  "escala_vertical": 1,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Puente Colgante Curvo • Volante Interrogante Problema"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.055,
+                "scale": 1.04,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_247906",
+            "escenografia_cinetica": "marco_perspectiva_cinematica",
+            "acabado_material": "obsidiana_oro_rosa",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": 0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 450627,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_a7536b3f"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_a7536b3f",
+            "estructura_macro": "puente_colgante_curvo",
+            "nucleo_tematico": "volante_interrogante_problema",
+            "mecanismo_cinetico": "satelites_elipticos",
+            "corona_superior": "halos_concentricos_pulso",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 4,
+            "escala_vertical": 1,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Puente Colgante Curvo • Volante Interrogante Problema"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.808,
+            0.944,
+            1.08,
+            1.174
+          ],
+          "barCenterY": [
+            -0.116,
+            -0.048,
+            0.02,
+            0.067
+          ],
+          "trendAngleDeg": 14.242,
+          "trendLength": 1.726,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 971,
+          "sweepDurMs": 1755,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 18.1,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.687 5.400 5.453",
+            "rimPos": "-2.546 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.",
+        "targetIndex": 113,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"",
+        "textoExtraidoOCR": "\"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"\nTotal de bloques/líneas de texto leídos en la imagen: 11 línea(s) (6 bloque(s) de información):\n[1] \"Checklist de Calidad Final\"\n[2] \"Antes de entregar tu proyecto:\"\n[3] \"Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\"\n[4] \"Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?\"\n[5] \"Originalidad: ¿Pasaste el documento por algún filtro anti-plagio?\"\n[6] \"Creatividad: ¿Tus recomendaciones finales aportan valor real a la organización o campo de estudio?\"\n\"Checklist de Calidad Final\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 16\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Checklist de Calidad Final\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Desarrolla 5 puntos temáticos/definiciones clave (Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?).\nConceptos nucleares identificados en el texto: Checklist • Calidad • Final • Antes\n1. Antes de entregar tu proyecto:\n2. Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\n3. Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?\n4. Originalidad: ¿Pasaste el documento por algún filtro anti-plagio?\n5. Creatividad: ¿Tus recomendaciones finales aportan valor real a la organización o campo de estudio?\n6. Checklist de Calidad Final\nBase única de generación: \"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Fundamentos Académicos, Marco Conceptual y Educación Organiza su contenido en torno a: [1] \"Checklist de Calidad Final\", \"Checklist de Calidad Final\", 6. Checklist de Calidad Final. Desarrolla 19 puntos temáticos/definiciones clave (\"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"; Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (6 bloque(s) de información):; [2] \"Antes de entregar tu proyecto:\").",
+        "informacionQueProporciona": [
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (6 bloque(s) de información):",
+          "[2] \"Antes de entregar tu proyecto:\"",
+          "[3] \"Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\"",
+          "[4] \"Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?\"",
+          "[5] \"Originalidad: ¿Pasaste el documento por algún filtro anti-plagio?\"",
+          "[6] \"Creatividad: ¿Tus recomendaciones finales aportan valor real a la organización o campo de estudio?\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 16\")",
+          "La diapositiva aborda de forma central el tema \"Checklist de Calidad Final\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Desarrolla 5 puntos temáticos/definiciones clave (Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?).",
+          "Conceptos nucleares identificados en el texto: Checklist • Calidad • Final • Antes",
+          "1. Antes de entregar tu proyecto:",
+          "2. Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?",
+          "3. Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?",
+          "4. Originalidad: ¿Pasaste el documento por algún filtro anti-plagio?",
+          "5. Creatividad: ¿Tus recomendaciones finales aportan valor real a la organización o campo de estudio?",
+          "Base única de generación: \"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+          "Sección / Eje temático: [1] \"Checklist de Calidad Final\"",
+          "Sección / Eje temático: 6. Checklist de Calidad Final"
+        ],
+        "subtemasDetectados": [
+          "\"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (6 bloque(s) de información):",
+          "[2] \"Antes de entregar tu proyecto:\"",
+          "[3] \"Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\"",
+          "[4] \"Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (6 bloque(s) de información):",
+          "[2] \"Antes de entregar tu proyecto:\"",
+          "[3] \"Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Checklist",
+          "Calidad",
+          "Final",
+          "Antes"
+        ],
+        "cifrasDetectadas": [
+          "48%",
+          "64%",
+          "80%",
+          "91%"
+        ],
+        "valoresNumericos": [
+          48,
+          64,
+          80,
+          91
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.",
+          "heroObject": {
+            "id": "tecnologia__desde_cero_puente_colgante_curvo_dc_a7536b3f",
+            "nombre": "Escena Modular PBR (tecnologia: desde_cero_puente_colgante_curvo_dc_a7536b3f)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo",
+                "conclusion"
+              ]
+            },
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
+              "palabrasClave": [
+                "general"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Checklist de Calidad Final: Antes de entregar tu proyecto:; Congruencia: ¿El objetivo general coincide exactamente con la pregunta de investigación y las conclusiones?; Formato: ¿El texto está justificado, con márgenes correctos y tipografía uniforme?.",
+            "sustantivosClave": [
+              "Checklist",
+              "Calidad",
+              "Final",
+              "Antes"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: desde_cero_puente_colgante_curvo_dc_a7536b3f)",
+        "elementoVisualId": "tecnologia__desde_cero_puente_colgante_curvo_dc_a7536b3f",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: desde_cero_puente_colgante_curvo_dc_a7536b3f)",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_flujo_deductivo_inductivo",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de Síntesis y Objetivo Conceptual, Cascada Lógica Deductiva (General a Particular), Cubos de Descomposición Analítica en Partes)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutQuad|pal_purpura_neon|hero_arquitectura_estrategica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_4271\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__desde_cero_puente_colgante_curvo_dc_a7536b3f\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJDaGVja2xpc3QgZGUgQ2FsaWRhZCBGaW5hbDogQW50ZXMgZGUgZW50cmVnYXIgdHUgcHJveWVjdG86OyBDb25ncnVlbmNpYTogwr9FbCBvYmpldGl2byBnZW5lcmFsIGNvaW5jaWRlIGV4YWN0YW1lbnRlIGNvbiBsYSBwcmVndW50YSBkZSBpbnZlc3RpZ2FjacOzbiB5IGxhcyBjb25jbHVzaW9uZXM/OyBGb3JtYXRvOiDCv0VsIHRleHRvIGVzdMOhIGp1c3RpZmljYWRvLCBjb24gbcOhcmdlbmVzIGNvcnJlY3RvcyB5IHRpcG9ncmFmw61hIHVuaWZvcm1lPy4iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3B1ZW50ZV9jb2xnYW50ZV9jdXJ2b19kY19hNzUzNmIzZiIsICJiYXNlX3RpcG8iOiAiYmFzZV9vYnNlcnZhdG9yaW9fZG9tbyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfYTc1MzZiM2YiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkIjogMC45NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2Vfb2JzZXJ2YXRvcmlvX2RvbW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAib3JiaXRhX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjgxLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNzUzNmIzZiIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUHVlbnRlIENvbGdhbnRlIEN1cnZvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjE3fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18yNDc5MDYiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm1hcmNvX3BlcnNwZWN0aXZhX2NpbmVtYXRpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvYnNpZGlhbmFfb3JvX3Jvc2EiLCAicml0bW9fY2luZW1hdGljbyI6ICJpbXB1bHNvX3JlbG9qZXJvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjA1NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA0NTA2MjcsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfYTc1MzZiM2YifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNzUzNmIzZiIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUHVlbnRlIENvbGdhbnRlIEN1cnZvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_16_1796280355125.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_16.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:45 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:45 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

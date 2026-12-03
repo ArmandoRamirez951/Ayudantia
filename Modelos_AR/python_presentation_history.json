@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapostiva 22",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapostiva 22",
-    "targetIndex": 44,
-    "arquetipoId": "arq_3_aula",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_arquitectura_estrategica",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_oro_azul_uabc|hero_arquitectura_estrategica|solo_idea_principal",
-    "timestamp": 1796248838
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 23",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 23",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|linear|pal_oro_azul_uabc|hero_balanza_comparativa|solo_idea_principal",
     "timestamp": 1796279954
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 16",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 16",
+    "targetIndex": 113,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutQuad|pal_purpura_neon|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1796280345
   }
 ]
