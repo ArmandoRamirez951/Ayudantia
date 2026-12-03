@@ -24135,6 +24135,306 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:34 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796276194587",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 8",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_74862\" data-anim-signature=\"arq_7_multicapa_z|comparativas_listas|eje_z_profundidad|constelacion_multicapa_z|easeOutBack|pal_cian_esmeralda|hero_mecanismo_autocorreccion|solo_idea_principal\" data-choreography=\"comparativas_listas\" data-visual-element=\"finanzas__desde_cero_obelisco_telescopico_dc_ef668a50\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_finanzas_5254\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"finanzas__desde_cero_obelisco_telescopico_dc_ef668a50\"\r\n        data-tema-catalogo=\"finanzas\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjUgVGlwb3MgZGUgRGlzZcOxbyBkZSBJbnZlc3RpZ2FjacOzbjogRWwgZGlzZcOxbyBlcyBlbCBwbGFuLCBsYSBlc3RyYXRlZ2lhIG8iLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19vYmVsaXNjb190ZWxlc2NvcGljb19kY19lZjY2OGE1MCIsICJiYXNlX3RpcG8iOiAiYmFzZV9iaWJsaW90ZWNhX2FyY28iLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19vYmVsaXNjb190ZWxlc2NvcGljb19kY19lZjY2OGE1MCIsICJhbmltYWNpb24iOiAib3NjaWxhY2lvbl9iYWxhbnphIiwgInZlbG9jaWRhZCI6IDAuOH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfYmlibGlvdGVjYV9hcmNvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZWY2NjhhNTAiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJvYmVsaXNjb190ZWxlc2NvcGljbyIsICJudWNsZW9fdGVtYXRpY28iOiAicHJpc21hX3Rlb3JpYV9lc3BlY3RybyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYmFuZGVyYXNfcGxhY2FzX2dpcmF0b3JpYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImVzdHJlbGxhX2FzdHJvbGFiaW8iLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgUHJpc21hIFRlb3JpYSBFc3BlY3RybyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuMzF9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzA5MDk4NiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiY29sdW1uYXRhX2hleGFnb25hbF9sdXoiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib2xlYWplX29yZ2FuaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAyOTM3MTEsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZWY2NjhhNTAifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lZjY2OGE1MCIsICJlc3RydWN0dXJhX21hY3JvIjogIm9iZWxpc2NvX3RlbGVzY29waWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmlzbWFfdGVvcmlhX2VzcGVjdHJvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJiYW5kZXJhc19wbGFjYXNfZ2lyYXRvcmlhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZXN0cmVsbGFfYXN0cm9sYWJpbyIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTU2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIk9iZWxpc2NvIFRlbGVzY29waWNvIOKAoiBQcmlzbWEgVGVvcmlhIEVzcGVjdHJvIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):\r\n     [1] \"4.5 Tipos de Diseño de Investigación\"\r\n     [2] \"El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido\"\r\n     [3] \"para obtener la información que se desea y responder al\"\r\n     [4] \"planteamiento del problema.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.5 Tipos de Diseño de Investigación\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 8\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.5 Tipos de Diseño de Investigación\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido Organiza su contenido en torno a: planteamiento del problema.. Desarrolla 1 puntos temáticos/definiciones clave (4.5 Tipos de Diseño de Investigación).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Tipos • Diseno • Investigacion • Plan\r\n   1. Explicación central: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido\r\n   2. Explicación central: para obtener la información que se desea y responder al\r\n   3. 4.5 Tipos de Diseño de Investigación\r\n   4. Sección / Eje temático: planteamiento del problema.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"\r\n   • Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 414 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Verde Neón / Menta (2%), Azul Marino Institucional (2%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):\r\n     [1] \"4.5 Tipos de Diseño de Investigación\"\r\n     [2] \"El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido\"\r\n     [3] \"para obtener la información que se desea y responder al\"\r\n     [4] \"planteamiento del problema.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.5 Tipos de Diseño de Investigación\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 8\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.5 Tipos de Diseño de Investigación\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido Organiza su contenido en torno a: planteamiento del problema.. Desarrolla 1 puntos temáticos/definiciones clave (4.5 Tipos de Diseño de Investigación).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Tipos • Diseno • Investigacion • Plan\r\n   1. Explicación central: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido\r\n   2. Explicación central: para obtener la información que se desea y responder al\r\n   3. 4.5 Tipos de Diseño de Investigación\r\n   4. Sección / Eje temático: planteamiento del problema.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"\r\n   • Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 414 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (93%), Verde Neón / Menta (2%), Azul Marino Institucional (2%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o",
+          "tema_catalogo": "finanzas",
+          "escena_unica_id": "desde_cero_obelisco_telescopico_dc_ef668a50",
+          "base_tipo": "base_biblioteca_arco",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_obelisco_telescopico_dc_ef668a50",
+            "animacion": "oscilacion_balanza",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_biblioteca_arco",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_ef668a50",
+                  "estructura_macro": "obelisco_telescopico",
+                  "nucleo_tematico": "prisma_teoria_espectro",
+                  "mecanismo_cinetico": "banderas_placas_giratorias",
+                  "corona_superior": "estrella_astrolabio",
+                  "zocalo_forma": "octagono_escalonado",
+                  "par_materiales": "brass_marble",
+                  "num_brazos": 5,
+                  "escala_vertical": 1.064,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Obelisco Telescopico • Prisma Teoria Espectro"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.22,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_090986",
+            "escenografia_cinetica": "columnata_hexagonal_luz",
+            "acabado_material": "cobre_industrial_acero",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": -0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 293711,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_ef668a50"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_ef668a50",
+            "estructura_macro": "obelisco_telescopico",
+            "nucleo_tematico": "prisma_teoria_espectro",
+            "mecanismo_cinetico": "banderas_placas_giratorias",
+            "corona_superior": "estrella_astrolabio",
+            "zocalo_forma": "octagono_escalonado",
+            "par_materiales": "brass_marble",
+            "num_brazos": 5,
+            "escala_vertical": 1.064,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Obelisco Telescopico • Prisma Teoria Espectro"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.944,
+            1.055,
+            1.199
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.048,
+            0.007,
+            0.079
+          ],
+          "trendAngleDeg": 22.45,
+          "trendLength": 1.798,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1194,
+          "sweepDurMs": 1587,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 17,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "3.291 5.400 4.500",
+            "rimPos": "-3.118 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o",
+        "targetIndex": 81,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"",
+        "textoExtraidoOCR": "\"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):\n[1] \"4.5 Tipos de Diseño de Investigación\"\n[2] \"El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido\"\n[3] \"para obtener la información que se desea y responder al\"\n[4] \"planteamiento del problema.\"\n\"4.5 Tipos de Diseño de Investigación\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 8\")\nClasificación, Tipologías y Comparación de Enfoques\nLa diapositiva aborda de forma central el tema \"4.5 Tipos de Diseño de Investigación\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido Organiza su contenido en torno a: planteamiento del problema.. Desarrolla 1 puntos temáticos/definiciones clave (4.5 Tipos de Diseño de Investigación).\nConceptos nucleares identificados en el texto: Tipos • Diseno • Investigacion • Plan\n1. Explicación central: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido\n2. Explicación central: para obtener la información que se desea y responder al\n3. 4.5 Tipos de Diseño de Investigación\n4. Sección / Eje temático: planteamiento del problema.\nBase única de generación: \"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"\nModelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [1] \"4.5 Tipos de Diseño de Investigación\" Organiza su contenido en torno a: [4] \"planteamiento del problema.\". Desarrolla 12 puntos temáticos/definiciones clave (\"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 8\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"4.5 Tipos de Diseño de Investigación\"",
+          "Explicación central: [2] \"El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido\"",
+          "Explicación central: [3] \"para obtener la información que se desea y responder al\"",
+          "Explicación central: \"4.5 Tipos de Diseño de Investigación\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "Explicación central: 3. 4.5 Tipos de Diseño de Investigación",
+          "\"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 8\")",
+          "La diapositiva aborda de forma central el tema \"4.5 Tipos de Diseño de Investigación\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido Organiza su contenido en torno a: planteamiento del problema.. Desarrolla 1 puntos temáticos/definiciones clave (4.5 Tipos de Diseño de Investigación).",
+          "Conceptos nucleares identificados en el texto: Tipos • Diseno • Investigacion • Plan",
+          "1. Explicación central: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido",
+          "2. Explicación central: para obtener la información que se desea y responder al",
+          "4. Sección / Eje temático: planteamiento del problema.",
+          "Base única de generación: \"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"",
+          "Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [4] \"planteamiento del problema.\""
+        ],
+        "subtemasDetectados": [
+          "\"4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 8\")",
+          "La diapositiva aborda de forma central el tema \"4.5 Tipos de Diseño de Investigación\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido Organiza su contenido en torno a: planteamiento del problema.. Desarrolla 1 puntos temáticos/definiciones clave (4.5 Tipos de Diseño de Investigación).",
+          "Conceptos nucleares identificados en el texto: Tipos • Diseno • Investigacion • Plan"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"4.5 Tipos de Diseño de Investigación\"",
+          "Explicación central: [2] \"El diseño es el plan, la estrategia o \"plano arquitectónico\" concebido\"",
+          "Explicación central: [3] \"para obtener la información que se desea y responder al\"",
+          "Explicación central: \"4.5 Tipos de Diseño de Investigación\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques"
+        ],
+        "categoriaTematica": "clasificacion_comparativa",
+        "etiquetaTema": "Clasificación, Tipologías y Comparación de Enfoques",
+        "modoCoreografia": "comparativas_listas",
+        "etiquetaCoreografia": "Balanza Analítica 3D de Clasificación y Contraste",
+        "conceptosClave": [
+          "Tipos",
+          "Diseno",
+          "Investigacion",
+          "Plan"
+        ],
+        "cifrasDetectadas": [
+          "4.5",
+          "64%",
+          "77%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          24,
+          64,
+          77,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o",
+          "heroObject": {
+            "id": "finanzas__desde_cero_obelisco_telescopico_dc_ef668a50",
+            "nombre": "Escena Modular PBR (finanzas: desde_cero_obelisco_telescopico_dc_ef668a50)",
+            "categoriaId": "clasificacion_comparativa",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "tipos",
+                "diseno"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "diseno"
+              ]
+            },
+            {
+              "id": "mod_tarjetas_dialogo_cualitativo",
+              "nombre": "Paneles de Diálogo, Significados y Perspectivas",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.5 Tipos de Diseño de Investigación: El diseño es el plan, la estrategia o",
+            "sustantivosClave": [
+              "Tipos",
+              "Diseno",
+              "Investigacion",
+              "Plan"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "tipos"
+            ],
+            "metaforaVisual": "Balanza de Clasificación Comparativa"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (finanzas: desde_cero_obelisco_telescopico_dc_ef668a50)",
+        "elementoVisualId": "finanzas__desde_cero_obelisco_telescopico_dc_ef668a50",
+        "elementoVisualNombre": "Escena Modular PBR (finanzas: desde_cero_obelisco_telescopico_dc_ef668a50)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_indice_temario_escalonado",
+          "mod_tarjetas_dialogo_cualitativo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Brújula Señalizadora de Temario y Enfoques, Índice Modular de Temario y Bases Epistemológicas, Paneles de Diálogo, Significados y Perspectivas)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_7_multicapa_z|comparativas_listas|eje_z_profundidad|constelacion_multicapa_z|easeOutBack|pal_cian_esmeralda|hero_mecanismo_autocorreccion|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_finanzas_5254\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"finanzas__desde_cero_obelisco_telescopico_dc_ef668a50\"\n        data-tema-catalogo=\"finanzas\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjUgVGlwb3MgZGUgRGlzZcOxbyBkZSBJbnZlc3RpZ2FjacOzbjogRWwgZGlzZcOxbyBlcyBlbCBwbGFuLCBsYSBlc3RyYXRlZ2lhIG8iLCAidGVtYV9jYXRhbG9nbyI6ICJmaW5hbnphcyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19vYmVsaXNjb190ZWxlc2NvcGljb19kY19lZjY2OGE1MCIsICJiYXNlX3RpcG8iOiAiYmFzZV9iaWJsaW90ZWNhX2FyY28iLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19vYmVsaXNjb190ZWxlc2NvcGljb19kY19lZjY2OGE1MCIsICJhbmltYWNpb24iOiAib3NjaWxhY2lvbl9iYWxhbnphIiwgInZlbG9jaWRhZCI6IDAuOH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfYmlibGlvdGVjYV9hcmNvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZWY2NjhhNTAiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJvYmVsaXNjb190ZWxlc2NvcGljbyIsICJudWNsZW9fdGVtYXRpY28iOiAicHJpc21hX3Rlb3JpYV9lc3BlY3RybyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYmFuZGVyYXNfcGxhY2FzX2dpcmF0b3JpYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImVzdHJlbGxhX2FzdHJvbGFiaW8iLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgUHJpc21hIFRlb3JpYSBFc3BlY3RybyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuMzF9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzA5MDk4NiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiY29sdW1uYXRhX2hleGFnb25hbF9sdXoiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib2xlYWplX29yZ2FuaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAyOTM3MTEsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZWY2NjhhNTAifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lZjY2OGE1MCIsICJlc3RydWN0dXJhX21hY3JvIjogIm9iZWxpc2NvX3RlbGVzY29waWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmlzbWFfdGVvcmlhX2VzcGVjdHJvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJiYW5kZXJhc19wbGFjYXNfZ2lyYXRvcmlhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZXN0cmVsbGFfYXN0cm9sYWJpbyIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTU2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIk9iZWxpc2NvIFRlbGVzY29waWNvIOKAoiBQcmlzbWEgVGVvcmlhIEVzcGVjdHJvIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_8_1796276194484.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_8.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:36 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:36 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
