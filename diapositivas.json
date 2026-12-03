@@ -26283,6 +26283,303 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:57 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277498574",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 15",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_88927\" data-anim-signature=\"arq_5_espiral|procesos_secuencias|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutSine|pal_cian_esmeralda|hero_tren_engranajes_industriales|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_6bc49c10\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_8303\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_6bc49c10\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJWYXJpYWJsZXMgeSBPcGVyYWNpb25hbGl6YWNpw7NuOiBVbiBjb25jZXB0byBhYnN0cmFjdG8gKGNvbW8gbGEgbW90aXZhY2nDs24gbyBlbCBjbGltYSBsYWJvcmFsKSBubyBwdWVkZSBtZWRpcnNlIGRpcmVjdGFtZW50ZS4gRXMgbmVjZXNhcmlvIHRyYW5zZm9ybWFybG8gZW4gZWxlbWVudG9zIG9ic2VydmFibGVzIGEgdHJhdsOpcyBkZWwgcHJvY2VzbyBkZSBvcGVyYWNpb25hbGl6YWNpw7NuLiIsICJ0ZW1hX2NhdGFsb2dvIjogIm5hdHVyYWxlemEiLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY182YmM0OWMxMCIsICJiYXNlX3RpcG8iOiAiYmFzZV9hcmNvX2VxdWlsaWJyaW8iLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY182YmM0OWMxMCIsICJhbmltYWNpb24iOiAib25kYXNfZGlhbG9nbyIsICJ2ZWxvY2lkYWQiOiAwLjg0fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9hcmNvX2VxdWlsaWJyaW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAicHVsc29fcmVzcGlyYWNpb24iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzZiYzQ5YzEwIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAicHJpc21hX3Rlb3JpYV9lc3BlY3RybyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGVuZHVsb3NfY29udHJhZmFzZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiaGFsb3NfY29uY2VudHJpY29zX3B1bHNvIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogImNvcHBlcl9zbGF0ZSIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgUHJpc21hIFRlb3JpYSBFc3BlY3RybyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4yMiwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjA4LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuMzF9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzM5ODUxMCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYXJjb3NfZmx1am9fZGF0b3MiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJtYXJmaWxfbGF0b25faW1wZXJpYWwiLCAicml0bW9fY2luZW1hdGljbyI6ICJvcmJpdGFsX2NpbmVtYXRvZ3JhZmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MDIyMzEsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfNmJjNDljMTAifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182YmM0OWMxMCIsICJlc3RydWN0dXJhX21hY3JvIjogImFuZml0ZWF0cm9fdGVycmF6YXMiLCAibnVjbGVvX3RlbWF0aWNvIjogInByaXNtYV90ZW9yaWFfZXNwZWN0cm8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJjb3BwZXJfc2xhdGUiLCAibnVtX2JyYXpvcyI6IDYsICJlc2NhbGFfdmVydGljYWwiOiAxLjAsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFuZml0ZWF0cm8gVGVycmF6YXMg4oCiIFByaXNtYSBUZW9yaWEgRXNwZWN0cm8ifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (2 bloque(s) de información):\r\n     [1] \"Variables y Operacionalización\"\r\n     [2] \"Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Variables y Operacionalización\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 15\")\r\n   • Área / Clasificación disciplinar: Ingeniería, Manufactura y Operación Industrial\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Variables y Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Variables • Operacionalizacion • Concepto • Abstracto\r\n   1. Explicación central: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\r\n   2. Variables y Operacionalización\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\r\n   • Modelo 3D principal seleccionado: Sistema Mecánico de 3 Engranajes Dentados y Banda (hero_tren_engranajes_industriales)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 740 × 416 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (91%), Gris Pizarra (3%), Azul Marino Institucional (3%), Verde Neón / Menta (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (2 bloque(s) de información):\r\n     [1] \"Variables y Operacionalización\"\r\n     [2] \"Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Variables y Operacionalización\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 15\")\r\n   • Área / Clasificación disciplinar: Ingeniería, Manufactura y Operación Industrial\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Variables y Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Variables • Operacionalizacion • Concepto • Abstracto\r\n   1. Explicación central: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\r\n   2. Variables y Operacionalización\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\r\n   • Modelo 3D principal seleccionado: Sistema Mecánico de 3 Engranajes Dentados y Banda (hero_tren_engranajes_industriales)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 740 × 416 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (91%), Gris Pizarra (3%), Azul Marino Institucional (3%), Verde Neón / Menta (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_anfiteatro_terrazas_dc_6bc49c10",
+          "base_tipo": "base_arco_equilibrio",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_anfiteatro_terrazas_dc_6bc49c10",
+            "animacion": "ondas_dialogo",
+            "velocidad": 0.84
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_arco_equilibrio",
+            "estilo_movimiento": "pulso_respiracion",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_6bc49c10",
+                  "estructura_macro": "anfiteatro_terrazas",
+                  "nucleo_tematico": "prisma_teoria_espectro",
+                  "mecanismo_cinetico": "pendulos_contrafase",
+                  "corona_superior": "halos_concentricos_pulso",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "copper_slate",
+                  "num_brazos": 6,
+                  "escala_vertical": 1,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Anfiteatro Terrazas • Prisma Teoria Espectro"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.22,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_398510",
+            "escenografia_cinetica": "arcos_flujo_datos",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": 0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 602231,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_6bc49c10"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_6bc49c10",
+            "estructura_macro": "anfiteatro_terrazas",
+            "nucleo_tematico": "prisma_teoria_espectro",
+            "mecanismo_cinetico": "pendulos_contrafase",
+            "corona_superior": "halos_concentricos_pulso",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "copper_slate",
+            "num_brazos": 6,
+            "escala_vertical": 1,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Anfiteatro Terrazas • Prisma Teoria Espectro"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.766,
+            0.919,
+            1.063,
+            1.174
+          ],
+          "barCenterY": [
+            -0.137,
+            -0.061,
+            0.012,
+            0.067
+          ],
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1163,
+          "sweepDurMs": 2006,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "3.187 5.400 4.705",
+            "rimPos": "-3.019 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.",
+        "targetIndex": 88,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"",
+        "textoExtraidoOCR": "\"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (2 bloque(s) de información):\n[1] \"Variables y Operacionalización\"\n[2] \"Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\n\"Variables y Operacionalización\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 15\")\nIngeniería, Manufactura y Operación Industrial\nLa diapositiva aborda de forma central el tema \"Variables y Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\nConceptos nucleares identificados en el texto: Variables • Operacionalizacion • Concepto • Abstracto\n1. Explicación central: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\n2. Variables y Operacionalización\nBase única de generación: \"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\nModelo 3D principal seleccionado: Sistema Mecánico de 3 Engranajes Dentados y Banda (hero_tren_engranajes_industriales)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [2] \"Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\" Organiza su contenido en torno a: [1] \"Variables y Operacionalización\", \"Variables y Operacionalización\", Ingeniería, Manufactura y Operación Industrial, 2. Variables y Operacionalización. Desarrolla 10 puntos temáticos/definiciones clave (\"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (2 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 15\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"",
+          "\"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (2 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 15\")",
+          "La diapositiva aborda de forma central el tema \"Variables y Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.",
+          "Conceptos nucleares identificados en el texto: Variables • Operacionalizacion • Concepto • Abstracto",
+          "1. Explicación central: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.",
+          "Base única de generación: \"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"",
+          "Modelo 3D principal seleccionado: Sistema Mecánico de 3 Engranajes Dentados y Banda (hero_tren_engranajes_industriales)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Variables y Operacionalización\"",
+          "Sección / Eje temático: Ingeniería, Manufactura y Operación Industrial",
+          "Sección / Eje temático: 2. Variables y Operacionalización"
+        ],
+        "subtemasDetectados": [
+          "\"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (2 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 15\")",
+          "La diapositiva aborda de forma central el tema \"Variables y Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.",
+          "Conceptos nucleares identificados en el texto: Variables • Operacionalizacion • Concepto • Abstracto"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"",
+          "\"Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (2 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 15\")",
+          "La diapositiva aborda de forma central el tema \"Variables y Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización."
+        ],
+        "categoriaTematica": "ingenieria_procesos",
+        "etiquetaTema": "Ingeniería, Manufactura y Operación Industrial",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Engranajes Dentados Sincronizados 3D",
+        "conceptosClave": [
+          "Variables",
+          "Operacionalizacion",
+          "Concepto",
+          "Abstracto"
+        ],
+        "cifrasDetectadas": [
+          "43%",
+          "61%",
+          "78%",
+          "91%"
+        ],
+        "valoresNumericos": [
+          43,
+          61,
+          78,
+          91
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_anfiteatro_terrazas_dc_6bc49c10",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_6bc49c10)",
+            "categoriaId": "ingenieria_procesos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medición",
+              "palabrasClave": [
+                "medir",
+                "medirse"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "elementos"
+              ]
+            },
+            {
+              "id": "mod_muestra_estadistica_matriz",
+              "nombre": "Matriz de Muestreo Poblacional y Probanza",
+              "palabrasClave": [
+                "medirse"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Variables y Operacionalización: Un concepto abstracto (como la motivación o el clima laboral) no puede medirse directamente. Es necesario transformarlo en elementos observables a través del proceso de operacionalización.",
+            "sustantivosClave": [
+              "Variables",
+              "Operacionalizacion",
+              "Concepto",
+              "Abstracto"
+            ],
+            "accionesDetectadas": [
+              "medir"
+            ],
+            "herramientasDetectadas": [
+              "ingenieria_procesos"
+            ],
+            "metaforaVisual": "Mecanismo de Engranajes Sincronizados"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_6bc49c10)",
+        "elementoVisualId": "naturaleza__desde_cero_anfiteatro_terrazas_dc_6bc49c10",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_6bc49c10)",
+        "secundariosIds": [
+          "mod_calibrador_medicion",
+          "mod_cubos_descomposicion_analitica",
+          "mod_muestra_estadistica_matriz"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Calibrador Cuantitativo y Barras de Medición, Cubos de Descomposición Analítica en Partes, Matriz de Muestreo Poblacional y Probanza)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_5_espiral|procesos_secuencias|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutSine|pal_cian_esmeralda|hero_tren_engranajes_industriales|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_8303\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_6bc49c10\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJWYXJpYWJsZXMgeSBPcGVyYWNpb25hbGl6YWNpw7NuOiBVbiBjb25jZXB0byBhYnN0cmFjdG8gKGNvbW8gbGEgbW90aXZhY2nDs24gbyBlbCBjbGltYSBsYWJvcmFsKSBubyBwdWVkZSBtZWRpcnNlIGRpcmVjdGFtZW50ZS4gRXMgbmVjZXNhcmlvIHRyYW5zZm9ybWFybG8gZW4gZWxlbWVudG9zIG9ic2VydmFibGVzIGEgdHJhdsOpcyBkZWwgcHJvY2VzbyBkZSBvcGVyYWNpb25hbGl6YWNpw7NuLiIsICJ0ZW1hX2NhdGFsb2dvIjogIm5hdHVyYWxlemEiLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY182YmM0OWMxMCIsICJiYXNlX3RpcG8iOiAiYmFzZV9hcmNvX2VxdWlsaWJyaW8iLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY182YmM0OWMxMCIsICJhbmltYWNpb24iOiAib25kYXNfZGlhbG9nbyIsICJ2ZWxvY2lkYWQiOiAwLjg0fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9hcmNvX2VxdWlsaWJyaW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAicHVsc29fcmVzcGlyYWNpb24iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzZiYzQ5YzEwIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAicHJpc21hX3Rlb3JpYV9lc3BlY3RybyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGVuZHVsb3NfY29udHJhZmFzZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiaGFsb3NfY29uY2VudHJpY29zX3B1bHNvIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogImNvcHBlcl9zbGF0ZSIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgUHJpc21hIFRlb3JpYSBFc3BlY3RybyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4yMiwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjA4LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuMzF9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzM5ODUxMCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYXJjb3NfZmx1am9fZGF0b3MiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJtYXJmaWxfbGF0b25faW1wZXJpYWwiLCAicml0bW9fY2luZW1hdGljbyI6ICJvcmJpdGFsX2NpbmVtYXRvZ3JhZmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MDIyMzEsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfNmJjNDljMTAifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182YmM0OWMxMCIsICJlc3RydWN0dXJhX21hY3JvIjogImFuZml0ZWF0cm9fdGVycmF6YXMiLCAibnVjbGVvX3RlbWF0aWNvIjogInByaXNtYV90ZW9yaWFfZXNwZWN0cm8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJjb3BwZXJfc2xhdGUiLCAibnVtX2JyYXpvcyI6IDYsICJlc2NhbGFfdmVydGljYWwiOiAxLjAsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFuZml0ZWF0cm8gVGVycmF6YXMg4oCiIFByaXNtYSBUZW9yaWEgRXNwZWN0cm8ifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_15_1796277498191.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_15.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:58 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:58 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

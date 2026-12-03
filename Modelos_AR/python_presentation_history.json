@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 20",
-    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
-    "nombreDiapositiva": "diapositiva 20",
-    "targetIndex": 19,
-    "arquetipoId": "arq_0_lab",
-    "modoCoreografia": "comparativas_listas",
-    "direccionEntrada": "orbita_radial_expansiva",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_grafica_barras_tendencia",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_0_lab|comparativas_listas|orbita_radial_expansiva|diamante_orbital|linear|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
-    "timestamp": 1796192432
-  },
-  {
     "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 21",
     "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
     "nombreDiapositiva": "diapositiva 21",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|comparativas_listas|orbita_radial_expansiva|arco_panoramico|linear|pal_purpura_neon|hero_triada_enfoques_3d|solo_idea_principal",
     "timestamp": 1796277422
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 15",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 15",
+    "targetIndex": 88,
+    "arquetipoId": "arq_5_espiral",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_tren_engranajes_industriales",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_5_espiral|procesos_secuencias|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutSine|pal_cian_esmeralda|hero_tren_engranajes_industriales|solo_idea_principal",
+    "timestamp": 1796277489
   }
 ]
