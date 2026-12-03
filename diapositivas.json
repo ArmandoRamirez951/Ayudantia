@@ -30615,6 +30615,318 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:15 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796278715140",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 5",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_38528\" data-anim-signature=\"arq_5_espiral|metricas_datos|orbita_radial_expansiva|diamante_orbital|easeOutBack|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal\" data-choreography=\"metricas_datos\" data-visual-element=\"laboratorio__desde_cero_puente_colgante_curvo_dc_409bcdeb\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_5195\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_puente_colgante_curvo_dc_409bcdeb\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGb3JtYXRvcyBDb211bmVzIGRlIFJlcG9ydGU6IERvY3VtZW50byBicmV2ZSAoMTUtMjUgcMOhZ2luYXMpIGRpcmlnaWRvIGEiLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfNDA5YmNkZWIiLCAiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fYXN0cm9sYWJpb19maW5hbCIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfNDA5YmNkZWIiLCAiYW5pbWFjaW9uIjogImVuZm9xdWVfcmV2b2x2ZXIiLCAidmVsb2NpZGFkIjogMC44OH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fYXN0cm9sYWJpb19maW5hbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzQwOWJjZGViIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicHVlbnRlX2NvbGdhbnRlX2N1cnZvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJvcmJlX2NhcnRvZ3JhZmljb19tZXJpZGlhbm9zIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbmlsbG9zX2NhcmRhbl9pbmNsaW5hZG9zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJmYXJvX2NyaXN0YWxfZ2lyYXRvcmlvIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogImJyYXNzX21hcmJsZSIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTUyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQdWVudGUgQ29sZ2FudGUgQ3Vydm8g4oCiIE9yYmUgQ2FydG9ncmFmaWNvIE1lcmlkaWFub3MifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjQ4fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ181MzAzNjgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvbHVtbmF0YV9oZXhhZ29uYWxfbHV6IiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiY29icmVfaW5kdXN0cmlhbF9hY2VybyIsICJyaXRtb19jaW5lbWF0aWNvIjogImZsdWlkb19hcm1vbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4xNjUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNzM0MDg4LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzQwOWJjZGViIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfNDA5YmNkZWIiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwdWVudGVfY29sZ2FudGVfY3Vydm8iLCAibnVjbGVvX3RlbWF0aWNvIjogIm9yYmVfY2FydG9ncmFmaWNvX21lcmlkaWFub3MiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFuaWxsb3NfY2FyZGFuX2luY2xpbmFkb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImZhcm9fY3Jpc3RhbF9naXJhdG9yaW8iLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlB1ZW50ZSBDb2xnYW50ZSBDdXJ2byDigKIgT3JiZSBDYXJ0b2dyYWZpY28gTWVyaWRpYW5vcyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\r\n     [1] \"Formatos Comunes de Reporte\"\r\n     [2] \"Tesis / Tesina\"\r\n     [3] \"Artículo Científico (Paper)\"\r\n     [4] \"Documento académico extenso (50-200 páginas)\"\r\n     [5] \"Documento breve (15-25 páginas) dirigido a\"\r\n     [6] \"presentado para obtener un grado académico.\"\r\n     [7] \"revistas indexadas. Extremadamente sintético,\"\r\n     [8] \"Requiere la estructura más rigurosa y detallada de\"\r\n     [9] \"enfocado en el hallazgo metodológico y la\"\r\n     [10] \"todas.\"\r\n     [11] \"aportación teórica.\"\r\n     [12] \"Reporte Ejecutivo (Técnico)\"\r\n     [13] \"Póster Científico\"\r\n     [14] \"Dirigido a empresas. Su elemento central es el\"\r\n     [15] \"Formato altamente visual utilizado en congresos y\"\r\n     [16] \"Resumen Ejecutivo, enfocándose en las\"\r\n     [17] \"foros. Resume todo el proyecto en una sola\"\r\n     [18] \"conclusiones y las recomendaciones prácticas para\"\r\n     [19] \"infografía de gran formato apoyada de gráficos.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Formatos Comunes de Reporte\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 5\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Formatos Comunes de Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Documento breve (15-25 páginas) dirigido a Organiza su contenido en torno a: Tesis / Tesina, Artículo Científico (Paper), Documento académico extenso (50-200 páginas), revistas indexadas. Extremadamente sintético,.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Formatos • Comunes • Reporte • Documento\r\n   1. Explicación central: Documento breve (15-25 páginas) dirigido a\r\n   2. Explicación central: presentado para obtener un grado académico.\r\n   3. Explicación central: Requiere la estructura más rigurosa y detallada de\r\n   4. Explicación central: enfocado en el hallazgo metodológico y la\r\n   5. Explicación central: Dirigido a empresas. Su elemento central es el\r\n   6. Explicación central: Formato altamente visual utilizado en congresos y\r\n   7. Explicación central: foros. Resume todo el proyecto en una sola\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"\r\n   • Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (8%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\r\n     [1] \"Formatos Comunes de Reporte\"\r\n     [2] \"Tesis / Tesina\"\r\n     [3] \"Artículo Científico (Paper)\"\r\n     [4] \"Documento académico extenso (50-200 páginas)\"\r\n     [5] \"Documento breve (15-25 páginas) dirigido a\"\r\n     [6] \"presentado para obtener un grado académico.\"\r\n     [7] \"revistas indexadas. Extremadamente sintético,\"\r\n     [8] \"Requiere la estructura más rigurosa y detallada de\"\r\n     [9] \"enfocado en el hallazgo metodológico y la\"\r\n     [10] \"todas.\"\r\n     [11] \"aportación teórica.\"\r\n     [12] \"Reporte Ejecutivo (Técnico)\"\r\n     [13] \"Póster Científico\"\r\n     [14] \"Dirigido a empresas. Su elemento central es el\"\r\n     [15] \"Formato altamente visual utilizado en congresos y\"\r\n     [16] \"Resumen Ejecutivo, enfocándose en las\"\r\n     [17] \"foros. Resume todo el proyecto en una sola\"\r\n     [18] \"conclusiones y las recomendaciones prácticas para\"\r\n     [19] \"infografía de gran formato apoyada de gráficos.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Formatos Comunes de Reporte\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 5\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Formatos Comunes de Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Documento breve (15-25 páginas) dirigido a Organiza su contenido en torno a: Tesis / Tesina, Artículo Científico (Paper), Documento académico extenso (50-200 páginas), revistas indexadas. Extremadamente sintético,.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Formatos • Comunes • Reporte • Documento\r\n   1. Explicación central: Documento breve (15-25 páginas) dirigido a\r\n   2. Explicación central: presentado para obtener un grado académico.\r\n   3. Explicación central: Requiere la estructura más rigurosa y detallada de\r\n   4. Explicación central: enfocado en el hallazgo metodológico y la\r\n   5. Explicación central: Dirigido a empresas. Su elemento central es el\r\n   6. Explicación central: Formato altamente visual utilizado en congresos y\r\n   7. Explicación central: foros. Resume todo el proyecto en una sola\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"\r\n   • Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (8%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_puente_colgante_curvo_dc_409bcdeb",
+          "base_tipo": "base_podio_astrolabio_final",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_puente_colgante_curvo_dc_409bcdeb",
+            "animacion": "enfoque_revolver",
+            "velocidad": 0.88
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_podio_astrolabio_final",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_409bcdeb",
+                  "estructura_macro": "puente_colgante_curvo",
+                  "nucleo_tematico": "orbe_cartografico_meridianos",
+                  "mecanismo_cinetico": "anillos_cardan_inclinados",
+                  "corona_superior": "faro_cristal_giratorio",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "brass_marble",
+                  "num_brazos": 4,
+                  "escala_vertical": 0.952,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Puente Colgante Curvo • Orbe Cartografico Meridianos"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.165,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 2.48
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_530368",
+            "escenografia_cinetica": "columnata_hexagonal_luz",
+            "acabado_material": "cobre_industrial_acero",
+            "ritmo_cinematico": "fluido_armonico",
+            "angulo_escena": 0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 734088,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_409bcdeb"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_409bcdeb",
+            "estructura_macro": "puente_colgante_curvo",
+            "nucleo_tematico": "orbe_cartografico_meridianos",
+            "mecanismo_cinetico": "anillos_cardan_inclinados",
+            "corona_superior": "faro_cristal_giratorio",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "brass_marble",
+            "num_brazos": 4,
+            "escala_vertical": 0.952,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Puente Colgante Curvo • Orbe Cartografico Meridianos"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.613,
+            1.038,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.214,
+            -0.001,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1135,
+          "sweepDurMs": 1630,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 17,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.953 5.400 5.095",
+            "rimPos": "-2.798 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a",
+        "targetIndex": 102,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"",
+        "textoExtraidoOCR": "\"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"\nTotal de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\n[1] \"Formatos Comunes de Reporte\"\n[2] \"Tesis / Tesina\"\n[3] \"Artículo Científico (Paper)\"\n[4] \"Documento académico extenso (50-200 páginas)\"\n[5] \"Documento breve (15-25 páginas) dirigido a\"\n[6] \"presentado para obtener un grado académico.\"\n[7] \"revistas indexadas. Extremadamente sintético,\"\n[8] \"Requiere la estructura más rigurosa y detallada de\"\n[9] \"enfocado en el hallazgo metodológico y la\"\n[10] \"todas.\"\n[11] \"aportación teórica.\"\n[12] \"Reporte Ejecutivo (Técnico)\"\n[13] \"Póster Científico\"\n[14] \"Dirigido a empresas. Su elemento central es el\"\n[15] \"Formato altamente visual utilizado en congresos y\"\n[16] \"Resumen Ejecutivo, enfocándose en las\"\n[17] \"foros. Resume todo el proyecto en una sola\"\n[18] \"conclusiones y las recomendaciones prácticas para\"\n[19] \"infografía de gran formato apoyada de gráficos.\"\n\"Formatos Comunes de Reporte\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 5\")\nFinanzas, Métricas y Estadística\nLa diapositiva aborda de forma central el tema \"Formatos Comunes de Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Documento breve (15-25 páginas) dirigido a Organiza su contenido en torno a: Tesis / Tesina, Artículo Científico (Paper), Documento académico extenso (50-200 páginas), revistas indexadas. Extremadamente sintético,.\nConceptos nucleares identificados en el texto: Formatos • Comunes • Reporte • Documento\n1. Explicación central: Documento breve (15-25 páginas) dirigido a\n2. Explicación central: presentado para obtener un grado académico.\n3. Explicación central: Requiere la estructura más rigurosa y detallada de\n4. Explicación central: enfocado en el hallazgo metodológico y la\n5. Explicación central: Dirigido a empresas. Su elemento central es el\n6. Explicación central: Formato altamente visual utilizado en congresos y\n7. Explicación central: foros. Resume todo el proyecto en una sola\nBase única de generación: \"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"\nModelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [4] \"Documento académico extenso (50-200 páginas)\" Organiza su contenido en torno a: [1] \"Formatos Comunes de Reporte\", [2] \"Tesis / Tesina\", [3] \"Artículo Científico (Paper)\", [7] \"revistas indexadas. Extremadamente sintético,\". Desarrolla 16 puntos temáticos/definiciones clave (\"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"; Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):; \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 5\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Documento académico extenso (50-200 páginas)\"",
+          "Explicación central: [5] \"Documento breve (15-25 páginas) dirigido a\"",
+          "Explicación central: [6] \"presentado para obtener un grado académico.\"",
+          "Explicación central: [8] \"Requiere la estructura más rigurosa y detallada de\"",
+          "Explicación central: [9] \"enfocado en el hallazgo metodológico y la\"",
+          "Explicación central: [14] \"Dirigido a empresas. Su elemento central es el\"",
+          "Explicación central: [15] \"Formato altamente visual utilizado en congresos y\"",
+          "Explicación central: [16] \"Resumen Ejecutivo, enfocándose en las\"",
+          "Explicación central: [17] \"foros. Resume todo el proyecto en una sola\"",
+          "Explicación central: [18] \"conclusiones y las recomendaciones prácticas para\"",
+          "Explicación central: [19] \"infografía de gran formato apoyada de gráficos.\"",
+          "\"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 5\")",
+          "La diapositiva aborda de forma central el tema \"Formatos Comunes de Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Documento breve (15-25 páginas) dirigido a Organiza su contenido en torno a: Tesis / Tesina, Artículo Científico (Paper), Documento académico extenso (50-200 páginas), revistas indexadas. Extremadamente sintético,.",
+          "Conceptos nucleares identificados en el texto: Formatos • Comunes • Reporte • Documento",
+          "1. Explicación central: Documento breve (15-25 páginas) dirigido a",
+          "2. Explicación central: presentado para obtener un grado académico.",
+          "3. Explicación central: Requiere la estructura más rigurosa y detallada de",
+          "4. Explicación central: enfocado en el hallazgo metodológico y la",
+          "5. Explicación central: Dirigido a empresas. Su elemento central es el",
+          "6. Explicación central: Formato altamente visual utilizado en congresos y",
+          "7. Explicación central: foros. Resume todo el proyecto en una sola",
+          "Base única de generación: \"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"",
+          "Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Formatos Comunes de Reporte\"",
+          "Sección / Eje temático: [2] \"Tesis / Tesina\"",
+          "Sección / Eje temático: [3] \"Artículo Científico (Paper)\"",
+          "Sección / Eje temático: [7] \"revistas indexadas. Extremadamente sintético,\"",
+          "Sección / Eje temático: [10] \"todas.\"",
+          "Sección / Eje temático: [11] \"aportación teórica.\"",
+          "Sección / Eje temático: [12] \"Reporte Ejecutivo (Técnico)\"",
+          "Sección / Eje temático: [13] \"Póster Científico\"",
+          "Sección / Eje temático: Finanzas, Métricas y Estadística"
+        ],
+        "subtemasDetectados": [
+          "\"Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 5\")",
+          "La diapositiva aborda de forma central el tema \"Formatos Comunes de Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Documento breve (15-25 páginas) dirigido a Organiza su contenido en torno a: Tesis / Tesina, Artículo Científico (Paper), Documento académico extenso (50-200 páginas), revistas indexadas. Extremadamente sintético,.",
+          "Conceptos nucleares identificados en el texto: Formatos • Comunes • Reporte • Documento"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Documento académico extenso (50-200 páginas)\"",
+          "Explicación central: [5] \"Documento breve (15-25 páginas) dirigido a\"",
+          "Explicación central: [6] \"presentado para obtener un grado académico.\"",
+          "Explicación central: [8] \"Requiere la estructura más rigurosa y detallada de\"",
+          "Explicación central: [9] \"enfocado en el hallazgo metodológico y la\""
+        ],
+        "categoriaTematica": "finanzas_metricas",
+        "etiquetaTema": "Finanzas, Métricas y Estadística",
+        "modoCoreografia": "metricas_datos",
+        "etiquetaCoreografia": "Gráfica de Barras 3D en Crecimiento y Flecha de Tendencia",
+        "conceptosClave": [
+          "Formatos",
+          "Comunes",
+          "Reporte",
+          "Documento"
+        ],
+        "cifrasDetectadas": [
+          "15",
+          "25",
+          "75%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          25,
+          75,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_puente_colgante_curvo_dc_409bcdeb",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_puente_colgante_curvo_dc_409bcdeb)",
+            "categoriaId": "finanzas_metricas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medición",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Formatos Comunes de Reporte: Documento breve (15-25 páginas) dirigido a",
+            "sustantivosClave": [
+              "Formatos",
+              "Comunes",
+              "Reporte",
+              "Documento"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "finanzas_metricas"
+            ],
+            "metaforaVisual": "Gráfica Cuantitativa 3D"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_puente_colgante_curvo_dc_409bcdeb)",
+        "elementoVisualId": "laboratorio__desde_cero_puente_colgante_curvo_dc_409bcdeb",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_puente_colgante_curvo_dc_409bcdeb)",
+        "secundariosIds": [
+          "mod_calibrador_medicion",
+          "mod_carpeta_muestreo_datos",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Calibrador Cuantitativo y Barras de Medición, Portapapeles de Muestreo y Registro de Datos, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_5_espiral|metricas_datos|orbita_radial_expansiva|diamante_orbital|easeOutBack|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_5195\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_puente_colgante_curvo_dc_409bcdeb\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGb3JtYXRvcyBDb211bmVzIGRlIFJlcG9ydGU6IERvY3VtZW50byBicmV2ZSAoMTUtMjUgcMOhZ2luYXMpIGRpcmlnaWRvIGEiLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfNDA5YmNkZWIiLCAiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fYXN0cm9sYWJpb19maW5hbCIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfNDA5YmNkZWIiLCAiYW5pbWFjaW9uIjogImVuZm9xdWVfcmV2b2x2ZXIiLCAidmVsb2NpZGFkIjogMC44OH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcG9kaW9fYXN0cm9sYWJpb19maW5hbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzQwOWJjZGViIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicHVlbnRlX2NvbGdhbnRlX2N1cnZvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJvcmJlX2NhcnRvZ3JhZmljb19tZXJpZGlhbm9zIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbmlsbG9zX2NhcmRhbl9pbmNsaW5hZG9zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJmYXJvX2NyaXN0YWxfZ2lyYXRvcmlvIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogImJyYXNzX21hcmJsZSIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTUyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQdWVudGUgQ29sZ2FudGUgQ3Vydm8g4oCiIE9yYmUgQ2FydG9ncmFmaWNvIE1lcmlkaWFub3MifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjQ4fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ181MzAzNjgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvbHVtbmF0YV9oZXhhZ29uYWxfbHV6IiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiY29icmVfaW5kdXN0cmlhbF9hY2VybyIsICJyaXRtb19jaW5lbWF0aWNvIjogImZsdWlkb19hcm1vbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4xNjUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNzM0MDg4LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzQwOWJjZGViIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfNDA5YmNkZWIiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwdWVudGVfY29sZ2FudGVfY3Vydm8iLCAibnVjbGVvX3RlbWF0aWNvIjogIm9yYmVfY2FydG9ncmFmaWNvX21lcmlkaWFub3MiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFuaWxsb3NfY2FyZGFuX2luY2xpbmFkb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImZhcm9fY3Jpc3RhbF9naXJhdG9yaW8iLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlB1ZW50ZSBDb2xnYW50ZSBDdXJ2byDigKIgT3JiZSBDYXJ0b2dyYWZpY28gTWVyaWRpYW5vcyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_5_1796278714977.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_5.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:18 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:18 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

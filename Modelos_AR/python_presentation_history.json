@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 11",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 11",
-    "targetIndex": 33,
-    "arquetipoId": "arq_2_ejecutivo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_purpura_neon",
-    "elementoVisualId": "hero_lupa_evidencia_empirica",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|linear|pal_purpura_neon|hero_lupa_evidencia_empirica|solo_idea_principal",
-    "timestamp": 1796244235
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 12",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 12",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|linear|pal_esmeralda_solar|hero_arquitectura_estrategica|solo_idea_principal",
     "timestamp": 1796278510
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 5",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 5",
+    "targetIndex": 102,
+    "arquetipoId": "arq_5_espiral",
+    "modoCoreografia": "metricas_datos",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_grafica_barras_tendencia",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_5_espiral|metricas_datos|orbita_radial_expansiva|diamante_orbital|easeOutBack|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
+    "timestamp": 1796278632
   }
 ]
