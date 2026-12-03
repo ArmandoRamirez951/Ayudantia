@@ -18234,6 +18234,313 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:31 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796268757295",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 14",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_23326\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_obelisco_telescopico_dc_853d651c\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_3549\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_obelisco_telescopico_dc_853d651c\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJEZWZpbmllbmRvIGVsIExlbmd1YWplOiBFbCBtYXJjbyBjb25jZXB0dWFsIG5vIGVzIHVuYSBzaW1wbGUgbGlzdGEgYWxmYWLDqXRpY2EgZGUgcGFsYWJyYXMgKGdsb3NhcmlvKS4gSW1wbGljYSBkZXNhcnJvbGxhciBlbCBjb25jZXB0bywgY29tcGFyYW5kbyBjw7NtbyAxMCBkZWZpbmVuIGRpc3RpbnRvcyB0ZcOzcmljb3MgeSBhZG9wdGFuZG8gdW5hIGRlZmluaWNpw7NuIG9wZXJhY2lvbmFsIHBhcmEgbnVlc3RybyBlc3R1ZGlvIChGdW5jaW9uZXMpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19vYmVsaXNjb190ZWxlc2NvcGljb19kY184NTNkNjUxYyIsICJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9lc2NhbG9uYWRvX21hZGVyYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX29iZWxpc2NvX3RlbGVzY29waWNvX2RjXzg1M2Q2NTFjIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWQiOiAwLjcyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9lc2NhbG9uYWRvX21hZGVyYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzg1M2Q2NTFjIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAib2JlbGlzY29fdGVsZXNjb3BpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInByaXNtYV90ZW9yaWFfZXNwZWN0cm8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgUHJpc21hIFRlb3JpYSBFc3BlY3RybyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMTEsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182NTM5MjQiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm9yYml0YV9hc3Ryb2xhYmlvX2RvYmxlIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjExLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDg1NzY1NCwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY184NTNkNjUxYyJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzg1M2Q2NTFjIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAib2JlbGlzY29fdGVsZXNjb3BpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInByaXNtYV90ZW9yaWFfZXNwZWN0cm8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgUHJpc21hIFRlb3JpYSBFc3BlY3RybyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (7 bloque(s) de información):\r\n     [1] \"Definiendo el Lenguaje\"\r\n     [2] \"Más que un diccionario\"\r\n     [3] \"El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\"\r\n     [4] \"Funciones:\"\r\n     [5] \"Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).\"\r\n     [6] \"Desglosa las variables en sus dimensiones e indicadores medibles.\"\r\n     [7] \"Unifica el discurso teórico a 10 largo de toda la tesis/documento.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Definiendo el Lenguaje\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Definiendo el Lenguaje\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio. Organiza su contenido en torno a: Más que un diccionario. Desarrolla 1 puntos temáticos/definiciones clave (Funciones:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Definiendo • Lenguaje • Marco • Conceptual\r\n   1. Explicación central: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\r\n   2. Explicación central: Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).\r\n   3. Explicación central: Desglosa las variables en sus dimensiones e indicadores medibles.\r\n   4. Explicación central: Unifica el discurso teórico a 10 largo de toda la tesis/documento.\r\n   5. Funciones:\r\n   6. Sección / Eje temático: Más que un diccionario\r\n   7. Definiendo el Lenguaje\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"\r\n   • Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (8%), Azul Celeste / Cian (1%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (7 bloque(s) de información):\r\n     [1] \"Definiendo el Lenguaje\"\r\n     [2] \"Más que un diccionario\"\r\n     [3] \"El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\"\r\n     [4] \"Funciones:\"\r\n     [5] \"Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).\"\r\n     [6] \"Desglosa las variables en sus dimensiones e indicadores medibles.\"\r\n     [7] \"Unifica el discurso teórico a 10 largo de toda la tesis/documento.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Definiendo el Lenguaje\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Definiendo el Lenguaje\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio. Organiza su contenido en torno a: Más que un diccionario. Desarrolla 1 puntos temáticos/definiciones clave (Funciones:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Definiendo • Lenguaje • Marco • Conceptual\r\n   1. Explicación central: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\r\n   2. Explicación central: Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).\r\n   3. Explicación central: Desglosa las variables en sus dimensiones e indicadores medibles.\r\n   4. Explicación central: Unifica el discurso teórico a 10 largo de toda la tesis/documento.\r\n   5. Funciones:\r\n   6. Sección / Eje temático: Más que un diccionario\r\n   7. Definiendo el Lenguaje\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"\r\n   • Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (8%), Azul Celeste / Cian (1%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_obelisco_telescopico_dc_853d651c",
+          "base_tipo": "base_pedestal_escalonado_madera",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_obelisco_telescopico_dc_853d651c",
+            "animacion": "rotacion_suave",
+            "velocidad": 0.72
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_pedestal_escalonado_madera",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_853d651c",
+                  "estructura_macro": "obelisco_telescopico",
+                  "nucleo_tematico": "prisma_teoria_espectro",
+                  "mecanismo_cinetico": "alas_cineticas_articuladas",
+                  "corona_superior": "diadema_arcos_dorados",
+                  "zocalo_forma": "estrella_6_puntas",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 5,
+                  "escala_vertical": 0.92,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Obelisco Telescopico • Prisma Teoria Espectro"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.11,
+                "scale": 1.04,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_653924",
+            "escenografia_cinetica": "orbita_astrolabio_doble",
+            "acabado_material": "oro_veneciano_caoba",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": -0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 857654,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_853d651c"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_853d651c",
+            "estructura_macro": "obelisco_telescopico",
+            "nucleo_tematico": "prisma_teoria_espectro",
+            "mecanismo_cinetico": "alas_cineticas_articuladas",
+            "corona_superior": "diadema_arcos_dorados",
+            "zocalo_forma": "estrella_6_puntas",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 5,
+            "escala_vertical": 0.92,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Obelisco Telescopico • Prisma Teoria Espectro"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.927,
+            1.046,
+            1.199
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.056,
+            0.003,
+            0.079
+          ],
+          "trendAngleDeg": 22.45,
+          "trendLength": 1.798,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1189,
+          "sweepDurMs": 1618,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "1.957 5.400 6.143",
+            "rimPos": "-1.854 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).",
+        "targetIndex": 62,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"",
+        "textoExtraidoOCR": "\"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"\nTotal de bloques/líneas de texto leídos en la imagen: 15 línea(s) (7 bloque(s) de información):\n[1] \"Definiendo el Lenguaje\"\n[2] \"Más que un diccionario\"\n[3] \"El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\"\n[4] \"Funciones:\"\n[5] \"Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).\"\n[6] \"Desglosa las variables en sus dimensiones e indicadores medibles.\"\n[7] \"Unifica el discurso teórico a 10 largo de toda la tesis/documento.\"\n\"Definiendo el Lenguaje\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 14\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Definiendo el Lenguaje\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio. Organiza su contenido en torno a: Más que un diccionario. Desarrolla 1 puntos temáticos/definiciones clave (Funciones:).\nConceptos nucleares identificados en el texto: Definiendo • Lenguaje • Marco • Conceptual\n1. Explicación central: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\n2. Explicación central: Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).\n3. Explicación central: Desglosa las variables en sus dimensiones e indicadores medibles.\n4. Explicación central: Unifica el discurso teórico a 10 largo de toda la tesis/documento.\n5. Funciones:\n6. Sección / Eje temático: Más que un diccionario\n7. Definiendo el Lenguaje\nBase única de generación: \"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"\nModelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [3] \"El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\" Organiza su contenido en torno a: [1] \"Definiendo el Lenguaje\", [2] \"Más que un diccionario\", \"Definiendo el Lenguaje\", 7. Definiendo el Lenguaje. Desarrolla 16 puntos temáticos/definiciones clave (\"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"; Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (7 bloque(s) de información):; [4] \"Funciones:\").",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\"",
+          "Explicación central: [5] \"Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).\"",
+          "Explicación central: [6] \"Desglosa las variables en sus dimensiones e indicadores medibles.\"",
+          "Explicación central: [7] \"Unifica el discurso teórico a 10 largo de toda la tesis/documento.\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (7 bloque(s) de información):",
+          "[4] \"Funciones:\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 14\")",
+          "La diapositiva aborda de forma central el tema \"Definiendo el Lenguaje\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio. Organiza su contenido en torno a: Más que un diccionario. Desarrolla 1 puntos temáticos/definiciones clave (Funciones:).",
+          "Conceptos nucleares identificados en el texto: Definiendo • Lenguaje • Marco • Conceptual",
+          "1. Explicación central: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.",
+          "2. Explicación central: Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).",
+          "3. Explicación central: Desglosa las variables en sus dimensiones e indicadores medibles.",
+          "4. Explicación central: Unifica el discurso teórico a 10 largo de toda la tesis/documento.",
+          "5. Funciones:",
+          "6. Sección / Eje temático: Más que un diccionario",
+          "Base única de generación: \"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"",
+          "Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Definiendo el Lenguaje\"",
+          "Sección / Eje temático: [2] \"Más que un diccionario\"",
+          "Sección / Eje temático: 7. Definiendo el Lenguaje"
+        ],
+        "subtemasDetectados": [
+          "\"Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (7 bloque(s) de información):",
+          "[4] \"Funciones:\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 14\")",
+          "La diapositiva aborda de forma central el tema \"Definiendo el Lenguaje\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio. Organiza su contenido en torno a: Más que un diccionario. Desarrolla 1 puntos temáticos/definiciones clave (Funciones:)."
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio.\"",
+          "Explicación central: [5] \"Evita ambigüedades en términos polisémicos (Ej. ¿Qué entenderemos exactamente por 'Clima Organizacional\"?).\"",
+          "Explicación central: [6] \"Desglosa las variables en sus dimensiones e indicadores medibles.\"",
+          "Explicación central: [7] \"Unifica el discurso teórico a 10 largo de toda la tesis/documento.\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Definiendo",
+          "Lenguaje",
+          "Marco",
+          "Conceptual"
+        ],
+        "cifrasDetectadas": [
+          "10",
+          "62%",
+          "76%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          24,
+          62,
+          76,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_obelisco_telescopico_dc_853d651c",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_obelisco_telescopico_dc_853d651c)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "marco",
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_tarjetas_dialogo_cualitativo",
+              "nombre": "Paneles de Diálogo, Significados y Perspectivas",
+              "palabrasClave": [
+                "palabras"
+              ]
+            },
+            {
+              "id": "mod_grabadora_entrevista_cualitativa",
+              "nombre": "Consola de Entrevista y Ondas de Diálogo Cualitativo",
+              "palabrasClave": [
+                "palabras"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Definiendo el Lenguaje: El marco conceptual no es una simple lista alfabética de palabras (glosario). Implica desarrollar el concepto, comparando cómo 10 definen distintos teóricos y adoptando una definición operacional para nuestro estudio (Funciones).",
+            "sustantivosClave": [
+              "Definiendo",
+              "Lenguaje",
+              "Marco",
+              "Conceptual"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "teorico"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_obelisco_telescopico_dc_853d651c)",
+        "elementoVisualId": "estudio_clasico__desde_cero_obelisco_telescopico_dc_853d651c",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_obelisco_telescopico_dc_853d651c)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_tarjetas_dialogo_cualitativo",
+          "mod_grabadora_entrevista_cualitativa"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Paneles de Diálogo, Significados y Perspectivas, Consola de Entrevista y Ondas de Diálogo Cualitativo)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "Índigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_3549\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_obelisco_telescopico_dc_853d651c\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJEZWZpbmllbmRvIGVsIExlbmd1YWplOiBFbCBtYXJjbyBjb25jZXB0dWFsIG5vIGVzIHVuYSBzaW1wbGUgbGlzdGEgYWxmYWLDqXRpY2EgZGUgcGFsYWJyYXMgKGdsb3NhcmlvKS4gSW1wbGljYSBkZXNhcnJvbGxhciBlbCBjb25jZXB0bywgY29tcGFyYW5kbyBjw7NtbyAxMCBkZWZpbmVuIGRpc3RpbnRvcyB0ZcOzcmljb3MgeSBhZG9wdGFuZG8gdW5hIGRlZmluaWNpw7NuIG9wZXJhY2lvbmFsIHBhcmEgbnVlc3RybyBlc3R1ZGlvIChGdW5jaW9uZXMpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19vYmVsaXNjb190ZWxlc2NvcGljb19kY184NTNkNjUxYyIsICJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9lc2NhbG9uYWRvX21hZGVyYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX29iZWxpc2NvX3RlbGVzY29waWNvX2RjXzg1M2Q2NTFjIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWQiOiAwLjcyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9lc2NhbG9uYWRvX21hZGVyYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzg1M2Q2NTFjIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAib2JlbGlzY29fdGVsZXNjb3BpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInByaXNtYV90ZW9yaWFfZXNwZWN0cm8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgUHJpc21hIFRlb3JpYSBFc3BlY3RybyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMTEsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182NTM5MjQiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm9yYml0YV9hc3Ryb2xhYmlvX2RvYmxlIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjExLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDg1NzY1NCwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY184NTNkNjUxYyJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzg1M2Q2NTFjIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAib2JlbGlzY29fdGVsZXNjb3BpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInByaXNtYV90ZW9yaWFfZXNwZWN0cm8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgUHJpc21hIFRlb3JpYSBFc3BlY3RybyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_14_1796268756878.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_14.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:32 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:32 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
