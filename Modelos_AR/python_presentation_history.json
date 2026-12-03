@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 19",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 19",
-    "targetIndex": 41,
-    "arquetipoId": "arq_7_multicapa_z",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "arco_panoramico",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_balanza_comparativa",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_balanza_comparativa|solo_idea_principal",
-    "timestamp": 1796248598
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 20",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 20",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutCubic|pal_oro_azul_uabc|hero_mapa_temario_modular|solo_idea_principal",
     "timestamp": 1796279337
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 13",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 13",
+    "targetIndex": 110,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_matriz_descomposicion_cognitiva",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_purpura_neon|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
+    "timestamp": 1796279507
   }
 ]

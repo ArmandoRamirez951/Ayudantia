@@ -33073,6 +33073,318 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:29 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796279516002",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 13",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_15034\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_purpura_neon|hero_matriz_descomposicion_cognitiva|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"tecnologia__desde_cero_piramide_invertida_levitante_dc_1a7008e2\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_2826\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__desde_cero_piramide_invertida_levitante_dc_1a7008e2\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGYXNlIDI6IFByb2JsZW1hdGl6YWNpw7NuIChDYXDDrXR1bG8gSSk6IERlc2NyaXBjacOzbiDCsXRhbGxhZGEgZGUgbGEgc2l0dWFjacOzbiBhbsOzbWFsYS4gU8OtbnRvbWFzLCBjYXVzYXMgeSAoRmFzZSAyLCBHwqt0ZXJhbCkuIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjXzFhNzAwOGUyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2xhYm9yYXRvcmlvX2J1cmV0YXMiLCAiaWx1bWluYWNpb24iOiAibmV1dHJhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjXzFhNzAwOGUyIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZCI6IDAuOTV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2xhYm9yYXRvcmlvX2J1cmV0YXMiLCAiZXN0aWxvX21vdmltaWVudG8iOiAicHVsc29fcmVzcGlyYWNpb24iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuNzQsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzFhNzAwOGUyIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQaXJhbWlkZSBJbnZlcnRpZGEgTGV2aXRhbnRlIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4zNiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjYyfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ180MTIyNTAiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImFuaWxsb3NfcGVuZHVsb19vcmJpdGFsIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYnJvbmNlX2JvdGFuaWNvX25vZ2FsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDYxNDk3MiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY18xYTcwMDhlMiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMSwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzFhNzAwOGUyIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQaXJhbWlkZSBJbnZlcnRpZGEgTGV2aXRhbnRlIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (16 bloque(s) de información):\r\n     [1] \"Fase 2: Problematización (Capítulo I)\"\r\n     [2] \"05. Planteamiento del Problema\"\r\n     [3] \"06. Antecedentes\"\r\n     [4] \"Descripción ±tallada de la situación anómala. Síntomas, causas y\"\r\n     [5] \"El Estado del Arte. Revisión de investigaciones previas (articLNos,\"\r\n     [6] \"(Contexto micro y macro). Culmina con la\"\r\n     [7] \"tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?\"\r\n     [8] \"07. Objetivos\"\r\n     [9] \"08. Justificación\"\r\n     [10] \"Lo qtE se pretende lograr.\"\r\n     [11] \"El \"Argumento de Venta\". ¿Por qué es hacer esta\"\r\n     [12] \"G«teral: El fin máxirno (responde a la pregunta).\"\r\n     [13] \"investigación? (Relevancia social, vdor teórico, utilidad institQEional\"\r\n     [14] \"Los pasos anditicos para lograr el general\"\r\n     [15] \"(usar verbos infinitivos).\"\r\n     [16] \"o práctica).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fase 2: Problematización (Capítulo I)\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 13\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Fase 2: Problematización (Capítulo I)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Descripción ±tallada de la situación anómala. Síntomas, causas y Organiza su contenido en torno a: 05. Planteamiento del Problema, 06. Antecedentes, 07. Objetivos, 08. Justificación. Desarrolla 2 puntos temáticos/definiciones clave (Fase 2: Problematización (Capítulo I); G«teral: El fin máxirno (responde a la pregunta).).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fase • Problematizacion • Capitulo • Descripcion\r\n   1. Explicación central: Descripción ±tallada de la situación anómala. Síntomas, causas y\r\n   2. Explicación central: El Estado del Arte. Revisión de investigaciones previas (articLNos,\r\n   3. Explicación central: (Contexto micro y macro). Culmina con la\r\n   4. Explicación central: tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?\r\n   5. Explicación central: El \"Argumento de Venta\". ¿Por qué es hacer esta\r\n   6. Explicación central: investigación? (Relevancia social, vdor teórico, utilidad institQEional\r\n   7. Explicación central: Los pasos anditicos para lograr el general\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 409 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (6%), Verde Esmeralda Institucional (3%), Azul Celeste / Cian (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (16 bloque(s) de información):\r\n     [1] \"Fase 2: Problematización (Capítulo I)\"\r\n     [2] \"05. Planteamiento del Problema\"\r\n     [3] \"06. Antecedentes\"\r\n     [4] \"Descripción ±tallada de la situación anómala. Síntomas, causas y\"\r\n     [5] \"El Estado del Arte. Revisión de investigaciones previas (articLNos,\"\r\n     [6] \"(Contexto micro y macro). Culmina con la\"\r\n     [7] \"tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?\"\r\n     [8] \"07. Objetivos\"\r\n     [9] \"08. Justificación\"\r\n     [10] \"Lo qtE se pretende lograr.\"\r\n     [11] \"El \"Argumento de Venta\". ¿Por qué es hacer esta\"\r\n     [12] \"G«teral: El fin máxirno (responde a la pregunta).\"\r\n     [13] \"investigación? (Relevancia social, vdor teórico, utilidad institQEional\"\r\n     [14] \"Los pasos anditicos para lograr el general\"\r\n     [15] \"(usar verbos infinitivos).\"\r\n     [16] \"o práctica).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fase 2: Problematización (Capítulo I)\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 13\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Fase 2: Problematización (Capítulo I)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Descripción ±tallada de la situación anómala. Síntomas, causas y Organiza su contenido en torno a: 05. Planteamiento del Problema, 06. Antecedentes, 07. Objetivos, 08. Justificación. Desarrolla 2 puntos temáticos/definiciones clave (Fase 2: Problematización (Capítulo I); G«teral: El fin máxirno (responde a la pregunta).).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fase • Problematizacion • Capitulo • Descripcion\r\n   1. Explicación central: Descripción ±tallada de la situación anómala. Síntomas, causas y\r\n   2. Explicación central: El Estado del Arte. Revisión de investigaciones previas (articLNos,\r\n   3. Explicación central: (Contexto micro y macro). Culmina con la\r\n   4. Explicación central: tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?\r\n   5. Explicación central: El \"Argumento de Venta\". ¿Por qué es hacer esta\r\n   6. Explicación central: investigación? (Relevancia social, vdor teórico, utilidad institQEional\r\n   7. Explicación central: Los pasos anditicos para lograr el general\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 409 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (6%), Verde Esmeralda Institucional (3%), Azul Celeste / Cian (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "desde_cero_piramide_invertida_levitante_dc_1a7008e2",
+          "base_tipo": "base_laboratorio_buretas",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "desde_cero_piramide_invertida_levitante_dc_1a7008e2",
+            "animacion": "rotacion_orbital",
+            "velocidad": 0.95
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_laboratorio_buretas",
+            "estilo_movimiento": "pulso_respiracion",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_1a7008e2",
+                  "estructura_macro": "piramide_invertida_levitante",
+                  "nucleo_tematico": "prensa_pergamino_academico",
+                  "mecanismo_cinetico": "banderas_placas_giratorias",
+                  "corona_superior": "halos_concentricos_pulso",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "brass_marble",
+                  "num_brazos": 7,
+                  "escala_vertical": 0.968,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Piramide Invertida Levitante • Prensa Pergamino Academico"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.22,
+                "scale": 1.04,
+                "frecuencia": 1.36,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_412250",
+            "escenografia_cinetica": "anillos_pendulo_orbital",
+            "acabado_material": "bronce_botanico_nogal",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": -0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 614972,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_1a7008e2"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_1a7008e2",
+            "estructura_macro": "piramide_invertida_levitante",
+            "nucleo_tematico": "prensa_pergamino_academico",
+            "mecanismo_cinetico": "banderas_placas_giratorias",
+            "corona_superior": "halos_concentricos_pulso",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "brass_marble",
+            "num_brazos": 7,
+            "escala_vertical": 0.968,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Piramide Invertida Levitante • Prensa Pergamino Academico"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.783,
+            0.91,
+            1.029,
+            1.165
+          ],
+          "barCenterY": [
+            -0.129,
+            -0.065,
+            -0.006,
+            0.063
+          ],
+          "trendAngleDeg": 14.876,
+          "trendLength": 1.73,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1206,
+          "sweepDurMs": 2029,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.824 5.400 5.278",
+            "rimPos": "-2.675 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).",
+        "targetIndex": 110,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"",
+        "textoExtraidoOCR": "\"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"\nTotal de bloques/líneas de texto leídos en la imagen: 17 línea(s) (16 bloque(s) de información):\n[1] \"Fase 2: Problematización (Capítulo I)\"\n[2] \"05. Planteamiento del Problema\"\n[3] \"06. Antecedentes\"\n[4] \"Descripción ±tallada de la situación anómala. Síntomas, causas y\"\n[5] \"El Estado del Arte. Revisión de investigaciones previas (articLNos,\"\n[6] \"(Contexto micro y macro). Culmina con la\"\n[7] \"tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?\"\n[8] \"07. Objetivos\"\n[9] \"08. Justificación\"\n[10] \"Lo qtE se pretende lograr.\"\n[11] \"El \"Argumento de Venta\". ¿Por qué es hacer esta\"\n[12] \"G«teral: El fin máxirno (responde a la pregunta).\"\n[13] \"investigación? (Relevancia social, vdor teórico, utilidad institQEional\"\n[14] \"Los pasos anditicos para lograr el general\"\n[15] \"(usar verbos infinitivos).\"\n[16] \"o práctica).\"\n\"Fase 2: Problematización (Capítulo I)\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 13\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Fase 2: Problematización (Capítulo I)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Descripción ±tallada de la situación anómala. Síntomas, causas y Organiza su contenido en torno a: 05. Planteamiento del Problema, 06. Antecedentes, 07. Objetivos, 08. Justificación. Desarrolla 2 puntos temáticos/definiciones clave (Fase 2: Problematización (Capítulo I); G«teral: El fin máxirno (responde a la pregunta).).\nConceptos nucleares identificados en el texto: Fase • Problematizacion • Capitulo • Descripcion\n1. Explicación central: Descripción ±tallada de la situación anómala. Síntomas, causas y\n2. Explicación central: El Estado del Arte. Revisión de investigaciones previas (articLNos,\n3. Explicación central: (Contexto micro y macro). Culmina con la\n4. Explicación central: tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?\n5. Explicación central: El \"Argumento de Venta\". ¿Por qué es hacer esta\n6. Explicación central: investigación? (Relevancia social, vdor teórico, utilidad institQEional\n7. Explicación central: Los pasos anditicos para lograr el general\nBase única de generación: \"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [4] \"Descripción ±tallada de la situación anómala. Síntomas, causas y\" Organiza su contenido en torno a: [2] \"05. Planteamiento del Problema\", [3] \"06. Antecedentes\", [8] \"07. Objetivos\", [9] \"08. Justificación\". Desarrolla 19 puntos temáticos/definiciones clave (\"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"; Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (16 bloque(s) de información):; [1] \"Fase 2: Problematización (Capítulo I)\").",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Descripción ±tallada de la situación anómala. Síntomas, causas y\"",
+          "Explicación central: [5] \"El Estado del Arte. Revisión de investigaciones previas (articLNos,\"",
+          "Explicación central: [6] \"(Contexto micro y macro). Culmina con la\"",
+          "Explicación central: [7] \"tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?\"",
+          "Explicación central: [10] \"Lo qtE se pretende lograr.\"",
+          "Explicación central: [11] \"El \"Argumento de Venta\". ¿Por qué es hacer esta\"",
+          "Explicación central: [13] \"investigación? (Relevancia social, vdor teórico, utilidad institQEional\"",
+          "Explicación central: [14] \"Los pasos anditicos para lograr el general\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (16 bloque(s) de información):",
+          "[1] \"Fase 2: Problematización (Capítulo I)\"",
+          "[12] \"G«teral: El fin máxirno (responde a la pregunta).\"",
+          "\"Fase 2: Problematización (Capítulo I)\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 13\")",
+          "La diapositiva aborda de forma central el tema \"Fase 2: Problematización (Capítulo I)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Descripción ±tallada de la situación anómala. Síntomas, causas y Organiza su contenido en torno a: 05. Planteamiento del Problema, 06. Antecedentes, 07. Objetivos, 08. Justificación. Desarrolla 2 puntos temáticos/definiciones clave (Fase 2: Problematización (Capítulo I); G«teral: El fin máxirno (responde a la pregunta).).",
+          "Conceptos nucleares identificados en el texto: Fase • Problematizacion • Capitulo • Descripcion",
+          "1. Explicación central: Descripción ±tallada de la situación anómala. Síntomas, causas y",
+          "2. Explicación central: El Estado del Arte. Revisión de investigaciones previas (articLNos,",
+          "3. Explicación central: (Contexto micro y macro). Culmina con la",
+          "4. Explicación central: tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?",
+          "5. Explicación central: El \"Argumento de Venta\". ¿Por qué es hacer esta",
+          "6. Explicación central: investigación? (Relevancia social, vdor teórico, utilidad institQEional",
+          "7. Explicación central: Los pasos anditicos para lograr el general",
+          "Base única de generación: \"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [2] \"05. Planteamiento del Problema\"",
+          "Sección / Eje temático: [3] \"06. Antecedentes\"",
+          "Sección / Eje temático: [8] \"07. Objetivos\"",
+          "Sección / Eje temático: [9] \"08. Justificación\"",
+          "Sección / Eje temático: [15] \"(usar verbos infinitivos).\"",
+          "Sección / Eje temático: [16] \"o práctica).\""
+        ],
+        "subtemasDetectados": [
+          "\"Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (16 bloque(s) de información):",
+          "[1] \"Fase 2: Problematización (Capítulo I)\"",
+          "[12] \"G«teral: El fin máxirno (responde a la pregunta).\"",
+          "\"Fase 2: Problematización (Capítulo I)\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Descripción ±tallada de la situación anómala. Síntomas, causas y\"",
+          "Explicación central: [5] \"El Estado del Arte. Revisión de investigaciones previas (articLNos,\"",
+          "Explicación central: [6] \"(Contexto micro y macro). Culmina con la\"",
+          "Explicación central: [7] \"tesis) recientes hayan abordado un problema similar. ¿Qué descubrieron otros antes que tú?\"",
+          "Explicación central: [10] \"Lo qtE se pretende lograr.\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Fase",
+          "Problematizacion",
+          "Capitulo",
+          "Descripcion"
+        ],
+        "cifrasDetectadas": [
+          "45%",
+          "60%",
+          "74%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          45,
+          60,
+          74,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).",
+          "heroObject": {
+            "id": "tecnologia__desde_cero_piramide_invertida_levitante_dc_1a7008e2",
+            "nombre": "Escena Modular PBR (tecnologia: desde_cero_piramide_invertida_levitante_dc_1a7008e2)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Fase 2: Problematización (Capítulo I): Descripción ±tallada de la situación anómala. Síntomas, causas y (Fase 2, G«teral).",
+            "sustantivosClave": [
+              "Fase",
+              "Problematizacion",
+              "Capitulo",
+              "Descripcion"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: desde_cero_piramide_invertida_levitante_dc_1a7008e2)",
+        "elementoVisualId": "tecnologia__desde_cero_piramide_invertida_levitante_dc_1a7008e2",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: desde_cero_piramide_invertida_levitante_dc_1a7008e2)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposición Analítica en Partes, Prisma de Síntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Teórico)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_purpura_neon|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_2826\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__desde_cero_piramide_invertida_levitante_dc_1a7008e2\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGYXNlIDI6IFByb2JsZW1hdGl6YWNpw7NuIChDYXDDrXR1bG8gSSk6IERlc2NyaXBjacOzbiDCsXRhbGxhZGEgZGUgbGEgc2l0dWFjacOzbiBhbsOzbWFsYS4gU8OtbnRvbWFzLCBjYXVzYXMgeSAoRmFzZSAyLCBHwqt0ZXJhbCkuIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjXzFhNzAwOGUyIiwgImJhc2VfdGlwbyI6ICJiYXNlX2xhYm9yYXRvcmlvX2J1cmV0YXMiLCAiaWx1bWluYWNpb24iOiAibmV1dHJhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjXzFhNzAwOGUyIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9vcmJpdGFsIiwgInZlbG9jaWRhZCI6IDAuOTV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2xhYm9yYXRvcmlvX2J1cmV0YXMiLCAiZXN0aWxvX21vdmltaWVudG8iOiAicHVsc29fcmVzcGlyYWNpb24iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuNzQsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzFhNzAwOGUyIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQaXJhbWlkZSBJbnZlcnRpZGEgTGV2aXRhbnRlIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4zNiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjYyfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ180MTIyNTAiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImFuaWxsb3NfcGVuZHVsb19vcmJpdGFsIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYnJvbmNlX2JvdGFuaWNvX25vZ2FsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDYxNDk3MiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY18xYTcwMDhlMiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMSwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzFhNzAwOGUyIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQaXJhbWlkZSBJbnZlcnRpZGEgTGV2aXRhbnRlIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_13_1796279515870.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_13.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:31 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:31 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
