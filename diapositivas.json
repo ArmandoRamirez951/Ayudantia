@@ -25059,6 +25059,298 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:39 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796276908767",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 11",
+      "codigoAnimacion": "<a-entity id=\"arq_1_cyber_78887\" data-anim-signature=\"arq_1_cyber|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_esmeralda_solar|hero_lupa_evidencia_empirica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_piramide_invertida_levitante_dc_805c4071\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_8751\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_piramide_invertida_levitante_dc_805c4071\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJQb2JsYWNpw7NuIHkgTXVlc3RyYTogTm8gc2llbXByZSBlcyBwb3NpYmxlIG8gY29udmVuaWVudGUgaW52ZXN0aWdhciBhIHRvZG9zIGxvcyBzdWpldG9zIGRlIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3BpcmFtaWRlX2ludmVydGlkYV9sZXZpdGFudGVfZGNfODA1YzQwNzEiLCAiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZV9kY184MDVjNDA3MSIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImVzdGlsb19tb3ZpbWllbnRvIjogInB1bHNvX3Jlc3BpcmFjaW9uIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY184MDVjNDA3MSIsICJlc3RydWN0dXJhX21hY3JvIjogInBpcmFtaWRlX2ludmVydGlkYV9sZXZpdGFudGUiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJzYXRlbGl0ZXNfZWxpcHRpY29zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJmYXJvX2NyaXN0YWxfZ2lyYXRvcmlvIiwgInpvY2Fsb19mb3JtYSI6ICJlc3RyZWxsYV82X3B1bnRhcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBpcmFtaWRlIEludmVydGlkYSBMZXZpdGFudGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjc5fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ184MDExNDciLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImFyY29zX2ZsdWpvX2RhdG9zIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJyaXRtb19jaW5lbWF0aWNvIjogInByZWNpc2lvbl9lc2NhbG9uYWRhIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4wNTUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNDg2OSwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY184MDVjNDA3MSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzgwNWM0MDcxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImZhcm9fY3Jpc3RhbF9naXJhdG9yaW8iLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAwLjk2OCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"Población y Muestra\"\r\n     [2] \"No siempre es posible o conveniente investigar a todos los sujetos de\"\r\n     [3] \"un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Población y Muestra\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 11\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Población y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: No siempre es posible o conveniente investigar a todos los sujetos de\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Poblacion • Muestra • Siempre • Posible\r\n   1. Explicación central: No siempre es posible o conveniente investigar a todos los sujetos de\r\n   2. Explicación central: un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.\r\n   3. Población y Muestra\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"\r\n   • Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (92%), Azul Marino Institucional (5%), Verde Neón / Menta (2%), Azul Celeste / Cian (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"Población y Muestra\"\r\n     [2] \"No siempre es posible o conveniente investigar a todos los sujetos de\"\r\n     [3] \"un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Población y Muestra\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 11\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Población y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: No siempre es posible o conveniente investigar a todos los sujetos de\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Poblacion • Muestra • Siempre • Posible\r\n   1. Explicación central: No siempre es posible o conveniente investigar a todos los sujetos de\r\n   2. Explicación central: un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.\r\n   3. Población y Muestra\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"\r\n   • Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (92%), Azul Marino Institucional (5%), Verde Neón / Menta (2%), Azul Celeste / Cian (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_piramide_invertida_levitante_dc_805c4071",
+          "base_tipo": "base_laberinto_problema",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_piramide_invertida_levitante_dc_805c4071",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_laberinto_problema",
+            "estilo_movimiento": "pulso_respiracion",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_805c4071",
+                  "estructura_macro": "piramide_invertida_levitante",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "satelites_elipticos",
+                  "corona_superior": "faro_cristal_giratorio",
+                  "zocalo_forma": "estrella_6_puntas",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 3,
+                  "escala_vertical": 0.968,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Piramide Invertida Levitante • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.055,
+                "scale": 1.04,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 2.79
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_801147",
+            "escenografia_cinetica": "arcos_flujo_datos",
+            "acabado_material": "oro_veneciano_caoba",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": -0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 4869,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_805c4071"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_805c4071",
+            "estructura_macro": "piramide_invertida_levitante",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "satelites_elipticos",
+            "corona_superior": "faro_cristal_giratorio",
+            "zocalo_forma": "estrella_6_puntas",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 3,
+            "escala_vertical": 0.968,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Piramide Invertida Levitante • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.783,
+            0.893,
+            1.072,
+            1.199
+          ],
+          "barCenterY": [
+            -0.129,
+            -0.074,
+            0.016,
+            0.079
+          ],
+          "trendAngleDeg": 16.132,
+          "trendLength": 1.739,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1011,
+          "sweepDurMs": 1624,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.391 5.400 5.775",
+            "rimPos": "-2.266 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de",
+        "targetIndex": 84,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"",
+        "textoExtraidoOCR": "\"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\n[1] \"Población y Muestra\"\n[2] \"No siempre es posible o conveniente investigar a todos los sujetos de\"\n[3] \"un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.\"\n\"Población y Muestra\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 11\")\nCiencia, Experimentación y Método Científico\nLa diapositiva aborda de forma central el tema \"Población y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: No siempre es posible o conveniente investigar a todos los sujetos de\nConceptos nucleares identificados en el texto: Poblacion • Muestra • Siempre • Posible\n1. Explicación central: No siempre es posible o conveniente investigar a todos los sujetos de\n2. Explicación central: un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.\n3. Población y Muestra\nBase única de generación: \"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"\nModelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [2] \"No siempre es posible o conveniente investigar a todos los sujetos de\" Organiza su contenido en torno a: [1] \"Población y Muestra\", \"Población y Muestra\", Ciencia, Experimentación y Método Científico, 3. Población y Muestra. Desarrolla 11 puntos temáticos/definiciones clave (\"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 11\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"No siempre es posible o conveniente investigar a todos los sujetos de\"",
+          "Explicación central: [3] \"un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.\"",
+          "\"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 11\")",
+          "La diapositiva aborda de forma central el tema \"Población y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: No siempre es posible o conveniente investigar a todos los sujetos de",
+          "Conceptos nucleares identificados en el texto: Poblacion • Muestra • Siempre • Posible",
+          "1. Explicación central: No siempre es posible o conveniente investigar a todos los sujetos de",
+          "2. Explicación central: un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.",
+          "Base única de generación: \"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"",
+          "Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Población y Muestra\"",
+          "Sección / Eje temático: Ciencia, Experimentación y Método Científico",
+          "Sección / Eje temático: 3. Población y Muestra"
+        ],
+        "subtemasDetectados": [
+          "\"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 11\")",
+          "La diapositiva aborda de forma central el tema \"Población y Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: No siempre es posible o conveniente investigar a todos los sujetos de",
+          "Conceptos nucleares identificados en el texto: Poblacion • Muestra • Siempre • Posible"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"No siempre es posible o conveniente investigar a todos los sujetos de\"",
+          "Explicación central: [3] \"un fenómeno. Definir correctamente \"quiénes\" y \"cuántos\" participarán es vital para la validez de los resultados.\"",
+          "\"Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 11\")"
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+        "conceptosClave": [
+          "Poblacion",
+          "Muestra",
+          "Siempre",
+          "Posible"
+        ],
+        "cifrasDetectadas": [
+          "45%",
+          "58%",
+          "79%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          45,
+          58,
+          79,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_piramide_invertida_levitante_dc_805c4071",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_piramide_invertida_levitante_dc_805c4071)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_matraz_pipeta_tecnica",
+              "nombre": "Matraz y Pipeta de Laboratorio Experimental",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor Óptico de Observación y Exploración",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_tablero_verificacion_check",
+              "nombre": "Tablero de Autocorrección y Verificación",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Población y Muestra: No siempre es posible o conveniente investigar a todos los sujetos de",
+            "sustantivosClave": [
+              "Poblacion",
+              "Muestra",
+              "Siempre",
+              "Posible"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "ciencia_investigacion"
+            ],
+            "metaforaVisual": "Microscopio de Investigación Científica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_1_cyber",
+        "arquetipoIndice": 1,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_piramide_invertida_levitante_dc_805c4071)",
+        "elementoVisualId": "estudio_clasico__desde_cero_piramide_invertida_levitante_dc_805c4071",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_piramide_invertida_levitante_dc_805c4071)",
+        "secundariosIds": [
+          "mod_matraz_pipeta_tecnica",
+          "mod_telescopio_observacion",
+          "mod_tablero_verificacion_check"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Matraz y Pipeta de Laboratorio Experimental, Visor Óptico de Observación y Exploración, Tablero de Autocorrección y Verificación)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_1_cyber|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_esmeralda_solar|hero_lupa_evidencia_empirica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_8751\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_piramide_invertida_levitante_dc_805c4071\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJQb2JsYWNpw7NuIHkgTXVlc3RyYTogTm8gc2llbXByZSBlcyBwb3NpYmxlIG8gY29udmVuaWVudGUgaW52ZXN0aWdhciBhIHRvZG9zIGxvcyBzdWpldG9zIGRlIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3BpcmFtaWRlX2ludmVydGlkYV9sZXZpdGFudGVfZGNfODA1YzQwNzEiLCAiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZV9kY184MDVjNDA3MSIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImVzdGlsb19tb3ZpbWllbnRvIjogInB1bHNvX3Jlc3BpcmFjaW9uIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY184MDVjNDA3MSIsICJlc3RydWN0dXJhX21hY3JvIjogInBpcmFtaWRlX2ludmVydGlkYV9sZXZpdGFudGUiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJzYXRlbGl0ZXNfZWxpcHRpY29zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJmYXJvX2NyaXN0YWxfZ2lyYXRvcmlvIiwgInpvY2Fsb19mb3JtYSI6ICJlc3RyZWxsYV82X3B1bnRhcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBpcmFtaWRlIEludmVydGlkYSBMZXZpdGFudGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjc5fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ184MDExNDciLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImFyY29zX2ZsdWpvX2RhdG9zIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJyaXRtb19jaW5lbWF0aWNvIjogInByZWNpc2lvbl9lc2NhbG9uYWRhIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4wNTUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNDg2OSwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY184MDVjNDA3MSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzgwNWM0MDcxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImZhcm9fY3Jpc3RhbF9naXJhdG9yaW8iLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAwLjk2OCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_11_1796276908563.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_11.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:48 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:48 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
