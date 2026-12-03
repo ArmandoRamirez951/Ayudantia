@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 21",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 21",
-    "targetIndex": 43,
-    "arquetipoId": "arq_7_multicapa_z",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_mecanismo_autocorreccion",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|linear|pal_esmeralda_solar|hero_mecanismo_autocorreccion|solo_idea_principal",
-    "timestamp": 1796248753
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapostiva 22",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapostiva 22",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|arco_panoramico|easeInOutCubic|pal_esmeralda_solar|hero_estacion_matraces_lab|solo_idea_principal",
     "timestamp": 1796279600
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 15",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 15",
+    "targetIndex": 112,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_balanza_comparativa",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|linear|pal_oro_azul_uabc|hero_balanza_comparativa|solo_idea_principal",
+    "timestamp": 1796279954
   }
 ]
