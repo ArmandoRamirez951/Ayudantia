@@ -32760,6 +32760,319 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:27 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796279349673",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 12",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_35090\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutCubic|pal_oro_azul_uabc|hero_mapa_temario_modular|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"naturaleza__desde_cero_arco_triunfal_cinetico_dc_3575087b\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_7211\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_arco_triunfal_cinetico_dc_3575087b\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGYXNlIDE6IEJsb3F1ZSBQcmVsaW1pbmFyIGUgSW50cm9kdWNjacOzbjogRGViZSBpbmNsdcO8IGxvZ29zIGluc3RpdHR4aW9uYWxlcywgdGl0TE5vIHByb3llY3RvIChwcmVjaXNvIHkgcXVlIChGYXNlIDEsIEVsIGRvY3VybmVudG8gbWluaWF0dXJhIChNYXguIDI1MCBwZGFicmFzKS4gRGViZSBoY2x1aXIpLiIsICJ0ZW1hX2NhdGFsb2dvIjogIm5hdHVyYWxlemEiLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fYXJjb190cml1bmZhbF9jaW5ldGljb19kY18zNTc1MDg3YiIsICJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfMzU3NTA4N2IiLCAiYW5pbWFjaW9uIjogImJyaXNhX29yZ2FuaWNhIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9jcm9ub2dyYW1hIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImxldml0YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzM1NzUwODdiIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYXJjb190cml1bmZhbF9jaW5ldGljbyIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDcsICJlc2NhbGFfdmVydGljYWwiOiAxLjAzMiwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDUyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFyY28gVHJpdW5mYWwgQ2luZXRpY28g4oCiIFZvbGFudGUgSW50ZXJyb2dhbnRlIFByb2JsZW1hIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjE2NSwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjIyLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuMjR9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzI0MTAxOSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAicGxhdGlub19jcmlzdGFsX3phZmlybyIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjE2NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA0NDI3NDQsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfMzU3NTA4N2IifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18zNTc1MDg3YiIsICJlc3RydWN0dXJhX21hY3JvIjogImFyY29fdHJpdW5mYWxfY2luZXRpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInZvbGFudGVfaW50ZXJyb2dhbnRlX3Byb2JsZW1hIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbGFzX2NpbmV0aWNhc19hcnRpY3VsYWRhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMzIsICJhcGVydHVyYV9yYWRpYWwiOiAxLjA1MiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBcmNvIFRyaXVuZmFsIENpbmV0aWNvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (17 bloque(s) de información):\r\n     [1] \"Fase 1: Bloque Preliminar e Introducción\"\r\n     [2] \"01. Portada\"\r\n     [3] \"02. Índice\"\r\n     [4] \"Debe incluü logos instittxionales, titLNo proyecto (preciso y que\"\r\n     [5] \"Tabla de conterido automatizada que refleje la estructura del\"\r\n     [6] \"las variables), nombre de los autores, asignatura, docente y\"\r\n     [7] \"documento con sus respectivas páginas. Se recomienda incluir\"\r\n     [8] \"fecha.\"\r\n     [9] \"indice de tablas y figtras.\"\r\n     [10] \"03. Resumen (Abstract)\"\r\n     [11] \"04. Introducción\"\r\n     [12] \"El docurnento miniatura (Max. 250 pdabras). Debe hcluir:\"\r\n     [13] \"Presenta el tema gereral al lector. Describe brevemente\"\r\n     [14] \"Ok*etivo principal, método utilizado, hallazgo más importante y la\"\r\n     [15] \"contexto, por qué es importante el y cómo está organizado\"\r\n     [16] \"conclusión\"\r\n     [17] \"el documento (qué hay en cada\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fase 1: Bloque Preliminar e Introducción\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 12\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Fase 1: Bloque Preliminar e Introducción\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Debe incluü logos instittxionales, titLNo proyecto (preciso y que Organiza su contenido en torno a: 01. Portada, 02. Índice, fecha., indice de tablas y figtras.. Desarrolla 2 puntos temáticos/definiciones clave (Fase 1: Bloque Preliminar e Introducción; El docurnento miniatura (Max. 250 pdabras). Debe hcluir:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fase • Bloque • Preliminar • Debe\r\n   1. Explicación central: Debe incluü logos instittxionales, titLNo proyecto (preciso y que\r\n   2. Explicación central: Tabla de conterido automatizada que refleje la estructura del\r\n   3. Explicación central: las variables), nombre de los autores, asignatura, docente y\r\n   4. Explicación central: documento con sus respectivas páginas. Se recomienda incluir\r\n   5. Explicación central: Presenta el tema gereral al lector. Describe brevemente\r\n   6. Explicación central: Ok*etivo principal, método utilizado, hallazgo más importante y la\r\n   7. Explicación central: contexto, por qué es importante el y cómo está organizado\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 415 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (9%), Azul Celeste / Cian (1%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (17 bloque(s) de información):\r\n     [1] \"Fase 1: Bloque Preliminar e Introducción\"\r\n     [2] \"01. Portada\"\r\n     [3] \"02. Índice\"\r\n     [4] \"Debe incluü logos instittxionales, titLNo proyecto (preciso y que\"\r\n     [5] \"Tabla de conterido automatizada que refleje la estructura del\"\r\n     [6] \"las variables), nombre de los autores, asignatura, docente y\"\r\n     [7] \"documento con sus respectivas páginas. Se recomienda incluir\"\r\n     [8] \"fecha.\"\r\n     [9] \"indice de tablas y figtras.\"\r\n     [10] \"03. Resumen (Abstract)\"\r\n     [11] \"04. Introducción\"\r\n     [12] \"El docurnento miniatura (Max. 250 pdabras). Debe hcluir:\"\r\n     [13] \"Presenta el tema gereral al lector. Describe brevemente\"\r\n     [14] \"Ok*etivo principal, método utilizado, hallazgo más importante y la\"\r\n     [15] \"contexto, por qué es importante el y cómo está organizado\"\r\n     [16] \"conclusión\"\r\n     [17] \"el documento (qué hay en cada\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fase 1: Bloque Preliminar e Introducción\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 12\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Fase 1: Bloque Preliminar e Introducción\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Debe incluü logos instittxionales, titLNo proyecto (preciso y que Organiza su contenido en torno a: 01. Portada, 02. Índice, fecha., indice de tablas y figtras.. Desarrolla 2 puntos temáticos/definiciones clave (Fase 1: Bloque Preliminar e Introducción; El docurnento miniatura (Max. 250 pdabras). Debe hcluir:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fase • Bloque • Preliminar • Debe\r\n   1. Explicación central: Debe incluü logos instittxionales, titLNo proyecto (preciso y que\r\n   2. Explicación central: Tabla de conterido automatizada que refleje la estructura del\r\n   3. Explicación central: las variables), nombre de los autores, asignatura, docente y\r\n   4. Explicación central: documento con sus respectivas páginas. Se recomienda incluir\r\n   5. Explicación central: Presenta el tema gereral al lector. Describe brevemente\r\n   6. Explicación central: Ok*etivo principal, método utilizado, hallazgo más importante y la\r\n   7. Explicación central: contexto, por qué es importante el y cómo está organizado\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 415 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (9%), Azul Celeste / Cian (1%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_arco_triunfal_cinetico_dc_3575087b",
+          "base_tipo": "base_tarima_cronograma",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_arco_triunfal_cinetico_dc_3575087b",
+            "animacion": "brisa_organica",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tarima_cronograma",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_3575087b",
+                  "estructura_macro": "arco_triunfal_cinetico",
+                  "nucleo_tematico": "volante_interrogante_problema",
+                  "mecanismo_cinetico": "alas_cineticas_articuladas",
+                  "corona_superior": "anillo_saturno_doble",
+                  "zocalo_forma": "estrella_6_puntas",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 7,
+                  "escala_vertical": 1.032,
+                  "apertura_radial": 1.052,
+                  "etiqueta_escultura": "Arco Triunfal Cinetico • Volante Interrogante Problema"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.165,
+                "scale": 1.04,
+                "frecuencia": 1.22,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_241019",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "platino_cristal_zafiro",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": 0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 442744,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_3575087b"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 2,
+          "plano_desde_cero": {
+            "firma_plano": "dc_3575087b",
+            "estructura_macro": "arco_triunfal_cinetico",
+            "nucleo_tematico": "volante_interrogante_problema",
+            "mecanismo_cinetico": "alas_cineticas_articuladas",
+            "corona_superior": "anillo_saturno_doble",
+            "zocalo_forma": "estrella_6_puntas",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 7,
+            "escala_vertical": 1.032,
+            "apertura_radial": 1.052,
+            "etiqueta_escultura": "Arco Triunfal Cinetico • Volante Interrogante Problema"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.919,
+            1.08,
+            1.216
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.061,
+            0.02,
+            0.088
+          ],
+          "trendAngleDeg": 23.025,
+          "trendLength": 1.805,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 931,
+          "sweepDurMs": 1610,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.953 5.400 5.095",
+            "rimPos": "-2.798 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).",
+        "targetIndex": 109,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"",
+        "textoExtraidoOCR": "\"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"\nTotal de bloques/líneas de texto leídos en la imagen: 17 línea(s) (17 bloque(s) de información):\n[1] \"Fase 1: Bloque Preliminar e Introducción\"\n[2] \"01. Portada\"\n[3] \"02. Índice\"\n[4] \"Debe incluü logos instittxionales, titLNo proyecto (preciso y que\"\n[5] \"Tabla de conterido automatizada que refleje la estructura del\"\n[6] \"las variables), nombre de los autores, asignatura, docente y\"\n[7] \"documento con sus respectivas páginas. Se recomienda incluir\"\n[8] \"fecha.\"\n[9] \"indice de tablas y figtras.\"\n[10] \"03. Resumen (Abstract)\"\n[11] \"04. Introducción\"\n[12] \"El docurnento miniatura (Max. 250 pdabras). Debe hcluir:\"\n[13] \"Presenta el tema gereral al lector. Describe brevemente\"\n[14] \"Ok*etivo principal, método utilizado, hallazgo más importante y la\"\n[15] \"contexto, por qué es importante el y cómo está organizado\"\n[16] \"conclusión\"\n[17] \"el documento (qué hay en cada\"\n\"Fase 1: Bloque Preliminar e Introducción\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 12\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Fase 1: Bloque Preliminar e Introducción\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Debe incluü logos instittxionales, titLNo proyecto (preciso y que Organiza su contenido en torno a: 01. Portada, 02. Índice, fecha., indice de tablas y figtras.. Desarrolla 2 puntos temáticos/definiciones clave (Fase 1: Bloque Preliminar e Introducción; El docurnento miniatura (Max. 250 pdabras). Debe hcluir:).\nConceptos nucleares identificados en el texto: Fase • Bloque • Preliminar • Debe\n1. Explicación central: Debe incluü logos instittxionales, titLNo proyecto (preciso y que\n2. Explicación central: Tabla de conterido automatizada que refleje la estructura del\n3. Explicación central: las variables), nombre de los autores, asignatura, docente y\n4. Explicación central: documento con sus respectivas páginas. Se recomienda incluir\n5. Explicación central: Presenta el tema gereral al lector. Describe brevemente\n6. Explicación central: Ok*etivo principal, método utilizado, hallazgo más importante y la\n7. Explicación central: contexto, por qué es importante el y cómo está organizado\nBase única de generación: \"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [4] \"Debe incluü logos instittxionales, titLNo proyecto (preciso y que\" Organiza su contenido en torno a: [2] \"01. Portada\", [3] \"02. Índice\", [8] \"fecha.\", [10] \"03. Resumen (Abstract)\". Desarrolla 19 puntos temáticos/definiciones clave (\"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"; Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (17 bloque(s) de información):; [1] \"Fase 1: Bloque Preliminar e Introducción\").",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Debe incluü logos instittxionales, titLNo proyecto (preciso y que\"",
+          "Explicación central: [5] \"Tabla de conterido automatizada que refleje la estructura del\"",
+          "Explicación central: [6] \"las variables), nombre de los autores, asignatura, docente y\"",
+          "Explicación central: [7] \"documento con sus respectivas páginas. Se recomienda incluir\"",
+          "Explicación central: [9] \"indice de tablas y figtras.\"",
+          "Explicación central: [13] \"Presenta el tema gereral al lector. Describe brevemente\"",
+          "Explicación central: [14] \"Ok*etivo principal, método utilizado, hallazgo más importante y la\"",
+          "Explicación central: [15] \"contexto, por qué es importante el y cómo está organizado\"",
+          "Explicación central: [17] \"el documento (qué hay en cada\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (17 bloque(s) de información):",
+          "[1] \"Fase 1: Bloque Preliminar e Introducción\"",
+          "[12] \"El docurnento miniatura (Max. 250 pdabras). Debe hcluir:\"",
+          "\"Fase 1: Bloque Preliminar e Introducción\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 12\")",
+          "La diapositiva aborda de forma central el tema \"Fase 1: Bloque Preliminar e Introducción\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Debe incluü logos instittxionales, titLNo proyecto (preciso y que Organiza su contenido en torno a: 01. Portada, 02. Índice, fecha., indice de tablas y figtras.. Desarrolla 2 puntos temáticos/definiciones clave (Fase 1: Bloque Preliminar e Introducción; El docurnento miniatura (Max. 250 pdabras). Debe hcluir:).",
+          "Conceptos nucleares identificados en el texto: Fase • Bloque • Preliminar • Debe",
+          "1. Explicación central: Debe incluü logos instittxionales, titLNo proyecto (preciso y que",
+          "2. Explicación central: Tabla de conterido automatizada que refleje la estructura del",
+          "3. Explicación central: las variables), nombre de los autores, asignatura, docente y",
+          "4. Explicación central: documento con sus respectivas páginas. Se recomienda incluir",
+          "5. Explicación central: Presenta el tema gereral al lector. Describe brevemente",
+          "6. Explicación central: Ok*etivo principal, método utilizado, hallazgo más importante y la",
+          "7. Explicación central: contexto, por qué es importante el y cómo está organizado",
+          "Base única de generación: \"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [2] \"01. Portada\"",
+          "Sección / Eje temático: [3] \"02. Índice\"",
+          "Sección / Eje temático: [8] \"fecha.\"",
+          "Sección / Eje temático: [10] \"03. Resumen (Abstract)\"",
+          "Sección / Eje temático: [11] \"04. Introducción\"",
+          "Sección / Eje temático: [16] \"conclusión\""
+        ],
+        "subtemasDetectados": [
+          "\"Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 17 línea(s) (17 bloque(s) de información):",
+          "[1] \"Fase 1: Bloque Preliminar e Introducción\"",
+          "[12] \"El docurnento miniatura (Max. 250 pdabras). Debe hcluir:\"",
+          "\"Fase 1: Bloque Preliminar e Introducción\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Debe incluü logos instittxionales, titLNo proyecto (preciso y que\"",
+          "Explicación central: [5] \"Tabla de conterido automatizada que refleje la estructura del\"",
+          "Explicación central: [6] \"las variables), nombre de los autores, asignatura, docente y\"",
+          "Explicación central: [7] \"documento con sus respectivas páginas. Se recomienda incluir\"",
+          "Explicación central: [9] \"indice de tablas y figtras.\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Fase",
+          "Bloque",
+          "Preliminar",
+          "Debe"
+        ],
+        "cifrasDetectadas": [
+          "250",
+          "61%",
+          "80%",
+          "96%"
+        ],
+        "valoresNumericos": [
+          24,
+          61,
+          80,
+          96
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_arco_triunfal_cinetico_dc_3575087b",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_arco_triunfal_cinetico_dc_3575087b)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "introduccion"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Fase 1: Bloque Preliminar e Introducción: Debe incluü logos instittxionales, titLNo proyecto (preciso y que (Fase 1, El docurnento miniatura (Max. 250 pdabras). Debe hcluir).",
+            "sustantivosClave": [
+              "Fase",
+              "Bloque",
+              "Preliminar",
+              "Debe"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_arco_triunfal_cinetico_dc_3575087b)",
+        "elementoVisualId": "naturaleza__desde_cero_arco_triunfal_cinetico_dc_3575087b",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_arco_triunfal_cinetico_dc_3575087b)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Cubos de Descomposición Analítica en Partes, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutCubic|pal_oro_azul_uabc|hero_mapa_temario_modular|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_7211\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_arco_triunfal_cinetico_dc_3575087b\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGYXNlIDE6IEJsb3F1ZSBQcmVsaW1pbmFyIGUgSW50cm9kdWNjacOzbjogRGViZSBpbmNsdcO8IGxvZ29zIGluc3RpdHR4aW9uYWxlcywgdGl0TE5vIHByb3llY3RvIChwcmVjaXNvIHkgcXVlIChGYXNlIDEsIEVsIGRvY3VybmVudG8gbWluaWF0dXJhIChNYXguIDI1MCBwZGFicmFzKS4gRGViZSBoY2x1aXIpLiIsICJ0ZW1hX2NhdGFsb2dvIjogIm5hdHVyYWxlemEiLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fYXJjb190cml1bmZhbF9jaW5ldGljb19kY18zNTc1MDg3YiIsICJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfMzU3NTA4N2IiLCAiYW5pbWFjaW9uIjogImJyaXNhX29yZ2FuaWNhIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9jcm9ub2dyYW1hIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImxldml0YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzM1NzUwODdiIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYXJjb190cml1bmZhbF9jaW5ldGljbyIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDcsICJlc2NhbGFfdmVydGljYWwiOiAxLjAzMiwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDUyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFyY28gVHJpdW5mYWwgQ2luZXRpY28g4oCiIFZvbGFudGUgSW50ZXJyb2dhbnRlIFByb2JsZW1hIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjE2NSwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjIyLCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuMjR9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzI0MTAxOSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAicGxhdGlub19jcmlzdGFsX3phZmlybyIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjE2NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA0NDI3NDQsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfMzU3NTA4N2IifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18zNTc1MDg3YiIsICJlc3RydWN0dXJhX21hY3JvIjogImFyY29fdHJpdW5mYWxfY2luZXRpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInZvbGFudGVfaW50ZXJyb2dhbnRlX3Byb2JsZW1hIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbGFzX2NpbmV0aWNhc19hcnRpY3VsYWRhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMzIsICJhcGVydHVyYV9yYWRpYWwiOiAxLjA1MiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBcmNvIFRyaXVuZmFsIENpbmV0aWNvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_12_1796279349406.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_12.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:29 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:29 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
