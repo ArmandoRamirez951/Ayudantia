@@ -236,7 +236,7 @@
             min-width: 0;
             min-height: 100vh;
             background-color: #f1f5f9;
-            overflow-x: hidden;
+            overflow-x: clip;
         }
 
         /* Imagen estampado_uabc.png abarcando toda la interfaz de cada botón */
@@ -381,10 +381,13 @@
             padding: 24px 0 60px 0;
         }
 
-        /* Barra de herramientas de Mis Animaciones (Con el botón + Agregar en la esquina) */
+        /* Barra de herramientas de Mis Animaciones (Fija al hacer scroll, con buscador y botones Visualizador / + Crear) */
         .catalog-toolbar {
-            background: var(--card-bg);
-            backdrop-filter: blur(8px);
+            position: sticky;
+            top: var(--navbar-sticky-height, 92px);
+            z-index: 90;
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
             border: 1px solid var(--border-color);
             border-radius: 12px;
             padding: 14px 20px;
@@ -394,7 +397,7 @@
             align-items: center;
             flex-wrap: wrap;
             gap: 14px;
-            box-shadow: var(--shadow-sm);
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
         }
 
         .toolbar-left {
@@ -4837,12 +4840,24 @@
             cargarDatos();
         }
 
+        function sincronizarAlturaBarraFijaCatalogo() {
+            const nav = document.querySelector('.navbar');
+            if (!nav) return;
+            const h = Math.round(nav.getBoundingClientRect().height);
+            if (h > 0) {
+                document.documentElement.style.setProperty('--navbar-sticky-height', h + 'px');
+            }
+        }
+        window.addEventListener('resize', sincronizarAlturaBarraFijaCatalogo);
+
         // Iniciar
         window.onload = async () => {
+            sincronizarAlturaBarraFijaCatalogo();
             inicializarGuardiaDeNavegacion();
             await verificarIntegridadSesion();
             aplicarEstadoSesionUI();
             cargarDatos();
+            sincronizarAlturaBarraFijaCatalogo();
         };
     </script>
 </body>
