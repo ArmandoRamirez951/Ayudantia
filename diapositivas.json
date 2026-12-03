@@ -24435,6 +24435,310 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:36 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796276266112",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 9",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_50920\" data-anim-signature=\"arq_6_comparativo|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_coral_cobalto|hero_mapa_temario_modular|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"tecnologia__desde_cero_jaula_astrolabio_cardan_dc_b1599a51\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_5937\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__desde_cero_jaula_astrolabio_cardan_dc_b1599a51\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbCBQbGFubyBkZSBsYTogVW5hIHZleiBkZWZpbmlkbyBlbCBlbmZvcXVlIChjdWFsaSwgY3VhbnRpKSB5IGVsIGFsY2FuY2UgKGV4cGxvcmF0b3JpbywgY29ycmVsYWNpb25hbCksIGVsIGludmVzdGlnYWRvciBkZWJlIGNvbmNlYmlyIGxhIG1hbmVyYSBwcsOhY3RpY2EgeSBjb25jcmV0YSBkZSBwcm9iYXIgc3VzIGhpcMOzdGVzaXMgKENsYXNpZmljYWNpw7NuIEN1YW50aXRhdGl2YSAoU2FtcGllcmkpLCBFeHBlcmltZW50YWxlcykuIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19qYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbl9kY19iMTU5OWE1MSIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX2xhYl9hY2VybyIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2phdWxhX2FzdHJvbGFiaW9fY2FyZGFuX2RjX2IxNTk5YTUxIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX2xhc2VyIiwgInZlbG9jaWRhZCI6IDAuODV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX21lc2FfbGFiX2FjZXJvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhbGFuY2VvX3BlbmR1bGFyIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19iMTU5OWE1MSIsICJlc3RydWN0dXJhX21hY3JvIjogImphdWxhX2FzdHJvbGFiaW9fY2FyZGFuIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmlzbWFfdGVvcmlhX2VzcGVjdHJvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJ0b3JyZXNfYmFyb21ldHJpY2FzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjdXB1bGFfZ2VvZGVzaWNhX2FiaWVydGEiLCAiem9jYWxvX2Zvcm1hIjogInJvbWJvX2FycXVpdGVjdG9uaWNvIiwgInBhcl9tYXRlcmlhbGVzIjogImJyYXNzX21hcmJsZSIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiSmF1bGEgQXN0cm9sYWJpbyBDYXJkYW4g4oCiIFByaXNtYSBUZW9yaWEgRXNwZWN0cm8ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjQ4fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18xNTU0NzMiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInBlZGVzdGFsX2VsZXZhY2lvbl9oaWRyYXVsaWNhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiaW1wdWxzb19yZWxvamVybyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMTEsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMzU4MTk4LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2IxNTk5YTUxIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYjE1OTlhNTEiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAicHJpc21hX3Rlb3JpYV9lc3BlY3RybyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAidG9ycmVzX2Jhcm9tZXRyaWNhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJyb21ib19hcnF1aXRlY3RvbmljbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDYsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTU2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkphdWxhIEFzdHJvbGFiaW8gQ2FyZGFuIOKAoiBQcmlzbWEgVGVvcmlhIEVzcGVjdHJvIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (8 bloque(s) de información):\r\n     [1] \"El Plano de la\"\r\n     [2] \"Investigación\"\r\n     [3] \"La Estrategia Operativa\"\r\n     [4] \"Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\"\r\n     [5] \"Clasificación Cuantitativa (Sampieri):\"\r\n     [6] \"Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las\"\r\n     [7] \"Se observan los fenómenos\"\r\n     [8] \"tal como se dan en su contexto natural, sin\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"El Plano de la\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 9\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"El Plano de la\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis. Organiza su contenido en torno a: Investigación, La Estrategia Operativa, Se observan los fenómenos. Desarrolla 2 puntos temáticos/definiciones clave (Clasificación Cuantitativa (Sampieri):; Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Plano • Definido • Enfoque • Cuali\r\n   1. Explicación central: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\r\n   2. Explicación central: tal como se dan en su contexto natural, sin\r\n   3. Clasificación Cuantitativa (Sampieri):\r\n   4. Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las\r\n   5. Sección / Eje temático: Investigación\r\n   6. Sección / Eje temático: La Estrategia Operativa\r\n   7. Sección / Eje temático: Se observan los fenómenos\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 410 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (73%), Gris Plata (5%), Gris Pizarra (5%), Azul Marino Institucional (5%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (8 bloque(s) de información):\r\n     [1] \"El Plano de la\"\r\n     [2] \"Investigación\"\r\n     [3] \"La Estrategia Operativa\"\r\n     [4] \"Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\"\r\n     [5] \"Clasificación Cuantitativa (Sampieri):\"\r\n     [6] \"Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las\"\r\n     [7] \"Se observan los fenómenos\"\r\n     [8] \"tal como se dan en su contexto natural, sin\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"El Plano de la\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 9\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"El Plano de la\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis. Organiza su contenido en torno a: Investigación, La Estrategia Operativa, Se observan los fenómenos. Desarrolla 2 puntos temáticos/definiciones clave (Clasificación Cuantitativa (Sampieri):; Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Plano • Definido • Enfoque • Cuali\r\n   1. Explicación central: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\r\n   2. Explicación central: tal como se dan en su contexto natural, sin\r\n   3. Clasificación Cuantitativa (Sampieri):\r\n   4. Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las\r\n   5. Sección / Eje temático: Investigación\r\n   6. Sección / Eje temático: La Estrategia Operativa\r\n   7. Sección / Eje temático: Se observan los fenómenos\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 410 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (73%), Gris Plata (5%), Gris Pizarra (5%), Azul Marino Institucional (5%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "desde_cero_jaula_astrolabio_cardan_dc_b1599a51",
+          "base_tipo": "base_mesa_lab_acero",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "desde_cero_jaula_astrolabio_cardan_dc_b1599a51",
+            "animacion": "barrido_laser",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_mesa_lab_acero",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_b1599a51",
+                  "estructura_macro": "jaula_astrolabio_cardan",
+                  "nucleo_tematico": "prisma_teoria_espectro",
+                  "mecanismo_cinetico": "torres_barometricas",
+                  "corona_superior": "cupula_geodesica_abierta",
+                  "zocalo_forma": "rombo_arquitectonico",
+                  "par_materiales": "brass_marble",
+                  "num_brazos": 6,
+                  "escala_vertical": 1.064,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Jaula Astrolabio Cardan • Prisma Teoria Espectro"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.11,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 2.48
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_155473",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "obsidiana_oro_rosa",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": -0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 358198,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_b1599a51"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_b1599a51",
+            "estructura_macro": "jaula_astrolabio_cardan",
+            "nucleo_tematico": "prisma_teoria_espectro",
+            "mecanismo_cinetico": "torres_barometricas",
+            "corona_superior": "cupula_geodesica_abierta",
+            "zocalo_forma": "rombo_arquitectonico",
+            "par_materiales": "brass_marble",
+            "num_brazos": 6,
+            "escala_vertical": 1.064,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Jaula Astrolabio Cardan • Prisma Teoria Espectro"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.757,
+            0.936,
+            1.055,
+            1.165
+          ],
+          "barCenterY": [
+            -0.142,
+            -0.052,
+            0.007,
+            0.063
+          ],
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 997,
+          "sweepDurMs": 1651,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "3.035 5.400 4.968",
+            "rimPos": "-2.875 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).",
+        "targetIndex": 82,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"",
+        "textoExtraidoOCR": "\"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"\nTotal de bloques/líneas de texto leídos en la imagen: 13 línea(s) (8 bloque(s) de información):\n[1] \"El Plano de la\"\n[2] \"Investigación\"\n[3] \"La Estrategia Operativa\"\n[4] \"Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\"\n[5] \"Clasificación Cuantitativa (Sampieri):\"\n[6] \"Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las\"\n[7] \"Se observan los fenómenos\"\n[8] \"tal como se dan en su contexto natural, sin\"\n\"El Plano de la\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 9\")\nEstructura, Temario, Fases y Pasos Secuenciales\nLa diapositiva aborda de forma central el tema \"El Plano de la\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis. Organiza su contenido en torno a: Investigación, La Estrategia Operativa, Se observan los fenómenos. Desarrolla 2 puntos temáticos/definiciones clave (Clasificación Cuantitativa (Sampieri):; Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las).\nConceptos nucleares identificados en el texto: Plano • Definido • Enfoque • Cuali\n1. Explicación central: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\n2. Explicación central: tal como se dan en su contexto natural, sin\n3. Clasificación Cuantitativa (Sampieri):\n4. Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las\n5. Sección / Eje temático: Investigación\n6. Sección / Eje temático: La Estrategia Operativa\n7. Sección / Eje temático: Se observan los fenómenos\nBase única de generación: \"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"\nModelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [4] \"Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\" Organiza su contenido en torno a: [1] \"El Plano de la\", [2] \"Investigación\", [3] \"La Estrategia Operativa\", [7] \"Se observan los fenómenos\". Desarrolla 18 puntos temáticos/definiciones clave (\"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"; Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (8 bloque(s) de información):; [5] \"Clasificación Cuantitativa (Sampieri):\").",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\"",
+          "Explicación central: [8] \"tal como se dan en su contexto natural, sin\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "\"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (8 bloque(s) de información):",
+          "[5] \"Clasificación Cuantitativa (Sampieri):\"",
+          "[6] \"Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 9\")",
+          "La diapositiva aborda de forma central el tema \"El Plano de la\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis. Organiza su contenido en torno a: Investigación, La Estrategia Operativa, Se observan los fenómenos. Desarrolla 2 puntos temáticos/definiciones clave (Clasificación Cuantitativa (Sampieri):; Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las).",
+          "Conceptos nucleares identificados en el texto: Plano • Definido • Enfoque • Cuali",
+          "1. Explicación central: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.",
+          "2. Explicación central: tal como se dan en su contexto natural, sin",
+          "3. Clasificación Cuantitativa (Sampieri):",
+          "4. Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las",
+          "5. Sección / Eje temático: Investigación",
+          "6. Sección / Eje temático: La Estrategia Operativa",
+          "7. Sección / Eje temático: Se observan los fenómenos",
+          "Base única de generación: \"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"",
+          "Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)",
+          "Sección / Eje temático: [1] \"El Plano de la\"",
+          "Sección / Eje temático: [2] \"Investigación\"",
+          "Sección / Eje temático: [3] \"La Estrategia Operativa\"",
+          "Sección / Eje temático: [7] \"Se observan los fenómenos\""
+        ],
+        "subtemasDetectados": [
+          "\"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (8 bloque(s) de información):",
+          "[5] \"Clasificación Cuantitativa (Sampieri):\"",
+          "[6] \"Experimentales: El investigador manipula intencionalmente una o más variables independientes (causas) para analizar las\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 9\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis.\"",
+          "Explicación central: [8] \"tal como se dan en su contexto natural, sin\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "\"El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (8 bloque(s) de información):"
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Plano",
+          "Definido",
+          "Enfoque",
+          "Cuali"
+        ],
+        "cifrasDetectadas": [
+          "42%",
+          "63%",
+          "77%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          42,
+          63,
+          77,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).",
+          "heroObject": {
+            "id": "tecnologia__desde_cero_jaula_astrolabio_cardan_dc_b1599a51",
+            "nombre": "Escena Modular PBR (tecnologia: desde_cero_jaula_astrolabio_cardan_dc_b1599a51)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "clasificacion"
+              ]
+            },
+            {
+              "id": "mod_reloj_ciclo_circular",
+              "nombre": "Dial Dinámico de Ciclo y Fases Continuas",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "El Plano de la: Una vez definido el enfoque (cuali, cuanti) y el alcance (exploratorio, correlacional), el investigador debe concebir la manera práctica y concreta de probar sus hipótesis (Clasificación Cuantitativa (Sampieri), Experimentales).",
+            "sustantivosClave": [
+              "Plano",
+              "Definido",
+              "Enfoque",
+              "Cuali"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "hipotesis",
+              "clasificacion"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: desde_cero_jaula_astrolabio_cardan_dc_b1599a51)",
+        "elementoVisualId": "tecnologia__desde_cero_jaula_astrolabio_cardan_dc_b1599a51",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: desde_cero_jaula_astrolabio_cardan_dc_b1599a51)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_reloj_ciclo_circular",
+          "mod_flujo_deductivo_inductivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Brújula Señalizadora de Temario y Enfoques, Dial Dinámico de Ciclo y Fases Continuas, Cascada Lógica Deductiva (General a Particular))",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energético & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_6_comparativo|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_coral_cobalto|hero_mapa_temario_modular|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_5937\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__desde_cero_jaula_astrolabio_cardan_dc_b1599a51\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbCBQbGFubyBkZSBsYTogVW5hIHZleiBkZWZpbmlkbyBlbCBlbmZvcXVlIChjdWFsaSwgY3VhbnRpKSB5IGVsIGFsY2FuY2UgKGV4cGxvcmF0b3JpbywgY29ycmVsYWNpb25hbCksIGVsIGludmVzdGlnYWRvciBkZWJlIGNvbmNlYmlyIGxhIG1hbmVyYSBwcsOhY3RpY2EgeSBjb25jcmV0YSBkZSBwcm9iYXIgc3VzIGhpcMOzdGVzaXMgKENsYXNpZmljYWNpw7NuIEN1YW50aXRhdGl2YSAoU2FtcGllcmkpLCBFeHBlcmltZW50YWxlcykuIiwgInRlbWFfY2F0YWxvZ28iOiAidGVjbm9sb2dpYSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19qYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbl9kY19iMTU5OWE1MSIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX2xhYl9hY2VybyIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2phdWxhX2FzdHJvbGFiaW9fY2FyZGFuX2RjX2IxNTk5YTUxIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX2xhc2VyIiwgInZlbG9jaWRhZCI6IDAuODV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX21lc2FfbGFiX2FjZXJvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhbGFuY2VvX3BlbmR1bGFyIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19iMTU5OWE1MSIsICJlc3RydWN0dXJhX21hY3JvIjogImphdWxhX2FzdHJvbGFiaW9fY2FyZGFuIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmlzbWFfdGVvcmlhX2VzcGVjdHJvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJ0b3JyZXNfYmFyb21ldHJpY2FzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjdXB1bGFfZ2VvZGVzaWNhX2FiaWVydGEiLCAiem9jYWxvX2Zvcm1hIjogInJvbWJvX2FycXVpdGVjdG9uaWNvIiwgInBhcl9tYXRlcmlhbGVzIjogImJyYXNzX21hcmJsZSIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiSmF1bGEgQXN0cm9sYWJpbyBDYXJkYW4g4oCiIFByaXNtYSBUZW9yaWEgRXNwZWN0cm8ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjQ4fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18xNTU0NzMiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInBlZGVzdGFsX2VsZXZhY2lvbl9oaWRyYXVsaWNhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiaW1wdWxzb19yZWxvamVybyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMTEsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMzU4MTk4LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2IxNTk5YTUxIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYjE1OTlhNTEiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAicHJpc21hX3Rlb3JpYV9lc3BlY3RybyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAidG9ycmVzX2Jhcm9tZXRyaWNhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJyb21ib19hcnF1aXRlY3RvbmljbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDYsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTU2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkphdWxhIEFzdHJvbGFiaW8gQ2FyZGFuIOKAoiBQcmlzbWEgVGVvcmlhIEVzcGVjdHJvIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_9_1796276265998.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_9.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:37 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:37 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
