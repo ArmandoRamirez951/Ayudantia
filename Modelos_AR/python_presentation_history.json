@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "1796106919209",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 12",
-    "targetIndex": 11,
-    "arquetipoId": "arq_5_espiral",
-    "modoCoreografia": "comparativas_listas",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_balanza_comparativa",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_5_espiral|comparativas_listas|ascenso_vertical_progresivo|diamante_orbital|linear|pal_oro_azul_uabc|hero_balanza_comparativa|solo_idea_principal",
-    "timestamp": 1796179231
-  },
-  {
     "idDiapositiva": "1796105575771",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 11",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_5_espiral|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|easeInOutCubic|pal_purpura_neon|hero_piramide_deductiva_inductiva|solo_idea_principal",
     "timestamp": 1796275906
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 6",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 6",
+    "targetIndex": 79,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_arbol_taxonomico_metodos",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|comparativas_listas|eje_z_profundidad|arco_panoramico|easeOutBack|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal",
+    "timestamp": 1796275987
   }
 ]

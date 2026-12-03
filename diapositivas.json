@@ -23505,6 +23505,328 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:31 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796275995361",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 6",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_72127\" data-anim-signature=\"arq_6_comparativo|comparativas_listas|eje_z_profundidad|arco_panoramico|easeOutBack|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal\" data-choreography=\"comparativas_listas\" data-visual-element=\"estudio_clasico__desde_cero_catedral_costillas_goticas_dc_ebb68d81\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_8255\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_catedral_costillas_goticas_dc_ebb68d81\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjMgVGlwb3MgZGUgSGlww7N0ZXNpczogRXMgbGEgcHJvcG9zaWNpw7NuIHByaW5jaXBhbCBxdWUgZWwgaW52ZXN0aWdhZG9yIChFaiwgY3VhbnRpdGF0aXZvcyAoRWouIEhvKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXNfZGNfZWJiNjhkODEiLCAiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19lbmN1ZXN0YSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2NhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzX2RjX2ViYjY4ZDgxIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjc4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9lc2NyaXRvcmlvX2VuY3Vlc3RhIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImluY2xpbmFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2ViYjY4ZDgxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJlc3Blam9zX2hlbGlvc3RhdG8iLCAiY29yb25hX3N1cGVyaW9yIjogInZlbGV0YV9icnVqdWxhX25hdXRpY2EiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTY4LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS4yNH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODk2NTUxIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJtdXNlb192aXRyaW5hX2FiaWVydGEiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDEwMDI3NCwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19lYmI2OGQ4MSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2ViYjY4ZDgxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJlc3Blam9zX2hlbGlvc3RhdG8iLCAiY29yb25hX3N1cGVyaW9yIjogInZlbGV0YV9icnVqdWxhX25hdXRpY2EiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTY4LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 21 línea(s) (21 bloque(s) de información):\r\n     [1] \"4.3 Tipos de Hipótesis\"\r\n     [2] \"1. Hipótesis de Investigación (Hi)\"\r\n     [3] \"3. Hipótesis Alternativa (Ha)\"\r\n     [4] \"Es la proposición principal que el investigador\"\r\n     [5] \"Proporciona una explicación distinta o alterna a la\"\r\n     [6] \"intenta demostrar. Se subdivide en descriptivas,\"\r\n     [7] \"Hi y a la Ho. Solo se formula cuando hay\"\r\n     [8] \"correlacionales, de diferencia de grupos o\"\r\n     [9] \"posibilidades distintas plausibles.\"\r\n     [10] \"Ej: \"El salario emocional influye NEGATIVAMENTE\"\r\n     [11] \"emocional influye positivamente en\"\r\n     [12] \"en la retención del talento humano.\"\"\r\n     [13] \"la retención del talento humano.\"\"\r\n     [14] \"4. Hipótesis Estadística\"\r\n     [15] \"2. Hipótesis Nula (Ho)\"\r\n     [16] \"El reverso de la Hi. Sirve para refutar o negar la\"\r\n     [17] \"Transformación de las hipótesis (Hi, Ho, Ha) en\"\r\n     [18] \"relación postulada por la hipótesis de\"\r\n     [19] \"símbolos estadísticos. Exclusivas de estudios\"\r\n     [20] \"investigación.\"\r\n     [21] \"cuantitativos (Ej. Ho: =\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.3 Tipos de Hipótesis\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 6\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.3 Tipos de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Es la proposición principal que el investigador Organiza su contenido en torno a: 1. Hipótesis de Investigación (Hi), 3. Hipótesis Alternativa (Ha), posibilidades distintas plausibles., emocional influye positivamente en. Desarrolla 3 puntos temáticos/definiciones clave (4.3 Tipos de Hipótesis; Ej: \"El salario emocional influye NEGATIVAMENTE; cuantitativos (Ej. Ho: =).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Tipos • Hipotesis • Proposicion • Principal\r\n   1. Explicación central: Es la proposición principal que el investigador\r\n   2. Explicación central: Proporciona una explicación distinta o alterna a la\r\n   3. Explicación central: intenta demostrar. Se subdivide en descriptivas,\r\n   4. Explicación central: Hi y a la Ho. Solo se formula cuando hay\r\n   5. Explicación central: correlacionales, de diferencia de grupos o\r\n   6. Explicación central: en la retención del talento humano.\"\r\n   7. Explicación central: El reverso de la Hi. Sirve para refutar o negar la\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"\r\n   • Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 739 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (82%), Azul Marino Institucional (9%), Gris Pizarra (3%), Azul Celeste / Cian (3%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 21 línea(s) (21 bloque(s) de información):\r\n     [1] \"4.3 Tipos de Hipótesis\"\r\n     [2] \"1. Hipótesis de Investigación (Hi)\"\r\n     [3] \"3. Hipótesis Alternativa (Ha)\"\r\n     [4] \"Es la proposición principal que el investigador\"\r\n     [5] \"Proporciona una explicación distinta o alterna a la\"\r\n     [6] \"intenta demostrar. Se subdivide en descriptivas,\"\r\n     [7] \"Hi y a la Ho. Solo se formula cuando hay\"\r\n     [8] \"correlacionales, de diferencia de grupos o\"\r\n     [9] \"posibilidades distintas plausibles.\"\r\n     [10] \"Ej: \"El salario emocional influye NEGATIVAMENTE\"\r\n     [11] \"emocional influye positivamente en\"\r\n     [12] \"en la retención del talento humano.\"\"\r\n     [13] \"la retención del talento humano.\"\"\r\n     [14] \"4. Hipótesis Estadística\"\r\n     [15] \"2. Hipótesis Nula (Ho)\"\r\n     [16] \"El reverso de la Hi. Sirve para refutar o negar la\"\r\n     [17] \"Transformación de las hipótesis (Hi, Ho, Ha) en\"\r\n     [18] \"relación postulada por la hipótesis de\"\r\n     [19] \"símbolos estadísticos. Exclusivas de estudios\"\r\n     [20] \"investigación.\"\r\n     [21] \"cuantitativos (Ej. Ho: =\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.3 Tipos de Hipótesis\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 6\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.3 Tipos de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Es la proposición principal que el investigador Organiza su contenido en torno a: 1. Hipótesis de Investigación (Hi), 3. Hipótesis Alternativa (Ha), posibilidades distintas plausibles., emocional influye positivamente en. Desarrolla 3 puntos temáticos/definiciones clave (4.3 Tipos de Hipótesis; Ej: \"El salario emocional influye NEGATIVAMENTE; cuantitativos (Ej. Ho: =).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Tipos • Hipotesis • Proposicion • Principal\r\n   1. Explicación central: Es la proposición principal que el investigador\r\n   2. Explicación central: Proporciona una explicación distinta o alterna a la\r\n   3. Explicación central: intenta demostrar. Se subdivide en descriptivas,\r\n   4. Explicación central: Hi y a la Ho. Solo se formula cuando hay\r\n   5. Explicación central: correlacionales, de diferencia de grupos o\r\n   6. Explicación central: en la retención del talento humano.\"\r\n   7. Explicación central: El reverso de la Hi. Sirve para refutar o negar la\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"\r\n   • Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 739 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (82%), Azul Marino Institucional (9%), Gris Pizarra (3%), Azul Celeste / Cian (3%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_catedral_costillas_goticas_dc_ebb68d81",
+          "base_tipo": "base_escritorio_encuesta",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_catedral_costillas_goticas_dc_ebb68d81",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_escritorio_encuesta",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_ebb68d81",
+                  "estructura_macro": "catedral_costillas_goticas",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "espejos_heliostato",
+                  "corona_superior": "veleta_brujula_nautica",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "gold_walnut",
+                  "num_brazos": 3,
+                  "escala_vertical": 0.968,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Catedral Costillas Goticas • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.165,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_896551",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "cobre_industrial_acero",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": 0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 100274,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_ebb68d81"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_ebb68d81",
+            "estructura_macro": "catedral_costillas_goticas",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "espejos_heliostato",
+            "corona_superior": "veleta_brujula_nautica",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "gold_walnut",
+            "num_brazos": 3,
+            "escala_vertical": 0.968,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Catedral Costillas Goticas • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.919,
+            1.029,
+            1.208
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.061,
+            -0.006,
+            0.084
+          ],
+          "trendAngleDeg": 22.738,
+          "trendLength": 1.801,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 975,
+          "sweepDurMs": 1982,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.493 5.400 5.672",
+            "rimPos": "-2.362 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).",
+        "targetIndex": 79,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"",
+        "textoExtraidoOCR": "\"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"\nTotal de bloques/líneas de texto leídos en la imagen: 21 línea(s) (21 bloque(s) de información):\n[1] \"4.3 Tipos de Hipótesis\"\n[2] \"1. Hipótesis de Investigación (Hi)\"\n[3] \"3. Hipótesis Alternativa (Ha)\"\n[4] \"Es la proposición principal que el investigador\"\n[5] \"Proporciona una explicación distinta o alterna a la\"\n[6] \"intenta demostrar. Se subdivide en descriptivas,\"\n[7] \"Hi y a la Ho. Solo se formula cuando hay\"\n[8] \"correlacionales, de diferencia de grupos o\"\n[9] \"posibilidades distintas plausibles.\"\n[10] \"Ej: \"El salario emocional influye NEGATIVAMENTE\"\n[11] \"emocional influye positivamente en\"\n[12] \"en la retención del talento humano.\"\"\n[13] \"la retención del talento humano.\"\"\n[14] \"4. Hipótesis Estadística\"\n[15] \"2. Hipótesis Nula (Ho)\"\n[16] \"El reverso de la Hi. Sirve para refutar o negar la\"\n[17] \"Transformación de las hipótesis (Hi, Ho, Ha) en\"\n[18] \"relación postulada por la hipótesis de\"\n[19] \"símbolos estadísticos. Exclusivas de estudios\"\n[20] \"investigación.\"\n[21] \"cuantitativos (Ej. Ho: =\"\n\"4.3 Tipos de Hipótesis\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 6\")\nClasificación, Tipologías y Comparación de Enfoques\nLa diapositiva aborda de forma central el tema \"4.3 Tipos de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Es la proposición principal que el investigador Organiza su contenido en torno a: 1. Hipótesis de Investigación (Hi), 3. Hipótesis Alternativa (Ha), posibilidades distintas plausibles., emocional influye positivamente en. Desarrolla 3 puntos temáticos/definiciones clave (4.3 Tipos de Hipótesis; Ej: \"El salario emocional influye NEGATIVAMENTE; cuantitativos (Ej. Ho: =).\nConceptos nucleares identificados en el texto: Tipos • Hipotesis • Proposicion • Principal\n1. Explicación central: Es la proposición principal que el investigador\n2. Explicación central: Proporciona una explicación distinta o alterna a la\n3. Explicación central: intenta demostrar. Se subdivide en descriptivas,\n4. Explicación central: Hi y a la Ho. Solo se formula cuando hay\n5. Explicación central: correlacionales, de diferencia de grupos o\n6. Explicación central: en la retención del talento humano.\"\n7. Explicación central: El reverso de la Hi. Sirve para refutar o negar la\nBase única de generación: \"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"\nModelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [2] \"1. Hipótesis de Investigación (Hi)\" Organiza su contenido en torno a: [1] \"4.3 Tipos de Hipótesis\", [3] \"3. Hipótesis Alternativa (Ha)\", [9] \"posibilidades distintas plausibles.\", [11] \"emocional influye positivamente en\". Desarrolla 18 puntos temáticos/definiciones clave (\"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"; Total de bloques/líneas de texto leídos en la imagen: 21 línea(s) (21 bloque(s) de información):; [10] \"Ej: \"El salario emocional influye NEGATIVAMENTE\").",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"1. Hipótesis de Investigación (Hi)\"",
+          "Explicación central: [4] \"Es la proposición principal que el investigador\"",
+          "Explicación central: [5] \"Proporciona una explicación distinta o alterna a la\"",
+          "Explicación central: [6] \"intenta demostrar. Se subdivide en descriptivas,\"",
+          "Explicación central: [7] \"Hi y a la Ho. Solo se formula cuando hay\"",
+          "Explicación central: [8] \"correlacionales, de diferencia de grupos o\"",
+          "Explicación central: [12] \"en la retención del talento humano.\"\"",
+          "Explicación central: [13] \"la retención del talento humano.\"\"",
+          "Explicación central: [16] \"El reverso de la Hi. Sirve para refutar o negar la\"",
+          "Explicación central: [17] \"Transformación de las hipótesis (Hi, Ho, Ha) en\"",
+          "Explicación central: [18] \"relación postulada por la hipótesis de\"",
+          "Explicación central: [19] \"símbolos estadísticos. Exclusivas de estudios\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "\"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 21 línea(s) (21 bloque(s) de información):",
+          "[10] \"Ej: \"El salario emocional influye NEGATIVAMENTE\"",
+          "[21] \"cuantitativos (Ej. Ho: =\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 6\")",
+          "La diapositiva aborda de forma central el tema \"4.3 Tipos de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Es la proposición principal que el investigador Organiza su contenido en torno a: 1. Hipótesis de Investigación (Hi), 3. Hipótesis Alternativa (Ha), posibilidades distintas plausibles., emocional influye positivamente en. Desarrolla 3 puntos temáticos/definiciones clave (4.3 Tipos de Hipótesis; Ej: \"El salario emocional influye NEGATIVAMENTE; cuantitativos (Ej. Ho: =).",
+          "Conceptos nucleares identificados en el texto: Tipos • Hipotesis • Proposicion • Principal",
+          "1. Explicación central: Es la proposición principal que el investigador",
+          "2. Explicación central: Proporciona una explicación distinta o alterna a la",
+          "3. Explicación central: intenta demostrar. Se subdivide en descriptivas,",
+          "4. Explicación central: Hi y a la Ho. Solo se formula cuando hay",
+          "5. Explicación central: correlacionales, de diferencia de grupos o",
+          "6. Explicación central: en la retención del talento humano.\"",
+          "7. Explicación central: El reverso de la Hi. Sirve para refutar o negar la",
+          "Base única de generación: \"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"",
+          "Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"4.3 Tipos de Hipótesis\"",
+          "Sección / Eje temático: [3] \"3. Hipótesis Alternativa (Ha)\"",
+          "Sección / Eje temático: [9] \"posibilidades distintas plausibles.\"",
+          "Sección / Eje temático: [11] \"emocional influye positivamente en\"",
+          "Sección / Eje temático: [14] \"4. Hipótesis Estadística\"",
+          "Sección / Eje temático: [15] \"2. Hipótesis Nula (Ho)\"",
+          "Sección / Eje temático: [20] \"investigación.\""
+        ],
+        "subtemasDetectados": [
+          "\"4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 21 línea(s) (21 bloque(s) de información):",
+          "[10] \"Ej: \"El salario emocional influye NEGATIVAMENTE\"",
+          "[21] \"cuantitativos (Ej. Ho: =\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 6\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"1. Hipótesis de Investigación (Hi)\"",
+          "Explicación central: [4] \"Es la proposición principal que el investigador\"",
+          "Explicación central: [5] \"Proporciona una explicación distinta o alterna a la\"",
+          "Explicación central: [6] \"intenta demostrar. Se subdivide en descriptivas,\"",
+          "Explicación central: [7] \"Hi y a la Ho. Solo se formula cuando hay\""
+        ],
+        "categoriaTematica": "clasificacion_comparativa",
+        "etiquetaTema": "Clasificación, Tipologías y Comparación de Enfoques",
+        "modoCoreografia": "comparativas_listas",
+        "etiquetaCoreografia": "Balanza Analítica 3D de Clasificación y Contraste",
+        "conceptosClave": [
+          "Tipos",
+          "Hipotesis",
+          "Proposicion",
+          "Principal"
+        ],
+        "cifrasDetectadas": [
+          "4.3",
+          "61%",
+          "74%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          24,
+          61,
+          74,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_catedral_costillas_goticas_dc_ebb68d81",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_catedral_costillas_goticas_dc_ebb68d81)",
+            "categoriaId": "clasificacion_comparativa",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medición",
+              "palabrasClave": [
+                "cuantitativo",
+                "cuantitativos"
+              ]
+            },
+            {
+              "id": "mod_muestra_estadistica_matriz",
+              "nombre": "Matriz de Muestreo Poblacional y Probanza",
+              "palabrasClave": [
+                "cuantitativo"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "tipos"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.3 Tipos de Hipótesis: Es la proposición principal que el investigador (Ej, cuantitativos (Ej. Ho).",
+            "sustantivosClave": [
+              "Tipos",
+              "Hipotesis",
+              "Proposicion",
+              "Principal"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "hipotesis",
+              "tipos"
+            ],
+            "metaforaVisual": "Balanza de Clasificación Comparativa"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_catedral_costillas_goticas_dc_ebb68d81)",
+        "elementoVisualId": "estudio_clasico__desde_cero_catedral_costillas_goticas_dc_ebb68d81",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_catedral_costillas_goticas_dc_ebb68d81)",
+        "secundariosIds": [
+          "mod_calibrador_medicion",
+          "mod_muestra_estadistica_matriz",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Calibrador Cuantitativo y Barras de Medición, Matriz de Muestreo Poblacional y Probanza, Brújula Señalizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "Índigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_6_comparativo|comparativas_listas|eje_z_profundidad|arco_panoramico|easeOutBack|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_8255\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_catedral_costillas_goticas_dc_ebb68d81\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjMgVGlwb3MgZGUgSGlww7N0ZXNpczogRXMgbGEgcHJvcG9zaWNpw7NuIHByaW5jaXBhbCBxdWUgZWwgaW52ZXN0aWdhZG9yIChFaiwgY3VhbnRpdGF0aXZvcyAoRWouIEhvKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXNfZGNfZWJiNjhkODEiLCAiYmFzZV90aXBvIjogImJhc2VfZXNjcml0b3Jpb19lbmN1ZXN0YSIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2NhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzX2RjX2ViYjY4ZDgxIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjc4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9lc2NyaXRvcmlvX2VuY3Vlc3RhIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImluY2xpbmFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2ViYjY4ZDgxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJlc3Blam9zX2hlbGlvc3RhdG8iLCAiY29yb25hX3N1cGVyaW9yIjogInZlbGV0YV9icnVqdWxhX25hdXRpY2EiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTY4LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS4yNH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODk2NTUxIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJtdXNlb192aXRyaW5hX2FiaWVydGEiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDEwMDI3NCwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19lYmI2OGQ4MSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2ViYjY4ZDgxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJlc3Blam9zX2hlbGlvc3RhdG8iLCAiY29yb25hX3N1cGVyaW9yIjogInZlbGV0YV9icnVqdWxhX25hdXRpY2EiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTY4LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_6_1796275995249.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_6.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:33 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:33 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
