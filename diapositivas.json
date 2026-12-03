@@ -27216,6 +27216,316 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:00 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277721764",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 18",
+      "codigoAnimacion": "<a-entity id=\"arq_1_cyber_55845\" data-anim-signature=\"arq_1_cyber|procesos_secuencias|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_indigo_aurora|hero_celda_manufactura_robotica|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"laboratorio__desde_cero_piramide_invertida_levitante_dc_c57d3e23\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_4163\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_piramide_invertida_levitante_dc_c57d3e23\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJNYXRyaXogZGUgT3BlcmFjaW9uYWxpemFjacOzbiAoRWplbXBsbyk6IC4gwr9SZWNpYmUgYXl1ZGEgYWUgc3VzIGNhbXBhbmVyb3MiLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjX2M1N2QzZTIzIiwgImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjX2M1N2QzZTIzIiwgImFuaW1hY2lvbiI6ICJlYnVsbGljaW9uX3JlYWN0aXZhIiwgInZlbG9jaWRhZCI6IDAuOTJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2M1N2QzZTIzIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZGlhZGVtYV9hcmNvc19kb3JhZG9zIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMzIsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBpcmFtaWRlIEludmVydGlkYSBMZXZpdGFudGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4yMiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjg2fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182MTgxOTUiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInBhYmVsbG9uX2NvbHVtbmFzX2NsYXNpY2FzIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib2xlYWplX29yZ2FuaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4wNTUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogODIxOTE2LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2M1N2QzZTIzIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYzU3ZDNlMjMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwaXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJtYXRyaXpfZGF0b3Nfdml2YSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiZXNwZWpvc19oZWxpb3N0YXRvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAxLjAzMiwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):\r\n     [1] \"Matriz de Operacionalización (Ejemplo)\"\r\n     [2] \"Variable\"\r\n     [3] \"Dimensiones\"\r\n     [4] \"Indicadores\"\r\n     [5] \"Ítems (Preguntas de Encuesta)\"\r\n     [6] \". ¿Recibe ayuda ae sus campaneros\"\r\n     [7] \"Clima Organizacional\"\r\n     [8] \"Trabajo en equipo\"\r\n     [9] \"cuando tiene mucha carga?\"\r\n     [10] \"Relaciones\"\r\n     [11] \"(Ambiente de trabajo\"\r\n     [12] \"Interpersonales\"\r\n     [13] \"Apoyo entre\"\r\n     [14] \"oercibido por el empleado)\"\r\n     [15] \"Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Matriz de Operacionalización (Ejemplo)\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Ingeniería, Manufactura y Operación Industrial\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Matriz de Operacionalización (Ejemplo)\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: . ¿Recibe ayuda ae sus campaneros Organiza su contenido en torno a: Variable, Dimensiones, Indicadores, Ítems (Preguntas de Encuesta).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Matriz • Operacionalizacion • Ejemplo • Recibe\r\n   1. Explicación central: . ¿Recibe ayuda ae sus campaneros\r\n   2. Explicación central: Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).\r\n   3. Sección / Eje temático: Variable\r\n   4. Sección / Eje temático: Dimensiones\r\n   5. Sección / Eje temático: Indicadores\r\n   6. Sección / Eje temático: Ítems (Preguntas de Encuesta)\r\n   7. Sección / Eje temático: Clima Organizacional\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"\r\n   • Modelo 3D principal seleccionado: Brazo Robótico Articulado de Precisión Operativa (hero_celda_manufactura_robotica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 816 × 454 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (59%), Gris Plata (20%), Azul Marino Institucional (17%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):\r\n     [1] \"Matriz de Operacionalización (Ejemplo)\"\r\n     [2] \"Variable\"\r\n     [3] \"Dimensiones\"\r\n     [4] \"Indicadores\"\r\n     [5] \"Ítems (Preguntas de Encuesta)\"\r\n     [6] \". ¿Recibe ayuda ae sus campaneros\"\r\n     [7] \"Clima Organizacional\"\r\n     [8] \"Trabajo en equipo\"\r\n     [9] \"cuando tiene mucha carga?\"\r\n     [10] \"Relaciones\"\r\n     [11] \"(Ambiente de trabajo\"\r\n     [12] \"Interpersonales\"\r\n     [13] \"Apoyo entre\"\r\n     [14] \"oercibido por el empleado)\"\r\n     [15] \"Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Matriz de Operacionalización (Ejemplo)\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Ingeniería, Manufactura y Operación Industrial\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Matriz de Operacionalización (Ejemplo)\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: . ¿Recibe ayuda ae sus campaneros Organiza su contenido en torno a: Variable, Dimensiones, Indicadores, Ítems (Preguntas de Encuesta).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Matriz • Operacionalizacion • Ejemplo • Recibe\r\n   1. Explicación central: . ¿Recibe ayuda ae sus campaneros\r\n   2. Explicación central: Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).\r\n   3. Sección / Eje temático: Variable\r\n   4. Sección / Eje temático: Dimensiones\r\n   5. Sección / Eje temático: Indicadores\r\n   6. Sección / Eje temático: Ítems (Preguntas de Encuesta)\r\n   7. Sección / Eje temático: Clima Organizacional\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"\r\n   • Modelo 3D principal seleccionado: Brazo Robótico Articulado de Precisión Operativa (hero_celda_manufactura_robotica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 816 × 454 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (59%), Gris Plata (20%), Azul Marino Institucional (17%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_piramide_invertida_levitante_dc_c57d3e23",
+          "base_tipo": "base_banco_experimental",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_piramide_invertida_levitante_dc_c57d3e23",
+            "animacion": "ebullicion_reactiva",
+            "velocidad": 0.92
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_banco_experimental",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_c57d3e23",
+                  "estructura_macro": "piramide_invertida_levitante",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "espejos_heliostato",
+                  "corona_superior": "diadema_arcos_dorados",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 3,
+                  "escala_vertical": 1.032,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Piramide Invertida Levitante • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.055,
+                "scale": 1.04,
+                "frecuencia": 1.22,
+                "amplitud": 0.04,
+                "fase": 1.86
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_618195",
+            "escenografia_cinetica": "pabellon_columnas_clasicas",
+            "acabado_material": "obsidiana_oro_rosa",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": -0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 821916,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_c57d3e23"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_c57d3e23",
+            "estructura_macro": "piramide_invertida_levitante",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "espejos_heliostato",
+            "corona_superior": "diadema_arcos_dorados",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 3,
+            "escala_vertical": 1.032,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Piramide Invertida Levitante • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.766,
+            0.919,
+            1.046,
+            1.199
+          ],
+          "barCenterY": [
+            -0.137,
+            -0.061,
+            0.003,
+            0.079
+          ],
+          "trendAngleDeg": 16.754,
+          "trendLength": 1.744,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 943,
+          "sweepDurMs": 1586,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.391 5.400 5.775",
+            "rimPos": "-2.266 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros",
+        "targetIndex": 91,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"",
+        "textoExtraidoOCR": "\"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"\nTotal de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):\n[1] \"Matriz de Operacionalización (Ejemplo)\"\n[2] \"Variable\"\n[3] \"Dimensiones\"\n[4] \"Indicadores\"\n[5] \"Ítems (Preguntas de Encuesta)\"\n[6] \". ¿Recibe ayuda ae sus campaneros\"\n[7] \"Clima Organizacional\"\n[8] \"Trabajo en equipo\"\n[9] \"cuando tiene mucha carga?\"\n[10] \"Relaciones\"\n[11] \"(Ambiente de trabajo\"\n[12] \"Interpersonales\"\n[13] \"Apoyo entre\"\n[14] \"oercibido por el empleado)\"\n[15] \"Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).\"\n\"Matriz de Operacionalización (Ejemplo)\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 18\")\nIngeniería, Manufactura y Operación Industrial\nLa diapositiva aborda de forma central el tema \"Matriz de Operacionalización (Ejemplo)\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: . ¿Recibe ayuda ae sus campaneros Organiza su contenido en torno a: Variable, Dimensiones, Indicadores, Ítems (Preguntas de Encuesta).\nConceptos nucleares identificados en el texto: Matriz • Operacionalizacion • Ejemplo • Recibe\n1. Explicación central: . ¿Recibe ayuda ae sus campaneros\n2. Explicación central: Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).\n3. Sección / Eje temático: Variable\n4. Sección / Eje temático: Dimensiones\n5. Sección / Eje temático: Indicadores\n6. Sección / Eje temático: Ítems (Preguntas de Encuesta)\n7. Sección / Eje temático: Clima Organizacional\nBase única de generación: \"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"\nModelo 3D principal seleccionado: Brazo Robótico Articulado de Precisión Operativa (hero_celda_manufactura_robotica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [6] \". ¿Recibe ayuda ae sus campaneros\" Organiza su contenido en torno a: [1] \"Matriz de Operacionalización (Ejemplo)\", [2] \"Variable\", [3] \"Dimensiones\", [4] \"Indicadores\". Desarrolla 16 puntos temáticos/definiciones clave (\"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"; Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 18\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [6] \". ¿Recibe ayuda ae sus campaneros\"",
+          "Explicación central: [15] \"Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).\"",
+          "\"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 18\")",
+          "La diapositiva aborda de forma central el tema \"Matriz de Operacionalización (Ejemplo)\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: . ¿Recibe ayuda ae sus campaneros Organiza su contenido en torno a: Variable, Dimensiones, Indicadores, Ítems (Preguntas de Encuesta).",
+          "Conceptos nucleares identificados en el texto: Matriz • Operacionalizacion • Ejemplo • Recibe",
+          "1. Explicación central: . ¿Recibe ayuda ae sus campaneros",
+          "2. Explicación central: Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).",
+          "3. Sección / Eje temático: Variable",
+          "4. Sección / Eje temático: Dimensiones",
+          "5. Sección / Eje temático: Indicadores",
+          "6. Sección / Eje temático: Ítems (Preguntas de Encuesta)",
+          "7. Sección / Eje temático: Clima Organizacional",
+          "Base única de generación: \"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"",
+          "Modelo 3D principal seleccionado: Brazo Robótico Articulado de Precisión Operativa (hero_celda_manufactura_robotica)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+          "Sección / Eje temático: [1] \"Matriz de Operacionalización (Ejemplo)\"",
+          "Sección / Eje temático: [2] \"Variable\"",
+          "Sección / Eje temático: [3] \"Dimensiones\"",
+          "Sección / Eje temático: [4] \"Indicadores\"",
+          "Sección / Eje temático: [5] \"Ítems (Preguntas de Encuesta)\"",
+          "Sección / Eje temático: [7] \"Clima Organizacional\"",
+          "Sección / Eje temático: [8] \"Trabajo en equipo\"",
+          "Sección / Eje temático: [9] \"cuando tiene mucha carga?\"",
+          "Sección / Eje temático: [10] \"Relaciones\"",
+          "Sección / Eje temático: [11] \"(Ambiente de trabajo\"",
+          "Sección / Eje temático: [12] \"Interpersonales\"",
+          "Sección / Eje temático: [13] \"Apoyo entre\"",
+          "Sección / Eje temático: [14] \"oercibido por el empleado)\"",
+          "Sección / Eje temático: Ingeniería, Manufactura y Operación Industrial"
+        ],
+        "subtemasDetectados": [
+          "\"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 18\")",
+          "La diapositiva aborda de forma central el tema \"Matriz de Operacionalización (Ejemplo)\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: . ¿Recibe ayuda ae sus campaneros Organiza su contenido en torno a: Variable, Dimensiones, Indicadores, Ítems (Preguntas de Encuesta).",
+          "Conceptos nucleares identificados en el texto: Matriz • Operacionalizacion • Ejemplo • Recibe"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [6] \". ¿Recibe ayuda ae sus campaneros\"",
+          "Explicación central: [15] \"Este cuadro es la base para construir cuestionarios estructurados (Escalas Likert).\"",
+          "\"Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 18\")"
+        ],
+        "categoriaTematica": "ingenieria_procesos",
+        "etiquetaTema": "Ingeniería, Manufactura y Operación Industrial",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Engranajes Dentados Sincronizados 3D",
+        "conceptosClave": [
+          "Matriz",
+          "Operacionalizacion",
+          "Ejemplo",
+          "Recibe"
+        ],
+        "cifrasDetectadas": [
+          "43%",
+          "61%",
+          "76%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          43,
+          61,
+          76,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_piramide_invertida_levitante_dc_c57d3e23",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_piramide_invertida_levitante_dc_c57d3e23)",
+            "categoriaId": "ingenieria_procesos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "ejemplo"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Matriz de Operacionalización (Ejemplo): . ¿Recibe ayuda ae sus campaneros",
+            "sustantivosClave": [
+              "Matriz",
+              "Operacionalizacion",
+              "Ejemplo",
+              "Recibe"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "ingenieria_procesos"
+            ],
+            "metaforaVisual": "Mecanismo de Engranajes Sincronizados"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_1_cyber",
+        "arquetipoIndice": 1,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_piramide_invertida_levitante_dc_c57d3e23)",
+        "elementoVisualId": "laboratorio__desde_cero_piramide_invertida_levitante_dc_c57d3e23",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_piramide_invertida_levitante_dc_c57d3e23)",
+        "secundariosIds": [
+          "mod_carpeta_muestreo_datos",
+          "mod_cubos_descomposicion_analitica",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Portapapeles de Muestreo y Registro de Datos, Cubos de Descomposición Analítica en Partes, Pila de Libros de Fundamentos y Marco Teórico)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "Índigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_1_cyber|procesos_secuencias|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_indigo_aurora|hero_celda_manufactura_robotica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_4163\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_piramide_invertida_levitante_dc_c57d3e23\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJNYXRyaXogZGUgT3BlcmFjaW9uYWxpemFjacOzbiAoRWplbXBsbyk6IC4gwr9SZWNpYmUgYXl1ZGEgYWUgc3VzIGNhbXBhbmVyb3MiLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjX2M1N2QzZTIzIiwgImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjX2M1N2QzZTIzIiwgImFuaW1hY2lvbiI6ICJlYnVsbGljaW9uX3JlYWN0aXZhIiwgInZlbG9jaWRhZCI6IDAuOTJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2M1N2QzZTIzIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZGlhZGVtYV9hcmNvc19kb3JhZG9zIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMzIsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBpcmFtaWRlIEludmVydGlkYSBMZXZpdGFudGUg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4yMiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjg2fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182MTgxOTUiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInBhYmVsbG9uX2NvbHVtbmFzX2NsYXNpY2FzIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib2xlYWplX29yZ2FuaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4wNTUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogODIxOTE2LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2M1N2QzZTIzIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYzU3ZDNlMjMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwaXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJtYXRyaXpfZGF0b3Nfdml2YSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiZXNwZWpvc19oZWxpb3N0YXRvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAxLjAzMiwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_18_1796277721646.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_18.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:02 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:02 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
