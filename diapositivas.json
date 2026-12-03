@@ -19158,6 +19158,312 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:34 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796268957154",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 17",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_75911\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|easeInOutSine|pal_coral_cobalto|hero_ciclo_metodo_cientifico|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_anfiteatro_terrazas_dc_30aba1e0\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_1222\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_anfiteatro_terrazas_dc_30aba1e0\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJMYSBJbmdlbmllcsOtYSBkZWwgRXN0dWRpbzogRWwgbWFyY28gbWV0b2RvbMOzZ2ljbyBubyBzb2xvIGRlc2NyaWJlIDEwIHF1ZSBzZSBoYXLDoSwgc2lubyBxdWUgZnVuZGFtZW50YSBtZXRvZG9sw7NnaWNhbWVudGUgZXNhIGRlY2lzacOzbi4gKEVqLiBTaSB1c2FzIGVuZm9xdWUgbWl4dG8sIGRlYmVzIGNpdGFyIGEgQ3Jlc3dlbGwgcGFyYSBleHBsaWNhciBxdcOpIGVzIHkgcG9yIHF1w6kgZXMgw7p0aWwpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19hbmZpdGVhdHJvX3RlcnJhemFzX2RjXzMwYWJhMWUwIiwgImJhc2VfdGlwbyI6ICJiYXNlX3ppZ2d1cmF0X3Byb2Z1bmRpZGFkIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY18zMGFiYTFlMCIsICJhbmltYWNpb24iOiAicm90YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkIjogMC43Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfemlnZ3VyYXRfcHJvZnVuZGlkYWQiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFycmlkb19wYW5vcmFtaWNvIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAxLjAyLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18zMGFiYTFlMCIsICJlc3RydWN0dXJhX21hY3JvIjogImFuZml0ZWF0cm9fdGVycmF6YXMiLCAibnVjbGVvX3RlbWF0aWNvIjogImxlbnRlX2ludmVzdGlnYWNpb24iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjcmlzdGFsX2JpY29ub19sZXZpdGFudGUiLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFuZml0ZWF0cm8gVGVycmF6YXMg4oCiIExlbnRlIEludmVzdGlnYWNpb24ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMzYsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODU2OTE5IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwdWVudGVfY2luZXRpY28iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJhbWF0aXN0YV9wbGF0YV9sdW5hciIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4xMSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MDY0OSwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY18zMGFiYTFlMCJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzMwYWJhMWUwIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYmFuZGVyYXNfcGxhY2FzX2dpcmF0b3JpYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDcsICJlc2NhbGFfdmVydGljYWwiOiAwLjk1MiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):\r\n     [1] \"La Ingeniería del Estudio\"\r\n     [2] \"Justificación del \"Cómo\"\"\r\n     [3] \"El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\r\n     [4] \"Transición hacia la Práctica\"\r\n     [5] \"Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).\"\r\n     [6] \"Asegura la vaEdez y confiabiidad de todo el proceso investigativo.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"La Ingeniería del Estudio\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"La Ingeniería del Estudio\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil). Organiza su contenido en torno a: Justificación del \"Cómo\", Transición hacia la Práctica.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Ingenieria • Estudio • Marco • Metodologico\r\n   1. Explicación central: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\r\n   2. Explicación central: Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).\r\n   3. Explicación central: Asegura la vaEdez y confiabiidad de todo el proceso investigativo.\r\n   4. Sección / Eje temático: Justificación del \"Cómo\"\r\n   5. Sección / Eje temático: Transición hacia la Práctica\r\n   6. La Ingeniería del Estudio\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\r\n   • Modelo 3D principal seleccionado: Ciclo Articulado 3D del Método Científico (4 Estaciones) (hero_ciclo_metodo_cientifico)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (90%), Azul Marino Institucional (5%), Gris Pizarra (1%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):\r\n     [1] \"La Ingeniería del Estudio\"\r\n     [2] \"Justificación del \"Cómo\"\"\r\n     [3] \"El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\r\n     [4] \"Transición hacia la Práctica\"\r\n     [5] \"Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).\"\r\n     [6] \"Asegura la vaEdez y confiabiidad de todo el proceso investigativo.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"La Ingeniería del Estudio\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"La Ingeniería del Estudio\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil). Organiza su contenido en torno a: Justificación del \"Cómo\", Transición hacia la Práctica.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Ingenieria • Estudio • Marco • Metodologico\r\n   1. Explicación central: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\r\n   2. Explicación central: Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).\r\n   3. Explicación central: Asegura la vaEdez y confiabiidad de todo el proceso investigativo.\r\n   4. Sección / Eje temático: Justificación del \"Cómo\"\r\n   5. Sección / Eje temático: Transición hacia la Práctica\r\n   6. La Ingeniería del Estudio\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\r\n   • Modelo 3D principal seleccionado: Ciclo Articulado 3D del Método Científico (4 Estaciones) (hero_ciclo_metodo_cientifico)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (90%), Azul Marino Institucional (5%), Gris Pizarra (1%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_anfiteatro_terrazas_dc_30aba1e0",
+          "base_tipo": "base_ziggurat_profundidad",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_anfiteatro_terrazas_dc_30aba1e0",
+            "animacion": "rotacion_suave",
+            "velocidad": 0.72
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_ziggurat_profundidad",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_30aba1e0",
+                  "estructura_macro": "anfiteatro_terrazas",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "banderas_placas_giratorias",
+                  "corona_superior": "cristal_bicono_levitante",
+                  "zocalo_forma": "octagono_escalonado",
+                  "par_materiales": "brass_marble",
+                  "num_brazos": 7,
+                  "escala_vertical": 0.952,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Anfiteatro Terrazas • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.11,
+                "scale": 1.04,
+                "frecuencia": 1.36,
+                "amplitud": 0.04,
+                "fase": 2.79
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_856919",
+            "escenografia_cinetica": "puente_cinetico",
+            "acabado_material": "amatista_plata_lunar",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": -0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 60649,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_30aba1e0"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_30aba1e0",
+            "estructura_macro": "anfiteatro_terrazas",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "banderas_placas_giratorias",
+            "corona_superior": "cristal_bicono_levitante",
+            "zocalo_forma": "octagono_escalonado",
+            "par_materiales": "brass_marble",
+            "num_brazos": 7,
+            "escala_vertical": 0.952,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Anfiteatro Terrazas • Lente Investigacion"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.91,
+            1.046,
+            1.165
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.065,
+            0.003,
+            0.063
+          ],
+          "trendAngleDeg": 21.285,
+          "trendLength": 1.785,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1002,
+          "sweepDurMs": 1937,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.824 5.400 5.278",
+            "rimPos": "-2.675 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).",
+        "targetIndex": 65,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"",
+        "textoExtraidoOCR": "\"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\nTotal de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):\n[1] \"La Ingeniería del Estudio\"\n[2] \"Justificación del \"Cómo\"\"\n[3] \"El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\n[4] \"Transición hacia la Práctica\"\n[5] \"Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).\"\n[6] \"Asegura la vaEdez y confiabiidad de todo el proceso investigativo.\"\n\"La Ingeniería del Estudio\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 17\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"La Ingeniería del Estudio\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil). Organiza su contenido en torno a: Justificación del \"Cómo\", Transición hacia la Práctica.\nConceptos nucleares identificados en el texto: Ingenieria • Estudio • Marco • Metodologico\n1. Explicación central: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\n2. Explicación central: Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).\n3. Explicación central: Asegura la vaEdez y confiabiidad de todo el proceso investigativo.\n4. Sección / Eje temático: Justificación del \"Cómo\"\n5. Sección / Eje temático: Transición hacia la Práctica\n6. La Ingeniería del Estudio\nBase única de generación: \"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\nModelo 3D principal seleccionado: Ciclo Articulado 3D del Método Científico (4 Estaciones) (hero_ciclo_metodo_cientifico)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [3] \"El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\" Organiza su contenido en torno a: [1] \"La Ingeniería del Estudio\", [2] \"Justificación del \"Cómo\"\", [4] \"Transición hacia la Práctica\", \"La Ingeniería del Estudio\". Desarrolla 14 puntos temáticos/definiciones clave (\"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"; Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):; \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 17\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"",
+          "Explicación central: [5] \"Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).\"",
+          "Explicación central: [6] \"Asegura la vaEdez y confiabiidad de todo el proceso investigativo.\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 17\")",
+          "La diapositiva aborda de forma central el tema \"La Ingeniería del Estudio\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil). Organiza su contenido en torno a: Justificación del \"Cómo\", Transición hacia la Práctica.",
+          "Conceptos nucleares identificados en el texto: Ingenieria • Estudio • Marco • Metodologico",
+          "1. Explicación central: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).",
+          "2. Explicación central: Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).",
+          "3. Explicación central: Asegura la vaEdez y confiabiidad de todo el proceso investigativo.",
+          "4. Sección / Eje temático: Justificación del \"Cómo\"",
+          "5. Sección / Eje temático: Transición hacia la Práctica",
+          "Base única de generación: \"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"",
+          "Modelo 3D principal seleccionado: Ciclo Articulado 3D del Método Científico (4 Estaciones) (hero_ciclo_metodo_cientifico)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"La Ingeniería del Estudio\"",
+          "Sección / Eje temático: [2] \"Justificación del \"Cómo\"\"",
+          "Sección / Eje temático: [4] \"Transición hacia la Práctica\"",
+          "Sección / Eje temático: 6. La Ingeniería del Estudio"
+        ],
+        "subtemasDetectados": [
+          "\"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 17\")",
+          "La diapositiva aborda de forma central el tema \"La Ingeniería del Estudio\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil). Organiza su contenido en torno a: Justificación del \"Cómo\", Transición hacia la Práctica.",
+          "Conceptos nucleares identificados en el texto: Ingenieria • Estudio • Marco • Metodologico"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\"",
+          "Explicación central: [5] \"Sirve como puente entre la teoría (10 que dice la literatura) y el trabajo de campo (10 que harás en la empresa o laboratorio).\"",
+          "Explicación central: [6] \"Asegura la vaEdez y confiabiidad de todo el proceso investigativo.\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Ingenieria",
+          "Estudio",
+          "Marco",
+          "Metodologico"
+        ],
+        "cifrasDetectadas": [
+          "10",
+          "60%",
+          "76%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          24,
+          60,
+          76,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_anfiteatro_terrazas_dc_30aba1e0",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_anfiteatro_terrazas_dc_30aba1e0)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
+              "palabrasClave": [
+                "logico",
+                "logica"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "marco",
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_engranaje_operativo",
+              "nombre": "Mecanismo de Engranajes Operativos",
+              "palabrasClave": [
+                "ingenieria"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "La Ingeniería del Estudio: El marco metodológico no solo describe 10 que se hará, sino que fundamenta metodológicamente esa decisión. (Ej. Si usas enfoque mixto, debes citar a Creswell para explicar qué es y por qué es útil).",
+            "sustantivosClave": [
+              "Ingenieria",
+              "Estudio",
+              "Marco",
+              "Metodologico"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_anfiteatro_terrazas_dc_30aba1e0)",
+        "elementoVisualId": "estudio_clasico__desde_cero_anfiteatro_terrazas_dc_30aba1e0",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_anfiteatro_terrazas_dc_30aba1e0)",
+        "secundariosIds": [
+          "mod_flujo_deductivo_inductivo",
+          "mod_pila_libros_fundamentos",
+          "mod_engranaje_operativo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cascada Lógica Deductiva (General a Particular), Pila de Libros de Fundamentos y Marco Teórico, Mecanismo de Engranajes Operativos)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energético & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|easeInOutSine|pal_coral_cobalto|hero_ciclo_metodo_cientifico|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_1222\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_anfiteatro_terrazas_dc_30aba1e0\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJMYSBJbmdlbmllcsOtYSBkZWwgRXN0dWRpbzogRWwgbWFyY28gbWV0b2RvbMOzZ2ljbyBubyBzb2xvIGRlc2NyaWJlIDEwIHF1ZSBzZSBoYXLDoSwgc2lubyBxdWUgZnVuZGFtZW50YSBtZXRvZG9sw7NnaWNhbWVudGUgZXNhIGRlY2lzacOzbi4gKEVqLiBTaSB1c2FzIGVuZm9xdWUgbWl4dG8sIGRlYmVzIGNpdGFyIGEgQ3Jlc3dlbGwgcGFyYSBleHBsaWNhciBxdcOpIGVzIHkgcG9yIHF1w6kgZXMgw7p0aWwpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19hbmZpdGVhdHJvX3RlcnJhemFzX2RjXzMwYWJhMWUwIiwgImJhc2VfdGlwbyI6ICJiYXNlX3ppZ2d1cmF0X3Byb2Z1bmRpZGFkIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY18zMGFiYTFlMCIsICJhbmltYWNpb24iOiAicm90YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkIjogMC43Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfemlnZ3VyYXRfcHJvZnVuZGlkYWQiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFycmlkb19wYW5vcmFtaWNvIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAxLjAyLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18zMGFiYTFlMCIsICJlc3RydWN0dXJhX21hY3JvIjogImFuZml0ZWF0cm9fdGVycmF6YXMiLCAibnVjbGVvX3RlbWF0aWNvIjogImxlbnRlX2ludmVzdGlnYWNpb24iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjcmlzdGFsX2JpY29ub19sZXZpdGFudGUiLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFuZml0ZWF0cm8gVGVycmF6YXMg4oCiIExlbnRlIEludmVzdGlnYWNpb24ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMzYsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODU2OTE5IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwdWVudGVfY2luZXRpY28iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJhbWF0aXN0YV9wbGF0YV9sdW5hciIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4xMSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MDY0OSwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY18zMGFiYTFlMCJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzMwYWJhMWUwIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYmFuZGVyYXNfcGxhY2FzX2dpcmF0b3JpYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDcsICJlc2NhbGFfdmVydGljYWwiOiAwLjk1MiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_17_1796268956822.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_17.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:35 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:35 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
