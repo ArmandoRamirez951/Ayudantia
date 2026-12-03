@@ -4,10 +4,73 @@ document.addEventListener("DOMContentLoaded", () => {
     const scannerText = document.querySelector('.scanner-text');
     const arContent = document.getElementById('ar-content');
     const finishedMsg = document.getElementById('finished-msg');
+    const unitSelect = document.getElementById('camera-unit-select');
+    const unitHint = document.getElementById('camera-unit-hint');
 
-    // Combina múltiples archivos .mind (formato MsgPack v2 de MindAR) en un solo Blob multi-target
-    // devolviendo { url, listaValida } para garantizar alineación estricta 1-a-1 entre targetIndex y dataList.
-    async function construirUrlMindMultiTarget(listaDiapositivas) {
+    const STORAGE_KEY_UNIT = 'ayudantia_ar_unidad_activa_v1';
+
+    // Agrupa nombres de presentación equivalentes (p. ej. "Unidad I_..._Actualizada" junto con "Unidad I_...")
+    // sin modificar diapositivas.json, para que portada + diapositivas internas de cada Unidad vayan siempre juntas.
+    function normalizarGrupoPresentacion(nombrePres) {
+        const raw = String(nombrePres || 'Sin Unidad').trim();
+        return raw.replace(/_Actualizada$/i, '').replace(/\s+/g, ' ').trim();
+    }
+
+    function obtenerEtiquetaCortaUnidad(grupoKey) {
+        return String(grupoKey || 'Unidad').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+    }
+
+    function actualizarSelectorUnidades(listaCompleta) {
+        if (!unitSelect) return 'ALL';
+        const gruposMap = new Map();
+        for (const item of listaCompleta) {
+            const key = normalizarGrupoPresentacion(item.nombrePresentacion);
+            if (!gruposMap.has(key)) gruposMap.set(key, []);
+            gruposMap.get(key).push(item);
+        }
+
+        let unidadGuardada = 'ALL';
+        try {
+            unidadGuardada = localStorage.getItem(STORAGE_KEY_UNIT) || 'ALL';
+        } catch (e) {}
+        if (unidadGuardada !== 'ALL' && !gruposMap.has(unidadGuardada)) {
+            unidadGuardada = 'ALL';
+        }
+
+        const firmaOpciones = JSON.stringify(
+            Array.from(gruposMap.entries()).map(([k, arr]) => [k, arr.length])
+        );
+        if (unitSelect.dataset.optionsSig !== firmaOpciones) {
+            unitSelect.innerHTML = '';
+            const optAll = document.createElement('option');
+            optAll.value = 'ALL';
+            optAll.textContent = `Todas las Unidades (${listaCompleta.length} diapositivas)`;
+            unitSelect.appendChild(optAll);
+
+            for (const [key, arr] of gruposMap.entries()) {
+                const opt = document.createElement('option');
+                opt.value = key;
+                opt.textContent = `${obtenerEtiquetaCortaUnidad(key)} (${arr.length})`;
+                unitSelect.appendChild(opt);
+            }
+            unitSelect.dataset.optionsSig = firmaOpciones;
+        }
+        unitSelect.value = unidadGuardada;
+
+        if (unitHint) {
+            if (unidadGuardada === 'ALL' && listaCompleta.length > 35) {
+                unitHint.textContent = 'Tip: elige una Unidad para detección 5× más rápida y sin cruces';
+                unitHint.style.display = 'block';
+            } else {
+                unitHint.style.display = 'none';
+            }
+        }
+        return unidadGuardada;
+    }
+
+    // Descarga en paralelo por lotes (12 simultáneos) y combina los .mind (MsgPack v2) en un Blob multi-target
+    // manteniendo correspondencia estricta 1-a-1 entre targetIndex y listaValida.
+    async function construirUrlMindMultiTarget(listaDiapositivas, onProgress = null) {
         if (!Array.isArray(listaDiapositivas) || listaDiapositivas.length === 0) {
             return { url: '', listaValida: [] };
         }
@@ -18,59 +81,80 @@ document.addEventListener("DOMContentLoaded", () => {
             };
         }
 
-        const payloadChunks = [];
-        const listaValida = [];
-        let totalTargets = 0;
+        const total = listaDiapositivas.length;
+        const resultados = new Array(total).fill(null);
+        const cacheBust = Date.now();
+        let completados = 0;
+        const BATCH_SIZE = 12;
 
-        for (const item of listaDiapositivas) {
-            if (!item || !item.mindFile) continue;
-            try {
-                const res = await fetch(item.mindFile + '?t=' + Date.now(), { cache: 'no-store' });
-                if (!res.ok) {
-                    console.warn("Omitiendo target por error HTTP al cargar .mind:", item.mindFile, res.status);
-                    continue;
+        for (let start = 0; start < total; start += BATCH_SIZE) {
+            const slice = listaDiapositivas.slice(start, start + BATCH_SIZE);
+            await Promise.all(slice.map(async (item, offsetIdx) => {
+                const idx = start + offsetIdx;
+                if (!item || !item.mindFile) {
+                    completados++;
+                    return;
                 }
-                const arrayBuf = await res.arrayBuffer();
-                const bytes = new Uint8Array(arrayBuf);
-
-                // Cabecera estándar MsgPack de MindAR v2:
-                // 82 a1 76 02 a8 64 61 74 61 4c 69 73 74 [arrayHeader]
-                if (
-                    bytes.length > 14 &&
-                    bytes[0] === 0x82 &&
-                    bytes[1] === 0xa1 &&
-                    bytes[2] === 0x76 &&
-                    bytes[4] === 0xa8
-                ) {
-                    const arrHeader = bytes[13];
-                    let countInFile = 1;
-                    let offset = 14;
-
-                    if ((arrHeader & 0xf0) === 0x90) {
-                        countInFile = arrHeader & 0x0f;
-                        offset = 14;
-                    } else if (arrHeader === 0xdc && bytes.length > 16) {
-                        countInFile = (bytes[14] << 8) | bytes[15];
-                        offset = 16;
+                try {
+                    const res = await fetch(item.mindFile + '?t=' + cacheBust, { cache: 'no-store' });
+                    if (!res.ok) {
+                        console.warn("Omitiendo target por error HTTP al cargar .mind:", item.mindFile, res.status);
+                        return;
                     }
+                    const arrayBuf = await res.arrayBuffer();
+                    const bytes = new Uint8Array(arrayBuf);
 
-                    // Aceptar archivos válidos de 1 target para mantener correspondencia exacta 1-a-1 con targetIndex
-                    if (countInFile === 1) {
-                        payloadChunks.push(bytes.subarray(offset));
-                        listaValida.push(item);
-                        totalTargets += 1;
+                    // Cabecera estándar MsgPack de MindAR v2:
+                    // 82 a1 76 02 a8 64 61 74 61 4c 69 73 74 [arrayHeader]
+                    if (
+                        bytes.length > 14 &&
+                        bytes[0] === 0x82 &&
+                        bytes[1] === 0xa1 &&
+                        bytes[2] === 0x76 &&
+                        bytes[4] === 0xa8
+                    ) {
+                        const arrHeader = bytes[13];
+                        let countInFile = 1;
+                        let offset = 14;
+
+                        if ((arrHeader & 0xf0) === 0x90) {
+                            countInFile = arrHeader & 0x0f;
+                            offset = 14;
+                        } else if (arrHeader === 0xdc && bytes.length > 16) {
+                            countInFile = (bytes[14] << 8) | bytes[15];
+                            offset = 16;
+                        }
+
+                        if (countInFile === 1) {
+                            resultados[idx] = { chunk: bytes.subarray(offset), item };
+                        } else {
+                            console.warn("Omitiendo .mind con cantidad inesperada de targets:", item.mindFile, countInFile);
+                        }
                     } else {
-                        console.warn("Omitiendo .mind con cantidad inesperada de targets:", item.mindFile, countInFile);
+                        console.warn("Omitiendo .mind con cabecera inválida:", item.mindFile);
                     }
-                } else {
-                    console.warn("Omitiendo .mind con cabecera inválida:", item.mindFile);
+                } catch (e) {
+                    console.warn("No se pudo cargar el archivo .mind:", item.mindFile, e);
+                } finally {
+                    completados++;
+                    if (typeof onProgress === 'function') {
+                        onProgress(completados, total);
+                    }
                 }
-            } catch (e) {
-                console.warn("No se pudo cargar el archivo .mind:", item.mindFile, e);
-            }
+            }));
         }
 
-        if (totalTargets === 0 || payloadChunks.length === 0) {
+        const payloadChunks = [];
+        const listaValida = [];
+        for (let i = 0; i < resultados.length; i++) {
+            if (resultados[i]) {
+                payloadChunks.push(resultados[i].chunk);
+                listaValida.push(resultados[i].item);
+            }
+        }
+        const totalTargets = payloadChunks.length;
+
+        if (totalTargets === 0) {
             return {
                 url: listaDiapositivas[0].mindFile + '?t=' + Date.now(),
                 listaValida: [listaDiapositivas[0]]
@@ -96,45 +180,66 @@ document.addEventListener("DOMContentLoaded", () => {
     let urlBlobMindActual = null;
     let recargandoTargets = false;
     let recargaPendiente = false;
+    let ultimaListaCompleta = [];
 
-    function calcularFirmaCatalogo(lista) {
-        return JSON.stringify(
-            lista.map(d => ({
+    // Mapa ligero targetEl -> { diapo, targetIndex } para montaje perezoso (Lazy Mount) de 1 sola escena 3D activa
+    const mapaDatosPorTarget = new Map();
+    let targetMontadoActual = null;
+    let timerDesmontajeGracia = null;
+
+    function calcularFirmaCatalogo(lista, unidadKey) {
+        return JSON.stringify({
+            u: unidadKey,
+            items: lista.map(d => ({
                 id: d.id,
                 mindFile: d.mindFile,
                 fecha: d.fechaActualizacion || d.fechaCreacion || '',
                 len: (d.codigoAnimacion || '').length
             }))
-        );
+        });
     }
 
-    function calcularFirmaTargetsMind(lista) {
-        return JSON.stringify(
-            lista.map(d => ({
+    function calcularFirmaTargetsMind(lista, unidadKey) {
+        return JSON.stringify({
+            u: unidadKey,
+            items: lista.map(d => ({
                 id: d.id,
                 mindFile: d.mindFile
             }))
-        );
+        });
     }
 
-    // Libera recursos WebGL / Three.js (geometrías, materiales y texturas) de un nodo target antes de reemplazarlo o al eliminarlo
+    // Libera recursos WebGL / Three.js (geometrías, materiales y texturas) de un nodo target antes de desmontarlo
     function liberarMemoriaRecursosThreeTarget(targetEl) {
-        if (!targetEl || !targetEl.object3D) return;
+        if (!targetEl) return;
         try {
-            targetEl.object3D.traverse((obj) => {
-                if (obj.geometry && typeof obj.geometry.dispose === 'function') {
-                    obj.geometry.dispose();
-                }
-                if (obj.material) {
-                    const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
-                    mats.forEach((m) => {
-                        if (!m) return;
-                        if (m.map && typeof m.map.dispose === 'function') m.map.dispose();
-                        if (m.emissiveMap && typeof m.emissiveMap.dispose === 'function') m.emissiveMap.dispose();
-                        if (typeof m.dispose === 'function') m.dispose();
-                    });
-                }
+            // Invocar dispose() de cualquier componente modular-three-scene hijo antes de limpiar el DOM
+            const modNodes = targetEl.querySelectorAll('[modular-three-scene]');
+            modNodes.forEach((mn) => {
+                try {
+                    const comp = mn.components && mn.components['modular-three-scene'];
+                    if (comp && comp.controller && typeof comp.controller.dispose === 'function') {
+                        comp.controller.dispose();
+                        comp.controller = null;
+                    }
+                } catch (e) {}
             });
+            if (targetEl.object3D) {
+                targetEl.object3D.traverse((obj) => {
+                    if (obj.geometry && typeof obj.geometry.dispose === 'function') {
+                        obj.geometry.dispose();
+                    }
+                    if (obj.material) {
+                        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+                        mats.forEach((m) => {
+                            if (!m) return;
+                            if (m.map && typeof m.map.dispose === 'function') m.map.dispose();
+                            if (m.emissiveMap && typeof m.emissiveMap.dispose === 'function') m.emissiveMap.dispose();
+                            if (typeof m.dispose === 'function') m.dispose();
+                        });
+                    }
+                });
+            }
         } catch (e) {}
     }
 
@@ -153,23 +258,18 @@ document.addEventListener("DOMContentLoaded", () => {
             hijo.setAttribute('visible', mostrar ? 'true' : 'false');
         }
 
-        // Pausar o reanudar componentes de animación internos cuando cambia de marcador para ahorrar CPU/GPU
-        if (estadoPrevio !== mostrar) {
+        if (estadoPrevio !== mostrar && hijos.length > 0) {
             const nodosAnimados = targetEl.querySelectorAll('[animation]');
             for (let j = 0; j < nodosAnimados.length; j++) {
                 const nodo = nodosAnimados[j];
                 try {
-                    if (mostrar && typeof nodo.play === 'function') {
-                        nodo.play();
-                    } else if (!mostrar && typeof nodo.pause === 'function') {
-                        nodo.pause();
-                    }
+                    if (mostrar && typeof nodo.play === 'function') nodo.play();
+                    else if (!mostrar && typeof nodo.pause === 'function') nodo.pause();
                 } catch (e) {}
             }
         }
     }
 
-    // Determina si un registro de diapositiva está marcado como portada (es_portada: true / false)
     function resolverEsPortadaDiapositiva(diapoObj, targetIndex) {
         if (diapoObj && typeof diapoObj.es_portada === 'boolean') return diapoObj.es_portada;
         if (diapoObj && typeof diapoObj.esPortada === 'boolean') return diapoObj.esPortada;
@@ -182,9 +282,6 @@ document.addEventListener("DOMContentLoaded", () => {
         return Number(targetIndex) === 0;
     }
 
-    // Regla estricta Portada vs. Contenido en el visor WebAR:
-    // Únicamente cuando esPortada === true se permiten componentes de texto (<a-text>, text="...").
-    // Cuando esPortada === false, elimina todo componente de texto y proyecta 100% elementos visuales animados.
     function purgarTextoSegunBanderaPortada(codigoHtml, esPortada) {
         if (esPortada === true) {
             return String(codigoHtml || '');
@@ -195,8 +292,6 @@ document.addEventListener("DOMContentLoaded", () => {
             .replace(/\s+text="[^"]*"/gi, '');
     }
 
-    // Aísla los IDs internos y metadatos de la animación de cada diapositiva por su targetIndex
-    // e inyecta dinámicamente los fragmentos/texturas de pythonCoreografia si el código base aún no los incluye.
     function aislarCodigoPorTargetIndex(codigoHtml, targetIndex, diapoId, pythonCoreografia = null, esPortada = false) {
         let codigo = String(codigoHtml || '');
         if (
@@ -215,7 +310,6 @@ document.addEventListener("DOMContentLoaded", () => {
                     codigo.slice(cierreIdx);
             }
         }
-        // Aplicar regla estricta: Cero Texto cuando esPortada === false
         codigo = purgarTextoSegunBanderaPortada(codigo, esPortada);
 
         const sufijo = `_target_${targetIndex}_${String(diapoId || targetIndex).replace(/[^a-zA-Z0-9]/g, '')}`;
@@ -224,41 +318,83 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    function aplicarEntidadesTargetEnEscena(lista) {
-        // 1. Primera diapositiva en #ar-content (targetIndex: 0)
-        // IMPORTANTE: Nunca llamar arContent.setAttribute('visible', 'false') sobre el contenedor mindar-image-target,
-        // porque MindAR utiliza el.object3D.visible internamente para emitir targetFound / targetLost.
-        const primeraDiapo = lista[0];
-        if (arContent && primeraDiapo && primeraDiapo.codigoAnimacion) {
-            const esPortada0 = resolverEsPortadaDiapositiva(primeraDiapo, 0);
-            const firmaPy0 = primeraDiapo.pythonCoreografia ? (primeraDiapo.pythonCoreografia.firma || 'py') : '';
-            const firmaNueva0 = `${primeraDiapo.id || '0'}_${(primeraDiapo.codigoAnimacion || '').length}_${firmaPy0}_${esPortada0}`;
-            if (arContent.getAttribute('data-instance-hash') !== firmaNueva0) {
-                liberarMemoriaRecursosThreeTarget(arContent);
-                arContent.setAttribute('data-target-index', '0');
-                arContent.setAttribute('data-slide-id', String(primeraDiapo.id || '0'));
-                arContent.setAttribute('data-hue-offset', '0');
-                arContent.setAttribute('data-es-portada', esPortada0 ? 'true' : 'false');
-                arContent.setAttribute('data-zero-text', esPortada0 ? 'false' : 'true');
-                arContent.setAttribute('data-instance-hash', firmaNueva0);
-                if (primeraDiapo.pythonCoreografia) {
-                    arContent.setAttribute('data-python-engine', primeraDiapo.pythonCoreografia.motor || 'PythonHybridWebAR_v2_ZeroTextInternal');
-                }
-                arContent.innerHTML = aislarCodigoPorTargetIndex(
-                    primeraDiapo.codigoAnimacion,
-                    0,
-                    primeraDiapo.id,
-                    primeraDiapo.pythonCoreografia,
-                    esPortada0
-                );
-                if (!esPortada0) {
-                    arContent.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
-                }
-            }
-            cambiarVisibilidadHijosTarget(arContent, false);
+    // Desmonta la animación 3D de un target para mantener siempre 0-1 escenas WebGL activas (cero sobrecarga GPU)
+    function desmontarAnimacionDeTarget(targetEl) {
+        if (!targetEl) return;
+        cambiarVisibilidadHijosTarget(targetEl, false);
+        if (targetEl.childElementCount > 0) {
+            liberarMemoriaRecursosThreeTarget(targetEl);
+            targetEl.innerHTML = '';
+        }
+        targetEl.removeAttribute('data-mounted-hash');
+        targetEl.dataset.hasLegacyText = '0';
+        if (targetMontadoActual === targetEl) {
+            targetMontadoActual = null;
+        }
+    }
+
+    // Monta únicamente la animación 3D del target recién detectado (desmontando al instante cualquier otro anterior)
+    function montarAnimacionEnTarget(targetEl) {
+        if (!targetEl) return;
+        const meta = mapaDatosPorTarget.get(targetEl);
+        if (!meta || !meta.diapo || !meta.diapo.codigoAnimacion) return;
+
+        // Si había otra diapositiva montada, desmontarla inmediatamente para evitar cruces y liberar luces/sombras WebGL
+        if (targetMontadoActual && targetMontadoActual !== targetEl) {
+            desmontarAnimacionDeTarget(targetMontadoActual);
         }
 
-        // 2. Diapositivas adicionales (targetIndex: 1, 2, 3, ...) con instancia y configuración 100% aislada
+        const diapo = meta.diapo;
+        const idx = meta.targetIndex;
+        const esPortada = resolverEsPortadaDiapositiva(diapo, idx);
+        const firmaPy = diapo.pythonCoreografia ? (diapo.pythonCoreografia.firma || 'py') : '';
+        const firmaNueva = `${diapo.id || idx}_${(diapo.codigoAnimacion || '').length}_${firmaPy}_${esPortada}`;
+
+        if (targetEl.getAttribute('data-mounted-hash') !== firmaNueva || targetEl.childElementCount === 0) {
+            if (targetEl.childElementCount > 0) {
+                liberarMemoriaRecursosThreeTarget(targetEl);
+            }
+            targetEl.innerHTML = aislarCodigoPorTargetIndex(
+                diapo.codigoAnimacion,
+                idx,
+                diapo.id,
+                diapo.pythonCoreografia,
+                esPortada
+            );
+            if (!esPortada) {
+                targetEl.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
+            }
+            targetEl.setAttribute('data-mounted-hash', firmaNueva);
+            targetEl.dataset.hasLegacyText = targetEl.querySelector('.texto-color-cambiante, .texto-glow-cambiante, .texto-acento-cambiante') ? '1' : '0';
+        }
+        targetMontadoActual = targetEl;
+    }
+
+    // Crea únicamente los anclajes livianos mindar-image-target (VACÍOS hasta que la cámara detecte la diapositiva)
+    function aplicarEntidadesTargetEnEscena(lista) {
+        if (timerDesmontajeGracia) {
+            clearTimeout(timerDesmontajeGracia);
+            timerDesmontajeGracia = null;
+        }
+        if (targetMontadoActual) {
+            desmontarAnimacionDeTarget(targetMontadoActual);
+        }
+        mapaDatosPorTarget.clear();
+
+        // 1. Primera diapositiva en #ar-content (targetIndex: 0)
+        const primeraDiapo = lista[0];
+        if (arContent && primeraDiapo) {
+            const esPortada0 = resolverEsPortadaDiapositiva(primeraDiapo, 0);
+            desmontarAnimacionDeTarget(arContent);
+            arContent.setAttribute('data-target-index', '0');
+            arContent.setAttribute('data-slide-id', String(primeraDiapo.id || '0'));
+            arContent.setAttribute('data-hue-offset', '0');
+            arContent.setAttribute('data-es-portada', esPortada0 ? 'true' : 'false');
+            arContent.setAttribute('data-zero-text', esPortada0 ? 'false' : 'true');
+            mapaDatosPorTarget.set(arContent, { diapo: primeraDiapo, targetIndex: 0 });
+        }
+
+        // 2. Contenedores ligeros para diapositivas 1..N-1 (sin geometrías ni luces hasta targetFound)
         for (let i = 1; i < lista.length; i++) {
             const diapoExtra = lista[i];
             const esPortadaI = resolverEsPortadaDiapositiva(diapoExtra, i);
@@ -268,48 +404,30 @@ document.addEventListener("DOMContentLoaded", () => {
                 extraEntity.setAttribute('id', `ar-content-${i}`);
                 extraEntity.setAttribute('mindar-image-target', `targetIndex: ${i}`);
                 sceneEl.appendChild(extraEntity);
+            } else {
+                desmontarAnimacionDeTarget(extraEntity);
             }
-            const firmaPyI = diapoExtra.pythonCoreografia ? (diapoExtra.pythonCoreografia.firma || 'py') : '';
-            const firmaNuevaI = `${diapoExtra.id || i}_${(diapoExtra.codigoAnimacion || '').length}_${firmaPyI}_${esPortadaI}`;
-            if (extraEntity.getAttribute('data-instance-hash') !== firmaNuevaI) {
-                liberarMemoriaRecursosThreeTarget(extraEntity);
-                extraEntity.setAttribute('data-target-index', String(i));
-                extraEntity.setAttribute('data-slide-id', String(diapoExtra.id || i));
-                extraEntity.setAttribute('data-hue-offset', String((i * 73) % 360));
-                extraEntity.setAttribute('data-es-portada', esPortadaI ? 'true' : 'false');
-                extraEntity.setAttribute('data-zero-text', esPortadaI ? 'false' : 'true');
-                extraEntity.setAttribute('data-instance-hash', firmaNuevaI);
-                if (diapoExtra.pythonCoreografia) {
-                    extraEntity.setAttribute('data-python-engine', diapoExtra.pythonCoreografia.motor || 'PythonHybridWebAR_v2_ZeroTextInternal');
-                }
-                extraEntity.innerHTML = aislarCodigoPorTargetIndex(
-                    diapoExtra.codigoAnimacion,
-                    i,
-                    diapoExtra.id,
-                    diapoExtra.pythonCoreografia,
-                    esPortadaI
-                );
-                if (!esPortadaI) {
-                    extraEntity.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
-                }
-            }
-            cambiarVisibilidadHijosTarget(extraEntity, false);
+            extraEntity.setAttribute('data-target-index', String(i));
+            extraEntity.setAttribute('data-slide-id', String(diapoExtra.id || i));
+            extraEntity.setAttribute('data-hue-offset', String((i * 73) % 360));
+            extraEntity.setAttribute('data-es-portada', esPortadaI ? 'true' : 'false');
+            extraEntity.setAttribute('data-zero-text', esPortadaI ? 'false' : 'true');
+            mapaDatosPorTarget.set(extraEntity, { diapo: diapoExtra, targetIndex: i });
         }
 
-        // 3. Limpiar entidades sobrantes y liberar su memoria Three.js si se eliminó alguna diapositiva
+        // 3. Eliminar contenedores sobrantes cuando se filtra por una Unidad más pequeña
         const todosTargets = sceneEl.querySelectorAll('[mindar-image-target]');
         todosTargets.forEach((el) => {
             if (el.id && el.id.startsWith('ar-content-')) {
                 const idx = parseInt(el.id.replace('ar-content-', ''), 10);
                 if (!isNaN(idx) && idx >= lista.length) {
-                    liberarMemoriaRecursosThreeTarget(el);
+                    desmontarAnimacionDeTarget(el);
                     el.remove();
                 }
             }
         });
 
-        // 4. Purgar únicamente referencias cuyo elemento DOM (item.el.el) ya no esté conectado al documento
-        // NOTA: En mindar-image-system, item.el es la instancia del componente mindar-image-target y item.el.el es el nodo DOM <a-entity>
+        // 4. Sincronizar anchorEntities de MindAR conservando solo nodos conectados
         const mindarSystem = sceneEl.systems && sceneEl.systems['mindar-image-system'];
         if (mindarSystem && Array.isArray(mindarSystem.anchorEntities)) {
             mindarSystem.anchorEntities = mindarSystem.anchorEntities.filter(
@@ -336,9 +454,10 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 }
 
+                // warmupTolerance: 1 y missTolerance: 4 permiten enganche inmediato y cambio ágil de una diapositiva a otra
                 sceneEl.setAttribute(
                     'mindar-image',
-                    `imageTargetSrc: ${targetSrcUrl}; autoStart: false; uiScanning: no; uiLoading: no; warmupTolerance: 2; missTolerance: 8;`
+                    `imageTargetSrc: ${targetSrcUrl}; autoStart: false; uiScanning: no; uiLoading: no; warmupTolerance: 1; missTolerance: 4; filterMinCF: 0.001; filterBeta: 0.01;`
                 );
 
                 if (mindarSystem) {
@@ -363,26 +482,35 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // Carga o actualiza en caliente todas las diapositivas desde diapositivas.json sin requerir recarga manual
-    async function sincronizarCatalogoDiapositivas(esActualizacionEnVivo = false) {
+    // Carga o actualiza el catálogo desde diapositivas.json (respetando la Unidad seleccionada)
+    async function sincronizarCatalogoDiapositivas(esActualizacionEnVivo = false, forzarRecargaUnidad = false) {
         if (recargandoTargets) {
             recargaPendiente = true;
             return;
         }
         recargandoTargets = true;
         try {
-            const response = await fetch('diapositivas.json?t=' + Date.now(), { cache: 'no-store' });
-            const data = await response.json();
-            const lista = (data && Array.isArray(data.diapositivas))
-                ? data.diapositivas.filter(d => d && d.mindFile && d.codigoAnimacion)
-                : [];
+            let listaCompleta = ultimaListaCompleta;
+            if (!forzarRecargaUnidad || listaCompleta.length === 0) {
+                const response = await fetch('diapositivas.json?t=' + Date.now(), { cache: 'no-store' });
+                const data = await response.json();
+                listaCompleta = (data && Array.isArray(data.diapositivas))
+                    ? data.diapositivas.filter(d => d && d.mindFile && d.codigoAnimacion)
+                    : [];
+                ultimaListaCompleta = listaCompleta;
+            }
 
-            const nuevaFirma = calcularFirmaCatalogo(lista);
-            if (esActualizacionEnVivo && nuevaFirma === firmaCatalogoActual) {
+            const unidadActiva = actualizarSelectorUnidades(listaCompleta);
+            const lista = (unidadActiva === 'ALL')
+                ? listaCompleta
+                : listaCompleta.filter(d => normalizarGrupoPresentacion(d.nombrePresentacion) === unidadActiva);
+
+            const nuevaFirma = calcularFirmaCatalogo(lista, unidadActiva);
+            if (esActualizacionEnVivo && !forzarRecargaUnidad && nuevaFirma === firmaCatalogoActual) {
                 return;
             }
-            const nuevaFirmaTargets = calcularFirmaTargetsMind(lista);
-            const cambiaronTargetsMind = !esActualizacionEnVivo || (nuevaFirmaTargets !== firmaTargetsMindActual);
+            const nuevaFirmaTargets = calcularFirmaTargetsMind(lista, unidadActiva);
+            const cambiaronTargetsMind = !esActualizacionEnVivo || forzarRecargaUnidad || (nuevaFirmaTargets !== firmaTargetsMindActual);
 
             firmaCatalogoActual = nuevaFirma;
             firmaTargetsMindActual = nuevaFirmaTargets;
@@ -390,6 +518,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (lista.length === 0) {
                 console.warn("No hay diapositivas registradas en diapositivas.json");
                 if (scannerText) {
+                    scannerText.style.display = 'block';
                     scannerText.innerHTML = `
                         <h2>📷 Sin Diapositivas Activas</h2>
                         <p>Crea una diapositiva con su archivo .mind desde el panel de administración</p>
@@ -398,14 +527,30 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
+            // Limpiar cualquier detección previa antes de recargar targets
+            targetDetectadoActual = null;
+            animacionMostradaEnCuadro = false;
+
             let listaActiva = lista;
             if (cambiaronTargetsMind) {
+                if (scannerText) {
+                    scannerText.style.display = 'block';
+                    scannerText.innerHTML = `
+                        <h2>⏳ Preparando Cámara AR</h2>
+                        <p>Cargando marcadores: 0 / ${lista.length}...</p>
+                    `;
+                }
                 const prevBlobUrl = urlBlobMindActual;
-                const { url: targetUrl, listaValida } = await construirUrlMindMultiTarget(lista);
+                const { url: targetUrl, listaValida } = await construirUrlMindMultiTarget(lista, (done, tot) => {
+                    if (scannerText && (done === tot || done % 6 === 0)) {
+                        const pEl = scannerText.querySelector('p');
+                        if (pEl) pEl.textContent = `Cargando marcadores: ${done} / ${tot}...`;
+                    }
+                });
                 listaActiva = (Array.isArray(listaValida) && listaValida.length > 0) ? listaValida : lista;
                 aplicarEntidadesTargetEnEscena(listaActiva);
                 urlBlobMindActual = targetUrl;
-                iniciarMindARConTarget(targetUrl, esActualizacionEnVivo);
+                iniciarMindARConTarget(targetUrl, esActualizacionEnVivo || forzarRecargaUnidad);
                 if (prevBlobUrl && prevBlobUrl.startsWith('blob:')) {
                     setTimeout(() => {
                         try { URL.revokeObjectURL(prevBlobUrl); } catch (e) {}
@@ -415,14 +560,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 aplicarEntidadesTargetEnEscena(listaActiva);
             }
 
-            if (scannerText && esActualizacionEnVivo) {
+            if (scannerText) {
+                const etiquetaU = unidadActiva === 'ALL'
+                    ? `${listaActiva.length} diapositivas activas`
+                    : `${obtenerEtiquetaCortaUnidad(unidadActiva)} • ${listaActiva.length} diapositivas`;
+                scannerText.style.display = 'block';
                 scannerText.innerHTML = `
                     <h2>📷 Escanea la Diapositiva</h2>
-                    <p>Catálogo actualizado (${listaActiva.length} diapositiva(s) activas)</p>
+                    <p>${etiquetaU}</p>
                 `;
             }
 
-            console.log(`Animaciones 3D sincronizadas (${listaActiva.length} diapositiva(s))`);
+            console.log(`Cámara AR lista (${listaActiva.length} diapositiva(s), modo Lazy Mount 1-escena)`);
         } catch (err) {
             console.error("Error sincronizando diapositivas.json:", err);
         } finally {
@@ -434,10 +583,20 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
+    if (unitSelect) {
+        unitSelect.addEventListener('change', () => {
+            const nuevaUnidad = unitSelect.value || 'ALL';
+            try {
+                localStorage.setItem(STORAGE_KEY_UNIT, nuevaUnidad);
+            } catch (e) {}
+            sincronizarCatalogoDiapositivas(true, true);
+        });
+    }
+
     // Carga inicial al abrir camara.html
     sincronizarCatalogoDiapositivas(false);
 
-    // Escuchar notificaciones inmediatas cuando se implementa una nueva diapositiva desde programacion.html
+    // Sincronización en tiempo real al guardar/editar en programacion.html
     if (typeof BroadcastChannel !== 'undefined') {
         try {
             const canalSync = new BroadcastChannel('ayudantia_ar_sync');
@@ -455,15 +614,15 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 
-    // Verificación periódica ligera para dispositivos móviles en red local
+    // Verificación periódica ligera solo cuando no se está mostrando activamente una diapositiva
     setInterval(() => {
-        if (!document.hidden) {
+        if (!document.hidden && !targetDetectadoActual && !recargandoTargets) {
             sincronizarCatalogoDiapositivas(true);
         }
-    }, 4500);
+    }, 15000);
 
     // =========================================================================
-    // ENFOQUE EN EL CUADRO GUÍA (.scanner-frame) Y ZOOM MÓVIL REAL EN MINDAR
+    // ENFOQUE ÁGIL Y CAMBIO INSTANTÁNEO ENTRE DIAPOSITIVAS + ZOOM MÓVIL
     // =========================================================================
     const scannerFrame = document.getElementById('scanner-guide-frame') || document.querySelector('.scanner-frame');
     const scannerFocusBadge = document.getElementById('scanner-focus-badge');
@@ -479,31 +638,37 @@ document.addEventListener("DOMContentLoaded", () => {
         return sceneEl && sceneEl.camera ? sceneEl.camera : null;
     }
 
-    // Verifica que la cámara enfoque más o menos exacto la diapositiva dentro del cuadro guía (.scanner-frame)
-    // Evalúa: 1) Centrado en el recuadro, 2) Tamaño/distancia acorde al recuadro, y 3) Orientación frontal.
+    // Evaluación tolerante: una vez que MindAR engancha la diapositiva, la animación sale de inmediato
+    // evitando que ángulos naturales o distancias de proyector oculten una diapositiva ya reconocida.
     function evaluarEnfoqueExactoEnCuadro(targetEl) {
-        if (!targetEl || !scannerFrame) {
+        if (!targetEl) {
             return { enfocado: false, motivo: 'Encuadra la diapositiva aquí' };
+        }
+        const meta = mapaDatosPorTarget.get(targetEl);
+        const nombreEtiqueta = meta && meta.diapo
+            ? `✓ ${meta.diapo.nombreDiapositiva || 'Diapositiva'}`
+            : '✓ Diapositiva detectada';
+
+        if (!scannerFrame) {
+            return { enfocado: true, motivo: nombreEtiqueta };
         }
         const rect = scannerFrame.getBoundingClientRect();
         if (!rect || rect.width <= 0 || rect.height <= 0) {
-            return { enfocado: false, motivo: 'Encuadra la diapositiva aquí' };
+            return { enfocado: true, motivo: nombreEtiqueta };
         }
 
         try {
             const obj3D = targetEl.object3D;
             const threeCamera = obtenerThreeCameraActiva();
             if (!obj3D || !obj3D.matrix || !threeCamera || typeof AFRAME === 'undefined') {
-                return { enfocado: false, motivo: 'Encuadra la diapositiva aquí' };
+                return { enfocado: true, motivo: nombreEtiqueta };
             }
 
             const elms = obj3D.matrix.elements;
-            // Si la matriz aún es invisibleMatrix (ceros), NO mostrar la animación hasta tener coordenadas reales
             if (!elms || elms[15] === 0 || (elms[12] === 0 && elms[13] === 0 && elms[14] === 0)) {
                 return { enfocado: false, motivo: 'Enfocando diapositiva...' };
             }
 
-            // 1. Proyectar el centro (0,0,0) y los bordes (-0.5..+0.5) de la diapositiva a coordenadas de pantalla
             const THREE_LIB = AFRAME.THREE;
             const mat = obj3D.matrix;
             const proj = threeCamera.projectionMatrix;
@@ -518,100 +683,62 @@ document.addEventListener("DOMContentLoaded", () => {
             };
 
             const centro = proyectarPuntoLocal(0, 0, 0);
-            if (isNaN(centro.x) || isNaN(centro.y) || centro.z > 1.0) {
+            if (isNaN(centro.x) || isNaN(centro.y) || centro.z > 1.05) {
                 return { enfocado: false, motivo: 'Encuadra la diapositiva aquí' };
+            }
+
+            // Permitir encuadre amplio natural en toda la pantalla visible del escáner
+            const margenX = Math.max(rect.width * 0.90, window.innerWidth * 0.44);
+            const margenY = Math.max(rect.height * 0.95, window.innerHeight * 0.44);
+            const frameCenterX = rect.left + rect.width * 0.5;
+            const frameCenterY = rect.top + rect.height * 0.5;
+
+            if (Math.abs(centro.x - frameCenterX) > margenX || Math.abs(centro.y - frameCenterY) > margenY) {
+                return {
+                    enfocado: false,
+                    motivo: '🎯 Centra un poco la diapositiva en pantalla'
+                };
             }
 
             const bordeIzq = proyectarPuntoLocal(-0.5, 0, 0);
             const bordeDer = proyectarPuntoLocal(0.5, 0, 0);
-            const bordeArr = proyectarPuntoLocal(0, 0.3, 0);
-            const bordeAba = proyectarPuntoLocal(0, -0.3, 0);
-
             const anchoDiapoPx = Math.hypot(bordeDer.x - bordeIzq.x, bordeDer.y - bordeIzq.y);
-            const altoDiapoPx = Math.hypot(bordeArr.x - bordeAba.x, bordeArr.y - bordeAba.y);
 
-            const frameCenterX = rect.left + rect.width * 0.5;
-            const frameCenterY = rect.top + rect.height * 0.5;
-
-            // Condición A: El centro de la diapositiva dentro de la zona útil del recuadro guía (tolerante y fluida)
-            const factorCentro = animacionMostradaEnCuadro ? 0.56 : 0.46;
-            const desvX = Math.abs(centro.x - frameCenterX);
-            const desvY = Math.abs(centro.y - frameCenterY);
-            const maxDesvX = rect.width * factorCentro;
-            const maxDesvY = rect.height * factorCentro;
-
-            if (desvX > maxDesvX || desvY > maxDesvY) {
-                return {
-                    enfocado: false,
-                    motivo: '🎯 Centra la diapositiva dentro del recuadro'
-                };
-            }
-
-            // Condición B: Rango amplio de distancia (funciona tanto en pantalla cercana como proyector lejano)
-            const minAncho = rect.width * (animacionMostradaEnCuadro ? 0.18 : 0.24);
-            const maxAncho = rect.width * (animacionMostradaEnCuadro ? 2.20 : 1.95);
-            const minAlto = rect.height * (animacionMostradaEnCuadro ? 0.12 : 0.16);
-
-            if (anchoDiapoPx < minAncho || altoDiapoPx < minAlto) {
+            if (anchoDiapoPx < rect.width * 0.12) {
                 return {
                     enfocado: false,
                     motivo: '🔍 Acerca un poco la cámara o usa el Zoom'
                 };
             }
 
-            if (anchoDiapoPx > maxAncho) {
-                return {
-                    enfocado: false,
-                    motivo: '📏 Aleja un poco la cámara para encuadrar la diapositiva'
-                };
-            }
-
-            // Condición C: Orientación tolerante (permite inclinaciones naturales al sostener el celular)
-            const nx = elms[8];
-            const ny = elms[9];
-            const nz = elms[10];
-            const normLen = Math.hypot(nx, ny, nz);
-            if (normLen > 0.0001) {
-                const cosFrontal = Math.abs(nz) / normLen;
-                const minCos = animacionMostradaEnCuadro ? 0.20 : 0.28;
-                if (cosFrontal < minCos) {
-                    return {
-                        enfocado: false,
-                        motivo: '📐 Enfoca la diapositiva un poco más de frente'
-                    };
-                }
-            }
-
             return {
                 enfocado: true,
-                motivo: '✓ Diapositiva enfocada • Animación activa'
+                motivo: nombreEtiqueta
             };
         } catch (e) {
-            return { enfocado: false, motivo: 'Encuadra la diapositiva aquí' };
+            return { enfocado: true, motivo: nombreEtiqueta };
         }
     }
 
     function actualizarVisibilidadPorEnfoqueEnCuadro() {
-        const todosLosTargets = sceneEl.querySelectorAll('[mindar-image-target]');
         if (!targetDetectadoActual) {
-            todosLosTargets.forEach(el => cambiarVisibilidadHijosTarget(el, false));
+            if (targetMontadoActual) {
+                cambiarVisibilidadHijosTarget(targetMontadoActual, false);
+            }
             return;
         }
 
         const evalRes = evaluarEnfoqueExactoEnCuadro(targetDetectadoActual);
 
         if (evalRes.enfocado) {
-            todosLosTargets.forEach(el => {
-                cambiarVisibilidadHijosTarget(el, el === targetDetectadoActual);
-            });
+            montarAnimacionEnTarget(targetDetectadoActual);
+            cambiarVisibilidadHijosTarget(targetDetectadoActual, true);
             if (scannerText) scannerText.style.display = 'none';
             if (scannerFrame) scannerFrame.classList.add('frame-locked');
             if (scannerFocusBadge) scannerFocusBadge.textContent = evalRes.motivo;
             animacionMostradaEnCuadro = true;
         } else {
-            todosLosTargets.forEach(el => {
-                cambiarVisibilidadHijosTarget(el, false);
-            });
+            cambiarVisibilidadHijosTarget(targetDetectadoActual, false);
             if (scannerFrame) scannerFrame.classList.remove('frame-locked');
             if (scannerText) {
                 scannerText.style.display = 'block';
@@ -625,110 +752,111 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // Motor de cambio de color dinámico a 60 FPS aislado por targetIndex + verificación continua de enfoque en el cuadro guía
-    let hueCromatico = 180;
-    function animarColoresTexto() {
-        hueCromatico = (hueCromatico + 1.2) % 360;
-
-        // Aplicar ciclo cromático independiente por cada contenedor mindar-image-target (targetIndex aislado)
-        const targetsEscena = sceneEl ? sceneEl.querySelectorAll('[mindar-image-target]') : [];
-        for (let tIdx = 0; tIdx < targetsEscena.length; tIdx++) {
-            const targetNode = targetsEscena[tIdx];
-            const offsetTarget = parseFloat(targetNode.getAttribute('data-hue-offset') || '0') || 0;
-            const hueLocal = (hueCromatico + offsetTarget) % 360;
-
-            const colorFrontal = `hsl(${hueLocal}, 100%, 78%)`;
-            const colorGlow = `hsl(${(hueLocal + 50) % 360}, 100%, 60%)`;
-            const colorAcento = `hsl(${(hueLocal + 120) % 360}, 100%, 70%)`;
-
-            const textosFrontales = targetNode.querySelectorAll('.texto-color-cambiante');
-            for (let i = 0; i < textosFrontales.length; i++) {
-                textosFrontales[i].setAttribute('color', colorFrontal);
-            }
-
-            const textosGlow = targetNode.querySelectorAll('.texto-glow-cambiante');
-            for (let i = 0; i < textosGlow.length; i++) {
-                textosGlow[i].setAttribute('color', colorGlow);
-            }
-
-            const textosAcento = targetNode.querySelectorAll('.texto-acento-cambiante');
-            for (let i = 0; i < textosAcento.length; i++) {
-                textosAcento[i].setAttribute('color', colorAcento);
-            }
+    function activarTargetDetectado(nuevoTarget) {
+        if (!nuevoTarget) return;
+        if (timerDesmontajeGracia) {
+            clearTimeout(timerDesmontajeGracia);
+            timerDesmontajeGracia = null;
         }
+        // Si cambiamos a OTRA diapositiva, desmontar la anterior al instante para cambio inmediato y limpio
+        if (targetMontadoActual && targetMontadoActual !== nuevoTarget) {
+            desmontarAnimacionDeTarget(targetMontadoActual);
+        }
+        targetDetectadoActual = nuevoTarget;
+        montarAnimacionEnTarget(nuevoTarget);
+        actualizarVisibilidadPorEnfoqueEnCuadro();
+        if (finishedMsg) finishedMsg.style.display = 'none';
+    }
 
-        // Verificar si algún target está actualmente visible para MindAR
+    // Bucle liviano a 60 FPS: CERO querySelectorAll sobre 116 targets; solo inspecciona el target activo
+    let hueCromatico = 180;
+    function bucleSeguimientoLigero() {
+        // 1. Detectar cambios inmediatos de target visible en MindAR (respaldo si targetFound/targetLost llegan juntos al cambiar rápido)
         const mindarSystem = sceneEl && sceneEl.systems && sceneEl.systems['mindar-image-system'];
         if (mindarSystem && Array.isArray(mindarSystem.anchorEntities)) {
-            let activo = null;
+            let activoVisible = null;
             for (let i = 0; i < mindarSystem.anchorEntities.length; i++) {
                 const item = mindarSystem.anchorEntities[i];
                 if (item && item.el && item.el.el && item.el.el.object3D && item.el.el.object3D.visible) {
-                    activo = item.el.el;
-                    break;
+                    activoVisible = item.el.el;
+                    if (activoVisible !== targetDetectadoActual) {
+                        break;
+                    }
                 }
             }
-            if (activo) {
-                targetDetectadoActual = activo;
+            if (activoVisible && activoVisible !== targetDetectadoActual) {
+                activarTargetDetectado(activoVisible);
+            } else if (!activoVisible && targetDetectadoActual && targetDetectadoActual.object3D && !targetDetectadoActual.object3D.visible) {
+                // Respaldo: MindAR ocultó el anclaje al cambiar de lámina
+                manejarTargetPerdido(targetDetectadoActual);
             }
         }
 
+        // 2. Actualizar visibilidad y (solo si existiera texto legacy A-Frame) colores únicamente del target activo
         if (targetDetectadoActual) {
             actualizarVisibilidadPorEnfoqueEnCuadro();
-        }
-
-        // Asegurar que el gancho de zoom en el inputLoader de MindAR esté instalado cuando el controlador esté listo
-        instalarHookZoomEnMindARInputLoader();
-
-        requestAnimationFrame(animarColoresTexto);
-    }
-    requestAnimationFrame(animarColoresTexto);
-
-    // Cuando cualquier diapositiva es detectada por la cámara
-    sceneEl.addEventListener("targetFound", event => {
-        console.log("¡Diapositiva detectada por MindAR!");
-        const nuevoTarget = (event && event.target) ? event.target : arContent;
-        // Ocultar de inmediato cualquier otro marcador previo (p. ej. el texto de la portada) para evitar cruces entre diapositivas
-        const todosLosTargets = sceneEl.querySelectorAll('[mindar-image-target]');
-        todosLosTargets.forEach((el) => {
-            if (el !== nuevoTarget) {
-                cambiarVisibilidadHijosTarget(el, false);
+            if (targetDetectadoActual.dataset.hasLegacyText === '1') {
+                hueCromatico = (hueCromatico + 1.2) % 360;
+                const offsetTarget = parseFloat(targetDetectadoActual.getAttribute('data-hue-offset') || '0') || 0;
+                const hueLocal = (hueCromatico + offsetTarget) % 360;
+                targetDetectadoActual.querySelectorAll('.texto-color-cambiante').forEach(n => n.setAttribute('color', `hsl(${hueLocal}, 100%, 78%)`));
+                targetDetectadoActual.querySelectorAll('.texto-glow-cambiante').forEach(n => n.setAttribute('color', `hsl(${(hueLocal + 50) % 360}, 100%, 60%)`));
+                targetDetectadoActual.querySelectorAll('.texto-acento-cambiante').forEach(n => n.setAttribute('color', `hsl(${(hueLocal + 120) % 360}, 100%, 70%)`));
             }
-        });
-        // Validar bandera es_portada del marcador detectado: si es false, purgar cualquier nodo de texto residual
-        if (nuevoTarget && nuevoTarget.getAttribute('data-es-portada') !== 'true') {
-            nuevoTarget.querySelectorAll('a-text, [text]').forEach((nodoTexto) => nodoTexto.remove());
         }
-        targetDetectadoActual = nuevoTarget;
-        actualizarVisibilidadPorEnfoqueEnCuadro();
-        if (finishedMsg) finishedMsg.style.display = 'none';
-    });
 
-    // Cuando la diapositiva se pierde de vista
-    sceneEl.addEventListener("targetLost", event => {
-        console.log("Se perdió la diapositiva de vista.");
-        if (event && event.target) {
-            cambiarVisibilidadHijosTarget(event.target, false);
+        instalarHookZoomEnMindARInputLoader();
+        requestAnimationFrame(bucleSeguimientoLigero);
+    }
+    requestAnimationFrame(bucleSeguimientoLigero);
+
+    function manejarTargetPerdido(targetEl) {
+        if (targetEl) {
+            cambiarVisibilidadHijosTarget(targetEl, false);
         }
-        if (!event || !event.target || event.target === targetDetectadoActual) {
+        if (!targetEl || targetEl === targetDetectadoActual) {
+            const saliente = targetDetectadoActual;
             targetDetectadoActual = null;
             animacionMostradaEnCuadro = false;
+
+            // Desmontar tras 900 ms de gracia (si reaparece la misma lámina por temblor de mano se cancela;
+            // si aparece otra lámina, activarTargetDetectado la desmonta al instante).
+            if (timerDesmontajeGracia) clearTimeout(timerDesmontajeGracia);
+            timerDesmontajeGracia = setTimeout(() => {
+                timerDesmontajeGracia = null;
+                if (saliente && saliente !== targetDetectadoActual) {
+                    desmontarAnimacionDeTarget(saliente);
+                }
+            }, 900);
+
+            if (scannerFrame) scannerFrame.classList.remove('frame-locked');
+            if (scannerFocusBadge) scannerFocusBadge.textContent = 'Encuadra la diapositiva aquí';
+            if (scannerText) {
+                scannerText.style.display = 'block';
+                scannerText.innerHTML = `
+                    <h2>📷 Escanea la Diapositiva</h2>
+                    <p>Alinea y enfoca la diapositiva dentro del recuadro</p>
+                `;
+            }
+            if (finishedMsg) finishedMsg.style.display = 'none';
         }
-        if (scannerFrame) scannerFrame.classList.remove('frame-locked');
-        if (scannerFocusBadge) scannerFocusBadge.textContent = 'Encuadra la diapositiva aquí';
-        if (scannerText) {
-            scannerText.style.display = 'block';
-            scannerText.innerHTML = `
-                <h2>📷 Escanea la Diapositiva</h2>
-                <p>Alinea y enfoca la diapositiva dentro del recuadro</p>
-            `;
-        }
-        if (finishedMsg) finishedMsg.style.display = 'none';
+    }
+
+    // Evento MindAR cuando cualquier diapositiva es detectada
+    sceneEl.addEventListener("targetFound", event => {
+        const nuevoTarget = (event && event.target) ? event.target : arContent;
+        const meta = mapaDatosPorTarget.get(nuevoTarget);
+        console.log("¡Diapositiva detectada!", meta ? `${meta.diapo.nombrePresentacion} / ${meta.diapo.nombreDiapositiva}` : nuevoTarget.id);
+        activarTargetDetectado(nuevoTarget);
+    });
+
+    // Evento MindAR cuando la diapositiva sale de cuadro o se cambia a otra
+    sceneEl.addEventListener("targetLost", event => {
+        manejarTargetPerdido(event && event.target ? event.target : null);
     });
 
     // =========================================================================
     // SOPORTE DE ZOOM DE CÁMARA EN TELÉFONOS MÓVILES (PELLIZCO TÁCTIL + SLIDER)
-    // Conecta tanto el zoom de hardware como el recorte central del detector MindAR
     // =========================================================================
     const zoomSlider = document.getElementById('camera-zoom-slider');
     const zoomBadge = document.getElementById('camera-zoom-badge');
@@ -749,8 +877,6 @@ document.addEventListener("DOMContentLoaded", () => {
         return document.querySelector('video');
     }
 
-    // Intercepta loadInput(video) de MindAR para que cuando exista zoom digital (zoomDigitalEfectivo > 1),
-    // MindAR analice exactamente la región central ampliada que el usuario ve en pantalla.
     function instalarHookZoomEnMindARInputLoader() {
         const mindarSystem = sceneEl && sceneEl.systems && sceneEl.systems['mindar-image-system'];
         const loader = mindarSystem && mindarSystem.controller && mindarSystem.controller.inputLoader;
@@ -772,10 +898,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 const cropY = (srcH - cropH) / 2;
 
                 if (args.length === 2) {
-                    // Caso rotado 90 grados: drawImage(t, -t.width/2, -t.height/2)
                     return origDrawImage(img, cropX, cropY, cropW, cropH, args[0], args[1], img.width || srcW, img.height || srcH);
                 } else if (args.length === 4) {
-                    // Caso normal: drawImage(t, 0, 0, t.width, t.height)
                     return origDrawImage(img, cropX, cropY, cropW, cropH, args[0], args[1], args[2], args[3]);
                 }
             }
@@ -783,7 +907,6 @@ document.addEventListener("DOMContentLoaded", () => {
         };
 
         loader.__zoomHookInstalado = true;
-        console.log("Hook de Zoom óptico/digital instalado en el detector de MindAR.");
     }
 
     function aplicarZoomVisualInmediato(escalaDigital) {
@@ -802,11 +925,9 @@ document.addEventListener("DOMContentLoaded", () => {
         if (zoomSlider) zoomSlider.value = String(z);
         if (zoomBadge) zoomBadge.textContent = `${z.toFixed(1)}x`;
 
-        // 1. Aplicar respuesta visual inmediata a 60 FPS y recorte sincronizado en el detector de MindAR
         aplicarZoomVisualInmediato(z);
         instalarHookZoomEnMindARInputLoader();
 
-        // 2. Si la cámara del teléfono soporta zoom óptico nativo por hardware, sincronizarlo sin bloquear la UI
         const videoEl = obtenerVideoMindAR();
         if (!aplicandoConstraintZoom && videoEl && videoEl.srcObject && typeof videoEl.srcObject.getVideoTracks === 'function') {
             const tracks = videoEl.srcObject.getVideoTracks();
@@ -826,7 +947,6 @@ document.addEventListener("DOMContentLoaded", () => {
                                     const realHwZoom = (settings && typeof settings.zoom === 'number' && settings.zoom >= 1)
                                         ? settings.zoom
                                         : 1.0;
-                                    // Si el lente físico ya aplicó parte o todo el zoom, compensar la escala digital restante
                                     aplicarZoomVisualInmediato(zoomActual / realHwZoom);
                                 })
                                 .catch(() => {
@@ -845,34 +965,19 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (zoomSlider) {
-        zoomSlider.addEventListener('input', (e) => {
-            aplicarZoomCamara(parseFloat(e.target.value) || 1.0);
-        });
-        zoomSlider.addEventListener('change', (e) => {
-            aplicarZoomCamara(parseFloat(e.target.value) || 1.0);
-        });
+        zoomSlider.addEventListener('input', (e) => aplicarZoomCamara(parseFloat(e.target.value) || 1.0));
+        zoomSlider.addEventListener('change', (e) => aplicarZoomCamara(parseFloat(e.target.value) || 1.0));
     }
     if (btnZoomIn) {
-        btnZoomIn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            aplicarZoomCamara(zoomActual + 0.3);
-        });
+        btnZoomIn.addEventListener('click', (e) => { e.stopPropagation(); aplicarZoomCamara(zoomActual + 0.3); });
     }
     if (btnZoomOut) {
-        btnZoomOut.addEventListener('click', (e) => {
-            e.stopPropagation();
-            aplicarZoomCamara(zoomActual - 0.3);
-        });
+        btnZoomOut.addEventListener('click', (e) => { e.stopPropagation(); aplicarZoomCamara(zoomActual - 0.3); });
     }
     if (zoomBadge) {
-        zoomBadge.addEventListener('click', (e) => {
-            e.stopPropagation();
-            aplicarZoomCamara(1.0);
-        });
+        zoomBadge.addEventListener('click', (e) => { e.stopPropagation(); aplicarZoomCamara(1.0); });
     }
 
-    // Gestos táctiles de pellizco (Pinch-to-Zoom) con 2 dedos en fase de captura (capture: true, passive: false)
-    // para que el canvas WebGL de A-Frame no bloquee el gesto en teléfonos móviles.
     function calcularDistanciaEntreDedos(touches) {
         const dx = touches[0].clientX - touches[1].clientX;
         const dy = touches[0].clientY - touches[1].clientY;
@@ -896,18 +1001,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }, { passive: false, capture: true });
 
     document.addEventListener('touchend', (e) => {
-        if (!e.touches || e.touches.length < 2) {
-            distanciaPellizcoInicial = null;
-        }
+        if (!e.touches || e.touches.length < 2) distanciaPellizcoInicial = null;
     }, { passive: true, capture: true });
 
     document.addEventListener('touchcancel', () => {
         distanciaPellizcoInicial = null;
     }, { passive: true, capture: true });
 
-    // Soporte adicional con rueda del mouse en escritorio para pruebas rápidas de zoom
     window.addEventListener('wheel', (e) => {
-        if (e.target && e.target.closest && e.target.closest('#camera-zoom-controls')) return;
+        if (e.target && e.target.closest && (e.target.closest('#camera-zoom-controls') || e.target.closest('#camera-unit-selector'))) return;
         const delta = e.deltaY < 0 ? 0.2 : -0.2;
         aplicarZoomCamara(zoomActual + delta);
     }, { passive: true });

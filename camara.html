@@ -46,6 +46,17 @@
 
 <body>
 
+    <!-- Selector rápido de Unidad / Presentación (para detección 5x más rápida y sin choques entre unidades) -->
+    <div id="camera-unit-selector" aria-label="Seleccionar unidad o presentación">
+        <div class="unit-selector-row">
+            <span class="unit-selector-label">📂 Unidad:</span>
+            <select id="camera-unit-select" title="Filtra por presentación para detección instantánea">
+                <option value="ALL">Cargando presentaciones...</option>
+            </select>
+        </div>
+        <div id="camera-unit-hint" class="unit-selector-hint" style="display: none;"></div>
+    </div>
+
     <!-- Interfaz de usuario (overlay) -->
     <div id="ui-container">
         <div class="scanner-text" id="scanner-status-box">
@@ -76,11 +87,8 @@
         color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights" vr-mode-ui="enabled: false"
         device-orientation-permission-ui="enabled: false">
 
-        <!-- Cargamos nuestro modelo 3D en la memoria de la escena -->
-        <a-assets>
-            <a-asset-item id="modeloProfesional"
-                src="https://cdn.jsdelivr.net/gh/KhronosGroup/glTF-Sample-Models/2.0/Fox/glTF-Binary/Fox.glb"></a-asset-item>
-        </a-assets>
+        <!-- Escena optimizada sin assets externos bloqueantes (las animaciones 3D se montan al instante desde app.js) -->
+        <a-assets></a-assets>
 
         <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
 

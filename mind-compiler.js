@@ -855,6 +855,59 @@
                 }
             }
         }
+
+        // Segunda pasada adaptativa para diapositivas oscuras o minimalistas (p. ej. "Gracias por su atención")
+        // que quedaron con pocos puntos de rastreo (< 30 por escala): reduce radio de exclusión y umbral SD
+        // sin alterar los píxeles originales de la imagen.
+        if (selected.length < 30) {
+            const occSize2 = Math.max(5, Math.floor(occSize * 0.42));
+            const sdThresh2 = 4.2;
+            const maxSimThresh2 = 0.945;
+            const goalCount = Math.min(targetCount, 42);
+            const fmap2 = new Float32Array(featureMap);
+            // Bloquear solo alrededor de los puntos ya seleccionados con el radio reducido
+            for (let sIdx = 0; sIdx < selected.length; sIdx++) {
+                const sp = selected[sIdx];
+                for (let dy = -occSize2; dy <= occSize2; dy++) {
+                    const yy = sp.y + dy;
+                    if (yy < 0 || yy >= h) continue;
+                    for (let dx = -occSize2; dx <= occSize2; dx++) {
+                        const xx = sp.x + dx;
+                        if (xx >= 0 && xx < w) fmap2[yy * w + xx] = 1;
+                    }
+                }
+            }
+            while (selected.length < goalCount) {
+                let bestVal = maxSimThresh2;
+                let bestX = -1;
+                let bestY = -1;
+                for (let y = 0; y < h; y++) {
+                    const row = y * w;
+                    for (let x = 0; x < w; x++) {
+                        if (fmap2[row + x] < bestVal) {
+                            bestVal = fmap2[row + x];
+                            bestX = x;
+                            bestY = y;
+                        }
+                    }
+                }
+                if (bestX === -1) break;
+                const vlen = patchStd(image, bestX, bestY, 0, cumsum, sqrCumsum);
+                if (vlen === null || vlen / (2 * templateSize + 1) < sdThresh2) {
+                    fmap2[bestY * w + bestX] = 1;
+                    continue;
+                }
+                selected.push({ x: bestX, y: bestY });
+                for (let dy = -occSize2; dy <= occSize2; dy++) {
+                    const yy = bestY + dy;
+                    if (yy < 0 || yy >= h) continue;
+                    for (let dx = -occSize2; dx <= occSize2; dx++) {
+                        const xx = bestX + dx;
+                        if (xx >= 0 && xx < w) fmap2[yy * w + xx] = 1;
+                    }
+                }
+            }
+        }
         return selected;
     }
 
