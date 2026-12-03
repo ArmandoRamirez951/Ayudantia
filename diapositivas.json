@@ -26580,6 +26580,333 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:58 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277592626",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 16",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_23252\" data-anim-signature=\"arq_2_ejecutivo|metricas_datos|orbita_radial_expansiva|arco_panoramico|linear|pal_esmeralda_solar|hero_columnas_comparativas|solo_idea_principal\" data-choreography=\"metricas_datos\" data-visual-element=\"tecnologia__desde_cero_anfiteatro_terrazas_dc_948e6dbf\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_tecnologia_5099\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"tecnologia__desde_cero_anfiteatro_terrazas_dc_948e6dbf\"\r\n        data-tema-catalogo=\"tecnologia\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjkgTGFzIFZhcmlhYmxlczogVW5hIHZhcmlhYmxlIGVzIHVuYSBwcm9waWVkYWQgbyBjb25jZXB0byBxdWUgdGllbmUgbGEgY2FwYWNpZGFkIGRlIGZsdWN0dWFyICh2YXJpYXIpIHkgY3V5YSB2YXJpYWNpw7NuIGVzIHN1c2NlcHRpYmxlIGRlIG1lZGlyc2UgdSBvYnNlcnZhcnNlIChIZXJuw6FuZGV6LVNhbXBpZXJpLCAyMDE4KS4iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FuZml0ZWF0cm9fdGVycmF6YXNfZGNfOTQ4ZTZkYmYiLCAiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY185NDhlNmRiZiIsICJhbmltYWNpb24iOiAicm90YWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWQiOiAwLjk1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9sYWJlcmludG9fcHJvYmxlbWEiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiaW5jbGluYWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC43NCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfOTQ4ZTZkYmYiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhbmZpdGVhdHJvX3RlcnJhemFzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmVuc2FfcGVyZ2FtaW5vX2FjYWRlbWljbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGVuZHVsb3NfY29udHJhZmFzZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZmFyb19jcmlzdGFsX2dpcmF0b3JpbyIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJjb3BwZXJfc2xhdGUiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAxLjAsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBbmZpdGVhdHJvIFRlcnJhemFzIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4yMiwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjA4LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuNzl9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzQ4NDY0NSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiY29sdW1uYXRhX2hleGFnb25hbF9sdXoiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJhbWF0aXN0YV9wbGF0YV9sdW5hciIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDY4NzM2OSwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY185NDhlNmRiZiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMSwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzk0OGU2ZGJmIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImZhcm9fY3Jpc3RhbF9naXJhdG9yaW8iLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgUHJlbnNhIFBlcmdhbWlubyBBY2FkZW1pY28ifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 30 línea(s) (28 bloque(s) de información):\r\n     [1] \"4.9 Las Variables\"\r\n     [2] \"Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\r\n     [3] \"Variable Independiente\"\r\n     [4] \"Variable Dependiente\"\r\n     [5] \"Variables Extrañas /\"\r\n     [6] \"Control\"\r\n     [7] \"Es la supuesta\"\r\n     [8] \"CAUSA\"\r\n     [9] \"en una\"\r\n     [10] \"Es el supuesto\"\r\n     [11] \"EFECTO\"\r\n     [12] \". Es el\"\r\n     [13] \"Factores ajenos al estudio que\"\r\n     [14] \"relación. Es el factor que\"\r\n     [15] \"fenómeno o situación\"\r\n     [16] \"pueden influir en el resultado\"\r\n     [17] \"explicada. Es la variable que\"\r\n     [18] \"(VD). El investigador debe\"\r\n     [19] \"explica, condiciona o determina el cambio en otra\"\r\n     [20] \"se mide para observar los\"\r\n     [21] \"controlarlas o mantenerlas\"\r\n     [22] \"variable. En diseños\"\r\n     [23] \"efectos producidos por la\"\r\n     [24] \"constantes para asegurar la\"\r\n     [25] \"experimentales, es la que se\"\r\n     [26] \"variable independiente.\"\r\n     [27] \"validez.\"\r\n     [28] \"manipula.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.9 Las Variables\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 16\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.9 Las Variables\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018). Organiza su contenido en torno a: Variable Independiente, Variable Dependiente, Variables Extrañas /, Control. Desarrolla 1 puntos temáticos/definiciones clave (4.9 Las Variables).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Variables • Variable • Propiedad • Concepto\r\n   1. Explicación central: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\r\n   2. Explicación central: explica, condiciona o determina el cambio en otra\r\n   3. 4.9 Las Variables\r\n   4. Sección / Eje temático: Variable Independiente\r\n   5. Sección / Eje temático: Variable Dependiente\r\n   6. Sección / Eje temático: Variables Extrañas /\r\n   7. Sección / Eje temático: Control\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\r\n   • Modelo 3D principal seleccionado: Doble Hélice de ADN 3D sobre Soporte de Laboratorio (hero_doble_helice_adn)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (11%), Azul Celeste / Cian (2%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 30 línea(s) (28 bloque(s) de información):\r\n     [1] \"4.9 Las Variables\"\r\n     [2] \"Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\r\n     [3] \"Variable Independiente\"\r\n     [4] \"Variable Dependiente\"\r\n     [5] \"Variables Extrañas /\"\r\n     [6] \"Control\"\r\n     [7] \"Es la supuesta\"\r\n     [8] \"CAUSA\"\r\n     [9] \"en una\"\r\n     [10] \"Es el supuesto\"\r\n     [11] \"EFECTO\"\r\n     [12] \". Es el\"\r\n     [13] \"Factores ajenos al estudio que\"\r\n     [14] \"relación. Es el factor que\"\r\n     [15] \"fenómeno o situación\"\r\n     [16] \"pueden influir en el resultado\"\r\n     [17] \"explicada. Es la variable que\"\r\n     [18] \"(VD). El investigador debe\"\r\n     [19] \"explica, condiciona o determina el cambio en otra\"\r\n     [20] \"se mide para observar los\"\r\n     [21] \"controlarlas o mantenerlas\"\r\n     [22] \"variable. En diseños\"\r\n     [23] \"efectos producidos por la\"\r\n     [24] \"constantes para asegurar la\"\r\n     [25] \"experimentales, es la que se\"\r\n     [26] \"variable independiente.\"\r\n     [27] \"validez.\"\r\n     [28] \"manipula.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.9 Las Variables\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 16\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.9 Las Variables\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018). Organiza su contenido en torno a: Variable Independiente, Variable Dependiente, Variables Extrañas /, Control. Desarrolla 1 puntos temáticos/definiciones clave (4.9 Las Variables).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Variables • Variable • Propiedad • Concepto\r\n   1. Explicación central: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\r\n   2. Explicación central: explica, condiciona o determina el cambio en otra\r\n   3. 4.9 Las Variables\r\n   4. Sección / Eje temático: Variable Independiente\r\n   5. Sección / Eje temático: Variable Dependiente\r\n   6. Sección / Eje temático: Variables Extrañas /\r\n   7. Sección / Eje temático: Control\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\r\n   • Modelo 3D principal seleccionado: Doble Hélice de ADN 3D sobre Soporte de Laboratorio (hero_doble_helice_adn)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (11%), Azul Celeste / Cian (2%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).",
+          "tema_catalogo": "tecnologia",
+          "escena_unica_id": "desde_cero_anfiteatro_terrazas_dc_948e6dbf",
+          "base_tipo": "base_laberinto_problema",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_anfiteatro_terrazas_dc_948e6dbf",
+            "animacion": "rotacion_orbital",
+            "velocidad": 0.95
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_laberinto_problema",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_948e6dbf",
+                  "estructura_macro": "anfiteatro_terrazas",
+                  "nucleo_tematico": "prensa_pergamino_academico",
+                  "mecanismo_cinetico": "pendulos_contrafase",
+                  "corona_superior": "faro_cristal_giratorio",
+                  "zocalo_forma": "octagono_escalonado",
+                  "par_materiales": "copper_slate",
+                  "num_brazos": 5,
+                  "escala_vertical": 1,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Anfiteatro Terrazas • Prensa Pergamino Academico"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.22,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 2.79
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_484645",
+            "escenografia_cinetica": "columnata_hexagonal_luz",
+            "acabado_material": "amatista_plata_lunar",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": 0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 687369,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_948e6dbf"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_948e6dbf",
+            "estructura_macro": "anfiteatro_terrazas",
+            "nucleo_tematico": "prensa_pergamino_academico",
+            "mecanismo_cinetico": "pendulos_contrafase",
+            "corona_superior": "faro_cristal_giratorio",
+            "zocalo_forma": "octagono_escalonado",
+            "par_materiales": "copper_slate",
+            "num_brazos": 5,
+            "escala_vertical": 1,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Anfiteatro Terrazas • Prensa Pergamino Academico"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.978,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.031,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 21.285,
+          "trendLength": 1.785,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1019,
+          "sweepDurMs": 1582,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 17,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "1.957 5.400 6.143",
+            "rimPos": "-1.854 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).",
+        "targetIndex": 89,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"",
+        "textoExtraidoOCR": "\"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\nTotal de bloques/líneas de texto leídos en la imagen: 30 línea(s) (28 bloque(s) de información):\n[1] \"4.9 Las Variables\"\n[2] \"Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\n[3] \"Variable Independiente\"\n[4] \"Variable Dependiente\"\n[5] \"Variables Extrañas /\"\n[6] \"Control\"\n[7] \"Es la supuesta\"\n[8] \"CAUSA\"\n[9] \"en una\"\n[10] \"Es el supuesto\"\n[11] \"EFECTO\"\n[12] \". Es el\"\n[13] \"Factores ajenos al estudio que\"\n[14] \"relación. Es el factor que\"\n[15] \"fenómeno o situación\"\n[16] \"pueden influir en el resultado\"\n[17] \"explicada. Es la variable que\"\n[18] \"(VD). El investigador debe\"\n[19] \"explica, condiciona o determina el cambio en otra\"\n[20] \"se mide para observar los\"\n[21] \"controlarlas o mantenerlas\"\n[22] \"variable. En diseños\"\n[23] \"efectos producidos por la\"\n[24] \"constantes para asegurar la\"\n[25] \"experimentales, es la que se\"\n[26] \"variable independiente.\"\n[27] \"validez.\"\n[28] \"manipula.\"\n\"4.9 Las Variables\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 16\")\nFinanzas, Métricas y Estadística\nLa diapositiva aborda de forma central el tema \"4.9 Las Variables\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018). Organiza su contenido en torno a: Variable Independiente, Variable Dependiente, Variables Extrañas /, Control. Desarrolla 1 puntos temáticos/definiciones clave (4.9 Las Variables).\nConceptos nucleares identificados en el texto: Variables • Variable • Propiedad • Concepto\n1. Explicación central: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\n2. Explicación central: explica, condiciona o determina el cambio en otra\n3. 4.9 Las Variables\n4. Sección / Eje temático: Variable Independiente\n5. Sección / Eje temático: Variable Dependiente\n6. Sección / Eje temático: Variables Extrañas /\n7. Sección / Eje temático: Control\nBase única de generación: \"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\nModelo 3D principal seleccionado: Doble Hélice de ADN 3D sobre Soporte de Laboratorio (hero_doble_helice_adn)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [2] \"Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\" Organiza su contenido en torno a: [1] \"4.9 Las Variables\", [3] \"Variable Independiente\", [4] \"Variable Dependiente\", [5] \"Variables Extrañas /\". Desarrolla 15 puntos temáticos/definiciones clave (\"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"; Total de bloques/líneas de texto leídos en la imagen: 30 línea(s) (28 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 16\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"",
+          "Explicación central: [13] \"Factores ajenos al estudio que\"",
+          "Explicación central: [14] \"relación. Es el factor que\"",
+          "Explicación central: [16] \"pueden influir en el resultado\"",
+          "Explicación central: [17] \"explicada. Es la variable que\"",
+          "Explicación central: [19] \"explica, condiciona o determina el cambio en otra\"",
+          "Explicación central: [20] \"se mide para observar los\"",
+          "Explicación central: [25] \"experimentales, es la que se\"",
+          "\"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 30 línea(s) (28 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 16\")",
+          "La diapositiva aborda de forma central el tema \"4.9 Las Variables\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018). Organiza su contenido en torno a: Variable Independiente, Variable Dependiente, Variables Extrañas /, Control. Desarrolla 1 puntos temáticos/definiciones clave (4.9 Las Variables).",
+          "Conceptos nucleares identificados en el texto: Variables • Variable • Propiedad • Concepto",
+          "1. Explicación central: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).",
+          "2. Explicación central: explica, condiciona o determina el cambio en otra",
+          "4. Sección / Eje temático: Variable Independiente",
+          "5. Sección / Eje temático: Variable Dependiente",
+          "6. Sección / Eje temático: Variables Extrañas /",
+          "7. Sección / Eje temático: Control",
+          "Base única de generación: \"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"",
+          "Modelo 3D principal seleccionado: Doble Hélice de ADN 3D sobre Soporte de Laboratorio (hero_doble_helice_adn)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"4.9 Las Variables\"",
+          "Sección / Eje temático: [3] \"Variable Independiente\"",
+          "Sección / Eje temático: [4] \"Variable Dependiente\"",
+          "Sección / Eje temático: [5] \"Variables Extrañas /\"",
+          "Sección / Eje temático: [6] \"Control\"",
+          "Sección / Eje temático: [7] \"Es la supuesta\"",
+          "Sección / Eje temático: [8] \"CAUSA\"",
+          "Sección / Eje temático: [9] \"en una\"",
+          "Sección / Eje temático: [10] \"Es el supuesto\"",
+          "Sección / Eje temático: [11] \"EFECTO\"",
+          "Sección / Eje temático: [12] \". Es el\"",
+          "Sección / Eje temático: [15] \"fenómeno o situación\"",
+          "Sección / Eje temático: [18] \"(VD). El investigador debe\"",
+          "Sección / Eje temático: [21] \"controlarlas o mantenerlas\"",
+          "Sección / Eje temático: [22] \"variable. En diseños\"",
+          "Sección / Eje temático: [23] \"efectos producidos por la\"",
+          "Sección / Eje temático: [24] \"constantes para asegurar la\"",
+          "Sección / Eje temático: [26] \"variable independiente.\"",
+          "Sección / Eje temático: [27] \"validez.\"",
+          "Sección / Eje temático: [28] \"manipula.\"",
+          "Sección / Eje temático: Finanzas, Métricas y Estadística",
+          "Sección / Eje temático: 3. 4.9 Las Variables"
+        ],
+        "subtemasDetectados": [
+          "\"4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 30 línea(s) (28 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 16\")",
+          "La diapositiva aborda de forma central el tema \"4.9 Las Variables\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018). Organiza su contenido en torno a: Variable Independiente, Variable Dependiente, Variables Extrañas /, Control. Desarrolla 1 puntos temáticos/definiciones clave (4.9 Las Variables).",
+          "Conceptos nucleares identificados en el texto: Variables • Variable • Propiedad • Concepto"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).\"",
+          "Explicación central: [13] \"Factores ajenos al estudio que\"",
+          "Explicación central: [14] \"relación. Es el factor que\"",
+          "Explicación central: [16] \"pueden influir en el resultado\"",
+          "Explicación central: [17] \"explicada. Es la variable que\""
+        ],
+        "categoriaTematica": "finanzas_metricas",
+        "etiquetaTema": "Finanzas, Métricas y Estadística",
+        "modoCoreografia": "metricas_datos",
+        "etiquetaCoreografia": "Gráfica de Barras 3D en Crecimiento y Flecha de Tendencia",
+        "conceptosClave": [
+          "Variables",
+          "Variable",
+          "Propiedad",
+          "Concepto"
+        ],
+        "cifrasDetectadas": [
+          "4.9",
+          "2018",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          24,
+          68,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).",
+          "heroObject": {
+            "id": "tecnologia__desde_cero_anfiteatro_terrazas_dc_948e6dbf",
+            "nombre": "Escena Modular PBR (tecnologia: desde_cero_anfiteatro_terrazas_dc_948e6dbf)",
+            "categoriaId": "finanzas_metricas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medición",
+              "palabrasClave": [
+                "medir",
+                "medirse"
+              ]
+            },
+            {
+              "id": "mod_muestra_estadistica_matriz",
+              "nombre": "Matriz de Muestreo Poblacional y Probanza",
+              "palabrasClave": [
+                "medirse"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.9 Las Variables: Una variable es una propiedad o concepto que tiene la capacidad de fluctuar (variar) y cuya variación es susceptible de medirse u observarse (Hernández-Sampieri, 2018).",
+            "sustantivosClave": [
+              "Variables",
+              "Variable",
+              "Propiedad",
+              "Concepto"
+            ],
+            "accionesDetectadas": [
+              "observar",
+              "medir"
+            ],
+            "herramientasDetectadas": [
+              "finanzas_metricas"
+            ],
+            "metaforaVisual": "Gráfica Cuantitativa 3D"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (tecnologia: desde_cero_anfiteatro_terrazas_dc_948e6dbf)",
+        "elementoVisualId": "tecnologia__desde_cero_anfiteatro_terrazas_dc_948e6dbf",
+        "elementoVisualNombre": "Escena Modular PBR (tecnologia: desde_cero_anfiteatro_terrazas_dc_948e6dbf)",
+        "secundariosIds": [
+          "mod_calibrador_medicion",
+          "mod_muestra_estadistica_matriz",
+          "mod_carpeta_muestreo_datos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Calibrador Cuantitativo y Barras de Medición, Matriz de Muestreo Poblacional y Probanza, Portapapeles de Muestreo y Registro de Datos)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_2_ejecutivo|metricas_datos|orbita_radial_expansiva|arco_panoramico|linear|pal_esmeralda_solar|hero_columnas_comparativas|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_tecnologia_5099\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"tecnologia__desde_cero_anfiteatro_terrazas_dc_948e6dbf\"\n        data-tema-catalogo=\"tecnologia\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjkgTGFzIFZhcmlhYmxlczogVW5hIHZhcmlhYmxlIGVzIHVuYSBwcm9waWVkYWQgbyBjb25jZXB0byBxdWUgdGllbmUgbGEgY2FwYWNpZGFkIGRlIGZsdWN0dWFyICh2YXJpYXIpIHkgY3V5YSB2YXJpYWNpw7NuIGVzIHN1c2NlcHRpYmxlIGRlIG1lZGlyc2UgdSBvYnNlcnZhcnNlIChIZXJuw6FuZGV6LVNhbXBpZXJpLCAyMDE4KS4iLCAidGVtYV9jYXRhbG9nbyI6ICJ0ZWNub2xvZ2lhIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FuZml0ZWF0cm9fdGVycmF6YXNfZGNfOTQ4ZTZkYmYiLCAiYmFzZV90aXBvIjogImJhc2VfbGFiZXJpbnRvX3Byb2JsZW1hIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY185NDhlNmRiZiIsICJhbmltYWNpb24iOiAicm90YWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWQiOiAwLjk1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9sYWJlcmludG9fcHJvYmxlbWEiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiaW5jbGluYWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC43NCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfOTQ4ZTZkYmYiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhbmZpdGVhdHJvX3RlcnJhemFzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmVuc2FfcGVyZ2FtaW5vX2FjYWRlbWljbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGVuZHVsb3NfY29udHJhZmFzZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZmFyb19jcmlzdGFsX2dpcmF0b3JpbyIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJjb3BwZXJfc2xhdGUiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAxLjAsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBbmZpdGVhdHJvIFRlcnJhemFzIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4yMiwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjA4LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuNzl9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzQ4NDY0NSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiY29sdW1uYXRhX2hleGFnb25hbF9sdXoiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJhbWF0aXN0YV9wbGF0YV9sdW5hciIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDY4NzM2OSwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY185NDhlNmRiZiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMSwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzk0OGU2ZGJmIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImZhcm9fY3Jpc3RhbF9naXJhdG9yaW8iLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgUHJlbnNhIFBlcmdhbWlubyBBY2FkZW1pY28ifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_16_1796277592274.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_16.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:59 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:59 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
