@@ -23827,6 +23827,314 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:33 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796276066464",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 7",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_51264\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeInOutCubic|pal_coral_cobalto|hero_estacion_matraces_lab|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__desde_cero_arco_triunfal_cinetico_dc_5f11012e\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_1809\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_arco_triunfal_cinetico_dc_5f11012e\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjQgUmVsYWNpw7NuIGNvbiBQcmVndW50YXMgeSBPYmpldGl2b3M6IExhIGludmVzdGlnYWNpw7NuIGV4aWdlIHVuYSBhbGluZWFjacOzbiBwZXJmZWN0YSAoY29uZ3J1ZW5jaWEgbWV0b2RvbMOzZ2ljYSkuIExhIGhpcMOzdGVzaXMgZGViZSByZXNwb25kZXIgZXhhY3RhbWVudGUgYSBsYSBwcmVndW50YSB5IGFsaW5lYXJzZSBhbCBvYmpldGl2by4iLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19hcmNvX3RyaXVuZmFsX2NpbmV0aWNvX2RjXzVmMTEwMTJlIiwgImJhc2VfdGlwbyI6ICJiYXNlX2Nhc2NhZGFfM19uaXZlbGVzIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfNWYxMTAxMmUiLCAiYW5pbWFjaW9uIjogImJhcnJpZG9fb3B0aWNvIiwgInZlbG9jaWRhZCI6IDAuOH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfY2FzY2FkYV8zX25pdmVsZXMiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFycmlkb19wYW5vcmFtaWNvIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY181ZjExMDEyZSIsICJlc3RydWN0dXJhX21hY3JvIjogImFyY29fdHJpdW5mYWxfY2luZXRpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbGFzX2NpbmV0aWNhc19hcnRpY3VsYWRhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZGlhZGVtYV9hcmNvc19kb3JhZG9zIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQXJjbyBUcml1bmZhbCBDaW5ldGljbyDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4zNiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjB9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzk2Njc5NyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiZXN0YWNpb25fbHVtaW5hcmlhX2VzdHVkaW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvYnNpZGlhbmFfb3JvX3Jvc2EiLCAicml0bW9fY2luZW1hdGljbyI6ICJmbHVpZG9fYXJtb25pY28iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMjIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTcwNTIwLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzVmMTEwMTJlIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfNWYxMTAxMmUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhcmNvX3RyaXVuZmFsX2NpbmV0aWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJtYXRyaXpfZGF0b3Nfdml2YSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYWxhc19jaW5ldGljYXNfYXJ0aWN1bGFkYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImRpYWRlbWFfYXJjb3NfZG9yYWRvcyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJzdGVlbF9vYnNpZGlhbiIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFyY28gVHJpdW5mYWwgQ2luZXRpY28g4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (10 bloque(s) de información):\r\n     [1] \"4.4 Relación con Preguntas y Objetivos\"\r\n     [2] \"La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\r\n     [3] \"Elemento Metodológico\"\r\n     [4] \"Ejemplo de Alineación\"\r\n     [5] \"¿De qué manera influye el estrés laboral en la productividad operativa de la empresa\"\r\n     [6] \"Pregunta General\"\r\n     [7] \"Determinar la influencia del estrés laboral en la productividad operativa de la empresa\"\r\n     [8] \"Objetivo General\"\r\n     [9] \"A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa\"\r\n     [10] \"Hipótesis de Investigación (Hi)\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.4 Relación con Preguntas y Objetivos\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 7\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.4 Relación con Preguntas y Objetivos\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo. Organiza su contenido en torno a: Elemento Metodológico, Ejemplo de Alineación, Pregunta General, Objetivo General. Desarrolla 1 puntos temáticos/definiciones clave (4.4 Relación con Preguntas y Objetivos).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Relacion • Preguntas • Objetivos • Investigacion\r\n   1. Explicación central: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\r\n   2. Explicación central: ¿De qué manera influye el estrés laboral en la productividad operativa de la empresa\r\n   3. Explicación central: Determinar la influencia del estrés laboral en la productividad operativa de la empresa\r\n   4. Explicación central: A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa\r\n   5. 4.4 Relación con Preguntas y Objetivos\r\n   6. Sección / Eje temático: Elemento Metodológico\r\n   7. Sección / Eje temático: Ejemplo de Alineación\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\r\n   • Modelo 3D principal seleccionado: Mesa Experimental 3D con Matraz, Vaso Agitador y Mechero (hero_estacion_matraces_lab)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 815 × 458 px (Relación 1.78:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (39%), Gris Plata (25%), Blanco / Gris Muy Claro (19%), Azul Marino Institucional (12%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (10 bloque(s) de información):\r\n     [1] \"4.4 Relación con Preguntas y Objetivos\"\r\n     [2] \"La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\r\n     [3] \"Elemento Metodológico\"\r\n     [4] \"Ejemplo de Alineación\"\r\n     [5] \"¿De qué manera influye el estrés laboral en la productividad operativa de la empresa\"\r\n     [6] \"Pregunta General\"\r\n     [7] \"Determinar la influencia del estrés laboral en la productividad operativa de la empresa\"\r\n     [8] \"Objetivo General\"\r\n     [9] \"A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa\"\r\n     [10] \"Hipótesis de Investigación (Hi)\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.4 Relación con Preguntas y Objetivos\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 7\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.4 Relación con Preguntas y Objetivos\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo. Organiza su contenido en torno a: Elemento Metodológico, Ejemplo de Alineación, Pregunta General, Objetivo General. Desarrolla 1 puntos temáticos/definiciones clave (4.4 Relación con Preguntas y Objetivos).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Relacion • Preguntas • Objetivos • Investigacion\r\n   1. Explicación central: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\r\n   2. Explicación central: ¿De qué manera influye el estrés laboral en la productividad operativa de la empresa\r\n   3. Explicación central: Determinar la influencia del estrés laboral en la productividad operativa de la empresa\r\n   4. Explicación central: A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa\r\n   5. 4.4 Relación con Preguntas y Objetivos\r\n   6. Sección / Eje temático: Elemento Metodológico\r\n   7. Sección / Eje temático: Ejemplo de Alineación\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\r\n   • Modelo 3D principal seleccionado: Mesa Experimental 3D con Matraz, Vaso Agitador y Mechero (hero_estacion_matraces_lab)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 815 × 458 px (Relación 1.78:1) sobre fondo intermedio contrastado\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (39%), Gris Plata (25%), Blanco / Gris Muy Claro (19%), Azul Marino Institucional (12%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_arco_triunfal_cinetico_dc_5f11012e",
+          "base_tipo": "base_cascada_3_niveles",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_arco_triunfal_cinetico_dc_5f11012e",
+            "animacion": "barrido_optico",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_cascada_3_niveles",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.74,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_5f11012e",
+                  "estructura_macro": "arco_triunfal_cinetico",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "alas_cineticas_articuladas",
+                  "corona_superior": "diadema_arcos_dorados",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 3,
+                  "escala_vertical": 0.92,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Arco Triunfal Cinetico • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.22,
+                "scale": 1.04,
+                "frecuencia": 1.36,
+                "amplitud": 0.04,
+                "fase": 0
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_966797",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "obsidiana_oro_rosa",
+            "ritmo_cinematico": "fluido_armonico",
+            "angulo_escena": 0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 170520,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_5f11012e"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_5f11012e",
+            "estructura_macro": "arco_triunfal_cinetico",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "alas_cineticas_articuladas",
+            "corona_superior": "diadema_arcos_dorados",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 3,
+            "escala_vertical": 0.92,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Arco Triunfal Cinetico • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.893,
+            1.055,
+            1.199
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.074,
+            0.007,
+            0.079
+          ],
+          "trendAngleDeg": 22.45,
+          "trendLength": 1.798,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1209,
+          "sweepDurMs": 2004,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.687 5.400 5.453",
+            "rimPos": "-2.546 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.",
+        "targetIndex": 80,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"",
+        "textoExtraidoOCR": "\"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\nTotal de bloques/líneas de texto leídos en la imagen: 11 línea(s) (10 bloque(s) de información):\n[1] \"4.4 Relación con Preguntas y Objetivos\"\n[2] \"La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\n[3] \"Elemento Metodológico\"\n[4] \"Ejemplo de Alineación\"\n[5] \"¿De qué manera influye el estrés laboral en la productividad operativa de la empresa\"\n[6] \"Pregunta General\"\n[7] \"Determinar la influencia del estrés laboral en la productividad operativa de la empresa\"\n[8] \"Objetivo General\"\n[9] \"A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa\"\n[10] \"Hipótesis de Investigación (Hi)\"\n\"4.4 Relación con Preguntas y Objetivos\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 7\")\nCiencia, Experimentación y Método Científico\nLa diapositiva aborda de forma central el tema \"4.4 Relación con Preguntas y Objetivos\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo. Organiza su contenido en torno a: Elemento Metodológico, Ejemplo de Alineación, Pregunta General, Objetivo General. Desarrolla 1 puntos temáticos/definiciones clave (4.4 Relación con Preguntas y Objetivos).\nConceptos nucleares identificados en el texto: Relacion • Preguntas • Objetivos • Investigacion\n1. Explicación central: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\n2. Explicación central: ¿De qué manera influye el estrés laboral en la productividad operativa de la empresa\n3. Explicación central: Determinar la influencia del estrés laboral en la productividad operativa de la empresa\n4. Explicación central: A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa\n5. 4.4 Relación con Preguntas y Objetivos\n6. Sección / Eje temático: Elemento Metodológico\n7. Sección / Eje temático: Ejemplo de Alineación\nBase única de generación: \"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\nModelo 3D principal seleccionado: Mesa Experimental 3D con Matraz, Vaso Agitador y Mechero (hero_estacion_matraces_lab)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [1] \"4.4 Relación con Preguntas y Objetivos\" Organiza su contenido en torno a: [3] \"Elemento Metodológico\", [4] \"Ejemplo de Alineación\", [6] \"Pregunta General\", [8] \"Objetivo General\". Desarrolla 15 puntos temáticos/definiciones clave (\"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"; Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (10 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 7\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"4.4 Relación con Preguntas y Objetivos\"",
+          "Explicación central: [2] \"La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"",
+          "Explicación central: [5] \"¿De qué manera influye el estrés laboral en la productividad operativa de la empresa\"",
+          "Explicación central: [7] \"Determinar la influencia del estrés laboral en la productividad operativa de la empresa\"",
+          "Explicación central: [9] \"A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa\"",
+          "Explicación central: \"4.4 Relación con Preguntas y Objetivos\"",
+          "Explicación central: 5. 4.4 Relación con Preguntas y Objetivos",
+          "\"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (10 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 7\")",
+          "La diapositiva aborda de forma central el tema \"4.4 Relación con Preguntas y Objetivos\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo. Organiza su contenido en torno a: Elemento Metodológico, Ejemplo de Alineación, Pregunta General, Objetivo General. Desarrolla 1 puntos temáticos/definiciones clave (4.4 Relación con Preguntas y Objetivos).",
+          "Conceptos nucleares identificados en el texto: Relacion • Preguntas • Objetivos • Investigacion",
+          "1. Explicación central: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.",
+          "2. Explicación central: ¿De qué manera influye el estrés laboral en la productividad operativa de la empresa",
+          "3. Explicación central: Determinar la influencia del estrés laboral en la productividad operativa de la empresa",
+          "4. Explicación central: A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa",
+          "6. Sección / Eje temático: Elemento Metodológico",
+          "7. Sección / Eje temático: Ejemplo de Alineación",
+          "Base única de generación: \"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"",
+          "Modelo 3D principal seleccionado: Mesa Experimental 3D con Matraz, Vaso Agitador y Mechero (hero_estacion_matraces_lab)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+          "Sección / Eje temático: [3] \"Elemento Metodológico\"",
+          "Sección / Eje temático: [4] \"Ejemplo de Alineación\"",
+          "Sección / Eje temático: [6] \"Pregunta General\"",
+          "Sección / Eje temático: [8] \"Objetivo General\"",
+          "Sección / Eje temático: [10] \"Hipótesis de Investigación (Hi)\"",
+          "Sección / Eje temático: Ciencia, Experimentación y Método Científico"
+        ],
+        "subtemasDetectados": [
+          "\"4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (10 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 7\")",
+          "La diapositiva aborda de forma central el tema \"4.4 Relación con Preguntas y Objetivos\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo. Organiza su contenido en torno a: Elemento Metodológico, Ejemplo de Alineación, Pregunta General, Objetivo General. Desarrolla 1 puntos temáticos/definiciones clave (4.4 Relación con Preguntas y Objetivos).",
+          "Conceptos nucleares identificados en el texto: Relacion • Preguntas • Objetivos • Investigacion"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"4.4 Relación con Preguntas y Objetivos\"",
+          "Explicación central: [2] \"La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.\"",
+          "Explicación central: [5] \"¿De qué manera influye el estrés laboral en la productividad operativa de la empresa\"",
+          "Explicación central: [7] \"Determinar la influencia del estrés laboral en la productividad operativa de la empresa\"",
+          "Explicación central: [9] \"A mayor nivel de estrés laboral, menor será la productividad operativa en la empresa\""
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+        "conceptosClave": [
+          "Relacion",
+          "Preguntas",
+          "Objetivos",
+          "Investigacion"
+        ],
+        "cifrasDetectadas": [
+          "4.4",
+          "58%",
+          "77%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          24,
+          58,
+          77,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_arco_triunfal_cinetico_dc_5f11012e",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_arco_triunfal_cinetico_dc_5f11012e)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "objetivo"
+              ]
+            },
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
+              "palabrasClave": [
+                "logica"
+              ]
+            },
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor Óptico de Observación y Exploración",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.4 Relación con Preguntas y Objetivos: La investigación exige una alineación perfecta (congruencia metodológica). La hipótesis debe responder exactamente a la pregunta y alinearse al objetivo.",
+            "sustantivosClave": [
+              "Relacion",
+              "Preguntas",
+              "Objetivos",
+              "Investigacion"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "hipotesis"
+            ],
+            "metaforaVisual": "Microscopio de Investigación Científica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_arco_triunfal_cinetico_dc_5f11012e)",
+        "elementoVisualId": "laboratorio__desde_cero_arco_triunfal_cinetico_dc_5f11012e",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_arco_triunfal_cinetico_dc_5f11012e)",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_flujo_deductivo_inductivo",
+          "mod_telescopio_observacion"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de Síntesis y Objetivo Conceptual, Cascada Lógica Deductiva (General a Particular), Visor Óptico de Observación y Exploración)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energético & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeInOutCubic|pal_coral_cobalto|hero_estacion_matraces_lab|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_1809\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_arco_triunfal_cinetico_dc_5f11012e\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjQgUmVsYWNpw7NuIGNvbiBQcmVndW50YXMgeSBPYmpldGl2b3M6IExhIGludmVzdGlnYWNpw7NuIGV4aWdlIHVuYSBhbGluZWFjacOzbiBwZXJmZWN0YSAoY29uZ3J1ZW5jaWEgbWV0b2RvbMOzZ2ljYSkuIExhIGhpcMOzdGVzaXMgZGViZSByZXNwb25kZXIgZXhhY3RhbWVudGUgYSBsYSBwcmVndW50YSB5IGFsaW5lYXJzZSBhbCBvYmpldGl2by4iLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19hcmNvX3RyaXVuZmFsX2NpbmV0aWNvX2RjXzVmMTEwMTJlIiwgImJhc2VfdGlwbyI6ICJiYXNlX2Nhc2NhZGFfM19uaXZlbGVzIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfNWYxMTAxMmUiLCAiYW5pbWFjaW9uIjogImJhcnJpZG9fb3B0aWNvIiwgInZlbG9jaWRhZCI6IDAuOH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfY2FzY2FkYV8zX25pdmVsZXMiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFycmlkb19wYW5vcmFtaWNvIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjc0LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY181ZjExMDEyZSIsICJlc3RydWN0dXJhX21hY3JvIjogImFyY29fdHJpdW5mYWxfY2luZXRpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbGFzX2NpbmV0aWNhc19hcnRpY3VsYWRhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZGlhZGVtYV9hcmNvc19kb3JhZG9zIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQXJjbyBUcml1bmZhbCBDaW5ldGljbyDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4zNiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjB9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzk2Njc5NyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiZXN0YWNpb25fbHVtaW5hcmlhX2VzdHVkaW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJvYnNpZGlhbmFfb3JvX3Jvc2EiLCAicml0bW9fY2luZW1hdGljbyI6ICJmbHVpZG9fYXJtb25pY28iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMjIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTcwNTIwLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzVmMTEwMTJlIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfNWYxMTAxMmUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhcmNvX3RyaXVuZmFsX2NpbmV0aWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJtYXRyaXpfZGF0b3Nfdml2YSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYWxhc19jaW5ldGljYXNfYXJ0aWN1bGFkYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImRpYWRlbWFfYXJjb3NfZG9yYWRvcyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJzdGVlbF9vYnNpZGlhbiIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFyY28gVHJpdW5mYWwgQ2luZXRpY28g4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_7_1796276066262.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_7.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:34 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:34 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
