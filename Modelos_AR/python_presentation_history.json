@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositva 15",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositva 15",
-    "targetIndex": 37,
-    "arquetipoId": "arq_3_aula",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "arco_panoramico",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_mapa_temario_modular",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeOutBack|pal_cian_esmeralda|hero_mapa_temario_modular|solo_idea_principal",
-    "timestamp": 1796248217
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 16",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 16",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutCubic|pal_purpura_neon|hero_celda_manufactura_robotica|solo_idea_principal",
     "timestamp": 1796278962
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 9",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 9",
+    "targetIndex": 106,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_doble_helice_adn",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|comparativas_listas|ejes_opuestos_alternados|arco_panoramico|linear|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
+    "timestamp": 1796279051
   }
 ]
