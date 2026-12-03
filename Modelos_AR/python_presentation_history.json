@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 6",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 6",
-    "targetIndex": 28,
-    "arquetipoId": "arq_0_lab",
-    "modoCoreografia": "metricas_datos",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_grafica_barras_tendencia",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_0_lab|metricas_datos|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
-    "timestamp": 1796243338
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 7",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 7",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|metricas_datos|ascenso_vertical_progresivo|escalera_diagonal_3d|easeOutBack|pal_esmeralda_solar|hero_escalera_etapas|solo_idea_principal",
     "timestamp": 1796278080
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 24",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 24",
+    "targetIndex": 97,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutSine|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1796278182
   }
 ]
