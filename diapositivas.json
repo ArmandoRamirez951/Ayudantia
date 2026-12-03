@@ -286,11 +286,11 @@
                 "rol": "principal",
                 "tipo": "prisma_optico_espectro",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
                   0.04
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 0.94,
                 "frecuencia": 1.24,
                 "amplitud": 0.04,
@@ -537,9 +537,9 @@
                 "rol": "principal",
                 "tipo": "brujula_temario",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.165,
                 "scale": 1.14,
@@ -831,9 +831,9 @@
                 "rol": "principal",
                 "tipo": "arbol_taxonomico",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.165,
                 "scale": 1.14,
@@ -1353,9 +1353,9 @@
                 "rol": "principal",
                 "tipo": "carrusel_4_estaciones",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.165,
                 "scale": 1.14,
@@ -1636,7 +1636,7 @@
                 "scale": 0.78,
                 "frecuencia": 1.66,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -1937,9 +1937,9 @@
                 "rol": "principal",
                 "tipo": "lupa_optica",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -2224,11 +2224,11 @@
                 "rol": "principal",
                 "tipo": "engranajes_sincronizados",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.14,
                 "frecuencia": 1.38,
                 "amplitud": 0.04,
@@ -2241,7 +2241,7 @@
             "escenografia_cinetica": "puente_cinetico",
             "acabado_material": "bronce_botanico_nogal",
             "ritmo_cinematico": "precision_escalonada",
-            "angulo_escena": 0.0,
+            "angulo_escena": 0,
             "es_actualizacion": false,
             "semilla_creativa": 381512
           },
@@ -2524,15 +2524,15 @@
                 "rol": "principal",
                 "tipo": "balanza_clasica",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
                   -0.34
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 0.76,
                 "frecuencia": 1.38,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -2853,7 +2853,7 @@
                 "scale": 0.78,
                 "frecuencia": 1.52,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -3154,7 +3154,7 @@
                 "scale": 0.78,
                 "frecuencia": 1.66,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -3440,7 +3440,7 @@
                 "scale": 0.78,
                 "frecuencia": 1.1,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -3463,7 +3463,7 @@
             "escenografia_cinetica": "columnata_hexagonal_luz",
             "acabado_material": "platino_cristal_zafiro",
             "ritmo_cinematico": "fluido_armonico",
-            "angulo_escena": 0.0,
+            "angulo_escena": 0,
             "es_actualizacion": false,
             "semilla_creativa": 393410
           },
@@ -3743,9 +3743,9 @@
                 "rol": "principal",
                 "tipo": "balanza_clasica",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.055,
                 "scale": 1.14,
@@ -4036,9 +4036,9 @@
                 "rol": "principal",
                 "tipo": "embudo_deductivo",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.11,
                 "scale": 1.14,
@@ -4333,9 +4333,9 @@
                 "rol": "principal",
                 "tipo": "cubo_descomposicion",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.165,
                 "scale": 1.14,
@@ -4622,11 +4622,11 @@
                 "rol": "principal",
                 "tipo": "torre_niveles",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.14,
                 "frecuencia": 1.1,
                 "amplitud": 0.04,
@@ -4639,7 +4639,7 @@
             "escenografia_cinetica": "anillos_pendulo_orbital",
             "acabado_material": "bronce_botanico_nogal",
             "ritmo_cinematico": "oleaje_organico",
-            "angulo_escena": 0.0,
+            "angulo_escena": 0,
             "es_actualizacion": false,
             "semilla_creativa": 391178
           },
@@ -4940,7 +4940,7 @@
                 "scale": 0.78,
                 "frecuencia": 1.1,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               },
               {
                 "rol": "complemento_1",
@@ -5214,9 +5214,9 @@
                 "rol": "principal",
                 "tipo": "escaner_perfil",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.11,
                 "scale": 1.14,
@@ -5497,9 +5497,9 @@
                 "rol": "principal",
                 "tipo": "correlacion_satelites",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -5789,9 +5789,9 @@
                 "rol": "principal",
                 "tipo": "cadena_causal",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.22,
                 "scale": 1.14,
@@ -6068,15 +6068,15 @@
                 "rol": "principal",
                 "tipo": "brujula_navegacion_innovacion",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.14,
                 "frecuencia": 1.1,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -6085,7 +6085,7 @@
             "escenografia_cinetica": "corona_engranajes_basal",
             "acabado_material": "obsidiana_oro_rosa",
             "ritmo_cinematico": "orbital_cinematografico",
-            "angulo_escena": 0.0,
+            "angulo_escena": 0,
             "es_actualizacion": false,
             "semilla_creativa": 398450
           },
@@ -6346,9 +6346,9 @@
                 "rol": "principal",
                 "tipo": "taller_mesa_ingenieria",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.22,
                 "scale": 1.14,
@@ -6642,15 +6642,15 @@
                 "rol": "principal",
                 "tipo": "prensa_imprenta_editorial",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.165,
                 "scale": 1.14,
                 "frecuencia": 1.38,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -6918,9 +6918,9 @@
                 "rol": "principal",
                 "tipo": "resultados_trofeo_sintesis",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.11,
                 "scale": 1.14,
@@ -7220,15 +7220,15 @@
                 "rol": "principal",
                 "tipo": "planteamiento_problema",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
                   0.04
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 0.94,
                 "frecuencia": 1.66,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -7237,7 +7237,7 @@
             "escenografia_cinetica": "anillos_giroscopio",
             "acabado_material": "marfil_laton_imperial",
             "ritmo_cinematico": "precision_escalonada",
-            "angulo_escena": 0.0,
+            "angulo_escena": 0,
             "es_actualizacion": false,
             "semilla_creativa": 413210
           },
@@ -7474,9 +7474,9 @@
                 "rol": "principal",
                 "tipo": "espiral_conocimiento_fibonacci",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.11,
                 "scale": 1.14,
@@ -7755,9 +7755,9 @@
                 "rol": "principal",
                 "tipo": "reloj_arena_cronologia",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.22,
                 "scale": 1.14,
@@ -8038,9 +8038,9 @@
                 "rol": "principal",
                 "tipo": "catapulta_idea_chispa",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -8330,9 +8330,9 @@
                 "rol": "principal",
                 "tipo": "hipotesis_laboratorio",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.11,
                 "scale": 1.14,
@@ -8622,9 +8622,9 @@
                 "rol": "principal",
                 "tipo": "brujula_criterios_seleccion",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.22,
                 "scale": 1.14,
@@ -8914,9 +8914,9 @@
                 "rol": "principal",
                 "tipo": "muestreo_poblacion",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -9201,15 +9201,15 @@
                 "rol": "principal",
                 "tipo": "embudo_delimitacion_espiral",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.055,
                 "scale": 1.14,
                 "frecuencia": 1.38,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -9494,9 +9494,9 @@
                 "rol": "principal",
                 "tipo": "diseno_experimental",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.165,
                 "scale": 1.14,
@@ -9777,9 +9777,9 @@
                 "rol": "principal",
                 "tipo": "globo_economico_mercadeo",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.11,
                 "scale": 1.14,
@@ -10059,9 +10059,9 @@
                 "rol": "principal",
                 "tipo": "cronograma_reloj",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.11,
                 "scale": 1.14,
@@ -10354,9 +10354,9 @@
                 "rol": "principal",
                 "tipo": "radar_contexto_organizacional",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.22,
                 "scale": 1.14,
@@ -10649,9 +10649,9 @@
                 "rol": "principal",
                 "tipo": "ecosistema_energia_renovable",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.11,
                 "scale": 1.14,
@@ -10932,9 +10932,9 @@
                 "rol": "principal",
                 "tipo": "prisma_sintesis",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.165,
                 "scale": 1.14,
@@ -11226,11 +11226,11 @@
                 "rol": "principal",
                 "tipo": "diana_objetivos_precision",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.14,
                 "frecuencia": 1.52,
                 "amplitud": 0.04,
@@ -11243,7 +11243,7 @@
             "escenografia_cinetica": "orbita_astrolabio_doble",
             "acabado_material": "terracota_bronce_antiguo",
             "ritmo_cinematico": "impulso_relojero",
-            "angulo_escena": 0.0,
+            "angulo_escena": 0,
             "es_actualizacion": false,
             "semilla_creativa": 439094
           },
@@ -11522,11 +11522,11 @@
                 "rol": "principal",
                 "tipo": "escalera_taxonomia_bloom",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 1.14,
                 "frecuencia": 1.66,
                 "amplitud": 0.04,
@@ -11539,7 +11539,7 @@
             "escenografia_cinetica": "columnata_hexagonal_luz",
             "acabado_material": "cobre_industrial_acero",
             "ritmo_cinematico": "fluido_armonico",
-            "angulo_escena": 0.0,
+            "angulo_escena": 0,
             "es_actualizacion": false,
             "semilla_creativa": 432272
           },
@@ -11810,9 +11810,9 @@
                 "rol": "principal",
                 "tipo": "red_neuronal_arquitectura",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.22,
                 "scale": 1.14,
@@ -12091,9 +12091,9 @@
                 "rol": "principal",
                 "tipo": "interrogante_motor_preguntas",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -12383,9 +12383,9 @@
                 "rol": "principal",
                 "tipo": "reloj_mecanismo_tourbillon",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.165,
                 "scale": 1.14,
@@ -12672,15 +12672,15 @@
                 "rol": "principal",
                 "tipo": "matriz_congruencia_3d",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.165,
                 "scale": 1.14,
                 "frecuencia": 1.52,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -12949,9 +12949,9 @@
                 "rol": "principal",
                 "tipo": "etica_justicia",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.11,
                 "scale": 1.14,
@@ -13226,9 +13226,9 @@
                 "rol": "principal",
                 "tipo": "teatro_dialogo_comunicacion",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.11,
                 "scale": 1.14,
@@ -13508,9 +13508,9 @@
                 "rol": "principal",
                 "tipo": "pilares_justificacion_arco",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -13799,9 +13799,9 @@
                 "rol": "principal",
                 "tipo": "puente_arquitectonico_estructura",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.11,
                 "scale": 1.14,
@@ -14093,9 +14093,9 @@
                 "rol": "principal",
                 "tipo": "estanteria_referencias_apa",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.165,
                 "scale": 1.14,
@@ -14402,11 +14402,11 @@
                 "rol": "principal",
                 "tipo": "orbe_sintesis_cristalino",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
                   0.04
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 0.94,
                 "frecuencia": 1.66,
                 "amplitud": 0.04,
@@ -14683,11 +14683,11 @@
                 "rol": "principal",
                 "tipo": "boveda_archivo_clasificador",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
                   0.04
                 ],
-                "rotY": 0.0,
+                "rotY": 0,
                 "scale": 0.94,
                 "frecuencia": 1.1,
                 "amplitud": 0.04,
@@ -14969,15 +14969,15 @@
                 "rol": "principal",
                 "tipo": "observatorio_constelacion_citas",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
                 "frecuencia": 1.1,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -15238,9 +15238,9 @@
                 "rol": "principal",
                 "tipo": "tablero_estrategia_ajedrez",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -15507,9 +15507,9 @@
                 "rol": "principal",
                 "tipo": "cimientos_templo_teorico",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.165,
                 "scale": 1.14,
@@ -15776,9 +15776,9 @@
                 "rol": "principal",
                 "tipo": "faro_orientador_estudio",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.165,
                 "scale": 1.14,
@@ -16045,9 +16045,9 @@
                 "rol": "principal",
                 "tipo": "marco_teorico_biblioteca",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.055,
                 "scale": 1.14,
@@ -16314,9 +16314,9 @@
                 "rol": "principal",
                 "tipo": "tamiz_filtrado_critico",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.165,
                 "scale": 1.14,
@@ -16583,15 +16583,15 @@
                 "rol": "principal",
                 "tipo": "piramide_fuentes_3niveles",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.165,
                 "scale": 1.14,
                 "frecuencia": 1.38,
                 "amplitud": 0.04,
-                "fase": 0.0
+                "fase": 0
               }
             ]
           },
@@ -16852,9 +16852,9 @@
                 "rol": "principal",
                 "tipo": "diagrama_venn_booleano",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -17121,9 +17121,9 @@
                 "rol": "principal",
                 "tipo": "globo_coordenadas_referencial",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": -0.055,
                 "scale": 1.14,
@@ -17390,9 +17390,9 @@
                 "rol": "principal",
                 "tipo": "lentes_macro_micro",
                 "pos": [
-                  0.0,
+                  0,
                   -0.46,
-                  0.0
+                  0
                 ],
                 "rotY": 0.11,
                 "scale": 1.14,
@@ -17624,6 +17624,319 @@
       "fechaCreacion": "02/12/26, 2:46 p.m.",
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 2:46 p.m.",
+      "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796268628553",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 12",
+      "codigoAnimacion": "<a-entity id=\"arq_4_observatorio_74992\" data-anim-signature=\"arq_4_observatorio|comparativas_listas|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_indigo_aurora|hero_escudo_multicapa_laser|solo_idea_principal\" data-choreography=\"comparativas_listas\" data-visual-element=\"naturaleza__desde_cero_piramide_invertida_levitante_dc_0356c515\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Índigo Aurora & Turquesa) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#6366f1\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fde047\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_1508\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_piramide_invertida_levitante_dc_0356c515\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJEaW1lbnNpb25lcyBSZWZlcmVuY2lhbGVzOiBTdXN0ZW50byBub3JtYXRpdm8uIEZ1bmRhbWVudGFsIHNpIGVsIGVzdHVkaW8gdHJhdGEiLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3BpcmFtaWRlX2ludmVydGlkYV9sZXZpdGFudGVfZGNfMDM1NmM1MTUiLCAiYmFzZV90aXBvIjogImJhc2VfbWF0cml6X2hleGFnb25hbF9mbG90YW50ZSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjXzAzNTZjNTE1IiwgImFuaW1hY2lvbiI6ICJicmlzYV9vcmdhbmljYSIsICJ2ZWxvY2lkYWQiOiAwLjc4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9tYXRyaXpfaGV4YWdvbmFsX2Zsb3RhbnRlIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImluY2xpbmFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzAzNTZjNTE1IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAic2F0ZWxpdGVzX2VsaXB0aWNvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiaGFsb3NfY29uY2VudHJpY29zX3B1bHNvIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBpcmFtaWRlIEludmVydGlkYSBMZXZpdGFudGUg4oCiIExlbnRlIEludmVzdGlnYWNpb24ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMzYsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4zMX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNTIzMjcxIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYmFsdG9fY29icmVfY2VwaWxsYWRvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiaW1wdWxzb19yZWxvamVybyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMTEsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNzI3MDAxLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzAzNTZjNTE1In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMDM1NmM1MTUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwaXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJzYXRlbGl0ZXNfZWxpcHRpY29zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDQsICJlc2NhbGFfdmVydGljYWwiOiAwLjk2OCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):\r\n     [1] \"Dimensiones Referenciales\"\r\n     [2] \"Legal o Jurídico\"\r\n     [3] \"Histórico\"\r\n     [4] \"Sustento normativo. Fundamental si el estudio trata\"\r\n     [5] \"Evolución del problema a través del tiempo. Permite\"\r\n     [6] \"sobre auditorías, derechos laborales,\"\r\n     [7] \"entender cómo la situación llegó a su estado actual\"\r\n     [8] \"contaminación ambiental o regulaciones\"\r\n     [9] \"crítico.\"\r\n     [10] \"tecnológicas.\"\r\n     [11] \"Institucional\"\r\n     [12] \"Geográfico / Demográfico\"\r\n     [13] \"Descripción del sujeto de estudio (empresa,\"\r\n     [14] \"Características de la población (edad, ingresos,\"\r\n     [15] \"escuela, hospital). Su cultura, tamaño y estructura\"\r\n     [16] \"educación) y del territorio físico donde ocurre el\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Dimensiones Referenciales\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 12\")\r\n   • Área / Clasificación disciplinar: Seguridad, Normatividad y Auditoría\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Dimensiones Referenciales\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Sustento normativo. Fundamental si el estudio trata Organiza su contenido en torno a: Legal o Jurídico, Histórico, sobre auditorías, derechos laborales,, contaminación ambiental o regulaciones.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Dimensiones • Referenciales • Sustento • Normativo\r\n   1. Explicación central: Sustento normativo. Fundamental si el estudio trata\r\n   2. Explicación central: Evolución del problema a través del tiempo. Permite\r\n   3. Explicación central: entender cómo la situación llegó a su estado actual\r\n   4. Explicación central: Descripción del sujeto de estudio (empresa,\r\n   5. Explicación central: Características de la población (edad, ingresos,\r\n   6. Explicación central: escuela, hospital). Su cultura, tamaño y estructura\r\n   7. Explicación central: educación) y del territorio físico donde ocurre el\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"\r\n   • Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Azul Marino Institucional (6%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):\r\n     [1] \"Dimensiones Referenciales\"\r\n     [2] \"Legal o Jurídico\"\r\n     [3] \"Histórico\"\r\n     [4] \"Sustento normativo. Fundamental si el estudio trata\"\r\n     [5] \"Evolución del problema a través del tiempo. Permite\"\r\n     [6] \"sobre auditorías, derechos laborales,\"\r\n     [7] \"entender cómo la situación llegó a su estado actual\"\r\n     [8] \"contaminación ambiental o regulaciones\"\r\n     [9] \"crítico.\"\r\n     [10] \"tecnológicas.\"\r\n     [11] \"Institucional\"\r\n     [12] \"Geográfico / Demográfico\"\r\n     [13] \"Descripción del sujeto de estudio (empresa,\"\r\n     [14] \"Características de la población (edad, ingresos,\"\r\n     [15] \"escuela, hospital). Su cultura, tamaño y estructura\"\r\n     [16] \"educación) y del territorio físico donde ocurre el\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Dimensiones Referenciales\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 12\")\r\n   • Área / Clasificación disciplinar: Seguridad, Normatividad y Auditoría\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Dimensiones Referenciales\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Sustento normativo. Fundamental si el estudio trata Organiza su contenido en torno a: Legal o Jurídico, Histórico, sobre auditorías, derechos laborales,, contaminación ambiental o regulaciones.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Dimensiones • Referenciales • Sustento • Normativo\r\n   1. Explicación central: Sustento normativo. Fundamental si el estudio trata\r\n   2. Explicación central: Evolución del problema a través del tiempo. Permite\r\n   3. Explicación central: entender cómo la situación llegó a su estado actual\r\n   4. Explicación central: Descripción del sujeto de estudio (empresa,\r\n   5. Explicación central: Características de la población (edad, ingresos,\r\n   6. Explicación central: escuela, hospital). Su cultura, tamaño y estructura\r\n   7. Explicación central: educación) y del territorio físico donde ocurre el\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"\r\n   • Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Azul Marino Institucional (6%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_piramide_invertida_levitante_dc_0356c515",
+          "base_tipo": "base_matriz_hexagonal_flotante",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_piramide_invertida_levitante_dc_0356c515",
+            "animacion": "brisa_organica",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_matriz_hexagonal_flotante",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_0356c515",
+                  "estructura_macro": "piramide_invertida_levitante",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "satelites_elipticos",
+                  "corona_superior": "halos_concentricos_pulso",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 4,
+                  "escala_vertical": 0.968,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Piramide Invertida Levitante • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.11,
+                "scale": 1.04,
+                "frecuencia": 1.36,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_523271",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "cobalto_cobre_cepillado",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": -0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 727001,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_0356c515"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_0356c515",
+            "estructura_macro": "piramide_invertida_levitante",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "satelites_elipticos",
+            "corona_superior": "halos_concentricos_pulso",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 4,
+            "escala_vertical": 0.968,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Piramide Invertida Levitante • Lente Investigacion"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.766,
+            0.91,
+            1.046,
+            1.208
+          ],
+          "barCenterY": [
+            -0.137,
+            -0.065,
+            0.003,
+            0.084
+          ],
+          "trendAngleDeg": 17.064,
+          "trendLength": 1.746,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1028,
+          "sweepDurMs": 1601,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "3.150 5.400 4.772",
+            "rimPos": "-2.985 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata",
+        "targetIndex": 60,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"",
+        "textoExtraidoOCR": "\"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"\nTotal de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):\n[1] \"Dimensiones Referenciales\"\n[2] \"Legal o Jurídico\"\n[3] \"Histórico\"\n[4] \"Sustento normativo. Fundamental si el estudio trata\"\n[5] \"Evolución del problema a través del tiempo. Permite\"\n[6] \"sobre auditorías, derechos laborales,\"\n[7] \"entender cómo la situación llegó a su estado actual\"\n[8] \"contaminación ambiental o regulaciones\"\n[9] \"crítico.\"\n[10] \"tecnológicas.\"\n[11] \"Institucional\"\n[12] \"Geográfico / Demográfico\"\n[13] \"Descripción del sujeto de estudio (empresa,\"\n[14] \"Características de la población (edad, ingresos,\"\n[15] \"escuela, hospital). Su cultura, tamaño y estructura\"\n[16] \"educación) y del territorio físico donde ocurre el\"\n\"Dimensiones Referenciales\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 12\")\nSeguridad, Normatividad y Auditoría\nLa diapositiva aborda de forma central el tema \"Dimensiones Referenciales\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Sustento normativo. Fundamental si el estudio trata Organiza su contenido en torno a: Legal o Jurídico, Histórico, sobre auditorías, derechos laborales,, contaminación ambiental o regulaciones.\nConceptos nucleares identificados en el texto: Dimensiones • Referenciales • Sustento • Normativo\n1. Explicación central: Sustento normativo. Fundamental si el estudio trata\n2. Explicación central: Evolución del problema a través del tiempo. Permite\n3. Explicación central: entender cómo la situación llegó a su estado actual\n4. Explicación central: Descripción del sujeto de estudio (empresa,\n5. Explicación central: Características de la población (edad, ingresos,\n6. Explicación central: escuela, hospital). Su cultura, tamaño y estructura\n7. Explicación central: educación) y del territorio físico donde ocurre el\nBase única de generación: \"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"\nModelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [4] \"Sustento normativo. Fundamental si el estudio trata\" Organiza su contenido en torno a: [1] \"Dimensiones Referenciales\", [2] \"Legal o Jurídico\", [3] \"Histórico\", [6] \"sobre auditorías, derechos laborales,\". Desarrolla 16 puntos temáticos/definiciones clave (\"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"; Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):; \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 12\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Sustento normativo. Fundamental si el estudio trata\"",
+          "Explicación central: [5] \"Evolución del problema a través del tiempo. Permite\"",
+          "Explicación central: [7] \"entender cómo la situación llegó a su estado actual\"",
+          "Explicación central: [13] \"Descripción del sujeto de estudio (empresa,\"",
+          "Explicación central: [14] \"Características de la población (edad, ingresos,\"",
+          "Explicación central: [15] \"escuela, hospital). Su cultura, tamaño y estructura\"",
+          "Explicación central: [16] \"educación) y del territorio físico donde ocurre el\"",
+          "\"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 12\")",
+          "La diapositiva aborda de forma central el tema \"Dimensiones Referenciales\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Sustento normativo. Fundamental si el estudio trata Organiza su contenido en torno a: Legal o Jurídico, Histórico, sobre auditorías, derechos laborales,, contaminación ambiental o regulaciones.",
+          "Conceptos nucleares identificados en el texto: Dimensiones • Referenciales • Sustento • Normativo",
+          "1. Explicación central: Sustento normativo. Fundamental si el estudio trata",
+          "2. Explicación central: Evolución del problema a través del tiempo. Permite",
+          "3. Explicación central: entender cómo la situación llegó a su estado actual",
+          "4. Explicación central: Descripción del sujeto de estudio (empresa,",
+          "5. Explicación central: Características de la población (edad, ingresos,",
+          "6. Explicación central: escuela, hospital). Su cultura, tamaño y estructura",
+          "7. Explicación central: educación) y del territorio físico donde ocurre el",
+          "Base única de generación: \"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"",
+          "Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Dimensiones Referenciales\"",
+          "Sección / Eje temático: [2] \"Legal o Jurídico\"",
+          "Sección / Eje temático: [3] \"Histórico\"",
+          "Sección / Eje temático: [6] \"sobre auditorías, derechos laborales,\"",
+          "Sección / Eje temático: [8] \"contaminación ambiental o regulaciones\"",
+          "Sección / Eje temático: [9] \"crítico.\"",
+          "Sección / Eje temático: [10] \"tecnológicas.\"",
+          "Sección / Eje temático: [11] \"Institucional\"",
+          "Sección / Eje temático: [12] \"Geográfico / Demográfico\"",
+          "Sección / Eje temático: Seguridad, Normatividad y Auditoría"
+        ],
+        "subtemasDetectados": [
+          "\"Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 12\")",
+          "La diapositiva aborda de forma central el tema \"Dimensiones Referenciales\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Sustento normativo. Fundamental si el estudio trata Organiza su contenido en torno a: Legal o Jurídico, Histórico, sobre auditorías, derechos laborales,, contaminación ambiental o regulaciones.",
+          "Conceptos nucleares identificados en el texto: Dimensiones • Referenciales • Sustento • Normativo"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Sustento normativo. Fundamental si el estudio trata\"",
+          "Explicación central: [5] \"Evolución del problema a través del tiempo. Permite\"",
+          "Explicación central: [7] \"entender cómo la situación llegó a su estado actual\"",
+          "Explicación central: [13] \"Descripción del sujeto de estudio (empresa,\"",
+          "Explicación central: [14] \"Características de la población (edad, ingresos,\""
+        ],
+        "categoriaTematica": "seguridad_normas",
+        "etiquetaTema": "Seguridad, Normatividad y Auditoría",
+        "modoCoreografia": "comparativas_listas",
+        "etiquetaCoreografia": "Escudo Protector 3D y Candado de Seguridad",
+        "conceptosClave": [
+          "Dimensiones",
+          "Referenciales",
+          "Sustento",
+          "Normativo"
+        ],
+        "cifrasDetectadas": [
+          "43%",
+          "60%",
+          "76%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          43,
+          60,
+          76,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_piramide_invertida_levitante_dc_0356c515",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_piramide_invertida_levitante_dc_0356c515)",
+            "categoriaId": "seguridad_normas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "referencia"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Dimensiones Referenciales: Sustento normativo. Fundamental si el estudio trata",
+            "sustantivosClave": [
+              "Dimensiones",
+              "Referenciales",
+              "Sustento",
+              "Normativo"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "norma"
+            ],
+            "metaforaVisual": "Escudo de Protección Normativa"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_piramide_invertida_levitante_dc_0356c515)",
+        "elementoVisualId": "naturaleza__desde_cero_piramide_invertida_levitante_dc_0356c515",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_piramide_invertida_levitante_dc_0356c515)",
+        "secundariosIds": [
+          "mod_carpeta_muestreo_datos",
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Portapapeles de Muestreo y Registro de Datos, Pila de Libros de Fundamentos y Marco Teórico, Cubos de Descomposición Analítica en Partes)",
+        "paleta": {
+          "id": "pal_indigo_aurora",
+          "nombre": "Índigo Aurora & Turquesa",
+          "primario": "#6366f1",
+          "secundario": "#2dd4bf",
+          "acento": "#fde047",
+          "contraste": "#ec4899",
+          "hudBg": "#050b24",
+          "badgeBg": "#1e1b4b"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_4_observatorio|comparativas_listas|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_indigo_aurora|hero_escudo_multicapa_laser|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_1508\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_piramide_invertida_levitante_dc_0356c515\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJEaW1lbnNpb25lcyBSZWZlcmVuY2lhbGVzOiBTdXN0ZW50byBub3JtYXRpdm8uIEZ1bmRhbWVudGFsIHNpIGVsIGVzdHVkaW8gdHJhdGEiLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3BpcmFtaWRlX2ludmVydGlkYV9sZXZpdGFudGVfZGNfMDM1NmM1MTUiLCAiYmFzZV90aXBvIjogImJhc2VfbWF0cml6X2hleGFnb25hbF9mbG90YW50ZSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjXzAzNTZjNTE1IiwgImFuaW1hY2lvbiI6ICJicmlzYV9vcmdhbmljYSIsICJ2ZWxvY2lkYWQiOiAwLjc4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9tYXRyaXpfaGV4YWdvbmFsX2Zsb3RhbnRlIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImluY2xpbmFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzAzNTZjNTE1IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAic2F0ZWxpdGVzX2VsaXB0aWNvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiaGFsb3NfY29uY2VudHJpY29zX3B1bHNvIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBpcmFtaWRlIEludmVydGlkYSBMZXZpdGFudGUg4oCiIExlbnRlIEludmVzdGlnYWNpb24ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMzYsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC4zMX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNTIzMjcxIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYmFsdG9fY29icmVfY2VwaWxsYWRvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiaW1wdWxzb19yZWxvamVybyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMTEsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNzI3MDAxLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzAzNTZjNTE1In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMDM1NmM1MTUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwaXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJzYXRlbGl0ZXNfZWxpcHRpY29zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDQsICJlc2NhbGFfdmVydGljYWwiOiAwLjk2OCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_12_1796268628299.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_12.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:30 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:30 p.m.",
       "ultimoEstado": "Creado"
     }
   ]
