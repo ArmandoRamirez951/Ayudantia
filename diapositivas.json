@@ -32149,6 +32149,317 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:24 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796279159471",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 10",
+      "codigoAnimacion": "<a-entity id=\"arq_1_cyber_51070\" data-anim-signature=\"arq_1_cyber|conceptos_definiciones|eje_z_profundidad|diamante_orbital|easeInOutCubic|pal_purpura_neon|hero_microscopio_articulado|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_torre_helice_doble_dc_ea85c5c8\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_4556\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_torre_helice_doble_dc_ea85c5c8\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJEZWZlbmRpZW5kbyB0dSBJbnZlc3RpZ2FjacOzbjogRWwgcMO6YmxpY28gbm8gbGVlIHDDoXJyYWZvcyBsYXJnb3MgZW4gcGFudGFsbGEgKFVuYSBzdWdlcmVuY2lhIGNsw6FzaWNhIHBhcmEgZGlhcG9zaXRpdmFzKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2VhODVjNWM4IiwgImJhc2VfdGlwbyI6ICJiYXNlX2Nhc2NhZGFfM19uaXZlbGVzIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2VhODVjNWM4IiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9jYXNjYWRhXzNfbml2ZWxlcyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZWE4NWM1YzgiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJ0b3JyZV9oZWxpY2VfZG9ibGUiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJjb3JvbmFfZW5ncmFuYWplc19mbG90YW50ZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJvY3RhZ29ub19lc2NhbG9uYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAzNiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIEVuZ3JhbmFqZSBQbGFuZXRhcmlvIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4wOCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18wNDcyMzIiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvbHVtbmF0YV9oZXhhZ29uYWxfbHV6IiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYnJvbmNlX2JvdGFuaWNvX25vZ2FsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib2xlYWplX29yZ2FuaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjAsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMjQ5OTU0LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2VhODVjNWM4In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZWE4NWM1YzgiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJ0b3JyZV9oZWxpY2VfZG9ibGUiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJjb3JvbmFfZW5ncmFuYWplc19mbG90YW50ZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJvY3RhZ29ub19lc2NhbG9uYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAzNiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIEVuZ3JhbmFqZSBQbGFuZXRhcmlvIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (18 bloque(s) de información):\r\n     [1] \"Defendiendo tu Investigación\"\r\n     [2] \"La Regla del 10/20/30\"\r\n     [3] \"Apoyos Visuales (Gráficos)\"\r\n     [4] \"Una sugerencia clásica para diapositivas: No más\"\r\n     [5] \"El público no lee párrafos largos en pantalla.\"\r\n     [6] \"de 10 láminas, no más de 20 minutos de exposición,\"\r\n     [7] \"Traduce tus resultados a gráficos (barras, pastel,\"\r\n     [8] \"y fuentes tipográficas grandes (mínimo 30 pts) para\"\r\n     [9] \"dispersión) o infografías que se expliquen por sí solas.\"\r\n     [10] \"asegurar la lectura.\"\r\n     [11] \"Claridad y Creatividad\"\r\n     [12] \"Preparación para Preguntas\"\r\n     [13] \"Cuenta una historia (Storytelling). Comienza con el\"\r\n     [14] \"Anticipa las debilidades de tu estudio (sesgos,\"\r\n     [15] \"\"dolor\" o problema, describe tu viaje metodológico\"\r\n     [16] \"tamaño de muestra). Si un sinodal señala un error,\"\r\n     [17] \"y culmina con la 'cura\" o recomendación\"\r\n     [18] \"admite la limitación con honestidad académica.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Defendiendo tu Investigación\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 10\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Defendiendo tu Investigación\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: El público no lee párrafos largos en pantalla. Organiza su contenido en torno a: La Regla del 10/20/30, Apoyos Visuales (Gráficos), asegurar la lectura., Claridad y Creatividad. Desarrolla 1 puntos temáticos/definiciones clave (Una sugerencia clásica para diapositivas: No más).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Defendiendo • Investigacion • Publico • Parrafos\r\n   1. Explicación central: El público no lee párrafos largos en pantalla.\r\n   2. Explicación central: de 10 láminas, no más de 20 minutos de exposición,\r\n   3. Explicación central: Traduce tus resultados a gráficos (barras, pastel,\r\n   4. Explicación central: y fuentes tipográficas grandes (mínimo 30 pts) para\r\n   5. Explicación central: dispersión) o infografías que se expliquen por sí solas.\r\n   6. Explicación central: Cuenta una historia (Storytelling). Comienza con el\r\n   7. Explicación central: Anticipa las debilidades de tu estudio (sesgos,\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (9%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (18 bloque(s) de información):\r\n     [1] \"Defendiendo tu Investigación\"\r\n     [2] \"La Regla del 10/20/30\"\r\n     [3] \"Apoyos Visuales (Gráficos)\"\r\n     [4] \"Una sugerencia clásica para diapositivas: No más\"\r\n     [5] \"El público no lee párrafos largos en pantalla.\"\r\n     [6] \"de 10 láminas, no más de 20 minutos de exposición,\"\r\n     [7] \"Traduce tus resultados a gráficos (barras, pastel,\"\r\n     [8] \"y fuentes tipográficas grandes (mínimo 30 pts) para\"\r\n     [9] \"dispersión) o infografías que se expliquen por sí solas.\"\r\n     [10] \"asegurar la lectura.\"\r\n     [11] \"Claridad y Creatividad\"\r\n     [12] \"Preparación para Preguntas\"\r\n     [13] \"Cuenta una historia (Storytelling). Comienza con el\"\r\n     [14] \"Anticipa las debilidades de tu estudio (sesgos,\"\r\n     [15] \"\"dolor\" o problema, describe tu viaje metodológico\"\r\n     [16] \"tamaño de muestra). Si un sinodal señala un error,\"\r\n     [17] \"y culmina con la 'cura\" o recomendación\"\r\n     [18] \"admite la limitación con honestidad académica.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Defendiendo tu Investigación\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 10\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Defendiendo tu Investigación\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: El público no lee párrafos largos en pantalla. Organiza su contenido en torno a: La Regla del 10/20/30, Apoyos Visuales (Gráficos), asegurar la lectura., Claridad y Creatividad. Desarrolla 1 puntos temáticos/definiciones clave (Una sugerencia clásica para diapositivas: No más).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Defendiendo • Investigacion • Publico • Parrafos\r\n   1. Explicación central: El público no lee párrafos largos en pantalla.\r\n   2. Explicación central: de 10 láminas, no más de 20 minutos de exposición,\r\n   3. Explicación central: Traduce tus resultados a gráficos (barras, pastel,\r\n   4. Explicación central: y fuentes tipográficas grandes (mínimo 30 pts) para\r\n   5. Explicación central: dispersión) o infografías que se expliquen por sí solas.\r\n   6. Explicación central: Cuenta una historia (Storytelling). Comienza con el\r\n   7. Explicación central: Anticipa las debilidades de tu estudio (sesgos,\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (9%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_torre_helice_doble_dc_ea85c5c8",
+          "base_tipo": "base_cascada_3_niveles",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "desde_cero_torre_helice_doble_dc_ea85c5c8",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_cascada_3_niveles",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_ea85c5c8",
+                  "estructura_macro": "torre_helice_doble",
+                  "nucleo_tematico": "engranaje_planetario",
+                  "mecanismo_cinetico": "corona_engranajes_flotante",
+                  "corona_superior": "cristal_bicono_levitante",
+                  "zocalo_forma": "octagono_escalonado",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 7,
+                  "escala_vertical": 0.952,
+                  "apertura_radial": 1.036,
+                  "etiqueta_escultura": "Torre Helice Doble • Engranaje Planetario"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_047232",
+            "escenografia_cinetica": "columnata_hexagonal_luz",
+            "acabado_material": "bronce_botanico_nogal",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": 0,
+            "es_actualizacion": false,
+            "semilla_creativa": 249954,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_ea85c5c8"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_ea85c5c8",
+            "estructura_macro": "torre_helice_doble",
+            "nucleo_tematico": "engranaje_planetario",
+            "mecanismo_cinetico": "corona_engranajes_flotante",
+            "corona_superior": "cristal_bicono_levitante",
+            "zocalo_forma": "octagono_escalonado",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 7,
+            "escala_vertical": 0.952,
+            "apertura_radial": 1.036,
+            "etiqueta_escultura": "Torre Helice Doble • Engranaje Planetario"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.791,
+            0.902,
+            1.029,
+            1.208
+          ],
+          "barCenterY": [
+            -0.125,
+            -0.069,
+            -0.006,
+            0.084
+          ],
+          "trendAngleDeg": 16.132,
+          "trendLength": 1.739,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1096,
+          "sweepDurMs": 1916,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "3.150 5.400 4.772",
+            "rimPos": "-2.985 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).",
+        "targetIndex": 107,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"",
+        "textoExtraidoOCR": "\"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"\nTotal de bloques/líneas de texto leídos en la imagen: 19 línea(s) (18 bloque(s) de información):\n[1] \"Defendiendo tu Investigación\"\n[2] \"La Regla del 10/20/30\"\n[3] \"Apoyos Visuales (Gráficos)\"\n[4] \"Una sugerencia clásica para diapositivas: No más\"\n[5] \"El público no lee párrafos largos en pantalla.\"\n[6] \"de 10 láminas, no más de 20 minutos de exposición,\"\n[7] \"Traduce tus resultados a gráficos (barras, pastel,\"\n[8] \"y fuentes tipográficas grandes (mínimo 30 pts) para\"\n[9] \"dispersión) o infografías que se expliquen por sí solas.\"\n[10] \"asegurar la lectura.\"\n[11] \"Claridad y Creatividad\"\n[12] \"Preparación para Preguntas\"\n[13] \"Cuenta una historia (Storytelling). Comienza con el\"\n[14] \"Anticipa las debilidades de tu estudio (sesgos,\"\n[15] \"\"dolor\" o problema, describe tu viaje metodológico\"\n[16] \"tamaño de muestra). Si un sinodal señala un error,\"\n[17] \"y culmina con la 'cura\" o recomendación\"\n[18] \"admite la limitación con honestidad académica.\"\n\"Defendiendo tu Investigación\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 10\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Defendiendo tu Investigación\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: El público no lee párrafos largos en pantalla. Organiza su contenido en torno a: La Regla del 10/20/30, Apoyos Visuales (Gráficos), asegurar la lectura., Claridad y Creatividad. Desarrolla 1 puntos temáticos/definiciones clave (Una sugerencia clásica para diapositivas: No más).\nConceptos nucleares identificados en el texto: Defendiendo • Investigacion • Publico • Parrafos\n1. Explicación central: El público no lee párrafos largos en pantalla.\n2. Explicación central: de 10 láminas, no más de 20 minutos de exposición,\n3. Explicación central: Traduce tus resultados a gráficos (barras, pastel,\n4. Explicación central: y fuentes tipográficas grandes (mínimo 30 pts) para\n5. Explicación central: dispersión) o infografías que se expliquen por sí solas.\n6. Explicación central: Cuenta una historia (Storytelling). Comienza con el\n7. Explicación central: Anticipa las debilidades de tu estudio (sesgos,\nBase única de generación: \"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [5] \"El público no lee párrafos largos en pantalla.\" Organiza su contenido en torno a: [1] \"Defendiendo tu Investigación\", [2] \"La Regla del 10/20/30\", [3] \"Apoyos Visuales (Gráficos)\", [10] \"asegurar la lectura.\". Desarrolla 17 puntos temáticos/definiciones clave (\"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"; Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (18 bloque(s) de información):; [4] \"Una sugerencia clásica para diapositivas: No más\").",
+        "informacionQueProporciona": [
+          "Explicación central: [5] \"El público no lee párrafos largos en pantalla.\"",
+          "Explicación central: [6] \"de 10 láminas, no más de 20 minutos de exposición,\"",
+          "Explicación central: [7] \"Traduce tus resultados a gráficos (barras, pastel,\"",
+          "Explicación central: [8] \"y fuentes tipográficas grandes (mínimo 30 pts) para\"",
+          "Explicación central: [9] \"dispersión) o infografías que se expliquen por sí solas.\"",
+          "Explicación central: [13] \"Cuenta una historia (Storytelling). Comienza con el\"",
+          "Explicación central: [14] \"Anticipa las debilidades de tu estudio (sesgos,\"",
+          "Explicación central: [15] \"\"dolor\" o problema, describe tu viaje metodológico\"",
+          "Explicación central: [16] \"tamaño de muestra). Si un sinodal señala un error,\"",
+          "Explicación central: [17] \"y culmina con la 'cura\" o recomendación\"",
+          "Explicación central: [18] \"admite la limitación con honestidad académica.\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (18 bloque(s) de información):",
+          "[4] \"Una sugerencia clásica para diapositivas: No más\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 10\")",
+          "La diapositiva aborda de forma central el tema \"Defendiendo tu Investigación\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: El público no lee párrafos largos en pantalla. Organiza su contenido en torno a: La Regla del 10/20/30, Apoyos Visuales (Gráficos), asegurar la lectura., Claridad y Creatividad. Desarrolla 1 puntos temáticos/definiciones clave (Una sugerencia clásica para diapositivas: No más).",
+          "Conceptos nucleares identificados en el texto: Defendiendo • Investigacion • Publico • Parrafos",
+          "1. Explicación central: El público no lee párrafos largos en pantalla.",
+          "2. Explicación central: de 10 láminas, no más de 20 minutos de exposición,",
+          "3. Explicación central: Traduce tus resultados a gráficos (barras, pastel,",
+          "4. Explicación central: y fuentes tipográficas grandes (mínimo 30 pts) para",
+          "5. Explicación central: dispersión) o infografías que se expliquen por sí solas.",
+          "6. Explicación central: Cuenta una historia (Storytelling). Comienza con el",
+          "7. Explicación central: Anticipa las debilidades de tu estudio (sesgos,",
+          "Base única de generación: \"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Defendiendo tu Investigación\"",
+          "Sección / Eje temático: [2] \"La Regla del 10/20/30\"",
+          "Sección / Eje temático: [3] \"Apoyos Visuales (Gráficos)\"",
+          "Sección / Eje temático: [10] \"asegurar la lectura.\"",
+          "Sección / Eje temático: [11] \"Claridad y Creatividad\"",
+          "Sección / Eje temático: [12] \"Preparación para Preguntas\""
+        ],
+        "subtemasDetectados": [
+          "\"Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (18 bloque(s) de información):",
+          "[4] \"Una sugerencia clásica para diapositivas: No más\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 10\")",
+          "La diapositiva aborda de forma central el tema \"Defendiendo tu Investigación\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: El público no lee párrafos largos en pantalla. Organiza su contenido en torno a: La Regla del 10/20/30, Apoyos Visuales (Gráficos), asegurar la lectura., Claridad y Creatividad. Desarrolla 1 puntos temáticos/definiciones clave (Una sugerencia clásica para diapositivas: No más)."
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [5] \"El público no lee párrafos largos en pantalla.\"",
+          "Explicación central: [6] \"de 10 láminas, no más de 20 minutos de exposición,\"",
+          "Explicación central: [7] \"Traduce tus resultados a gráficos (barras, pastel,\"",
+          "Explicación central: [8] \"y fuentes tipográficas grandes (mínimo 30 pts) para\"",
+          "Explicación central: [9] \"dispersión) o infografías que se expliquen por sí solas.\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Defendiendo",
+          "Investigacion",
+          "Publico",
+          "Parrafos"
+        ],
+        "cifrasDetectadas": [
+          "46%",
+          "59%",
+          "74%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          46,
+          59,
+          74,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_torre_helice_doble_dc_ea85c5c8",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_torre_helice_doble_dc_ea85c5c8)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Defendiendo tu Investigación: El público no lee párrafos largos en pantalla (Una sugerencia clásica para diapositivas).",
+            "sustantivosClave": [
+              "Defendiendo",
+              "Investigacion",
+              "Publico",
+              "Parrafos"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_1_cyber",
+        "arquetipoIndice": 1,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_torre_helice_doble_dc_ea85c5c8)",
+        "elementoVisualId": "estudio_clasico__desde_cero_torre_helice_doble_dc_ea85c5c8",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_torre_helice_doble_dc_ea85c5c8)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposición Analítica en Partes, Prisma de Síntesis y Objetivo Conceptual, Pila de Libros de Fundamentos y Marco Teórico)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_1_cyber|conceptos_definiciones|eje_z_profundidad|diamante_orbital|easeInOutCubic|pal_purpura_neon|hero_microscopio_articulado|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_4556\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_torre_helice_doble_dc_ea85c5c8\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJEZWZlbmRpZW5kbyB0dSBJbnZlc3RpZ2FjacOzbjogRWwgcMO6YmxpY28gbm8gbGVlIHDDoXJyYWZvcyBsYXJnb3MgZW4gcGFudGFsbGEgKFVuYSBzdWdlcmVuY2lhIGNsw6FzaWNhIHBhcmEgZGlhcG9zaXRpdmFzKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2VhODVjNWM4IiwgImJhc2VfdGlwbyI6ICJiYXNlX2Nhc2NhZGFfM19uaXZlbGVzIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2VhODVjNWM4IiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9jYXNjYWRhXzNfbml2ZWxlcyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZWE4NWM1YzgiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJ0b3JyZV9oZWxpY2VfZG9ibGUiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJjb3JvbmFfZW5ncmFuYWplc19mbG90YW50ZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJvY3RhZ29ub19lc2NhbG9uYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAzNiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIEVuZ3JhbmFqZSBQbGFuZXRhcmlvIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4wOCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18wNDcyMzIiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvbHVtbmF0YV9oZXhhZ29uYWxfbHV6IiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYnJvbmNlX2JvdGFuaWNvX25vZ2FsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib2xlYWplX29yZ2FuaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjAsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMjQ5OTU0LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2VhODVjNWM4In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZWE4NWM1YzgiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJ0b3JyZV9oZWxpY2VfZG9ibGUiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJjb3JvbmFfZW5ncmFuYWplc19mbG90YW50ZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJvY3RhZ29ub19lc2NhbG9uYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAzNiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIEVuZ3JhbmFqZSBQbGFuZXRhcmlvIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_10_1796279159329.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_10.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:25 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:25 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
