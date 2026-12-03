@@ -29,9 +29,9 @@
 
     function parseCoverTexts(config) {
         let rawIdea = String(config.idea_principal || 'Presentación Interactiva 3D').trim();
-        rawIdea = rawIdea.replace(/^Introducci[oó]n acad[eé]mica a\s+/i, '').trim();
+        rawIdea = rawIdea.replace(/^["'“”«\s]+|["'“”»\s]+$/g, '').replace(/^Introducci[oó]n acad[eé]mica a\s+/i, '').trim();
 
-        let badge = String(config.insignia_portada || '').trim();
+        let badge = String(config.insignia_portada || '').trim().replace(/^["'“”«\s]+|["'“”»\s]+$/g, '');
         const parenMatch = rawIdea.match(/\(([^)]{4,70})\)\.?$/);
         if (parenMatch) {
             if (!badge) badge = parenMatch[1].trim();
@@ -39,8 +39,11 @@
         }
         if (!badge) badge = 'PRESENTACIÓN INTERACTIVA 3D';
 
-        let title = String(config.titulo_portada || '').trim();
-        let subtitle = String(config.subtitulo_portada || '').trim();
+        let title = String(config.titulo_portada || '').trim()
+            .replace(/^["'“”«\s]+|["'“”»\s]+$/g, '')
+            .replace(/^Introducci[oó]n acad[eé]mica a\s+/i, '').trim();
+        let subtitle = String(config.subtitulo_portada || '').trim()
+            .replace(/^["'“”«\s]+|["'“”»\s]+$/g, '');
 
         if (!title) {
             const colonIdx = rawIdea.indexOf(':');

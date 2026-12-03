@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function actualizarSelectorUnidades(listaCompleta) {
-        if (!unitSelect) return 'ALL';
+        if (!unitSelect) return '';
         const gruposMap = new Map();
         for (const item of listaCompleta) {
             const key = normalizarGrupoPresentacion(item.nombrePresentacion);
@@ -29,28 +29,28 @@ document.addEventListener("DOMContentLoaded", () => {
             gruposMap.get(key).push(item);
         }
 
-        let unidadGuardada = 'ALL';
+        const clavesUnidades = Array.from(gruposMap.keys());
+        if (clavesUnidades.length === 0) return '';
+
+        let unidadGuardada = '';
         try {
-            unidadGuardada = localStorage.getItem(STORAGE_KEY_UNIT) || 'ALL';
+            unidadGuardada = localStorage.getItem(STORAGE_KEY_UNIT) || '';
         } catch (e) {}
-        if (unidadGuardada !== 'ALL' && !gruposMap.has(unidadGuardada)) {
-            unidadGuardada = 'ALL';
+        // Quitar cualquier selección previa "ALL" y asegurar siempre una Unidad válida
+        if (!unidadGuardada || unidadGuardada === 'ALL' || !gruposMap.has(unidadGuardada)) {
+            unidadGuardada = clavesUnidades[0];
+            try {
+                localStorage.setItem(STORAGE_KEY_UNIT, unidadGuardada);
+            } catch (e) {}
         }
 
-        const firmaOpciones = JSON.stringify(
-            Array.from(gruposMap.entries()).map(([k, arr]) => [k, arr.length])
-        );
+        const firmaOpciones = JSON.stringify(clavesUnidades);
         if (unitSelect.dataset.optionsSig !== firmaOpciones) {
             unitSelect.innerHTML = '';
-            const optAll = document.createElement('option');
-            optAll.value = 'ALL';
-            optAll.textContent = `Todas las Unidades (${listaCompleta.length} diapositivas)`;
-            unitSelect.appendChild(optAll);
-
-            for (const [key, arr] of gruposMap.entries()) {
+            for (const key of clavesUnidades) {
                 const opt = document.createElement('option');
                 opt.value = key;
-                opt.textContent = `${obtenerEtiquetaCortaUnidad(key)} (${arr.length})`;
+                opt.textContent = obtenerEtiquetaCortaUnidad(key);
                 unitSelect.appendChild(opt);
             }
             unitSelect.dataset.optionsSig = firmaOpciones;
@@ -58,12 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
         unitSelect.value = unidadGuardada;
 
         if (unitHint) {
-            if (unidadGuardada === 'ALL' && listaCompleta.length > 35) {
-                unitHint.textContent = 'Tip: elige una Unidad para detección 5× más rápida y sin cruces';
-                unitHint.style.display = 'block';
-            } else {
-                unitHint.style.display = 'none';
-            }
+            unitHint.style.display = 'none';
         }
         return unidadGuardada;
     }
@@ -501,9 +496,9 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             const unidadActiva = actualizarSelectorUnidades(listaCompleta);
-            const lista = (unidadActiva === 'ALL')
-                ? listaCompleta
-                : listaCompleta.filter(d => normalizarGrupoPresentacion(d.nombrePresentacion) === unidadActiva);
+            const lista = unidadActiva
+                ? listaCompleta.filter(d => normalizarGrupoPresentacion(d.nombrePresentacion) === unidadActiva)
+                : listaCompleta;
 
             const nuevaFirma = calcularFirmaCatalogo(lista, unidadActiva);
             if (esActualizacionEnVivo && !forzarRecargaUnidad && nuevaFirma === firmaCatalogoActual) {
@@ -537,16 +532,11 @@ document.addEventListener("DOMContentLoaded", () => {
                     scannerText.style.display = 'block';
                     scannerText.innerHTML = `
                         <h2>⏳ Preparando Cámara AR</h2>
-                        <p>Cargando marcadores: 0 / ${lista.length}...</p>
+                        <p>Cargando reconocimiento de la unidad...</p>
                     `;
                 }
                 const prevBlobUrl = urlBlobMindActual;
-                const { url: targetUrl, listaValida } = await construirUrlMindMultiTarget(lista, (done, tot) => {
-                    if (scannerText && (done === tot || done % 6 === 0)) {
-                        const pEl = scannerText.querySelector('p');
-                        if (pEl) pEl.textContent = `Cargando marcadores: ${done} / ${tot}...`;
-                    }
-                });
+                const { url: targetUrl, listaValida } = await construirUrlMindMultiTarget(lista);
                 listaActiva = (Array.isArray(listaValida) && listaValida.length > 0) ? listaValida : lista;
                 aplicarEntidadesTargetEnEscena(listaActiva);
                 urlBlobMindActual = targetUrl;
@@ -561,13 +551,10 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             if (scannerText) {
-                const etiquetaU = unidadActiva === 'ALL'
-                    ? `${listaActiva.length} diapositivas activas`
-                    : `${obtenerEtiquetaCortaUnidad(unidadActiva)} • ${listaActiva.length} diapositivas`;
                 scannerText.style.display = 'block';
                 scannerText.innerHTML = `
                     <h2>📷 Escanea la Diapositiva</h2>
-                    <p>${etiquetaU}</p>
+                    <p>Alinea y enfoca la diapositiva dentro del recuadro</p>
                 `;
             }
 
@@ -585,7 +572,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (unitSelect) {
         unitSelect.addEventListener('change', () => {
-            const nuevaUnidad = unitSelect.value || 'ALL';
+            const nuevaUnidad = unitSelect.value || '';
             try {
                 localStorage.setItem(STORAGE_KEY_UNIT, nuevaUnidad);
             } catch (e) {}
