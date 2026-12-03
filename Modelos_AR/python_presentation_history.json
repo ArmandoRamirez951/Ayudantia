@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 12",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 12",
-    "targetIndex": 34,
-    "arquetipoId": "arq_0_lab",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "arco_panoramico",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_indigo_aurora",
-    "elementoVisualId": "hero_estacion_matraces_lab",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_0_lab|procesos_secuencias|cascada_lateral_stagger|arco_panoramico|easeInOutQuad|pal_indigo_aurora|hero_estacion_matraces_lab|solo_idea_principal",
-    "timestamp": 1796247263
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 13",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 13",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_5_espiral|metricas_datos|orbita_radial_expansiva|diamante_orbital|easeOutBack|pal_cian_esmeralda|hero_grafica_barras_tendencia|solo_idea_principal",
     "timestamp": 1796278632
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 6",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 6",
+    "targetIndex": 103,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_piramide_deductiva_inductiva",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutQuad|pal_purpura_neon|hero_piramide_deductiva_inductiva|solo_idea_principal",
+    "timestamp": 1796278789
   }
 ]

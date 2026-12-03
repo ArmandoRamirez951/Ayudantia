@@ -30927,6 +30927,304 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:18 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796278805354",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 6",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_41343\" data-anim-signature=\"arq_3_aula|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutQuad|pal_purpura_neon|hero_piramide_deductiva_inductiva|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"estudio_clasico__desde_cero_piramide_invertida_levitante_dc_60b296ed\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_1346\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_piramide_invertida_levitante_dc_60b296ed\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI1LjIgRXN0cnVjdHVyYSBkZSB1biBSZXBvcnRlOiBMYSBjaWVuY2lhIGV4aWdlIHVuIG9yZGVuIGzDs2dpY28uIEF1bnF1ZSBjYWRhIHVuaXZlcnNpZGFkIG8gcmV2aXN0YSB0aWVuZSBzdXMgbWFudWFsZXMsIGV4aXN0ZSB1biBlc3TDoW5kYXIgZ2xvYmFsIHBhcmEgb3JkZW5hciBsYXMgaWRlYXMgeS4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fcGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZV9kY182MGIyOTZlZCIsICJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9lc2NhbG9uYWRvX21hZGVyYSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjXzYwYjI5NmVkIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWQiOiAwLjcyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9lc2NhbG9uYWRvX21hZGVyYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzYwYjI5NmVkIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAiZW5ncmFuYWplX3BsYW5ldGFyaW8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA2LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MzYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQaXJhbWlkZSBJbnZlcnRpZGEgTGV2aXRhbnRlIOKAoiBFbmdyYW5hamUgUGxhbmV0YXJpbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMDU1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNjkxMDQ2IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJvcmJpdGFfYXN0cm9sYWJpb19kb2JsZSIsICJhY2FiYWRvX21hdGVyaWFsIjogImVzbWVyYWxkYV9vcm9fbWF0ZSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjA1NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA4OTM3NjksICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfNjBiMjk2ZWQifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182MGIyOTZlZCIsICJlc3RydWN0dXJhX21hY3JvIjogInBpcmFtaWRlX2ludmVydGlkYV9sZXZpdGFudGUiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJzYXRlbGl0ZXNfZWxpcHRpY29zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjcmlzdGFsX2JpY29ub19sZXZpdGFudGUiLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTM2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgRW5ncmFuYWplIFBsYW5ldGFyaW8ifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"5.2 Estructura de un Reporte\"\r\n     [2] \"La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y\"\r\n     [3] \"descubrimientos.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"5.2 Estructura de un Reporte\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 6\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"5.2 Estructura de un Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y Organiza su contenido en torno a: descubrimientos.. Desarrolla 1 puntos temáticos/definiciones clave (5.2 Estructura de un Reporte).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estructura • Reporte • Ciencia • Exige\r\n   1. Explicación central: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y\r\n   2. 5.2 Estructura de un Reporte\r\n   3. Sección / Eje temático: descubrimientos.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"5.2 Estructura de un Reporte\"\r\n     [2] \"La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y\"\r\n     [3] \"descubrimientos.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"5.2 Estructura de un Reporte\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 6\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"5.2 Estructura de un Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y Organiza su contenido en torno a: descubrimientos.. Desarrolla 1 puntos temáticos/definiciones clave (5.2 Estructura de un Reporte).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estructura • Reporte • Ciencia • Exige\r\n   1. Explicación central: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y\r\n   2. 5.2 Estructura de un Reporte\r\n   3. Sección / Eje temático: descubrimientos.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_piramide_invertida_levitante_dc_60b296ed",
+          "base_tipo": "base_pedestal_escalonado_madera",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_piramide_invertida_levitante_dc_60b296ed",
+            "animacion": "rotacion_suave",
+            "velocidad": 0.72
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_pedestal_escalonado_madera",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_60b296ed",
+                  "estructura_macro": "piramide_invertida_levitante",
+                  "nucleo_tematico": "engranaje_planetario",
+                  "mecanismo_cinetico": "satelites_elipticos",
+                  "corona_superior": "cristal_bicono_levitante",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 6,
+                  "escala_vertical": 0.936,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Piramide Invertida Levitante • Engranaje Planetario"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.055,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 2.79
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_691046",
+            "escenografia_cinetica": "orbita_astrolabio_doble",
+            "acabado_material": "esmeralda_oro_mate",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": -0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 893769,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_60b296ed"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_60b296ed",
+            "estructura_macro": "piramide_invertida_levitante",
+            "nucleo_tematico": "engranaje_planetario",
+            "mecanismo_cinetico": "satelites_elipticos",
+            "corona_superior": "cristal_bicono_levitante",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 6,
+            "escala_vertical": 0.936,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Piramide Invertida Levitante • Engranaje Planetario"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.91,
+            1.029,
+            1.174
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.065,
+            -0.006,
+            0.067
+          ],
+          "trendAngleDeg": 21.578,
+          "trendLength": 1.789,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 926,
+          "sweepDurMs": 1629,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "3.150 5.400 4.772",
+            "rimPos": "-2.985 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.",
+        "targetIndex": 103,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"",
+        "textoExtraidoOCR": "\"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\n[1] \"5.2 Estructura de un Reporte\"\n[2] \"La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y\"\n[3] \"descubrimientos.\"\n\"5.2 Estructura de un Reporte\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 6\")\nEstructura, Temario, Fases y Pasos Secuenciales\nLa diapositiva aborda de forma central el tema \"5.2 Estructura de un Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y Organiza su contenido en torno a: descubrimientos.. Desarrolla 1 puntos temáticos/definiciones clave (5.2 Estructura de un Reporte).\nConceptos nucleares identificados en el texto: Estructura • Reporte • Ciencia • Exige\n1. Explicación central: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y\n2. 5.2 Estructura de un Reporte\n3. Sección / Eje temático: descubrimientos.\nBase única de generación: \"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"\nModelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [1] \"5.2 Estructura de un Reporte\" Organiza su contenido en torno a: [3] \"descubrimientos.\", \"5.2 Estructura de un Reporte\". Desarrolla 11 puntos temáticos/definiciones clave (\"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):; \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 6\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"5.2 Estructura de un Reporte\"",
+          "Explicación central: [2] \"La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "Explicación central: 2. 5.2 Estructura de un Reporte",
+          "\"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 6\")",
+          "La diapositiva aborda de forma central el tema \"5.2 Estructura de un Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y Organiza su contenido en torno a: descubrimientos.. Desarrolla 1 puntos temáticos/definiciones clave (5.2 Estructura de un Reporte).",
+          "Conceptos nucleares identificados en el texto: Estructura • Reporte • Ciencia • Exige",
+          "1. Explicación central: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y",
+          "3. Sección / Eje temático: descubrimientos.",
+          "Base única de generación: \"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"",
+          "Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [3] \"descubrimientos.\""
+        ],
+        "subtemasDetectados": [
+          "\"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 6\")",
+          "La diapositiva aborda de forma central el tema \"5.2 Estructura de un Reporte\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y Organiza su contenido en torno a: descubrimientos.. Desarrolla 1 puntos temáticos/definiciones clave (5.2 Estructura de un Reporte).",
+          "Conceptos nucleares identificados en el texto: Estructura • Reporte • Ciencia • Exige"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"5.2 Estructura de un Reporte\"",
+          "Explicación central: [2] \"La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "Explicación central: 2. 5.2 Estructura de un Reporte",
+          "\"5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Estructura",
+          "Reporte",
+          "Ciencia",
+          "Exige"
+        ],
+        "cifrasDetectadas": [
+          "5.2",
+          "60%",
+          "74%",
+          "91%"
+        ],
+        "valoresNumericos": [
+          24,
+          60,
+          74,
+          91
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_piramide_invertida_levitante_dc_60b296ed",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_piramide_invertida_levitante_dc_60b296ed)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
+              "palabrasClave": [
+                "logico"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "5.2 Estructura de un Reporte: La ciencia exige un orden lógico. Aunque cada universidad o revista tiene sus manuales, existe un estándar global para ordenar las ideas y.",
+            "sustantivosClave": [
+              "Estructura",
+              "Reporte",
+              "Ciencia",
+              "Exige"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_piramide_invertida_levitante_dc_60b296ed)",
+        "elementoVisualId": "estudio_clasico__desde_cero_piramide_invertida_levitante_dc_60b296ed",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_piramide_invertida_levitante_dc_60b296ed)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_indice_temario_escalonado",
+          "mod_flujo_deductivo_inductivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Brújula Señalizadora de Temario y Enfoques, Índice Modular de Temario y Bases Epistemológicas, Cascada Lógica Deductiva (General a Particular))",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_3_aula|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutQuad|pal_purpura_neon|hero_piramide_deductiva_inductiva|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_1346\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_piramide_invertida_levitante_dc_60b296ed\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI1LjIgRXN0cnVjdHVyYSBkZSB1biBSZXBvcnRlOiBMYSBjaWVuY2lhIGV4aWdlIHVuIG9yZGVuIGzDs2dpY28uIEF1bnF1ZSBjYWRhIHVuaXZlcnNpZGFkIG8gcmV2aXN0YSB0aWVuZSBzdXMgbWFudWFsZXMsIGV4aXN0ZSB1biBlc3TDoW5kYXIgZ2xvYmFsIHBhcmEgb3JkZW5hciBsYXMgaWRlYXMgeS4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fcGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZV9kY182MGIyOTZlZCIsICJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9lc2NhbG9uYWRvX21hZGVyYSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjXzYwYjI5NmVkIiwgImFuaW1hY2lvbiI6ICJyb3RhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWQiOiAwLjcyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wZWRlc3RhbF9lc2NhbG9uYWRvX21hZGVyYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzYwYjI5NmVkIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAiZW5ncmFuYWplX3BsYW5ldGFyaW8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA2LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MzYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQaXJhbWlkZSBJbnZlcnRpZGEgTGV2aXRhbnRlIOKAoiBFbmdyYW5hamUgUGxhbmV0YXJpbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMDU1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNjkxMDQ2IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJvcmJpdGFfYXN0cm9sYWJpb19kb2JsZSIsICJhY2FiYWRvX21hdGVyaWFsIjogImVzbWVyYWxkYV9vcm9fbWF0ZSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjA1NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA4OTM3NjksICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfNjBiMjk2ZWQifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182MGIyOTZlZCIsICJlc3RydWN0dXJhX21hY3JvIjogInBpcmFtaWRlX2ludmVydGlkYV9sZXZpdGFudGUiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJzYXRlbGl0ZXNfZWxpcHRpY29zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjcmlzdGFsX2JpY29ub19sZXZpdGFudGUiLCAiem9jYWxvX2Zvcm1hIjogImNpcmN1bG9fY29uX2FsbWVuYXMiLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTM2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgRW5ncmFuYWplIFBsYW5ldGFyaW8ifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_6_1796278805121.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_6.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:20 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:20 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
