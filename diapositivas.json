@@ -18859,6 +18859,305 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:33 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796268899212",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diaposiitiva 16",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_77776\" data-anim-signature=\"arq_5_espiral|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|easeInOutQuad|pal_esmeralda_solar|hero_escalera_etapas|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"laboratorio__desde_cero_puente_colgante_curvo_dc_eab556aa\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_1905\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_puente_colgante_curvo_dc_eab556aa\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIzLjQgTWFyY28gTWV0b2RvbMOzZ2ljbzogRXMgZWwgY29uanVudG8gZGUgcGFzb3MsIHTDqWNuaWNhcyB5IHByb2NlZGltaWVudG9zIHF1ZSBzZSBlbXBsZWFyw6FuIHBhcmEgZm9ybXVsYXIgeSByZXNvbHZlciBlbCBwcm9ibGVtYS4gRW4gZXN0YSBldGFwYSwgZWwgaW52ZXN0aWdhZG9yLiIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3B1ZW50ZV9jb2xnYW50ZV9jdXJ2b19kY19lYWI1NTZhYSIsICJiYXNlX3RpcG8iOiAiYmFzZV9iYW5jb19leHBlcmltZW50YWwiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcHVlbnRlX2NvbGdhbnRlX2N1cnZvX2RjX2VhYjU1NmFhIiwgImFuaW1hY2lvbiI6ICJlYnVsbGljaW9uX3JlYWN0aXZhIiwgInZlbG9jaWRhZCI6IDAuOTJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDEuMDIsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2VhYjU1NmFhIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicHVlbnRlX2NvbGdhbnRlX2N1cnZvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJ2b2xhbnRlX2ludGVycm9nYW50ZV9wcm9ibGVtYSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYW5pbGxvc19jYXJkYW5faW5jbGluYWRvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZmFyb19jcmlzdGFsX2dpcmF0b3JpbyIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAicm9zZWdvbGRfaXZvcnkiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUHVlbnRlIENvbGdhbnRlIEN1cnZvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjMxfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ183OTU3NzEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImFyY29zX2ZsdWpvX2RhdG9zIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYnJvbmNlX2JvdGFuaWNvX25vZ2FsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiZmx1aWRvX2FybW9uaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA5OTk1MDEsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZWFiNTU2YWEifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lYWI1NTZhYSIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFuaWxsb3NfY2FyZGFuX2luY2xpbmFkb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImZhcm9fY3Jpc3RhbF9naXJhdG9yaW8iLCAiem9jYWxvX2Zvcm1hIjogInJvbWJvX2FycXVpdGVjdG9uaWNvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlB1ZW50ZSBDb2xnYW50ZSBDdXJ2byDigKIgVm9sYW50ZSBJbnRlcnJvZ2FudGUgUHJvYmxlbWEifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"3.4 Marco Metodológico\"\r\n     [2] \"Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\"\r\n     [3] \"justifica teóricamente por qué elige ciertas herramientas.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"3.4 Marco Metodológico\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diaposiitiva 16\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"3.4 Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador Desarrolla 1 puntos temáticos/definiciones clave (3.4 Marco Metodológico).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Marco • Metodologico • Conjunto • Pasos\r\n   1. Explicación central: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\r\n   2. Explicación central: justifica teóricamente por qué elige ciertas herramientas.\r\n   3. 3.4 Marco Metodológico\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Celeste / Cian (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"3.4 Marco Metodológico\"\r\n     [2] \"Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\"\r\n     [3] \"justifica teóricamente por qué elige ciertas herramientas.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"3.4 Marco Metodológico\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diaposiitiva 16\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"3.4 Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador Desarrolla 1 puntos temáticos/definiciones clave (3.4 Marco Metodológico).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Marco • Metodologico • Conjunto • Pasos\r\n   1. Explicación central: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\r\n   2. Explicación central: justifica teóricamente por qué elige ciertas herramientas.\r\n   3. 3.4 Marco Metodológico\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Celeste / Cian (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_puente_colgante_curvo_dc_eab556aa",
+          "base_tipo": "base_banco_experimental",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_puente_colgante_curvo_dc_eab556aa",
+            "animacion": "ebullicion_reactiva",
+            "velocidad": 0.92
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_banco_experimental",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_eab556aa",
+                  "estructura_macro": "puente_colgante_curvo",
+                  "nucleo_tematico": "volante_interrogante_problema",
+                  "mecanismo_cinetico": "anillos_cardan_inclinados",
+                  "corona_superior": "faro_cristal_giratorio",
+                  "zocalo_forma": "rombo_arquitectonico",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 5,
+                  "escala_vertical": 1.064,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Puente Colgante Curvo • Volante Interrogante Problema"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.22,
+                "scale": 1.04,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_795771",
+            "escenografia_cinetica": "arcos_flujo_datos",
+            "acabado_material": "bronce_botanico_nogal",
+            "ritmo_cinematico": "fluido_armonico",
+            "angulo_escena": -0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 999501,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_eab556aa"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_eab556aa",
+            "estructura_macro": "puente_colgante_curvo",
+            "nucleo_tematico": "volante_interrogante_problema",
+            "mecanismo_cinetico": "anillos_cardan_inclinados",
+            "corona_superior": "faro_cristal_giratorio",
+            "zocalo_forma": "rombo_arquitectonico",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 5,
+            "escala_vertical": 1.064,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Puente Colgante Curvo • Volante Interrogante Problema"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.91,
+            1.063,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.065,
+            0.012,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1205,
+          "sweepDurMs": 1829,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.868 5.400 5.218",
+            "rimPos": "-2.717 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.",
+        "targetIndex": 64,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"",
+        "textoExtraidoOCR": "\"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\n[1] \"3.4 Marco Metodológico\"\n[2] \"Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\"\n[3] \"justifica teóricamente por qué elige ciertas herramientas.\"\n\"3.4 Marco Metodológico\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diaposiitiva 16\")\nEstructura, Temario, Fases y Pasos Secuenciales\nLa diapositiva aborda de forma central el tema \"3.4 Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador Desarrolla 1 puntos temáticos/definiciones clave (3.4 Marco Metodológico).\nConceptos nucleares identificados en el texto: Marco • Metodologico • Conjunto • Pasos\n1. Explicación central: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\n2. Explicación central: justifica teóricamente por qué elige ciertas herramientas.\n3. 3.4 Marco Metodológico\nBase única de generación: \"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"\nModelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [2] \"Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\" Organiza su contenido en torno a: [1] \"3.4 Marco Metodológico\", \"3.4 Marco Metodológico\", 3. 3.4 Marco Metodológico. Desarrolla 11 puntos temáticos/definiciones clave (\"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):; \"Unidad III_ Marco Teórico\" (Diapositiva: \"diaposiitiva 16\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\"",
+          "Explicación central: [3] \"justifica teóricamente por qué elige ciertas herramientas.\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "\"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diaposiitiva 16\")",
+          "La diapositiva aborda de forma central el tema \"3.4 Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador Desarrolla 1 puntos temáticos/definiciones clave (3.4 Marco Metodológico).",
+          "Conceptos nucleares identificados en el texto: Marco • Metodologico • Conjunto • Pasos",
+          "1. Explicación central: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador",
+          "2. Explicación central: justifica teóricamente por qué elige ciertas herramientas.",
+          "Base única de generación: \"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"",
+          "Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"3.4 Marco Metodológico\"",
+          "Sección / Eje temático: 3. 3.4 Marco Metodológico"
+        ],
+        "subtemasDetectados": [
+          "\"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diaposiitiva 16\")",
+          "La diapositiva aborda de forma central el tema \"3.4 Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador Desarrolla 1 puntos temáticos/definiciones clave (3.4 Marco Metodológico).",
+          "Conceptos nucleares identificados en el texto: Marco • Metodologico • Conjunto • Pasos"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador\"",
+          "Explicación central: [3] \"justifica teóricamente por qué elige ciertas herramientas.\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "\"3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):"
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Marco",
+          "Metodologico",
+          "Conjunto",
+          "Pasos"
+        ],
+        "cifrasDetectadas": [
+          "3.4",
+          "60%",
+          "78%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          60,
+          78,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_puente_colgante_curvo_dc_eab556aa",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_puente_colgante_curvo_dc_eab556aa)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
+              "palabrasClave": [
+                "logico",
+                "pasos"
+              ]
+            },
+            {
+              "id": "mod_reloj_ciclo_circular",
+              "nombre": "Dial Dinámico de Ciclo y Fases Continuas",
+              "palabrasClave": [
+                "procedimiento"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "3.4 Marco Metodológico: Es el conjunto de pasos, técnicas y procedimientos que se emplearán para formular y resolver el problema. En esta etapa, el investigador.",
+            "sustantivosClave": [
+              "Marco",
+              "Metodologico",
+              "Conjunto",
+              "Pasos"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "pasos"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_puente_colgante_curvo_dc_eab556aa)",
+        "elementoVisualId": "laboratorio__desde_cero_puente_colgante_curvo_dc_eab556aa",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_puente_colgante_curvo_dc_eab556aa)",
+        "secundariosIds": [
+          "mod_flujo_deductivo_inductivo",
+          "mod_reloj_ciclo_circular",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cascada Lógica Deductiva (General a Particular), Dial Dinámico de Ciclo y Fases Continuas, Cubos de Descomposición Analítica en Partes)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_5_espiral|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|easeInOutQuad|pal_esmeralda_solar|hero_escalera_etapas|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_1905\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_puente_colgante_curvo_dc_eab556aa\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIzLjQgTWFyY28gTWV0b2RvbMOzZ2ljbzogRXMgZWwgY29uanVudG8gZGUgcGFzb3MsIHTDqWNuaWNhcyB5IHByb2NlZGltaWVudG9zIHF1ZSBzZSBlbXBsZWFyw6FuIHBhcmEgZm9ybXVsYXIgeSByZXNvbHZlciBlbCBwcm9ibGVtYS4gRW4gZXN0YSBldGFwYSwgZWwgaW52ZXN0aWdhZG9yLiIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3B1ZW50ZV9jb2xnYW50ZV9jdXJ2b19kY19lYWI1NTZhYSIsICJiYXNlX3RpcG8iOiAiYmFzZV9iYW5jb19leHBlcmltZW50YWwiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcHVlbnRlX2NvbGdhbnRlX2N1cnZvX2RjX2VhYjU1NmFhIiwgImFuaW1hY2lvbiI6ICJlYnVsbGljaW9uX3JlYWN0aXZhIiwgInZlbG9jaWRhZCI6IDAuOTJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JhbmNvX2V4cGVyaW1lbnRhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDEuMDIsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2VhYjU1NmFhIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicHVlbnRlX2NvbGdhbnRlX2N1cnZvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJ2b2xhbnRlX2ludGVycm9nYW50ZV9wcm9ibGVtYSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYW5pbGxvc19jYXJkYW5faW5jbGluYWRvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZmFyb19jcmlzdGFsX2dpcmF0b3JpbyIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAicm9zZWdvbGRfaXZvcnkiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUHVlbnRlIENvbGdhbnRlIEN1cnZvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS42NCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjMxfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ183OTU3NzEiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImFyY29zX2ZsdWpvX2RhdG9zIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiYnJvbmNlX2JvdGFuaWNvX25vZ2FsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiZmx1aWRvX2FybW9uaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA5OTk1MDEsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZWFiNTU2YWEifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lYWI1NTZhYSIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFuaWxsb3NfY2FyZGFuX2luY2xpbmFkb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImZhcm9fY3Jpc3RhbF9naXJhdG9yaW8iLCAiem9jYWxvX2Zvcm1hIjogInJvbWJvX2FycXVpdGVjdG9uaWNvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlB1ZW50ZSBDb2xnYW50ZSBDdXJ2byDigKIgVm9sYW50ZSBJbnRlcnJvZ2FudGUgUHJvYmxlbWEifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diaposiitiva_16.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diaposiitiva_16.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:34 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:34 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
