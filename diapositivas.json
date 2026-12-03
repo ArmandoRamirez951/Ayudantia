@@ -26907,6 +26907,315 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:59 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277654687",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 17",
+      "codigoAnimacion": "<a-entity id=\"arq_5_espiral_38982\" data-anim-signature=\"arq_5_espiral|comparativas_listas|ascenso_vertical_progresivo|constelacion_multicapa_z|easeOutBack|pal_purpura_neon|hero_mesa_dialogo_cualitativo|solo_idea_principal\" data-choreography=\"comparativas_listas\" data-visual-element=\"laboratorio__desde_cero_catedral_costillas_goticas_dc_e51ae830\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_1593\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_catedral_costillas_goticas_dc_e51ae830\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjEwIE9wZXJhY2lvbmFsaXphY2nDs246IExhIG9wZXJhY2lvbmFsaXphY2nDs24gZGUgdmFyaWFibGVzIGVzIGVsIHByb2Nlc28gZGUgbGxldmFyIHVuYSB2YXJpYWJsZSB0ZcOzcmljYSAoYWJzdHJhY3RhKSBhIHVuIG5pdmVsIG9ic2VydmFibGUgeSBtZWRpYmxlIG1lZGlhbnRlIGluZGljYWRvcmVzIGVtcMOtcmljb3MgKEZhc2VzIGRlbCBQcm9jZXNvLCBEZWZXY2nDs24gQ29uY2VwdHVhbCwgRGltZW5zaW9uZXMpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2NhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzX2RjX2U1MWFlODMwIiwgImJhc2VfdGlwbyI6ICJiYXNlX2VzdHJlbGxhX3NpbnRlc2lzIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2NhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzX2RjX2U1MWFlODMwIiwgImFuaW1hY2lvbiI6ICJlbmZvcXVlX3Jldm9sdmVyIiwgInZlbG9jaWRhZCI6IDAuODh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2VzdHJlbGxhX3NpbnRlc2lzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImxldml0YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2U1MWFlODMwIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJ0b3JyZXNfYmFyb21ldHJpY2FzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjcmlzdGFsX2JpY29ub19sZXZpdGFudGUiLCAiem9jYWxvX2Zvcm1hIjogImhleGFnb25vX2Jpc2VsYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMTYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkNhdGVkcmFsIENvc3RpbGxhcyBHb3RpY2FzIOKAoiBFbmdyYW5hamUgUGxhbmV0YXJpbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMDU1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC42Mn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNTUzNDMxIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogInBsYXRpbm9fY3Jpc3RhbF96YWZpcm8iLCAicml0bW9fY2luZW1hdGljbyI6ICJvbGVhamVfb3JnYW5pY28iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjA1NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3NTcxNTIsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZTUxYWU4MzAifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lNTFhZTgzMCIsICJlc3RydWN0dXJhX21hY3JvIjogImNhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJlbmdyYW5hamVfcGxhbmV0YXJpbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAidG9ycmVzX2Jhcm9tZXRyaWNhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgRW5ncmFuYWplIFBsYW5ldGFyaW8ifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (8 bloque(s) de información):\r\n     [1] \"4.10 Operacionalización\"\r\n     [2] \"Del Concepto al Instrumento\"\r\n     [3] \"La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\"\r\n     [4] \"Fases del Proceso:\"\r\n     [5] \"DefWción Conceptual: (Teoría pura).\"\r\n     [6] \"Dimensiones: Las facetas o áreas que componen la variable.\"\r\n     [7] \"Indicadores: Los parámetros de medición directa.\"\r\n     [8] \"• Las preguntas específicas del cuestionario.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.10 Operacionalización\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.10 Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos. Organiza su contenido en torno a: Del Concepto al Instrumento, Las preguntas específicas del cuestionario.. Desarrolla 5 puntos temáticos/definiciones clave (4.10 Operacionalización; Fases del Proceso:; DefWción Conceptual: (Teoría pura).).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Operacionalizacion • Variables • Proceso • Llevar\r\n   1. Explicación central: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\r\n   2. 4.10 Operacionalización\r\n   3. Fases del Proceso:\r\n   4. DefWción Conceptual: (Teoría pura).\r\n   5. Dimensiones: Las facetas o áreas que componen la variable.\r\n   6. Indicadores: Los parámetros de medición directa.\r\n   7. Sección / Eje temático: Del Concepto al Instrumento\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"\r\n   • Modelo 3D principal seleccionado: Mesa Interpretativa 3D de Investigación Cualitativa y Social (hero_mesa_dialogo_cualitativo)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 410 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (68%), Azul Marino Institucional (10%), Gris Pizarra (9%), Gris Plata (5%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (8 bloque(s) de información):\r\n     [1] \"4.10 Operacionalización\"\r\n     [2] \"Del Concepto al Instrumento\"\r\n     [3] \"La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\"\r\n     [4] \"Fases del Proceso:\"\r\n     [5] \"DefWción Conceptual: (Teoría pura).\"\r\n     [6] \"Dimensiones: Las facetas o áreas que componen la variable.\"\r\n     [7] \"Indicadores: Los parámetros de medición directa.\"\r\n     [8] \"• Las preguntas específicas del cuestionario.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.10 Operacionalización\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.10 Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos. Organiza su contenido en torno a: Del Concepto al Instrumento, Las preguntas específicas del cuestionario.. Desarrolla 5 puntos temáticos/definiciones clave (4.10 Operacionalización; Fases del Proceso:; DefWción Conceptual: (Teoría pura).).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Operacionalizacion • Variables • Proceso • Llevar\r\n   1. Explicación central: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\r\n   2. 4.10 Operacionalización\r\n   3. Fases del Proceso:\r\n   4. DefWción Conceptual: (Teoría pura).\r\n   5. Dimensiones: Las facetas o áreas que componen la variable.\r\n   6. Indicadores: Los parámetros de medición directa.\r\n   7. Sección / Eje temático: Del Concepto al Instrumento\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"\r\n   • Modelo 3D principal seleccionado: Mesa Interpretativa 3D de Investigación Cualitativa y Social (hero_mesa_dialogo_cualitativo)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 410 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (68%), Azul Marino Institucional (10%), Gris Pizarra (9%), Gris Plata (5%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_catedral_costillas_goticas_dc_e51ae830",
+          "base_tipo": "base_estrella_sintesis",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_catedral_costillas_goticas_dc_e51ae830",
+            "animacion": "enfoque_revolver",
+            "velocidad": 0.88
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_estrella_sintesis",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_e51ae830",
+                  "estructura_macro": "catedral_costillas_goticas",
+                  "nucleo_tematico": "engranaje_planetario",
+                  "mecanismo_cinetico": "torres_barometricas",
+                  "corona_superior": "cristal_bicono_levitante",
+                  "zocalo_forma": "hexagono_biselado",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 5,
+                  "escala_vertical": 1.016,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Catedral Costillas Goticas • Engranaje Planetario"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.055,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_553431",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "platino_cristal_zafiro",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": -0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 757152,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_e51ae830"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_e51ae830",
+            "estructura_macro": "catedral_costillas_goticas",
+            "nucleo_tematico": "engranaje_planetario",
+            "mecanismo_cinetico": "torres_barometricas",
+            "corona_superior": "cristal_bicono_levitante",
+            "zocalo_forma": "hexagono_biselado",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 5,
+            "escala_vertical": 1.016,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Catedral Costillas Goticas • Engranaje Planetario"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.936,
+            1.08,
+            1.216
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.052,
+            0.02,
+            0.088
+          ],
+          "trendAngleDeg": 23.025,
+          "trendLength": 1.805,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1013,
+          "sweepDurMs": 2059,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.287 5.400 5.874",
+            "rimPos": "-2.167 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).",
+        "targetIndex": 90,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"",
+        "textoExtraidoOCR": "\"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"\nTotal de bloques/líneas de texto leídos en la imagen: 11 línea(s) (8 bloque(s) de información):\n[1] \"4.10 Operacionalización\"\n[2] \"Del Concepto al Instrumento\"\n[3] \"La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\"\n[4] \"Fases del Proceso:\"\n[5] \"DefWción Conceptual: (Teoría pura).\"\n[6] \"Dimensiones: Las facetas o áreas que componen la variable.\"\n[7] \"Indicadores: Los parámetros de medición directa.\"\n[8] \"• Las preguntas específicas del cuestionario.\"\n\"4.10 Operacionalización\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 17\")\nClasificación, Tipologías y Comparación de Enfoques\nLa diapositiva aborda de forma central el tema \"4.10 Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos. Organiza su contenido en torno a: Del Concepto al Instrumento, Las preguntas específicas del cuestionario.. Desarrolla 5 puntos temáticos/definiciones clave (4.10 Operacionalización; Fases del Proceso:; DefWción Conceptual: (Teoría pura).).\nConceptos nucleares identificados en el texto: Operacionalizacion • Variables • Proceso • Llevar\n1. Explicación central: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\n2. 4.10 Operacionalización\n3. Fases del Proceso:\n4. DefWción Conceptual: (Teoría pura).\n5. Dimensiones: Las facetas o áreas que componen la variable.\n6. Indicadores: Los parámetros de medición directa.\n7. Sección / Eje temático: Del Concepto al Instrumento\nBase única de generación: \"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"\nModelo 3D principal seleccionado: Mesa Interpretativa 3D de Investigación Cualitativa y Social (hero_mesa_dialogo_cualitativo)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [3] \"La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\" Organiza su contenido en torno a: [1] \"4.10 Operacionalización\", [2] \"Del Concepto al Instrumento\", \"4.10 Operacionalización\", 2. 4.10 Operacionalización. Desarrolla 19 puntos temáticos/definiciones clave (\"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"; Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (8 bloque(s) de información):; [4] \"Fases del Proceso:\").",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\"",
+          "Explicación central: [8] \"• Las preguntas específicas del cuestionario.\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "\"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (8 bloque(s) de información):",
+          "[4] \"Fases del Proceso:\"",
+          "[5] \"DefWción Conceptual: (Teoría pura).\"",
+          "[6] \"Dimensiones: Las facetas o áreas que componen la variable.\"",
+          "[7] \"Indicadores: Los parámetros de medición directa.\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 17\")",
+          "La diapositiva aborda de forma central el tema \"4.10 Operacionalización\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos. Organiza su contenido en torno a: Del Concepto al Instrumento, Las preguntas específicas del cuestionario.. Desarrolla 5 puntos temáticos/definiciones clave (4.10 Operacionalización; Fases del Proceso:; DefWción Conceptual: (Teoría pura).).",
+          "Conceptos nucleares identificados en el texto: Operacionalizacion • Variables • Proceso • Llevar",
+          "1. Explicación central: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.",
+          "3. Fases del Proceso:",
+          "4. DefWción Conceptual: (Teoría pura).",
+          "5. Dimensiones: Las facetas o áreas que componen la variable.",
+          "6. Indicadores: Los parámetros de medición directa.",
+          "7. Sección / Eje temático: Del Concepto al Instrumento",
+          "Base única de generación: \"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"",
+          "Modelo 3D principal seleccionado: Mesa Interpretativa 3D de Investigación Cualitativa y Social (hero_mesa_dialogo_cualitativo)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)",
+          "Sección / Eje temático: [1] \"4.10 Operacionalización\"",
+          "Sección / Eje temático: [2] \"Del Concepto al Instrumento\"",
+          "Sección / Eje temático: 2. 4.10 Operacionalización"
+        ],
+        "subtemasDetectados": [
+          "\"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (8 bloque(s) de información):",
+          "[4] \"Fases del Proceso:\"",
+          "[5] \"DefWción Conceptual: (Teoría pura).\"",
+          "[6] \"Dimensiones: Las facetas o áreas que componen la variable.\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos.\"",
+          "Explicación central: [8] \"• Las preguntas específicas del cuestionario.\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "\"4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (8 bloque(s) de información):"
+        ],
+        "categoriaTematica": "clasificacion_comparativa",
+        "etiquetaTema": "Clasificación, Tipologías y Comparación de Enfoques",
+        "modoCoreografia": "comparativas_listas",
+        "etiquetaCoreografia": "Balanza Analítica 3D de Clasificación y Contraste",
+        "conceptosClave": [
+          "Operacionalizacion",
+          "Variables",
+          "Proceso",
+          "Llevar"
+        ],
+        "cifrasDetectadas": [
+          "4.10",
+          "63%",
+          "80%",
+          "96%"
+        ],
+        "valoresNumericos": [
+          24,
+          63,
+          80,
+          96
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_catedral_costillas_goticas_dc_e51ae830",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_catedral_costillas_goticas_dc_e51ae830)",
+            "categoriaId": "clasificacion_comparativa",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor Óptico de Observación y Exploración",
+              "palabrasClave": [
+                "empirico",
+                "empiricos"
+              ]
+            },
+            {
+              "id": "mod_reloj_ciclo_circular",
+              "nombre": "Dial Dinámico de Ciclo y Fases Continuas",
+              "palabrasClave": [
+                "fases",
+                "proceso"
+              ]
+            },
+            {
+              "id": "mod_puente_integracion_mixta",
+              "nombre": "Puente Articulado de Integración y Contraste",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.10 Operacionalización: La operacionalización de variables es el proceso de llevar una variable teórica (abstracta) a un nivel observable y medible mediante indicadores empíricos (Fases del Proceso, DefWción Conceptual, Dimensiones).",
+            "sustantivosClave": [
+              "Operacionalizacion",
+              "Variables",
+              "Proceso",
+              "Llevar"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "empiricos",
+              "fases",
+              "indicador"
+            ],
+            "metaforaVisual": "Balanza de Clasificación Comparativa"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_5_espiral",
+        "arquetipoIndice": 5,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_catedral_costillas_goticas_dc_e51ae830)",
+        "elementoVisualId": "laboratorio__desde_cero_catedral_costillas_goticas_dc_e51ae830",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_catedral_costillas_goticas_dc_e51ae830)",
+        "secundariosIds": [
+          "mod_telescopio_observacion",
+          "mod_reloj_ciclo_circular",
+          "mod_puente_integracion_mixta"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Visor Óptico de Observación y Exploración, Dial Dinámico de Ciclo y Fases Continuas, Puente Articulado de Integración y Contraste)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_5_espiral|comparativas_listas|ascenso_vertical_progresivo|constelacion_multicapa_z|easeOutBack|pal_purpura_neon|hero_mesa_dialogo_cualitativo|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_1593\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_catedral_costillas_goticas_dc_e51ae830\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjEwIE9wZXJhY2lvbmFsaXphY2nDs246IExhIG9wZXJhY2lvbmFsaXphY2nDs24gZGUgdmFyaWFibGVzIGVzIGVsIHByb2Nlc28gZGUgbGxldmFyIHVuYSB2YXJpYWJsZSB0ZcOzcmljYSAoYWJzdHJhY3RhKSBhIHVuIG5pdmVsIG9ic2VydmFibGUgeSBtZWRpYmxlIG1lZGlhbnRlIGluZGljYWRvcmVzIGVtcMOtcmljb3MgKEZhc2VzIGRlbCBQcm9jZXNvLCBEZWZXY2nDs24gQ29uY2VwdHVhbCwgRGltZW5zaW9uZXMpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2NhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzX2RjX2U1MWFlODMwIiwgImJhc2VfdGlwbyI6ICJiYXNlX2VzdHJlbGxhX3NpbnRlc2lzIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2NhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzX2RjX2U1MWFlODMwIiwgImFuaW1hY2lvbiI6ICJlbmZvcXVlX3Jldm9sdmVyIiwgInZlbG9jaWRhZCI6IDAuODh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2VzdHJlbGxhX3NpbnRlc2lzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImxldml0YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2U1MWFlODMwIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJ0b3JyZXNfYmFyb21ldHJpY2FzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjcmlzdGFsX2JpY29ub19sZXZpdGFudGUiLCAiem9jYWxvX2Zvcm1hIjogImhleGFnb25vX2Jpc2VsYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMTYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkNhdGVkcmFsIENvc3RpbGxhcyBHb3RpY2FzIOKAoiBFbmdyYW5hamUgUGxhbmV0YXJpbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMDU1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMC42Mn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNTUzNDMxIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJlc3RhY2lvbl9sdW1pbmFyaWFfZXN0dWRpbyIsICJhY2FiYWRvX21hdGVyaWFsIjogInBsYXRpbm9fY3Jpc3RhbF96YWZpcm8iLCAicml0bW9fY2luZW1hdGljbyI6ICJvbGVhamVfb3JnYW5pY28iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjA1NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3NTcxNTIsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZTUxYWU4MzAifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lNTFhZTgzMCIsICJlc3RydWN0dXJhX21hY3JvIjogImNhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJlbmdyYW5hamVfcGxhbmV0YXJpbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAidG9ycmVzX2Jhcm9tZXRyaWNhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3Jpc3RhbF9iaWNvbm9fbGV2aXRhbnRlIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgRW5ncmFuYWplIFBsYW5ldGFyaW8ifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_17_1796277654446.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_17.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:00 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:00 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

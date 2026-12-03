@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 23",
-    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
-    "nombreDiapositiva": "diapositiva 23",
-    "targetIndex": 21,
-    "arquetipoId": "arq_4_observatorio",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_escudo_multicapa_laser",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_4_observatorio|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutCubic|pal_oro_azul_uabc|hero_escudo_multicapa_laser|solo_idea_principal",
-    "timestamp": 1796196060
-  },
-  {
     "idDiapositiva": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada__diapositiva 18",
     "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
     "nombreDiapositiva": "diapositiva 18",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|metricas_datos|orbita_radial_expansiva|arco_panoramico|linear|pal_esmeralda_solar|hero_columnas_comparativas|solo_idea_principal",
     "timestamp": 1796277582
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 17",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 17",
+    "targetIndex": 90,
+    "arquetipoId": "arq_5_espiral",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_mesa_dialogo_cualitativo",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_5_espiral|comparativas_listas|ascenso_vertical_progresivo|constelacion_multicapa_z|easeOutBack|pal_purpura_neon|hero_mesa_dialogo_cualitativo|solo_idea_principal",
+    "timestamp": 1796277644
   }
 ]
