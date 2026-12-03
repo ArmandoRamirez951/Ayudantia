@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 7",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 7",
-    "targetIndex": 29,
-    "arquetipoId": "arq_3_aula",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_purpura_neon",
-    "elementoVisualId": "hero_libro_academico_abierto",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|constelacion_multicapa_z|easeInOutQuad|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
-    "timestamp": 1796243598
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 8",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 8",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutSine|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal",
     "timestamp": 1796278182
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 1",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 1",
+    "targetIndex": 98,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutCubic|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796278306
   }
 ]

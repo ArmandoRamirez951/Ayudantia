@@ -29358,6 +29358,347 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:09 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796278319285",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 1",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_94936\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutCubic|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_3669\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkludHJvZHVjY2nDs24gYWNhZMOpbWljYSBhIEZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiAoVW5pZGFkIFY6IFJlcG9ydGUgZGUgQW50ZXByb3llY3RvIENvbXVuaWNhY2nDs24gQ2llbnTDrWZpY2EgeSBQcmVzZW50YWNpw7NuIGRlIFJlc3VsdGFkb3MpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2phdWxhX2FzdHJvbGFiaW9fY2FyZGFuX2RjX2JiZThjYjdiIiwgImJhc2VfdGlwbyI6ICJiYXNlX2NydXpfZXNjYW5lciIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19qYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbl9kY19iYmU4Y2I3YiIsICJhbmltYWNpb24iOiAiYmFycmlkb19vcHRpY28iLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogIm1hdHJhel9lcmxlbm1leWVyIiwgImFuaW1hY2lvbiI6ICJ2YXBvcl9hc2NlbmRlbnRlIn0sIHsidGlwbyI6ICJncmFkaWxsYV90dWJvcyIsICJhbmltYWNpb24iOiAib25kYV9uaXZlbGVzIn0sIHsidGlwbyI6ICJsdXBhX21hbm8iLCAiYW5pbWFjaW9uIjogIm9zY2lsYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImJpdGFjb3JhX2xhYiIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMifSwgeyJ0aXBvIjogIm1lY2hlcm9fYnVuc2VuIiwgImFuaW1hY2lvbiI6ICJwYXJwYWRlb19mbGFtYSJ9LCB7InRpcG8iOiAicHJvYmV0YV9ncmFkdWFkYSIsICJhbmltYWNpb24iOiAicmVzcGlyYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImNyb25vbWV0cm9fbGFiIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfY3J1el9lc2NhbmVyIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYmJlOGNiN2IiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGlzdG9uZXNfcmFkaWFsZXMiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDMyLCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMDRdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMC44LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS41NX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMjE1NDA1IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwZWRlc3RhbF9lbGV2YWNpb25faGlkcmF1bGljYSIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYmFsdG9fY29icmVfY2VwaWxsYWRvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IDAuMjIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNDE5MTI1LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2JiZThjYjdiIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYmJlOGNiN2IiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGlzdG9uZXNfcmFkaWFsZXMiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDMyLCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbmlkYWQgVl8gUmVwb3J0ZSBkZSBBbnRlcHJveWVjdG8iLCAidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw61hIGRlIGxhIEludmVzdGlnYWNpw7NuIChVbmlkYWQgViIsICJzdWJ0aXR1bG9fcG9ydGFkYSI6ICJSZXBvcnRlIGRlIEFudGVwcm95ZWN0byBDb211bmljYWNpw7NuIENpZW50w61maWNhIHkgUHJlc2VudGFjacOzbiBkZSBSZXN1bHRhZG9zKS4ifQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 8 línea(s) (5 bloque(s) de información):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\"\r\n     [4] \"Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.\"\r\n     [5] \"Profesor: Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fundamentos de Metodología de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.), enfocada en \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\", impartida por Profesor: Dr. Ricardo Rosales.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\r\n   1. Explicación central: Fundamentos de Metodología de la Investigación\r\n   2. Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\r\n   3. Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.\r\n   4. Profesor: Dr. Ricardo Rosales\r\n   5. Sección / Eje temático: Universidad Autónoma de Baja California\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"\r\n   • Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (82%), Azul Marino Institucional (7%), Azul Celeste / Cian (3%), Azul Corporativo (3%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 8 línea(s) (5 bloque(s) de información):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\"\r\n     [4] \"Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.\"\r\n     [5] \"Profesor: Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fundamentos de Metodología de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.), enfocada en \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\", impartida por Profesor: Dr. Ricardo Rosales.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\r\n   1. Explicación central: Fundamentos de Metodología de la Investigación\r\n   2. Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\r\n   3. Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.\r\n   4. Profesor: Dr. Ricardo Rosales\r\n   5. Sección / Eje temático: Universidad Autónoma de Baja California\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"\r\n   • Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (82%), Azul Marino Institucional (7%), Azul Celeste / Cian (3%), Azul Corporativo (3%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": true,
+          "idea_principal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b",
+          "base_tipo": "base_cruz_escaner",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b",
+            "animacion": "barrido_optico",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [
+            {
+              "tipo": "matraz_erlenmeyer",
+              "animacion": "vapor_ascendente"
+            },
+            {
+              "tipo": "gradilla_tubos",
+              "animacion": "onda_niveles"
+            },
+            {
+              "tipo": "lupa_mano",
+              "animacion": "oscilacion_sutil"
+            },
+            {
+              "tipo": "bitacora_lab",
+              "animacion": "hojear_paginas"
+            },
+            {
+              "tipo": "mechero_bunsen",
+              "animacion": "parpadeo_flama"
+            },
+            {
+              "tipo": "probeta_graduada",
+              "animacion": "respiracion_sutil"
+            },
+            {
+              "tipo": "cronometro_lab",
+              "animacion": "segundero_continuo"
+            }
+          ],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_cruz_escaner",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_bbe8cb7b",
+                  "estructura_macro": "jaula_astrolabio_cardan",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "pistones_radiales",
+                  "corona_superior": "cristal_bicono_levitante",
+                  "zocalo_forma": "rombo_arquitectonico",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 5,
+                  "escala_vertical": 1.032,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Jaula Astrolabio Cardan • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0.04
+                ],
+                "rotY": 0,
+                "scale": 0.8,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 1.55
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_215405",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "cobalto_cobre_cepillado",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": 0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 419125,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_bbe8cb7b"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_bbe8cb7b",
+            "estructura_macro": "jaula_astrolabio_cardan",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "pistones_radiales",
+            "corona_superior": "cristal_bicono_levitante",
+            "zocalo_forma": "rombo_arquitectonico",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 5,
+            "escala_vertical": 1.032,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Jaula Astrolabio Cardan • Lente Investigacion"
+          },
+          "insignia_portada": "Unidad V_ Reporte de Anteproyecto",
+          "titulo_portada": "Fundamentos de Metodología de la Investigación (Unidad V",
+          "subtitulo_portada": "Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados)."
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.791,
+            0.944,
+            1.08,
+            1.191
+          ],
+          "barCenterY": [
+            -0.125,
+            -0.048,
+            0.02,
+            0.075
+          ],
+          "trendAngleDeg": 15.506,
+          "trendLength": 1.734,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1209,
+          "sweepDurMs": 1995,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.687 5.400 5.453",
+            "rimPos": "-2.546 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).",
+        "targetIndex": 98,
+        "es_portada": true,
+        "esPortada": true,
+        "mostrarTextoEnAR": true,
+        "textoAnimado": {
+          "tituloPrincipal": "Introduccion academica a Fundamentos de Metodologia de",
+          "subtituloBienvenida": "Introduccion academica a Fundamentos de Metodologia de la Investigac",
+          "insigniaPortada": "DIAPOSITIVA 1 - PORTADA"
+        },
+        "tituloDetectadoEnImagen": "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"",
+        "textoExtraidoOCR": "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"\nTotal de bloques/líneas de texto leídos en la imagen: 8 línea(s) (5 bloque(s) de información):\n[1] \"Universidad Autónoma de Baja California\"\n[2] \"Fundamentos de Metodología de la Investigación\"\n[3] \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\"\n[4] \"Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.\"\n[5] \"Profesor: Dr. Ricardo Rosales\"\n\"Fundamentos de Metodología de la Investigación\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 1\")\nFundamentos Académicos, Marco Conceptual y Educación\nEsta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.), enfocada en \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\", impartida por Profesor: Dr. Ricardo Rosales.\nConceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\n1. Explicación central: Fundamentos de Metodología de la Investigación\n2. Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\n3. Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.\n4. Profesor: Dr. Ricardo Rosales\n5. Sección / Eje temático: Universidad Autónoma de Baja California\nBase única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"\nModelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)",
+        "deQueTrataLaDiapositiva": "Esta diapositiva corresponde a la presentación introductoria/portada de \"\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"\" (Total de bloques/líneas de texto leídos en la imagen: 8 línea(s) (5 bloque(s) de información):), enfocada en \"\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"\", impartida por [5] \"Profesor: Dr. Ricardo Rosales\".",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"Universidad Autónoma de Baja California\"",
+          "Explicación central: [2] \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 8 línea(s) (5 bloque(s) de información):",
+          "[3] \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\"",
+          "[4] \"Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.\"",
+          "[5] \"Profesor: Dr. Ricardo Rosales\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 1\")",
+          "Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.), enfocada en \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\", impartida por Profesor: Dr. Ricardo Rosales.",
+          "Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad",
+          "1. Explicación central: Fundamentos de Metodología de la Investigación",
+          "2. Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados",
+          "3. Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.",
+          "4. Profesor: Dr. Ricardo Rosales",
+          "5. Sección / Eje temático: Universidad Autónoma de Baja California",
+          "Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"",
+          "Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)"
+        ],
+        "subtemasDetectados": [
+          "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 8 línea(s) (5 bloque(s) de información):",
+          "[3] \"Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados\"",
+          "[4] \"Competencia: Redactar el reporte de resultados de la propuesta de investigación, seleccionando el tipo de reporte adecuado para presentarlo a público especializado y no especializado, con responsabilidad, honestidad, claridad, pensamiento crítico y creativo.\"",
+          "[5] \"Profesor: Dr. Ricardo Rosales\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"Universidad Autónoma de Baja California\"",
+          "Explicación central: [2] \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Fundamentos",
+          "Metodologia",
+          "Investigacion",
+          "Unidad"
+        ],
+        "cifrasDetectadas": [
+          "46%",
+          "64%",
+          "80%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          46,
+          64,
+          80,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              -0.32,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "fundamentos",
+                "introduccion",
+                "metodologia"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "resultado"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "unidad"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad V: Reporte de Anteproyecto Comunicación Científica y Presentación de Resultados).",
+            "sustantivosClave": [
+              "Fundamentos",
+              "Metodologia",
+              "Investigacion",
+              "Unidad"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "fundamentos"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b)",
+        "elementoVisualId": "laboratorio__desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_prisma_sintesis_objetivo",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Prisma de Síntesis y Objetivo Conceptual, Brújula Señalizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutCubic|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_3669\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_jaula_astrolabio_cardan_dc_bbe8cb7b\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkludHJvZHVjY2nDs24gYWNhZMOpbWljYSBhIEZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiAoVW5pZGFkIFY6IFJlcG9ydGUgZGUgQW50ZXByb3llY3RvIENvbXVuaWNhY2nDs24gQ2llbnTDrWZpY2EgeSBQcmVzZW50YWNpw7NuIGRlIFJlc3VsdGFkb3MpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2phdWxhX2FzdHJvbGFiaW9fY2FyZGFuX2RjX2JiZThjYjdiIiwgImJhc2VfdGlwbyI6ICJiYXNlX2NydXpfZXNjYW5lciIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19qYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbl9kY19iYmU4Y2I3YiIsICJhbmltYWNpb24iOiAiYmFycmlkb19vcHRpY28iLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbeyJ0aXBvIjogIm1hdHJhel9lcmxlbm1leWVyIiwgImFuaW1hY2lvbiI6ICJ2YXBvcl9hc2NlbmRlbnRlIn0sIHsidGlwbyI6ICJncmFkaWxsYV90dWJvcyIsICJhbmltYWNpb24iOiAib25kYV9uaXZlbGVzIn0sIHsidGlwbyI6ICJsdXBhX21hbm8iLCAiYW5pbWFjaW9uIjogIm9zY2lsYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImJpdGFjb3JhX2xhYiIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMifSwgeyJ0aXBvIjogIm1lY2hlcm9fYnVuc2VuIiwgImFuaW1hY2lvbiI6ICJwYXJwYWRlb19mbGFtYSJ9LCB7InRpcG8iOiAicHJvYmV0YV9ncmFkdWFkYSIsICJhbmltYWNpb24iOiAicmVzcGlyYWNpb25fc3V0aWwifSwgeyJ0aXBvIjogImNyb25vbWV0cm9fbGFiIiwgImFuaW1hY2lvbiI6ICJzZWd1bmRlcm9fY29udGludW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfY3J1el9lc2NhbmVyIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYmJlOGNiN2IiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGlzdG9uZXNfcmFkaWFsZXMiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDMyLCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMDRdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMC44LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS41NX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMjE1NDA1IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwZWRlc3RhbF9lbGV2YWNpb25faGlkcmF1bGljYSIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYmFsdG9fY29icmVfY2VwaWxsYWRvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IDAuMjIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNDE5MTI1LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2JiZThjYjdiIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYmJlOGNiN2IiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGlzdG9uZXNfcmFkaWFsZXMiLCAiY29yb25hX3N1cGVyaW9yIjogImNyaXN0YWxfYmljb25vX2xldml0YW50ZSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDMyLCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAiaW5zaWduaWFfcG9ydGFkYSI6ICJVbmlkYWQgVl8gUmVwb3J0ZSBkZSBBbnRlcHJveWVjdG8iLCAidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw61hIGRlIGxhIEludmVzdGlnYWNpw7NuIChVbmlkYWQgViIsICJzdWJ0aXR1bG9fcG9ydGFkYSI6ICJSZXBvcnRlIGRlIEFudGVwcm95ZWN0byBDb211bmljYWNpw7NuIENpZW50w61maWNhIHkgUHJlc2VudGFjacOzbiBkZSBSZXN1bHRhZG9zKS4ifQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": true,
+      "esPortada": true,
+      "foto": "Diapositivas/diapositiva_1_1796278319012.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_1.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:11 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:11 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
