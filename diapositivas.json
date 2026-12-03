@@ -20077,6 +20077,318 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:39 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796269238533",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 20",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_65445\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_purpura_neon|hero_estacion_matraces_lab|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_80335334\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_8865\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_80335334\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbCBFc3RhZG8gZGVsIEFydGU6IENvbnNpc3RlIGVuIGFuYWxpemFyIHRlc2lzLCBhcnTDrWN1bG9zIG8gcmVwb3J0ZXMgcmVjaWVudGVzICjDumx0aW1vcyA1IGHDsW9zIHByZWZlcmVudGVtZW50ZSkgcXVlIGhheWFuIGFib3JkYWRvIHR1IG1pc21hIHByb2JsZW3DoXRpY2EgbyB2YXJpYWJsZXMgKEVzdHJ1Y3R1cmEgZGUgdW4gQW50ZWNlZGVudGUsIEExIHJlZGFjdGFyIGVzdGUgbWFyY28sIGNhZGEgZXN0dWRpbyBjaXRhZG8gZGViZSBpbmNsdWlyKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb190b3JyZV9oZWxpY2VfZG9ibGVfZGNfODAzMzUzMzQiLCAiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX3RvcnJlX2hlbGljZV9kb2JsZV9kY184MDMzNTMzNCIsICJhbmltYWNpb24iOiAiYmFycmlkb19vcHRpY28iLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90b3JuYW1lc2FfY2lyY3VsYXJfY29icmUiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzgwMzM1MzM0IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAidG9ycmVfaGVsaWNlX2RvYmxlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJ0b3JyZXNfYmFyb21ldHJpY2FzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlRvcnJlIEhlbGljZSBEb2JsZSDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4xMSwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjUsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS44Nn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTEyNzY3IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwZWRlc3RhbF9lbGV2YWNpb25faGlkcmF1bGljYSIsICJhY2FiYWRvX21hdGVyaWFsIjogImVzbWVyYWxkYV9vcm9fbWF0ZSIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjExLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDMxNjQ5NiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY184MDMzNTMzNCJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzgwMzM1MzM0IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAidG9ycmVfaGVsaWNlX2RvYmxlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJ0b3JyZXNfYmFyb21ldHJpY2FzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlRvcnJlIEhlbGljZSBEb2JsZSDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (10 bloque(s) de información):\r\n     [1] \"El Estado del Arte\"\r\n     [2] \"Revisión de Antecedentes\"\r\n     [3] \"Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\"\r\n     [4] \"Estructura de un Antecedente:\"\r\n     [5] \"A1 redactar este marco, cada estudio citado debe incluir: Autor y Año\"\r\n     [6] \"(Ej. Gómez, 2022).\"\r\n     [7] \"Objetivo de ese estudio.\"\r\n     [8] \"Metodología aplicada (Muestra, instrumentos).\"\r\n     [9] \"Resultados Principales\"\r\n     [10] \"Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"El Estado del Arte\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 20\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"El Estado del Arte\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables. Organiza su contenido en torno a: Revisión de Antecedentes, (Ej. Gómez, 2022)., Objetivo de ese estudio., Metodología aplicada (Muestra, instrumentos).. Desarrolla 2 puntos temáticos/definiciones clave (Estructura de un Antecedente:; A1 redactar este marco, cada estudio citado debe incluir: Autor y Año).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estado • Arte • Consiste • Analizar\r\n   1. Explicación central: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\r\n   2. Explicación central: Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).\r\n   3. Estructura de un Antecedente:\r\n   4. A1 redactar este marco, cada estudio citado debe incluir: Autor y Año\r\n   5. Sección / Eje temático: Revisión de Antecedentes\r\n   6. Sección / Eje temático: (Ej. Gómez, 2022).\r\n   7. Sección / Eje temático: Objetivo de ese estudio.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"\r\n   • Modelo 3D principal seleccionado: Mesa Experimental 3D con Matraz, Vaso Agitador y Mechero (hero_estacion_matraces_lab)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (72%), Gris Plata (10%), Azul Marino Institucional (6%), Blanco / Gris Muy Claro (4%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (10 bloque(s) de información):\r\n     [1] \"El Estado del Arte\"\r\n     [2] \"Revisión de Antecedentes\"\r\n     [3] \"Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\"\r\n     [4] \"Estructura de un Antecedente:\"\r\n     [5] \"A1 redactar este marco, cada estudio citado debe incluir: Autor y Año\"\r\n     [6] \"(Ej. Gómez, 2022).\"\r\n     [7] \"Objetivo de ese estudio.\"\r\n     [8] \"Metodología aplicada (Muestra, instrumentos).\"\r\n     [9] \"Resultados Principales\"\r\n     [10] \"Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"El Estado del Arte\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 20\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"El Estado del Arte\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables. Organiza su contenido en torno a: Revisión de Antecedentes, (Ej. Gómez, 2022)., Objetivo de ese estudio., Metodología aplicada (Muestra, instrumentos).. Desarrolla 2 puntos temáticos/definiciones clave (Estructura de un Antecedente:; A1 redactar este marco, cada estudio citado debe incluir: Autor y Año).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estado • Arte • Consiste • Analizar\r\n   1. Explicación central: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\r\n   2. Explicación central: Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).\r\n   3. Estructura de un Antecedente:\r\n   4. A1 redactar este marco, cada estudio citado debe incluir: Autor y Año\r\n   5. Sección / Eje temático: Revisión de Antecedentes\r\n   6. Sección / Eje temático: (Ej. Gómez, 2022).\r\n   7. Sección / Eje temático: Objetivo de ese estudio.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"\r\n   • Modelo 3D principal seleccionado: Mesa Experimental 3D con Matraz, Vaso Agitador y Mechero (hero_estacion_matraces_lab)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (72%), Gris Plata (10%), Azul Marino Institucional (6%), Blanco / Gris Muy Claro (4%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_torre_helice_doble_dc_80335334",
+          "base_tipo": "base_tornamesa_circular_cobre",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_torre_helice_doble_dc_80335334",
+            "animacion": "barrido_optico",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tornamesa_circular_cobre",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_80335334",
+                  "estructura_macro": "torre_helice_doble",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "torres_barometricas",
+                  "corona_superior": "halos_concentricos_pulso",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "gold_walnut",
+                  "num_brazos": 6,
+                  "escala_vertical": 0.92,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Torre Helice Doble • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.11,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 1.86
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_112767",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "esmeralda_oro_mate",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": 0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 316496,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_80335334"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_80335334",
+            "estructura_macro": "torre_helice_doble",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "torres_barometricas",
+            "corona_superior": "halos_concentricos_pulso",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "gold_walnut",
+            "num_brazos": 6,
+            "escala_vertical": 0.92,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Torre Helice Doble • Lente Investigacion"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.757,
+            0.936,
+            1.08,
+            1.191
+          ],
+          "barCenterY": [
+            -0.142,
+            -0.052,
+            0.02,
+            0.075
+          ],
+          "trendAngleDeg": 16.754,
+          "trendLength": 1.744,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1045,
+          "sweepDurMs": 1675,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.391 5.400 5.775",
+            "rimPos": "-2.266 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).",
+        "targetIndex": 68,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"",
+        "textoExtraidoOCR": "\"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"\nTotal de bloques/líneas de texto leídos en la imagen: 14 línea(s) (10 bloque(s) de información):\n[1] \"El Estado del Arte\"\n[2] \"Revisión de Antecedentes\"\n[3] \"Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\"\n[4] \"Estructura de un Antecedente:\"\n[5] \"A1 redactar este marco, cada estudio citado debe incluir: Autor y Año\"\n[6] \"(Ej. Gómez, 2022).\"\n[7] \"Objetivo de ese estudio.\"\n[8] \"Metodología aplicada (Muestra, instrumentos).\"\n[9] \"Resultados Principales\"\n[10] \"Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).\"\n\"El Estado del Arte\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 20\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"El Estado del Arte\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables. Organiza su contenido en torno a: Revisión de Antecedentes, (Ej. Gómez, 2022)., Objetivo de ese estudio., Metodología aplicada (Muestra, instrumentos).. Desarrolla 2 puntos temáticos/definiciones clave (Estructura de un Antecedente:; A1 redactar este marco, cada estudio citado debe incluir: Autor y Año).\nConceptos nucleares identificados en el texto: Estado • Arte • Consiste • Analizar\n1. Explicación central: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\n2. Explicación central: Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).\n3. Estructura de un Antecedente:\n4. A1 redactar este marco, cada estudio citado debe incluir: Autor y Año\n5. Sección / Eje temático: Revisión de Antecedentes\n6. Sección / Eje temático: (Ej. Gómez, 2022).\n7. Sección / Eje temático: Objetivo de ese estudio.\nBase única de generación: \"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"\nModelo 3D principal seleccionado: Mesa Experimental 3D con Matraz, Vaso Agitador y Mechero (hero_estacion_matraces_lab)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [3] \"Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\" Organiza su contenido en torno a: [1] \"El Estado del Arte\", [2] \"Revisión de Antecedentes\", [6] \"(Ej. Gómez, 2022).\", [7] \"Objetivo de ese estudio.\". Desarrolla 18 puntos temáticos/definiciones clave (\"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"; Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (10 bloque(s) de información):; [4] \"Estructura de un Antecedente:\").",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\"",
+          "Explicación central: [10] \"Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (10 bloque(s) de información):",
+          "[4] \"Estructura de un Antecedente:\"",
+          "[5] \"A1 redactar este marco, cada estudio citado debe incluir: Autor y Año\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 20\")",
+          "La diapositiva aborda de forma central el tema \"El Estado del Arte\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables. Organiza su contenido en torno a: Revisión de Antecedentes, (Ej. Gómez, 2022)., Objetivo de ese estudio., Metodología aplicada (Muestra, instrumentos).. Desarrolla 2 puntos temáticos/definiciones clave (Estructura de un Antecedente:; A1 redactar este marco, cada estudio citado debe incluir: Autor y Año).",
+          "Conceptos nucleares identificados en el texto: Estado • Arte • Consiste • Analizar",
+          "1. Explicación central: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.",
+          "2. Explicación central: Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).",
+          "3. Estructura de un Antecedente:",
+          "4. A1 redactar este marco, cada estudio citado debe incluir: Autor y Año",
+          "5. Sección / Eje temático: Revisión de Antecedentes",
+          "6. Sección / Eje temático: (Ej. Gómez, 2022).",
+          "7. Sección / Eje temático: Objetivo de ese estudio.",
+          "Base única de generación: \"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"",
+          "Modelo 3D principal seleccionado: Mesa Experimental 3D con Matraz, Vaso Agitador y Mechero (hero_estacion_matraces_lab)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+          "Sección / Eje temático: [1] \"El Estado del Arte\"",
+          "Sección / Eje temático: [2] \"Revisión de Antecedentes\"",
+          "Sección / Eje temático: [6] \"(Ej. Gómez, 2022).\"",
+          "Sección / Eje temático: [7] \"Objetivo de ese estudio.\"",
+          "Sección / Eje temático: [8] \"Metodología aplicada (Muestra, instrumentos).\"",
+          "Sección / Eje temático: [9] \"Resultados Principales\""
+        ],
+        "subtemasDetectados": [
+          "\"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (10 bloque(s) de información):",
+          "[4] \"Estructura de un Antecedente:\"",
+          "[5] \"A1 redactar este marco, cada estudio citado debe incluir: Autor y Año\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 20\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables.\"",
+          "Explicación central: [10] \"Conclusión/Relación con nuestro propio estudio (¿Por qué nos sirve?).\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (10 bloque(s) de información):"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Estado",
+          "Arte",
+          "Consiste",
+          "Analizar"
+        ],
+        "cifrasDetectadas": [
+          "42%",
+          "63%",
+          "80%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          42,
+          63,
+          80,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_torre_helice_doble_dc_80335334",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_80335334)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "problema",
+                "analizar"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "marco",
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "El Estado del Arte: Consiste en analizar tesis, artículos o reportes recientes (últimos 5 años preferentemente) que hayan abordado tu misma problemática o variables (Estructura de un Antecedente, A1 redactar este marco, cada estudio citado debe incluir).",
+            "sustantivosClave": [
+              "Estado",
+              "Arte",
+              "Consiste",
+              "Analizar"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura",
+              "red"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_80335334)",
+        "elementoVisualId": "laboratorio__desde_cero_torre_helice_doble_dc_80335334",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_80335334)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_pila_libros_fundamentos",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposición Analítica en Partes, Pila de Libros de Fundamentos y Marco Teórico, Brújula Señalizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_purpura_neon|hero_estacion_matraces_lab|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_8865\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_80335334\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbCBFc3RhZG8gZGVsIEFydGU6IENvbnNpc3RlIGVuIGFuYWxpemFyIHRlc2lzLCBhcnTDrWN1bG9zIG8gcmVwb3J0ZXMgcmVjaWVudGVzICjDumx0aW1vcyA1IGHDsW9zIHByZWZlcmVudGVtZW50ZSkgcXVlIGhheWFuIGFib3JkYWRvIHR1IG1pc21hIHByb2JsZW3DoXRpY2EgbyB2YXJpYWJsZXMgKEVzdHJ1Y3R1cmEgZGUgdW4gQW50ZWNlZGVudGUsIEExIHJlZGFjdGFyIGVzdGUgbWFyY28sIGNhZGEgZXN0dWRpbyBjaXRhZG8gZGViZSBpbmNsdWlyKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb190b3JyZV9oZWxpY2VfZG9ibGVfZGNfODAzMzUzMzQiLCAiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX3RvcnJlX2hlbGljZV9kb2JsZV9kY184MDMzNTMzNCIsICJhbmltYWNpb24iOiAiYmFycmlkb19vcHRpY28iLCAidmVsb2NpZGFkIjogMC44fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90b3JuYW1lc2FfY2lyY3VsYXJfY29icmUiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODgsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzgwMzM1MzM0IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAidG9ycmVfaGVsaWNlX2RvYmxlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJ0b3JyZXNfYmFyb21ldHJpY2FzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlRvcnJlIEhlbGljZSBEb2JsZSDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4xMSwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjUsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS44Nn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTEyNzY3IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwZWRlc3RhbF9lbGV2YWNpb25faGlkcmF1bGljYSIsICJhY2FiYWRvX21hdGVyaWFsIjogImVzbWVyYWxkYV9vcm9fbWF0ZSIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjExLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDMxNjQ5NiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY184MDMzNTMzNCJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzgwMzM1MzM0IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAidG9ycmVfaGVsaWNlX2RvYmxlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJ0b3JyZXNfYmFyb21ldHJpY2FzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlRvcnJlIEhlbGljZSBEb2JsZSDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_20_1796269238327.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_20.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:40 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:40 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

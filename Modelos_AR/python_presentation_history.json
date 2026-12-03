@@ -1,20 +1,5 @@
 [
   {
-    "idDiapositiva": "1796269053215",
-    "nombrePresentacion": "Unidad III_ Marco Teórico",
-    "nombreDiapositiva": "diapositiva 18",
-    "arquetipoId": "arq_2_ejecutivo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_arbol_taxonomico_metodos",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutCubic|pal_cian_esmeralda|hero_arbol_taxonomico_metodos|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
     "idDiapositiva": "1796169686598",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 19",
@@ -1277,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_5_espiral|comparativas_listas|ascenso_vertical_progresivo|constelacion_multicapa_z|linear|pal_coral_cobalto|hero_servidor_holografico_cloud|solo_idea_principal",
     "timestamp": 1796269139
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 20",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 20",
+    "targetIndex": 68,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_estacion_matraces_lab",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_purpura_neon|hero_estacion_matraces_lab|solo_idea_principal",
+    "timestamp": 1796269210
   }
 ]
