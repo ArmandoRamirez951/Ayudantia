@@ -28760,6 +28760,314 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:07 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796278096179",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 23",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_75708\" data-anim-signature=\"arq_2_ejecutivo|metricas_datos|ascenso_vertical_progresivo|escalera_diagonal_3d|easeOutBack|pal_esmeralda_solar|hero_escalera_etapas|solo_idea_principal\" data-choreography=\"metricas_datos\" data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_eeb650ea\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_6261\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_eeb650ea\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZWZlcmVuY2lhcyBCaWJsaW9ncsOhZmljYXM6IFBvcHBlciwgSy4gUi4gKDIwMDgpLiBMYSBsw7NnaWNhIGRlIGxhIGludmVzdMOjYWNpw7NuIGNrbnRpZmljYSAoMy4yIGVkLiwgUC4gTWlndWV6LCBUcmFkLikuIFRlY25vcy4gKE9icmEgb3JpZ2luYWwgcHViRWNhZGEgZW4gMTkzNCkgKEFuZGVyLUVnZywgRS4gKDIwMTEpLiBBcHJlbmRlciBhIGludmVzdGlnYXIsIEJlcm5hbCwgQy4gQSAoMjAxNikuIE1ldG9kb2xvZ8OtYSBpbnZlc3RpZ2FjacOzbiwgQnVuZ2UsIE0uICgyMDE0KS4gTGEgY2llbmNpYSwgQ3Jlc3dlbGwsIEouIFcuLCAmIENyZXN3ZWxsLCBKLiBELiAoMjAxOCkuIFJlc2VhcmNoIGRlc2lnbikuIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3B1ZW50ZV9jb2xnYW50ZV9jdXJ2b19kY19lZWI2NTBlYSIsICJiYXNlX3RpcG8iOiAiYmFzZV9lc2NyaXRvcmlvX2VuY3Vlc3RhIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcHVlbnRlX2NvbGdhbnRlX2N1cnZvX2RjX2VlYjY1MGVhIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9lc2NyaXRvcmlvX2VuY3Vlc3RhIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZWViNjUwZWEiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwdWVudGVfY29sZ2FudGVfY3Vydm8iLCAibnVjbGVvX3RlbWF0aWNvIjogImxlbnRlX2ludmVzdGlnYWNpb24iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZGlhZGVtYV9hcmNvc19kb3JhZG9zIiwgInpvY2Fsb19mb3JtYSI6ICJhbmlsbG9fZmxvdGFudGVfZG9ibGUiLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQdWVudGUgQ29sZ2FudGUgQ3Vydm8g4oCiIExlbnRlIEludmVzdGlnYWNpb24ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjM2LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuMTd9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzk2MzcwNiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAibWFyZmlsX2xhdG9uX2ltcGVyaWFsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IDAuMCwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAxNjc0MjcsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZWViNjUwZWEifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lZWI2NTBlYSIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiZXNwZWpvc19oZWxpb3N0YXRvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDQsICJlc2NhbGFfdmVydGljYWwiOiAxLjAsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlB1ZW50ZSBDb2xnYW50ZSBDdXJ2byDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):\r\n     [1] \"Referencias Bibliográficas\"\r\n     [2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"\r\n     [3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"\r\n     [4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\"\r\n     [5] \"Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\"\r\n     [6] \"N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la investãación ctnlitativa. Editorial Geósa.\"\r\n     [7] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericüia.\"\r\n     [8] \"Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\"\r\n     [9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Referencias Bibliográficas\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 23\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Referencias Bibliográficas\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934). Desarrolla 6 puntos temáticos/definiciones clave (Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.; Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.; Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Popper • Logica\r\n   1. Explicación central: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\r\n   2. Explicación central: Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\r\n   3. Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\r\n   4. Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\r\n   5. Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\r\n   6. Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\r\n   7. N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la investãación ctnlitativa. Editorial Geósa.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (11%), Azul Corporativo (2%), Azul Celeste / Cian (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):\r\n     [1] \"Referencias Bibliográficas\"\r\n     [2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"\r\n     [3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"\r\n     [4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\"\r\n     [5] \"Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\"\r\n     [6] \"N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la investãación ctnlitativa. Editorial Geósa.\"\r\n     [7] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericüia.\"\r\n     [8] \"Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\"\r\n     [9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Referencias Bibliográficas\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 23\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Referencias Bibliográficas\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934). Desarrolla 6 puntos temáticos/definiciones clave (Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.; Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.; Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Popper • Logica\r\n   1. Explicación central: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\r\n   2. Explicación central: Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\r\n   3. Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\r\n   4. Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\r\n   5. Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\r\n   6. Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\r\n   7. N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la investãación ctnlitativa. Editorial Geósa.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"\r\n   • Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 414 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (11%), Azul Corporativo (2%), Azul Celeste / Cian (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_puente_colgante_curvo_dc_eeb650ea",
+          "base_tipo": "base_escritorio_encuesta",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_puente_colgante_curvo_dc_eeb650ea",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_escritorio_encuesta",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_eeb650ea",
+                  "estructura_macro": "puente_colgante_curvo",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "espejos_heliostato",
+                  "corona_superior": "diadema_arcos_dorados",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "brass_marble",
+                  "num_brazos": 4,
+                  "escala_vertical": 1,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Puente Colgante Curvo • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.04,
+                "frecuencia": 1.36,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_963706",
+            "escenografia_cinetica": "anillos_giroscopio",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": 0,
+            "es_actualizacion": false,
+            "semilla_creativa": 167427,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_eeb650ea"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_eeb650ea",
+            "estructura_macro": "puente_colgante_curvo",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "espejos_heliostato",
+            "corona_superior": "diadema_arcos_dorados",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "brass_marble",
+            "num_brazos": 4,
+            "escala_vertical": 1,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Puente Colgante Curvo • Lente Investigacion"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.893,
+            0.604,
+            0.961,
+            0.919
+          ],
+          "barCenterY": [
+            -0.074,
+            -0.218,
+            -0.039,
+            -0.061
+          ],
+          "trendAngleDeg": 1.015,
+          "trendLength": 1.68,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1101,
+          "sweepDurMs": 2040,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.953 5.400 5.095",
+            "rimPos": "-2.798 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).",
+        "targetIndex": 96,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"",
+        "textoExtraidoOCR": "\"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"\nTotal de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):\n[1] \"Referencias Bibliográficas\"\n[2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"\n[3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"\n[4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\"\n[5] \"Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\"\n[6] \"N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la investãación ctnlitativa. Editorial Geósa.\"\n[7] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericüia.\"\n[8] \"Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\"\n[9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"\n\"Referencias Bibliográficas\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 23\")\nFinanzas, Métricas y Estadística\nLa diapositiva aborda de forma central el tema \"Referencias Bibliográficas\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934). Desarrolla 6 puntos temáticos/definiciones clave (Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.; Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.; Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.).\nConceptos nucleares identificados en el texto: Referencias • Bibliograficas • Popper • Logica\n1. Explicación central: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\n2. Explicación central: Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\n3. Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\n4. Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\n5. Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\n6. Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\n7. N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la investãación ctnlitativa. Editorial Geósa.\nBase única de generación: \"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"\nModelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [8] \"Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\" Organiza su contenido en torno a: [1] \"Referencias Bibliográficas\", \"Referencias Bibliográficas\", Finanzas, Métricas y Estadística. Desarrolla 22 puntos temáticos/definiciones clave (\"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"; Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):; [2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\").",
+        "informacionQueProporciona": [
+          "Explicación central: [8] \"Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\"",
+          "Explicación central: [9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"",
+          "\"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):",
+          "[2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"",
+          "[3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"",
+          "[4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\"",
+          "[5] \"Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.\"",
+          "[6] \"N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la investãación ctnlitativa. Editorial Geósa.\"",
+          "[7] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericüia.\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 23\")",
+          "La diapositiva aborda de forma central el tema \"Referencias Bibliográficas\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934). Desarrolla 6 puntos temáticos/definiciones clave (Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.; Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.; Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.).",
+          "Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Popper • Logica",
+          "1. Explicación central: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).",
+          "2. Explicación central: Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.",
+          "3. Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.",
+          "4. Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.",
+          "5. Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.",
+          "6. Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publications.",
+          "7. N. K, & Lincoln, Y. S. (2012). Manual de investigación cualitativa: Vol. l. El campo de la investãación ctnlitativa. Editorial Geósa.",
+          "Base única de generación: \"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"",
+          "Modelo 3D principal seleccionado: Escalera Progresiva 3D de Alcances y Etapas Secuenciales (hero_escalera_etapas)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Referencias Bibliográficas\"",
+          "Sección / Eje temático: Finanzas, Métricas y Estadística"
+        ],
+        "subtemasDetectados": [
+          "\"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):",
+          "[2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\"",
+          "[3] \"Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"",
+          "[4] \"Bunge, M. (2014). La ciencia: Su método y su filosofia. Editorial Laetoli.\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [8] \"Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934).\"",
+          "Explicación central: [9] \"Tamayo y Tznayo, M. (2004). El proceso de la investigación cientifica (4.a ed.). Limusa Tashakkori, A. , & Teddlie, C. (Eds.). (2010). SAGE handbook of mixed methods in social & behavioral research (2.a ed.). SAGE Publications.\"",
+          "\"Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 11 línea(s) (9 bloque(s) de información):",
+          "[2] \"Ander-Egg, E. (2011). Aprender a investigar: Nociones básicas para la investigación social. atorial Brujas.\""
+        ],
+        "categoriaTematica": "finanzas_metricas",
+        "etiquetaTema": "Finanzas, Métricas y Estadística",
+        "modoCoreografia": "metricas_datos",
+        "etiquetaCoreografia": "Gráfica de Barras 3D en Crecimiento y Flecha de Tendencia",
+        "conceptosClave": [
+          "Referencias",
+          "Bibliograficas",
+          "Popper",
+          "Logica"
+        ],
+        "cifrasDetectadas": [
+          "2008",
+          "3.2",
+          "1934",
+          "2011"
+        ],
+        "valoresNumericos": [
+          58,
+          24,
+          66,
+          61
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_puente_colgante_curvo_dc_eeb650ea",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_eeb650ea)",
+            "categoriaId": "finanzas_metricas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "metodologia"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "referencia"
+              ]
+            },
+            {
+              "id": "mod_flujo_deductivo_inductivo",
+              "nombre": "Cascada Lógica Deductiva (General a Particular)",
+              "palabrasClave": [
+                "logica"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Referencias Bibliográficas: Popper, K. R. (2008). La lógica de la investãación ckntifica (3.2 ed., P. Miguez, Trad.). Tecnos. (Obra original pubEcada en 1934) (Ander-Egg, E. (2011). Aprender a investigar, Bernal, C. A (2016). Metodología investigación, Bunge, M. (2014). La ciencia, Creswell, J. W., & Creswell, J. D. (2018). Research design).",
+            "sustantivosClave": [
+              "Referencias",
+              "Bibliograficas",
+              "Popper",
+              "Logica"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "grafica"
+            ],
+            "metaforaVisual": "Gráfica Cuantitativa 3D"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_eeb650ea)",
+        "elementoVisualId": "estudio_clasico__desde_cero_puente_colgante_curvo_dc_eeb650ea",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_eeb650ea)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_carpeta_muestreo_datos",
+          "mod_flujo_deductivo_inductivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Portapapeles de Muestreo y Registro de Datos, Cascada Lógica Deductiva (General a Particular))",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_2_ejecutivo|metricas_datos|ascenso_vertical_progresivo|escalera_diagonal_3d|easeOutBack|pal_esmeralda_solar|hero_escalera_etapas|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_6261\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_eeb650ea\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZWZlcmVuY2lhcyBCaWJsaW9ncsOhZmljYXM6IFBvcHBlciwgSy4gUi4gKDIwMDgpLiBMYSBsw7NnaWNhIGRlIGxhIGludmVzdMOjYWNpw7NuIGNrbnRpZmljYSAoMy4yIGVkLiwgUC4gTWlndWV6LCBUcmFkLikuIFRlY25vcy4gKE9icmEgb3JpZ2luYWwgcHViRWNhZGEgZW4gMTkzNCkgKEFuZGVyLUVnZywgRS4gKDIwMTEpLiBBcHJlbmRlciBhIGludmVzdGlnYXIsIEJlcm5hbCwgQy4gQSAoMjAxNikuIE1ldG9kb2xvZ8OtYSBpbnZlc3RpZ2FjacOzbiwgQnVuZ2UsIE0uICgyMDE0KS4gTGEgY2llbmNpYSwgQ3Jlc3dlbGwsIEouIFcuLCAmIENyZXN3ZWxsLCBKLiBELiAoMjAxOCkuIFJlc2VhcmNoIGRlc2lnbikuIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3B1ZW50ZV9jb2xnYW50ZV9jdXJ2b19kY19lZWI2NTBlYSIsICJiYXNlX3RpcG8iOiAiYmFzZV9lc2NyaXRvcmlvX2VuY3Vlc3RhIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcHVlbnRlX2NvbGdhbnRlX2N1cnZvX2RjX2VlYjY1MGVhIiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjg1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9lc2NyaXRvcmlvX2VuY3Vlc3RhIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZWViNjUwZWEiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwdWVudGVfY29sZ2FudGVfY3Vydm8iLCAibnVjbGVvX3RlbWF0aWNvIjogImxlbnRlX2ludmVzdGlnYWNpb24iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZGlhZGVtYV9hcmNvc19kb3JhZG9zIiwgInpvY2Fsb19mb3JtYSI6ICJhbmlsbG9fZmxvdGFudGVfZG9ibGUiLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQdWVudGUgQ29sZ2FudGUgQ3Vydm8g4oCiIExlbnRlIEludmVzdGlnYWNpb24ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjM2LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuMTd9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzk2MzcwNiIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAibWFyZmlsX2xhdG9uX2ltcGVyaWFsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IDAuMCwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAxNjc0MjcsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZWViNjUwZWEifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lZWI2NTBlYSIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiZXNwZWpvc19oZWxpb3N0YXRvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDQsICJlc2NhbGFfdmVydGljYWwiOiAxLjAsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlB1ZW50ZSBDb2xnYW50ZSBDdXJ2byDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_23_1796278096004.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_23.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:08 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:08 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

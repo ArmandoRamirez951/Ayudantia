@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 5",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 5",
-    "targetIndex": 27,
-    "arquetipoId": "arq_1_cyber",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "orbita_radial_expansiva",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_coral_cobalto",
-    "elementoVisualId": "hero_tren_engranajes_industriales",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_1_cyber|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_tren_engranajes_industriales|solo_idea_principal",
-    "timestamp": 1796243110
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 6",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 6",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|orbita_radial_expansiva|arco_panoramico|easeInOutCubic|pal_coral_cobalto|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
     "timestamp": 1796278012
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 23",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 23",
+    "targetIndex": 96,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "metricas_datos",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_escalera_etapas",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|metricas_datos|ascenso_vertical_progresivo|escalera_diagonal_3d|easeOutBack|pal_esmeralda_solar|hero_escalera_etapas|solo_idea_principal",
+    "timestamp": 1796278080
   }
 ]
