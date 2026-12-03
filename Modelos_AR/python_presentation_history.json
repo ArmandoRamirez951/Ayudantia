@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "1796169686598",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 19",
-    "targetIndex": 18,
-    "arquetipoId": "arq_4_observatorio",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_coral_cobalto",
-    "elementoVisualId": "hero_celda_manufactura_robotica",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_4_observatorio|procesos_secuencias|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutCubic|pal_coral_cobalto|hero_celda_manufactura_robotica|solo_idea_principal",
-    "timestamp": 1796172233
-  },
-  {
     "idDiapositiva": "Test__Prueba",
     "nombrePresentacion": "Test",
     "nombreDiapositiva": "Prueba",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_purpura_neon|hero_estacion_matraces_lab|solo_idea_principal",
     "timestamp": 1796269210
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 21",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 21",
+    "targetIndex": 69,
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_lupa_evidencia_empirica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|ascenso_vertical_progresivo|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_lupa_evidencia_empirica|solo_idea_principal",
+    "timestamp": 1796269519
   }
 ]

@@ -20389,6 +20389,322 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:40 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796269525783",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 21",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_48041\" data-anim-signature=\"arq_7_multicapa_z|conceptos_definiciones|ascenso_vertical_progresivo|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_lupa_evidencia_empirica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_pabellon_voladizo_dc_6a1448df\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_4492\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_pabellon_voladizo_dc_6a1448df\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJJbXBvcnRhbmNpYSBkZSBUcmFiYWpvcyBSZWxhY2lvbmFkb3M6IG1pc21vcyBpbnN0cnVtZW50b3MgdmFsaWRhZG9zIGEgbnVlc3RybyBlc3R1ZGlvLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wYWJlbGxvbl92b2xhZGl6b19kY182YTE0NDhkZiIsICJiYXNlX3RpcG8iOiAiYmFzZV9hcmNvX2VxdWlsaWJyaW8iLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19wYWJlbGxvbl92b2xhZGl6b19kY182YTE0NDhkZiIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfYXJjb19lcXVpbGlicmlvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogInB1bHNvX3Jlc3BpcmFjaW9uIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182YTE0NDhkZiIsICJlc3RydWN0dXJhX21hY3JvIjogInBhYmVsbG9uX3ZvbGFkaXpvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBMZW50ZSBJbnZlc3RpZ2FjaW9uIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4yMiwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjY0LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuMjR9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzQyODg5NSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19wZW5kdWxvX29yYml0YWwiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JhbHRvX2NvYnJlX2NlcGlsbGFkbyIsICJyaXRtb19jaW5lbWF0aWNvIjogInByZWNpc2lvbl9lc2NhbG9uYWRhIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MzI2MjQsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfNmExNDQ4ZGYifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182YTE0NDhkZiIsICJlc3RydWN0dXJhX21hY3JvIjogInBhYmVsbG9uX3ZvbGFkaXpvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBMZW50ZSBJbnZlc3RpZ2FjaW9uIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (21 bloque(s) de información):\r\n     [1] \"Importancia de Trabajos Relacionados\"\r\n     [2] \"¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\"\r\n     [3] \"Evitar Redundancia\"\r\n     [4] \"Hallar el \"Research\"\r\n     [5] \"Préstamo Metodológico\"\r\n     [6] \"Gap\"\"\r\n     [7] \"Garantiza que no estemos\"\r\n     [8] \"A1 revisar qué cuestionarios o\"\r\n     [9] \"\"reinventando la rueda\". Si un\"\r\n     [10] \"Permite identificar huecos en\"\r\n     [11] \"problema idéntico ya fue\"\r\n     [12] \"la literatura. Quizás todos\"\r\n     [13] \"técnicas usaron otros\"\r\n     [14] \"resuelto en tu mismo contexto,\"\r\n     [15] \"investigaron la variable X en\"\r\n     [16] \"investigadores con éxito,\"\r\n     [17] \"el estudio pierde novedad.\"\r\n     [18] \"hospitales, pero nadie en\"\r\n     [19] \"podemos adaptar esos\"\r\n     [20] \"escuelas. iEse es tu aporte!\"\r\n     [21] \"mismos instrumentos validados a nuestro estudio.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Importancia de Trabajos Relacionados\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 21\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Importancia de Trabajos Relacionados\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: mismos instrumentos validados a nuestro estudio. Organiza su contenido en torno a: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?, Evitar Redundancia, Hallar el \"Research, Préstamo Metodológico.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Importancia • Trabajos • Relacionados • Mismos\r\n   1. Explicación central: mismos instrumentos validados a nuestro estudio.\r\n   2. Sección / Eje temático: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\r\n   3. Sección / Eje temático: Evitar Redundancia\r\n   4. Sección / Eje temático: Hallar el \"Research\r\n   5. Sección / Eje temático: Préstamo Metodológico\r\n   6. Sección / Eje temático: Gap\"\r\n   7. Sección / Eje temático: Garantiza que no estemos\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"\r\n   • Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 416 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (8%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (21 bloque(s) de información):\r\n     [1] \"Importancia de Trabajos Relacionados\"\r\n     [2] \"¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\"\r\n     [3] \"Evitar Redundancia\"\r\n     [4] \"Hallar el \"Research\"\r\n     [5] \"Préstamo Metodológico\"\r\n     [6] \"Gap\"\"\r\n     [7] \"Garantiza que no estemos\"\r\n     [8] \"A1 revisar qué cuestionarios o\"\r\n     [9] \"\"reinventando la rueda\". Si un\"\r\n     [10] \"Permite identificar huecos en\"\r\n     [11] \"problema idéntico ya fue\"\r\n     [12] \"la literatura. Quizás todos\"\r\n     [13] \"técnicas usaron otros\"\r\n     [14] \"resuelto en tu mismo contexto,\"\r\n     [15] \"investigaron la variable X en\"\r\n     [16] \"investigadores con éxito,\"\r\n     [17] \"el estudio pierde novedad.\"\r\n     [18] \"hospitales, pero nadie en\"\r\n     [19] \"podemos adaptar esos\"\r\n     [20] \"escuelas. iEse es tu aporte!\"\r\n     [21] \"mismos instrumentos validados a nuestro estudio.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Importancia de Trabajos Relacionados\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 21\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Importancia de Trabajos Relacionados\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: mismos instrumentos validados a nuestro estudio. Organiza su contenido en torno a: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?, Evitar Redundancia, Hallar el \"Research, Préstamo Metodológico.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Importancia • Trabajos • Relacionados • Mismos\r\n   1. Explicación central: mismos instrumentos validados a nuestro estudio.\r\n   2. Sección / Eje temático: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\r\n   3. Sección / Eje temático: Evitar Redundancia\r\n   4. Sección / Eje temático: Hallar el \"Research\r\n   5. Sección / Eje temático: Préstamo Metodológico\r\n   6. Sección / Eje temático: Gap\"\r\n   7. Sección / Eje temático: Garantiza que no estemos\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"\r\n   • Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 416 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (86%), Azul Marino Institucional (8%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_pabellon_voladizo_dc_6a1448df",
+          "base_tipo": "base_arco_equilibrio",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_pabellon_voladizo_dc_6a1448df",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_arco_equilibrio",
+            "estilo_movimiento": "pulso_respiracion",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_6a1448df",
+                  "estructura_macro": "pabellon_voladizo",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "pistones_radiales",
+                  "corona_superior": "cupula_geodesica_abierta",
+                  "zocalo_forma": "hexagono_biselado",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 3,
+                  "escala_vertical": 0.968,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Pabellon Voladizo • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.22,
+                "scale": 1.04,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_428895",
+            "escenografia_cinetica": "anillos_pendulo_orbital",
+            "acabado_material": "cobalto_cobre_cepillado",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": -0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 632624,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_6a1448df"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_6a1448df",
+            "estructura_macro": "pabellon_voladizo",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "pistones_radiales",
+            "corona_superior": "cupula_geodesica_abierta",
+            "zocalo_forma": "hexagono_biselado",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 3,
+            "escala_vertical": 0.968,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Pabellon Voladizo • Lente Investigacion"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.757,
+            0.893,
+            1.072,
+            1.199
+          ],
+          "barCenterY": [
+            -0.142,
+            -0.074,
+            0.016,
+            0.079
+          ],
+          "trendAngleDeg": 17.064,
+          "trendLength": 1.746,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1032,
+          "sweepDurMs": 1976,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.994 5.400 5.032",
+            "rimPos": "-2.837 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.",
+        "targetIndex": 69,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"",
+        "textoExtraidoOCR": "\"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"\nTotal de bloques/líneas de texto leídos en la imagen: 22 línea(s) (21 bloque(s) de información):\n[1] \"Importancia de Trabajos Relacionados\"\n[2] \"¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\"\n[3] \"Evitar Redundancia\"\n[4] \"Hallar el \"Research\"\n[5] \"Préstamo Metodológico\"\n[6] \"Gap\"\"\n[7] \"Garantiza que no estemos\"\n[8] \"A1 revisar qué cuestionarios o\"\n[9] \"\"reinventando la rueda\". Si un\"\n[10] \"Permite identificar huecos en\"\n[11] \"problema idéntico ya fue\"\n[12] \"la literatura. Quizás todos\"\n[13] \"técnicas usaron otros\"\n[14] \"resuelto en tu mismo contexto,\"\n[15] \"investigaron la variable X en\"\n[16] \"investigadores con éxito,\"\n[17] \"el estudio pierde novedad.\"\n[18] \"hospitales, pero nadie en\"\n[19] \"podemos adaptar esos\"\n[20] \"escuelas. iEse es tu aporte!\"\n[21] \"mismos instrumentos validados a nuestro estudio.\"\n\"Importancia de Trabajos Relacionados\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 21\")\nCiencia, Experimentación y Método Científico\nLa diapositiva aborda de forma central el tema \"Importancia de Trabajos Relacionados\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: mismos instrumentos validados a nuestro estudio. Organiza su contenido en torno a: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?, Evitar Redundancia, Hallar el \"Research, Préstamo Metodológico.\nConceptos nucleares identificados en el texto: Importancia • Trabajos • Relacionados • Mismos\n1. Explicación central: mismos instrumentos validados a nuestro estudio.\n2. Sección / Eje temático: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\n3. Sección / Eje temático: Evitar Redundancia\n4. Sección / Eje temático: Hallar el \"Research\n5. Sección / Eje temático: Préstamo Metodológico\n6. Sección / Eje temático: Gap\"\n7. Sección / Eje temático: Garantiza que no estemos\nBase única de generación: \"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"\nModelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [2] \"¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\" Organiza su contenido en torno a: [1] \"Importancia de Trabajos Relacionados\", [3] \"Evitar Redundancia\", [4] \"Hallar el \"Research\", [5] \"Préstamo Metodológico\". Desarrolla 16 puntos temáticos/definiciones clave (\"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"; Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (21 bloque(s) de información):; \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 21\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\"",
+          "Explicación central: [8] \"A1 revisar qué cuestionarios o\"",
+          "Explicación central: [9] \"\"reinventando la rueda\". Si un\"",
+          "Explicación central: [14] \"resuelto en tu mismo contexto,\"",
+          "Explicación central: [15] \"investigaron la variable X en\"",
+          "Explicación central: [20] \"escuelas. iEse es tu aporte!\"",
+          "Explicación central: [21] \"mismos instrumentos validados a nuestro estudio.\"",
+          "\"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (21 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 21\")",
+          "La diapositiva aborda de forma central el tema \"Importancia de Trabajos Relacionados\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: mismos instrumentos validados a nuestro estudio. Organiza su contenido en torno a: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?, Evitar Redundancia, Hallar el \"Research, Préstamo Metodológico.",
+          "Conceptos nucleares identificados en el texto: Importancia • Trabajos • Relacionados • Mismos",
+          "1. Explicación central: mismos instrumentos validados a nuestro estudio.",
+          "2. Sección / Eje temático: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?",
+          "3. Sección / Eje temático: Evitar Redundancia",
+          "4. Sección / Eje temático: Hallar el \"Research",
+          "5. Sección / Eje temático: Préstamo Metodológico",
+          "6. Sección / Eje temático: Gap\"",
+          "7. Sección / Eje temático: Garantiza que no estemos",
+          "Base única de generación: \"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"",
+          "Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Importancia de Trabajos Relacionados\"",
+          "Sección / Eje temático: [3] \"Evitar Redundancia\"",
+          "Sección / Eje temático: [4] \"Hallar el \"Research\"",
+          "Sección / Eje temático: [5] \"Préstamo Metodológico\"",
+          "Sección / Eje temático: [6] \"Gap\"\"",
+          "Sección / Eje temático: [7] \"Garantiza que no estemos\"",
+          "Sección / Eje temático: [10] \"Permite identificar huecos en\"",
+          "Sección / Eje temático: [11] \"problema idéntico ya fue\"",
+          "Sección / Eje temático: [12] \"la literatura. Quizás todos\"",
+          "Sección / Eje temático: [13] \"técnicas usaron otros\"",
+          "Sección / Eje temático: [16] \"investigadores con éxito,\"",
+          "Sección / Eje temático: [17] \"el estudio pierde novedad.\"",
+          "Sección / Eje temático: [18] \"hospitales, pero nadie en\"",
+          "Sección / Eje temático: [19] \"podemos adaptar esos\"",
+          "Sección / Eje temático: Ciencia, Experimentación y Método Científico"
+        ],
+        "subtemasDetectados": [
+          "\"Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (21 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 21\")",
+          "La diapositiva aborda de forma central el tema \"Importancia de Trabajos Relacionados\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: mismos instrumentos validados a nuestro estudio. Organiza su contenido en torno a: ¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?, Evitar Redundancia, Hallar el \"Research, Préstamo Metodológico.",
+          "Conceptos nucleares identificados en el texto: Importancia • Trabajos • Relacionados • Mismos"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"¿Por qué es indispensable incluir el Marco Empírico en nuestra tesis o artículo?\"",
+          "Explicación central: [8] \"A1 revisar qué cuestionarios o\"",
+          "Explicación central: [9] \"\"reinventando la rueda\". Si un\"",
+          "Explicación central: [14] \"resuelto en tu mismo contexto,\"",
+          "Explicación central: [15] \"investigaron la variable X en\""
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+        "conceptosClave": [
+          "Importancia",
+          "Trabajos",
+          "Relacionados",
+          "Mismos"
+        ],
+        "cifrasDetectadas": [
+          "42%",
+          "58%",
+          "79%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          42,
+          58,
+          79,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_pabellon_voladizo_dc_6a1448df",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_pabellon_voladizo_dc_6a1448df)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_tablero_verificacion_check",
+              "nombre": "Tablero de Autocorrección y Verificación",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor Óptico de Observación y Exploración",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Importancia de Trabajos Relacionados: mismos instrumentos validados a nuestro estudio.",
+            "sustantivosClave": [
+              "Importancia",
+              "Trabajos",
+              "Relacionados",
+              "Mismos"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "instrumento"
+            ],
+            "metaforaVisual": "Microscopio de Investigación Científica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_pabellon_voladizo_dc_6a1448df)",
+        "elementoVisualId": "estudio_clasico__desde_cero_pabellon_voladizo_dc_6a1448df",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_pabellon_voladizo_dc_6a1448df)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_tablero_verificacion_check",
+          "mod_telescopio_observacion"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Tablero de Autocorrección y Verificación, Visor Óptico de Observación y Exploración)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_7_multicapa_z|conceptos_definiciones|ascenso_vertical_progresivo|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_lupa_evidencia_empirica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_4492\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_pabellon_voladizo_dc_6a1448df\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJJbXBvcnRhbmNpYSBkZSBUcmFiYWpvcyBSZWxhY2lvbmFkb3M6IG1pc21vcyBpbnN0cnVtZW50b3MgdmFsaWRhZG9zIGEgbnVlc3RybyBlc3R1ZGlvLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wYWJlbGxvbl92b2xhZGl6b19kY182YTE0NDhkZiIsICJiYXNlX3RpcG8iOiAiYmFzZV9hcmNvX2VxdWlsaWJyaW8iLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19wYWJlbGxvbl92b2xhZGl6b19kY182YTE0NDhkZiIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfYXJjb19lcXVpbGlicmlvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogInB1bHNvX3Jlc3BpcmFjaW9uIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjg4LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182YTE0NDhkZiIsICJlc3RydWN0dXJhX21hY3JvIjogInBhYmVsbG9uX3ZvbGFkaXpvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBMZW50ZSBJbnZlc3RpZ2FjaW9uIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4yMiwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjY0LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuMjR9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzQyODg5NSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19wZW5kdWxvX29yYml0YWwiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JhbHRvX2NvYnJlX2NlcGlsbGFkbyIsICJyaXRtb19jaW5lbWF0aWNvIjogInByZWNpc2lvbl9lc2NhbG9uYWRhIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MzI2MjQsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfNmExNDQ4ZGYifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY182YTE0NDhkZiIsICJlc3RydWN0dXJhX21hY3JvIjogInBhYmVsbG9uX3ZvbGFkaXpvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwaXN0b25lc19yYWRpYWxlcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NjgsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBMZW50ZSBJbnZlc3RpZ2FjaW9uIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_21_1796269525615.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_21.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:45 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:45 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
