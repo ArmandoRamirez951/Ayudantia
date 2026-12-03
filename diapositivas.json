@@ -34627,6 +34627,296 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 11:28 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796283455035",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 18",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_45180\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|easeInOutSine|pal_oro_azul_uabc|hero_tren_engranajes_industriales|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_catedral_costillas_goticas_dc_e7fd855f\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_9754\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_catedral_costillas_goticas_dc_e7fd855f\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJHcmFjaWFzOiBHcmFjaWFzIOKAlCBzdSBhdGVuY2nDs24uLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19jYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhc19kY19lN2ZkODU1ZiIsICJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfZ3JhZmljYV9ncmFkdWFkYSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19jYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhc19kY19lN2ZkODU1ZiIsICJhbmltYWNpb24iOiAicm90YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkIjogMC43Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfdGFyaW1hX2dyYWZpY2FfZ3JhZHVhZGEiLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZTdmZDg1NWYiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJjYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhcyIsICJudWNsZW9fdGVtYXRpY28iOiAiaGVsaWNlX2dlbm9tYV9vcmdhbmljYSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGVuZHVsb3NfY29udHJhZmFzZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQ2F0ZWRyYWwgQ29zdGlsbGFzIEdvdGljYXMg4oCiIEhlbGljZSBHZW5vbWEgT3JnYW5pY2EifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjUsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNDIyODExIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhbmlsbG9zX2dpcm9zY29waW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JhbHRvX2NvYnJlX2NlcGlsbGFkbyIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMCwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MjU1MjksICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZTdmZDg1NWYifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lN2ZkODU1ZiIsICJlc3RydWN0dXJhX21hY3JvIjogImNhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJoZWxpY2VfZ2Vub21hX29yZ2FuaWNhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwZW5kdWxvc19jb250cmFmYXNlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgSGVsaWNlIEdlbm9tYSBPcmdhbmljYSJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Gracias: Gracias — su atención..\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):\r\n     [1] \"Gracias\"\r\n     [2] \"su atención.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Gracias\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: su atención..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis\r\n   1. Sección / Eje temático: su atención.\r\n   2. Gracias\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Gracias: Gracias — su atención..\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 812 × 456 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (97%), Verde Neón / Menta (2%), Azul Corporativo (1%), Verde Esmeralda Institucional (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Gracias: Gracias — su atención..\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):\r\n     [1] \"Gracias\"\r\n     [2] \"su atención.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Gracias\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: su atención..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis\r\n   1. Sección / Eje temático: su atención.\r\n   2. Gracias\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Gracias: Gracias — su atención..\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 812 × 456 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (97%), Verde Neón / Menta (2%), Azul Corporativo (1%), Verde Esmeralda Institucional (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Gracias: Gracias — su atención..",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_catedral_costillas_goticas_dc_e7fd855f",
+          "base_tipo": "base_tarima_grafica_graduada",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_catedral_costillas_goticas_dc_e7fd855f",
+            "animacion": "rotacion_suave",
+            "velocidad": 0.72
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tarima_grafica_graduada",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_e7fd855f",
+                  "estructura_macro": "catedral_costillas_goticas",
+                  "nucleo_tematico": "helice_genoma_organica",
+                  "mecanismo_cinetico": "pendulos_contrafase",
+                  "corona_superior": "anillo_saturno_doble",
+                  "zocalo_forma": "octagono_escalonado",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 4,
+                  "escala_vertical": 1.064,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Catedral Costillas Goticas • Helice Genoma Organica"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 2.79
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_422811",
+            "escenografia_cinetica": "anillos_giroscopio",
+            "acabado_material": "cobalto_cobre_cepillado",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": 0,
+            "es_actualizacion": false,
+            "semilla_creativa": 625529,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_e7fd855f"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_e7fd855f",
+            "estructura_macro": "catedral_costillas_goticas",
+            "nucleo_tematico": "helice_genoma_organica",
+            "mecanismo_cinetico": "pendulos_contrafase",
+            "corona_superior": "anillo_saturno_doble",
+            "zocalo_forma": "octagono_escalonado",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 4,
+            "escala_vertical": 1.064,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Catedral Costillas Goticas • Helice Genoma Organica"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.766,
+            0.936,
+            1.08,
+            1.174
+          ],
+          "barCenterY": [
+            -0.137,
+            -0.052,
+            0.02,
+            0.067
+          ],
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1034,
+          "sweepDurMs": 1819,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.911 5.400 5.157",
+            "rimPos": "-2.758 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Gracias: Gracias — su atención..",
+        "targetIndex": 115,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Gracias: Gracias — su atención..\"",
+        "textoExtraidoOCR": "\"Gracias: Gracias — su atención..\"\nTotal de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):\n[1] \"Gracias\"\n[2] \"su atención.\"\n\"Gracias\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 18\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: su atención..\nConceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis\n1. Sección / Eje temático: su atención.\n2. Gracias\nBase única de generación: \"Gracias: Gracias — su atención..\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Gracias: Gracias — su atención..\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Fundamentos Académicos, Marco Conceptual y Educación Organiza su contenido en torno a: [1] \"Gracias\", [2] \"su atención.\", \"Gracias\", 2. Gracias. Desarrolla 10 puntos temáticos/definiciones clave (\"Gracias: Gracias — su atención..\"; Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):; \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 18\")).",
+        "informacionQueProporciona": [
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Gracias: Gracias — su atención..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 18\")",
+          "La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: su atención..",
+          "Conceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis",
+          "1. Sección / Eje temático: su atención.",
+          "Base única de generación: \"Gracias: Gracias — su atención..\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Gracias\"",
+          "Sección / Eje temático: [2] \"su atención.\"",
+          "Sección / Eje temático: 2. Gracias"
+        ],
+        "subtemasDetectados": [
+          "\"Gracias: Gracias — su atención..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 18\")",
+          "La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: su atención..",
+          "Conceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Gracias: Gracias — su atención..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 18\")",
+          "La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: su atención.."
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Gracias",
+          "Atencion",
+          "Metodo",
+          "Sintesis"
+        ],
+        "cifrasDetectadas": [
+          "43%",
+          "63%",
+          "80%",
+          "91%"
+        ],
+        "valoresNumericos": [
+          43,
+          63,
+          80,
+          91
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Gracias: Gracias — su atención..",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_catedral_costillas_goticas_dc_e7fd855f",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_catedral_costillas_goticas_dc_e7fd855f)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Gracias: Gracias — su atención..",
+            "sustantivosClave": [
+              "Gracias",
+              "Atencion",
+              "Metodo",
+              "Sintesis"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_catedral_costillas_goticas_dc_e7fd855f)",
+        "elementoVisualId": "estudio_clasico__desde_cero_catedral_costillas_goticas_dc_e7fd855f",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_catedral_costillas_goticas_dc_e7fd855f)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_pila_libros_fundamentos",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposición Analítica en Partes, Pila de Libros de Fundamentos y Marco Teórico, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|easeInOutSine|pal_oro_azul_uabc|hero_tren_engranajes_industriales|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_9754\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_catedral_costillas_goticas_dc_e7fd855f\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJHcmFjaWFzOiBHcmFjaWFzIOKAlCBzdSBhdGVuY2nDs24uLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19jYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhc19kY19lN2ZkODU1ZiIsICJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfZ3JhZmljYV9ncmFkdWFkYSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19jYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhc19kY19lN2ZkODU1ZiIsICJhbmltYWNpb24iOiAicm90YWNpb25fc3VhdmUiLCAidmVsb2NpZGFkIjogMC43Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfdGFyaW1hX2dyYWZpY2FfZ3JhZHVhZGEiLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZTdmZDg1NWYiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJjYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhcyIsICJudWNsZW9fdGVtYXRpY28iOiAiaGVsaWNlX2dlbm9tYV9vcmdhbmljYSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAicGVuZHVsb3NfY29udHJhZmFzZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQ2F0ZWRyYWwgQ29zdGlsbGFzIEdvdGljYXMg4oCiIEhlbGljZSBHZW5vbWEgT3JnYW5pY2EifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjUsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNDIyODExIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhbmlsbG9zX2dpcm9zY29waW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JhbHRvX2NvYnJlX2NlcGlsbGFkbyIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMCwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MjU1MjksICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZTdmZDg1NWYifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lN2ZkODU1ZiIsICJlc3RydWN0dXJhX21hY3JvIjogImNhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJoZWxpY2VfZ2Vub21hX29yZ2FuaWNhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwZW5kdWxvc19jb250cmFmYXNlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgSGVsaWNlIEdlbm9tYSBPcmdhbmljYSJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_18_1796283454735.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_18.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 11:37 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 11:37 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

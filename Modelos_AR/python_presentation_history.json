@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 24",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 24",
-    "targetIndex": 46,
-    "arquetipoId": "arq_4_observatorio",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_purpura_neon",
-    "elementoVisualId": "hero_escalera_etapas",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_4_observatorio|procesos_secuencias|ejes_opuestos_alternados|diamante_orbital|easeInOutQuad|pal_purpura_neon|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1796249065
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 25",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 25",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_4_observatorio|metricas_datos|orbita_radial_expansiva|arco_panoramico|easeOutBack|pal_esmeralda_solar|hero_escudo_multicapa_laser|solo_idea_principal",
     "timestamp": 1796282882
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 18",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 18",
+    "targetIndex": 115,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_tren_engranajes_industriales",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|easeInOutSine|pal_oro_azul_uabc|hero_tren_engranajes_industriales|solo_idea_principal",
+    "timestamp": 1796283438
   }
 ]
