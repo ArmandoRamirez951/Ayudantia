@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "1796084069386",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 5",
-    "targetIndex": 4,
-    "arquetipoId": "arq_7_multicapa_z",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_purpura_neon",
-    "elementoVisualId": "hero_microscopio_articulado",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|linear|pal_purpura_neon|hero_microscopio_articulado|solo_idea_principal",
-    "timestamp": 1796179228
-  },
-  {
     "idDiapositiva": "1796075741827",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 4",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|metricas_datos|eje_z_profundidad|columnas_opuestas_duales|easeInOutQuad|pal_esmeralda_solar|hero_grafica_barras_tendencia|solo_idea_principal",
     "timestamp": 1796269853
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 25",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 25",
+    "targetIndex": 73,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_mecanismo_autocorreccion",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|linear|pal_oro_azul_uabc|hero_mecanismo_autocorreccion|solo_idea_principal",
+    "timestamp": 1796269907
   }
 ]

@@ -21641,6 +21641,296 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:50 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796269913651",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 25",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_45180\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|linear|pal_oro_azul_uabc|hero_mecanismo_autocorreccion|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__desde_cero_arco_triunfal_cinetico_dc_237137d0\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_9754\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_arco_triunfal_cinetico_dc_237137d0\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJHcmFjaWFzOiBHcmFjaWFzIOKAlCBzdSBhdGVuY2nDs24uLiIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfMjM3MTM3ZDAiLCAiYmFzZV90aXBvIjogImJhc2VfdGFyaW1hX2Nyb25vZ3JhbWEiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYXJjb190cml1bmZhbF9jaW5ldGljb19kY18yMzcxMzdkMCIsICJhbmltYWNpb24iOiAiZWJ1bGxpY2lvbl9yZWFjdGl2YSIsICJ2ZWxvY2lkYWQiOiAwLjkyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzIzNzEzN2QwIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYXJjb190cml1bmZhbF9jaW5ldGljbyIsICJudWNsZW9fdGVtYXRpY28iOiAiZmxvcl9sb3RvX3NpbnRlc2lzIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbGFzX2NpbmV0aWNhc19hcnRpY3VsYWRhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZmFyb19jcmlzdGFsX2dpcmF0b3JpbyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDQ4LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBcmNvIFRyaXVuZmFsIENpbmV0aWNvIOKAoiBGbG9yIExvdG8gU2ludGVzaXMifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjIyLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjE3fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ184OTQ4ODgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInB1ZW50ZV9jaW5ldGljbyIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9yb192ZW5lY2lhbm9fY2FvYmEiLCAicml0bW9fY2luZW1hdGljbyI6ICJmbHVpZG9fYXJtb25pY28iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDk4NjE3LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzIzNzEzN2QwIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMjM3MTM3ZDAiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhcmNvX3RyaXVuZmFsX2NpbmV0aWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJmbG9yX2xvdG9fc2ludGVzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJmYXJvX2NyaXN0YWxfZ2lyYXRvcmlvIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogImdvbGRfd2FsbnV0IiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNDgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFyY28gVHJpdW5mYWwgQ2luZXRpY28g4oCiIEZsb3IgTG90byBTaW50ZXNpcyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Gracias: Gracias — su atención..\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):\r\n     [1] \"Gracias\"\r\n     [2] \"su atención.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Gracias\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 25\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad III_ Marco Teórico\". Organiza su contenido en torno a: su atención..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis\r\n   1. Sección / Eje temático: su atención.\r\n   2. Gracias\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Gracias: Gracias — su atención..\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 814 × 460 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (96%), Verde Neón / Menta (2%), Azul Marino Institucional (1%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Gracias: Gracias — su atención..\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):\r\n     [1] \"Gracias\"\r\n     [2] \"su atención.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Gracias\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 25\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad III_ Marco Teórico\". Organiza su contenido en torno a: su atención..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis\r\n   1. Sección / Eje temático: su atención.\r\n   2. Gracias\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Gracias: Gracias — su atención..\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 814 × 460 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (96%), Verde Neón / Menta (2%), Azul Marino Institucional (1%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Gracias: Gracias — su atención..",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_arco_triunfal_cinetico_dc_237137d0",
+          "base_tipo": "base_tarima_cronograma",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_arco_triunfal_cinetico_dc_237137d0",
+            "animacion": "ebullicion_reactiva",
+            "velocidad": 0.92
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tarima_cronograma",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_237137d0",
+                  "estructura_macro": "arco_triunfal_cinetico",
+                  "nucleo_tematico": "flor_loto_sintesis",
+                  "mecanismo_cinetico": "alas_cineticas_articuladas",
+                  "corona_superior": "faro_cristal_giratorio",
+                  "zocalo_forma": "circulo_con_almenas",
+                  "par_materiales": "gold_walnut",
+                  "num_brazos": 7,
+                  "escala_vertical": 1.048,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Arco Triunfal Cinetico • Flor Loto Sintesis"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.22,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_894888",
+            "escenografia_cinetica": "puente_cinetico",
+            "acabado_material": "oro_veneciano_caoba",
+            "ritmo_cinematico": "fluido_armonico",
+            "angulo_escena": -0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 98617,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_237137d0"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_237137d0",
+            "estructura_macro": "arco_triunfal_cinetico",
+            "nucleo_tematico": "flor_loto_sintesis",
+            "mecanismo_cinetico": "alas_cineticas_articuladas",
+            "corona_superior": "faro_cristal_giratorio",
+            "zocalo_forma": "circulo_con_almenas",
+            "par_materiales": "gold_walnut",
+            "num_brazos": 7,
+            "escala_vertical": 1.048,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Arco Triunfal Cinetico • Flor Loto Sintesis"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.766,
+            0.936,
+            1.08,
+            1.174
+          ],
+          "barCenterY": [
+            -0.137,
+            -0.052,
+            0.02,
+            0.067
+          ],
+          "trendAngleDeg": 15.819,
+          "trendLength": 1.737,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1034,
+          "sweepDurMs": 1819,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.911 5.400 5.157",
+            "rimPos": "-2.758 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Gracias: Gracias — su atención..",
+        "targetIndex": 73,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Gracias: Gracias — su atención..\"",
+        "textoExtraidoOCR": "\"Gracias: Gracias — su atención..\"\nTotal de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):\n[1] \"Gracias\"\n[2] \"su atención.\"\n\"Gracias\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 25\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad III_ Marco Teórico\". Organiza su contenido en torno a: su atención..\nConceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis\n1. Sección / Eje temático: su atención.\n2. Gracias\nBase única de generación: \"Gracias: Gracias — su atención..\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Gracias: Gracias — su atención..\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Fundamentos Académicos, Marco Conceptual y Educación Organiza su contenido en torno a: [1] \"Gracias\", [2] \"su atención.\", \"Gracias\", 2. Gracias. Desarrolla 10 puntos temáticos/definiciones clave (\"Gracias: Gracias — su atención..\"; Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):; \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 25\")).",
+        "informacionQueProporciona": [
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Gracias: Gracias — su atención..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 25\")",
+          "La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad III_ Marco Teórico\". Organiza su contenido en torno a: su atención..",
+          "Conceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis",
+          "1. Sección / Eje temático: su atención.",
+          "Base única de generación: \"Gracias: Gracias — su atención..\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Gracias\"",
+          "Sección / Eje temático: [2] \"su atención.\"",
+          "Sección / Eje temático: 2. Gracias"
+        ],
+        "subtemasDetectados": [
+          "\"Gracias: Gracias — su atención..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 25\")",
+          "La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad III_ Marco Teórico\". Organiza su contenido en torno a: su atención..",
+          "Conceptos nucleares identificados en el texto: Gracias • Atencion • Metodo • Sintesis"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Gracias: Gracias — su atención..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 2 línea(s) (2 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 25\")",
+          "La diapositiva aborda de forma central el tema \"Gracias\" dentro de \"Unidad III_ Marco Teórico\". Organiza su contenido en torno a: su atención.."
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Gracias",
+          "Atencion",
+          "Metodo",
+          "Sintesis"
+        ],
+        "cifrasDetectadas": [
+          "43%",
+          "63%",
+          "80%",
+          "91%"
+        ],
+        "valoresNumericos": [
+          43,
+          63,
+          80,
+          91
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Gracias: Gracias — su atención..",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_arco_triunfal_cinetico_dc_237137d0",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_arco_triunfal_cinetico_dc_237137d0)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Gracias: Gracias — su atención..",
+            "sustantivosClave": [
+              "Gracias",
+              "Atencion",
+              "Metodo",
+              "Sintesis"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_arco_triunfal_cinetico_dc_237137d0)",
+        "elementoVisualId": "laboratorio__desde_cero_arco_triunfal_cinetico_dc_237137d0",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_arco_triunfal_cinetico_dc_237137d0)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Cubos de Descomposición Analítica en Partes, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_6_comparativo|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|linear|pal_oro_azul_uabc|hero_mecanismo_autocorreccion|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_9754\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_arco_triunfal_cinetico_dc_237137d0\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJHcmFjaWFzOiBHcmFjaWFzIOKAlCBzdSBhdGVuY2nDs24uLiIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfMjM3MTM3ZDAiLCAiYmFzZV90aXBvIjogImJhc2VfdGFyaW1hX2Nyb25vZ3JhbWEiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYXJjb190cml1bmZhbF9jaW5ldGljb19kY18yMzcxMzdkMCIsICJhbmltYWNpb24iOiAiZWJ1bGxpY2lvbl9yZWFjdGl2YSIsICJ2ZWxvY2lkYWQiOiAwLjkyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYXJyaWRvX3Bhbm9yYW1pY28iLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzIzNzEzN2QwIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYXJjb190cml1bmZhbF9jaW5ldGljbyIsICJudWNsZW9fdGVtYXRpY28iOiAiZmxvcl9sb3RvX3NpbnRlc2lzIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbGFzX2NpbmV0aWNhc19hcnRpY3VsYWRhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZmFyb19jcmlzdGFsX2dpcmF0b3JpbyIsICJ6b2NhbG9fZm9ybWEiOiAiY2lyY3Vsb19jb25fYWxtZW5hcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDQ4LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBcmNvIFRyaXVuZmFsIENpbmV0aWNvIOKAoiBGbG9yIExvdG8gU2ludGVzaXMifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjIyLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAyLjE3fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ184OTQ4ODgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInB1ZW50ZV9jaW5ldGljbyIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9yb192ZW5lY2lhbm9fY2FvYmEiLCAicml0bW9fY2luZW1hdGljbyI6ICJmbHVpZG9fYXJtb25pY28iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDk4NjE3LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzIzNzEzN2QwIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMjM3MTM3ZDAiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhcmNvX3RyaXVuZmFsX2NpbmV0aWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJmbG9yX2xvdG9fc2ludGVzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJmYXJvX2NyaXN0YWxfZ2lyYXRvcmlvIiwgInpvY2Fsb19mb3JtYSI6ICJjaXJjdWxvX2Nvbl9hbG1lbmFzIiwgInBhcl9tYXRlcmlhbGVzIjogImdvbGRfd2FsbnV0IiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNDgsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFyY28gVHJpdW5mYWwgQ2luZXRpY28g4oCiIEZsb3IgTG90byBTaW50ZXNpcyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_25_1796269913518.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_25.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:51 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:51 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
