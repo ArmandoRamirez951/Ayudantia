@@ -22885,6 +22885,310 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:29 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796275833470",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 4",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_98516\" data-anim-signature=\"arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeOutBack|pal_esmeralda_solar|hero_ciclo_metodo_cientifico|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"naturaleza__desde_cero_piramide_invertida_levitante_dc_d449ee1d\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_3952\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_piramide_invertida_levitante_dc_d449ee1d\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICLCv1F1w6kgc29uIGxhcyBIaXDDs3Rlc2lzPzogTGFzIGhpcMOzdGVzaXMgc29uIGV4cGxpY2FjaW9uZXMgdGVudGF0aXZhcyBkZWwgZmVuw7NtZW5vIGludmVzdGlnYWRvIHF1ZSBzZSBmb3JtdWxhbiBjb21vIHByb3Bvc2ljaW9uZXMgbyBhZmlybWFjaW9uZXMgKEhlcm7DoW5kZXotU2FtcGllcmkgTWVuZG96YSwgMjAxOCkgKFB1bnRvcyBhIGNvbnNpZGVyYXIpLiIsICJ0ZW1hX2NhdGFsb2dvIjogIm5hdHVyYWxlemEiLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fcGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZV9kY19kNDQ5ZWUxZCIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX2xhYl9hY2VybyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjX2Q0NDllZTFkIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX29wdGljbyIsICJ2ZWxvY2lkYWQiOiAwLjc1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX2xhYl9hY2VybyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2Q0NDllZTFkIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiYW5pbGxvX2Zsb3RhbnRlX2RvYmxlIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBpcmFtaWRlIEludmVydGlkYSBMZXZpdGFudGUg4oCiIFByZW5zYSBQZXJnYW1pbm8gQWNhZGVtaWNvIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjA1NSwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjY0LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuNjJ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzczMjU2OSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19wZW5kdWxvX29yYml0YWwiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJ0ZXJyYWNvdGFfYnJvbmNlX2FudGlndW8iLCAicml0bW9fY2luZW1hdGljbyI6ICJvcmJpdGFsX2NpbmVtYXRvZ3JhZmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4wNTUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogOTM2MjkyLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2Q0NDllZTFkIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZDQ0OWVlMWQiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwaXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmVuc2FfcGVyZ2FtaW5vX2FjYWRlbWljbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAic2F0ZWxpdGVzX2VsaXB0aWNvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiaGFsb3NfY29uY2VudHJpY29zX3B1bHNvIiwgInpvY2Fsb19mb3JtYSI6ICJhbmlsbG9fZmxvdGFudGVfZG9ibGUiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgUHJlbnNhIFBlcmdhbWlubyBBY2FkZW1pY28ifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (9 bloque(s) de información):\r\n     [1] \"¿Qué son las Hipótesis?\"\r\n     [2] \"Definición Clave\"\r\n     [3] \"Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\"\r\n     [4] \"Puntos a considerar:\"\r\n     [5] \"No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.\"\r\n     [6] \"Surgen del planteamiento del problema y del marco teórico.\"\r\n     [7] \"Son características primordiales del enfoque\"\r\n     [8] \"(alcances correlacionales y explicativos).\"\r\n     [9] \"En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"¿Qué son las Hipótesis?\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 4\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"¿Qué son las Hipótesis?\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018). Organiza su contenido en torno a: ¿Qué son las Hipótesis?, Definición Clave, Son características primordiales del enfoque, (alcances correlacionales y explicativos).. Desarrolla 1 puntos temáticos/definiciones clave (Puntos a considerar:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Hipotesis • Explicaciones • Tentativas • Fenomeno\r\n   1. Explicación central: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\r\n   2. Explicación central: No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.\r\n   3. Explicación central: Surgen del planteamiento del problema y del marco teórico.\r\n   4. Explicación central: En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no\r\n   5. Puntos a considerar:\r\n   6. Sección / Eje temático: ¿Qué son las Hipótesis?\r\n   7. Sección / Eje temático: Definición Clave\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"\r\n   • Modelo 3D principal seleccionado: Ciclo Articulado 3D del Método Científico (4 Estaciones) (hero_ciclo_metodo_cientifico)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 416 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (82%), Azul Marino Institucional (13%), Azul Celeste / Cian (2%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (9 bloque(s) de información):\r\n     [1] \"¿Qué son las Hipótesis?\"\r\n     [2] \"Definición Clave\"\r\n     [3] \"Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\"\r\n     [4] \"Puntos a considerar:\"\r\n     [5] \"No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.\"\r\n     [6] \"Surgen del planteamiento del problema y del marco teórico.\"\r\n     [7] \"Son características primordiales del enfoque\"\r\n     [8] \"(alcances correlacionales y explicativos).\"\r\n     [9] \"En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"¿Qué son las Hipótesis?\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 4\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"¿Qué son las Hipótesis?\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018). Organiza su contenido en torno a: ¿Qué son las Hipótesis?, Definición Clave, Son características primordiales del enfoque, (alcances correlacionales y explicativos).. Desarrolla 1 puntos temáticos/definiciones clave (Puntos a considerar:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Hipotesis • Explicaciones • Tentativas • Fenomeno\r\n   1. Explicación central: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\r\n   2. Explicación central: No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.\r\n   3. Explicación central: Surgen del planteamiento del problema y del marco teórico.\r\n   4. Explicación central: En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no\r\n   5. Puntos a considerar:\r\n   6. Sección / Eje temático: ¿Qué son las Hipótesis?\r\n   7. Sección / Eje temático: Definición Clave\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"\r\n   • Modelo 3D principal seleccionado: Ciclo Articulado 3D del Método Científico (4 Estaciones) (hero_ciclo_metodo_cientifico)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 416 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (82%), Azul Marino Institucional (13%), Azul Celeste / Cian (2%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_piramide_invertida_levitante_dc_d449ee1d",
+          "base_tipo": "base_mesa_lab_acero",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_piramide_invertida_levitante_dc_d449ee1d",
+            "animacion": "barrido_optico",
+            "velocidad": 0.75
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_mesa_lab_acero",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_d449ee1d",
+                  "estructura_macro": "piramide_invertida_levitante",
+                  "nucleo_tematico": "prensa_pergamino_academico",
+                  "mecanismo_cinetico": "satelites_elipticos",
+                  "corona_superior": "halos_concentricos_pulso",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 3,
+                  "escala_vertical": 1.064,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Piramide Invertida Levitante • Prensa Pergamino Academico"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.055,
+                "scale": 1.04,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_732569",
+            "escenografia_cinetica": "anillos_pendulo_orbital",
+            "acabado_material": "terracota_bronce_antiguo",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": 0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 936292,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_d449ee1d"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_d449ee1d",
+            "estructura_macro": "piramide_invertida_levitante",
+            "nucleo_tematico": "prensa_pergamino_academico",
+            "mecanismo_cinetico": "satelites_elipticos",
+            "corona_superior": "halos_concentricos_pulso",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 3,
+            "escala_vertical": 1.064,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Piramide Invertida Levitante • Prensa Pergamino Academico"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.978,
+            0.936,
+            1.08,
+            1.208
+          ],
+          "barCenterY": [
+            -0.031,
+            -0.052,
+            0.02,
+            0.084
+          ],
+          "trendAngleDeg": 9.055,
+          "trendLength": 1.698,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1152,
+          "sweepDurMs": 1658,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 18.1,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.125 5.400 6.014",
+            "rimPos": "-2.013 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).",
+        "targetIndex": 77,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"",
+        "textoExtraidoOCR": "\"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"\nTotal de bloques/líneas de texto leídos en la imagen: 14 línea(s) (9 bloque(s) de información):\n[1] \"¿Qué son las Hipótesis?\"\n[2] \"Definición Clave\"\n[3] \"Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\"\n[4] \"Puntos a considerar:\"\n[5] \"No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.\"\n[6] \"Surgen del planteamiento del problema y del marco teórico.\"\n[7] \"Son características primordiales del enfoque\"\n[8] \"(alcances correlacionales y explicativos).\"\n[9] \"En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no\"\n\"¿Qué son las Hipótesis?\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 4\")\nCiencia, Experimentación y Método Científico\nLa diapositiva aborda de forma central el tema \"¿Qué son las Hipótesis?\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018). Organiza su contenido en torno a: ¿Qué son las Hipótesis?, Definición Clave, Son características primordiales del enfoque, (alcances correlacionales y explicativos).. Desarrolla 1 puntos temáticos/definiciones clave (Puntos a considerar:).\nConceptos nucleares identificados en el texto: Hipotesis • Explicaciones • Tentativas • Fenomeno\n1. Explicación central: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\n2. Explicación central: No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.\n3. Explicación central: Surgen del planteamiento del problema y del marco teórico.\n4. Explicación central: En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no\n5. Puntos a considerar:\n6. Sección / Eje temático: ¿Qué son las Hipótesis?\n7. Sección / Eje temático: Definición Clave\nBase única de generación: \"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"\nModelo 3D principal seleccionado: Ciclo Articulado 3D del Método Científico (4 Estaciones) (hero_ciclo_metodo_cientifico)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [3] \"Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\" Organiza su contenido en torno a: [1] \"¿Qué son las Hipótesis?\", [2] \"Definición Clave\", [8] \"(alcances correlacionales y explicativos).\", \"¿Qué son las Hipótesis?\". Desarrolla 17 puntos temáticos/definiciones clave (\"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"; Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (9 bloque(s) de información):; [4] \"Puntos a considerar:\").",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\"",
+          "Explicación central: [5] \"No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.\"",
+          "Explicación central: [6] \"Surgen del planteamiento del problema y del marco teórico.\"",
+          "Explicación central: [7] \"Son características primordiales del enfoque\"",
+          "Explicación central: [9] \"En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no\"",
+          "\"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (9 bloque(s) de información):",
+          "[4] \"Puntos a considerar:\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 4\")",
+          "La diapositiva aborda de forma central el tema \"¿Qué son las Hipótesis?\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018). Organiza su contenido en torno a: ¿Qué son las Hipótesis?, Definición Clave, Son características primordiales del enfoque, (alcances correlacionales y explicativos).. Desarrolla 1 puntos temáticos/definiciones clave (Puntos a considerar:).",
+          "Conceptos nucleares identificados en el texto: Hipotesis • Explicaciones • Tentativas • Fenomeno",
+          "1. Explicación central: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).",
+          "2. Explicación central: No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.",
+          "3. Explicación central: Surgen del planteamiento del problema y del marco teórico.",
+          "4. Explicación central: En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no",
+          "5. Puntos a considerar:",
+          "6. Sección / Eje temático: ¿Qué son las Hipótesis?",
+          "7. Sección / Eje temático: Definición Clave",
+          "Base única de generación: \"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"",
+          "Modelo 3D principal seleccionado: Ciclo Articulado 3D del Método Científico (4 Estaciones) (hero_ciclo_metodo_cientifico)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"¿Qué son las Hipótesis?\"",
+          "Sección / Eje temático: [2] \"Definición Clave\"",
+          "Sección / Eje temático: [8] \"(alcances correlacionales y explicativos).\"",
+          "Sección / Eje temático: Ciencia, Experimentación y Método Científico"
+        ],
+        "subtemasDetectados": [
+          "\"¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 14 línea(s) (9 bloque(s) de información):",
+          "[4] \"Puntos a considerar:\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 4\")",
+          "La diapositiva aborda de forma central el tema \"¿Qué son las Hipótesis?\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018). Organiza su contenido en torno a: ¿Qué son las Hipótesis?, Definición Clave, Son características primordiales del enfoque, (alcances correlacionales y explicativos).. Desarrolla 1 puntos temáticos/definiciones clave (Puntos a considerar:)."
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018).\"",
+          "Explicación central: [5] \"No siempre resultan ciertas o verdaderas; son proposiciones sujetas a comprobación empírica.\"",
+          "Explicación central: [6] \"Surgen del planteamiento del problema y del marco teórico.\"",
+          "Explicación central: [7] \"Son características primordiales del enfoque\"",
+          "Explicación central: [9] \"En estudios cualitativos, las hipótesis suelen surgir durante o después de la recolección de datos, no\""
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+        "conceptosClave": [
+          "Hipotesis",
+          "Explicaciones",
+          "Tentativas",
+          "Fenomeno"
+        ],
+        "cifrasDetectadas": [
+          "2018",
+          "63%",
+          "80%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          68,
+          63,
+          80,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_piramide_invertida_levitante_dc_d449ee1d",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_piramide_invertida_levitante_dc_d449ee1d)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor Óptico de Observación y Exploración",
+              "palabrasClave": [
+                "fenomeno"
+              ]
+            },
+            {
+              "id": "mod_matraz_pipeta_tecnica",
+              "nombre": "Matraz y Pipeta de Laboratorio Experimental",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_tablero_verificacion_check",
+              "nombre": "Tablero de Autocorrección y Verificación",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "¿Qué son las Hipótesis?: Las hipótesis son explicaciones tentativas del fenómeno investigado que se formulan como proposiciones o afirmaciones (Hernández-Sampieri Mendoza, 2018) (Puntos a considerar).",
+            "sustantivosClave": [
+              "Hipotesis",
+              "Explicaciones",
+              "Tentativas",
+              "Fenomeno"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "hipotesis"
+            ],
+            "metaforaVisual": "Microscopio de Investigación Científica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_piramide_invertida_levitante_dc_d449ee1d)",
+        "elementoVisualId": "naturaleza__desde_cero_piramide_invertida_levitante_dc_d449ee1d",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_piramide_invertida_levitante_dc_d449ee1d)",
+        "secundariosIds": [
+          "mod_telescopio_observacion",
+          "mod_matraz_pipeta_tecnica",
+          "mod_tablero_verificacion_check"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Visor Óptico de Observación y Exploración, Matraz y Pipeta de Laboratorio Experimental, Tablero de Autocorrección y Verificación)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeOutBack|pal_esmeralda_solar|hero_ciclo_metodo_cientifico|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_3952\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_piramide_invertida_levitante_dc_d449ee1d\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICLCv1F1w6kgc29uIGxhcyBIaXDDs3Rlc2lzPzogTGFzIGhpcMOzdGVzaXMgc29uIGV4cGxpY2FjaW9uZXMgdGVudGF0aXZhcyBkZWwgZmVuw7NtZW5vIGludmVzdGlnYWRvIHF1ZSBzZSBmb3JtdWxhbiBjb21vIHByb3Bvc2ljaW9uZXMgbyBhZmlybWFjaW9uZXMgKEhlcm7DoW5kZXotU2FtcGllcmkgTWVuZG96YSwgMjAxOCkgKFB1bnRvcyBhIGNvbnNpZGVyYXIpLiIsICJ0ZW1hX2NhdGFsb2dvIjogIm5hdHVyYWxlemEiLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fcGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZV9kY19kNDQ5ZWUxZCIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX2xhYl9hY2VybyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19waXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlX2RjX2Q0NDllZTFkIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX29wdGljbyIsICJ2ZWxvY2lkYWQiOiAwLjc1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX2xhYl9hY2VybyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2Q0NDllZTFkIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGlyYW1pZGVfaW52ZXJ0aWRhX2xldml0YW50ZSIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInNhdGVsaXRlc19lbGlwdGljb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiYW5pbGxvX2Zsb3RhbnRlX2RvYmxlIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAyLCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBpcmFtaWRlIEludmVydGlkYSBMZXZpdGFudGUg4oCiIFByZW5zYSBQZXJnYW1pbm8gQWNhZGVtaWNvIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjA1NSwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjY0LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuNjJ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzczMjU2OSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19wZW5kdWxvX29yYml0YWwiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJ0ZXJyYWNvdGFfYnJvbmNlX2FudGlndW8iLCAicml0bW9fY2luZW1hdGljbyI6ICJvcmJpdGFsX2NpbmVtYXRvZ3JhZmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4wNTUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogOTM2MjkyLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2Q0NDllZTFkIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZDQ0OWVlMWQiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwaXJhbWlkZV9pbnZlcnRpZGFfbGV2aXRhbnRlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmVuc2FfcGVyZ2FtaW5vX2FjYWRlbWljbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAic2F0ZWxpdGVzX2VsaXB0aWNvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiaGFsb3NfY29uY2VudHJpY29zX3B1bHNvIiwgInpvY2Fsb19mb3JtYSI6ICJhbmlsbG9fZmxvdGFudGVfZG9ibGUiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUGlyYW1pZGUgSW52ZXJ0aWRhIExldml0YW50ZSDigKIgUHJlbnNhIFBlcmdhbWlubyBBY2FkZW1pY28ifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_4_1796275833039.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_4.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:30 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:30 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
