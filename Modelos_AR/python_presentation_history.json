@@ -1,35 +1,5 @@
 [
   {
-    "idDiapositiva": "1796250945593",
-    "nombrePresentacion": "Unidad III_ Marco Teórico",
-    "nombreDiapositiva": "diapositiva 4",
-    "arquetipoId": "arq_3_aula",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_celda_manufactura_robotica",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_3_aula|procesos_secuencias|eje_z_profundidad|diamante_orbital|easeInOutSine|pal_esmeralda_solar|hero_celda_manufactura_robotica|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
-    "idDiapositiva": "1796251046643",
-    "nombrePresentacion": "Unidad III_ Marco Teórico",
-    "nombreDiapositiva": "diapositiva 5",
-    "arquetipoId": "arq_7_multicapa_z",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_purpura_neon",
-    "elementoVisualId": "hero_balanza_comparativa",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_7_multicapa_z|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|linear|pal_purpura_neon|hero_balanza_comparativa|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
     "idDiapositiva": "1796251109877",
     "nombrePresentacion": "Unidad III_ Marco Teórico",
     "nombreDiapositiva": "diapositiva 6",
@@ -117,6 +87,21 @@
     "elementoVisualId": "hero_mesa_dialogo_cualitativo",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_1_cyber|procesos_secuencias|eje_z_profundidad|diamante_orbital|easeOutBack|pal_oro_azul_uabc|hero_mesa_dialogo_cualitativo|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
+    "idDiapositiva": "1796268628553",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 12",
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_escudo_multicapa_laser",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|comparativas_listas|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_indigo_aurora|hero_escudo_multicapa_laser|solo_idea_principal",
     "timestamp": 1
   },
   {
@@ -1224,22 +1209,6 @@
     "timestamp": 1796251562
   },
   {
-    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 12",
-    "nombrePresentacion": "Unidad III_ Marco Teórico",
-    "nombreDiapositiva": "diapositiva 12",
-    "targetIndex": 60,
-    "arquetipoId": "arq_4_observatorio",
-    "modoCoreografia": "comparativas_listas",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_indigo_aurora",
-    "elementoVisualId": "hero_escudo_multicapa_laser",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_4_observatorio|comparativas_listas|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_indigo_aurora|hero_escudo_multicapa_laser|solo_idea_principal",
-    "timestamp": 1796268614
-  },
-  {
     "idDiapositiva": "Unidad IV: Diseño Metodológico__diapositiva 3",
     "nombrePresentacion": "Unidad IV: Diseño Metodológico",
     "nombreDiapositiva": "diapositiva 3",
@@ -1270,5 +1239,37 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_4_observatorio|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutSine|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
     "timestamp": 1796256232
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 12",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 12",
+    "targetIndex": 60,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_escudo_multicapa_laser",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|comparativas_listas|ascenso_vertical_progresivo|escalera_diagonal_3d|linear|pal_indigo_aurora|hero_escudo_multicapa_laser|solo_idea_principal",
+    "timestamp": 1796268614
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 13",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 13",
+    "targetIndex": 61,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_mecanismo_autocorreccion",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_oro_azul_uabc|hero_mecanismo_autocorreccion|solo_idea_principal",
+    "timestamp": 1796268696
   }
 ]

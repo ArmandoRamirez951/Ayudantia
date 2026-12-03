@@ -17938,6 +17938,302 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:30 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796268704331",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 13",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_56647\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_oro_azul_uabc|hero_mecanismo_autocorreccion|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"naturaleza__desde_cero_arco_triunfal_cinetico_dc_0b3a97dc\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_2368\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_arco_triunfal_cinetico_dc_0b3a97dc\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIzLjMgTWFyY28gQ29uY2VwdHVhbDogQ29uc2lzdGUgZW4gbGEgZGVmaW5pY2nDs24gZGV0YWxsYWRhIHkgZnVuZGFtZW50YWRhIGRlIGxvcyB0w6lybWlub3MgcHJpbmNpcGFsZXMgKHZhcmlhYmxlcykgcXVlIGludGVncmFuIGVsIHByb2JsZW1hIGRlIGludmVzdGlnYWNpw7NuLiBFcyBlbC4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfMGIzYTk3ZGMiLCAiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfMGIzYTk3ZGMiLCAiYW5pbWFjaW9uIjogIm9uZGFzX2RpYWxvZ28iLCAidmVsb2NpZGFkIjogMC44NH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMGIzYTk3ZGMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhcmNvX3RyaXVuZmFsX2NpbmV0aWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJ2b2xhbnRlX2ludGVycm9nYW50ZV9wcm9ibGVtYSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYXJjb3NfcHVlbnRlX3B1bHNvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJ2ZWxldGFfYnJ1anVsYV9uYXV0aWNhIiwgInpvY2Fsb19mb3JtYSI6ICJhbmlsbG9fZmxvdGFudGVfZG9ibGUiLCAicGFyX21hdGVyaWFsZXMiOiAiZ29sZF93YWxudXQiLCAibnVtX2JyYXpvcyI6IDYsICJlc2NhbGFfdmVydGljYWwiOiAwLjkzNiwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQXJjbyBUcml1bmZhbCBDaW5ldGljbyDigKIgVm9sYW50ZSBJbnRlcnJvZ2FudGUgUHJvYmxlbWEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTEsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4yMiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182MDAwNTQiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm1hcmNvX3BlcnNwZWN0aXZhX2NpbmVtYXRpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJhbWF0aXN0YV9wbGF0YV9sdW5hciIsICJyaXRtb19jaW5lbWF0aWNvIjogImZsdWlkb19hcm1vbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4xMSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA4MDM3ODQsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfMGIzYTk3ZGMifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18wYjNhOTdkYyIsICJlc3RydWN0dXJhX21hY3JvIjogImFyY29fdHJpdW5mYWxfY2luZXRpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInZvbGFudGVfaW50ZXJyb2dhbnRlX3Byb2JsZW1hIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhcmNvc19wdWVudGVfcHVsc28iLCAiY29yb25hX3N1cGVyaW9yIjogInZlbGV0YV9icnVqdWxhX25hdXRpY2EiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTM2LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBcmNvIFRyaXVuZmFsIENpbmV0aWNvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"3.3 Marco Conceptual\"\r\n     [2] \"Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\"\r\n     [3] \"lenguaje común entre el investigador y el lector.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"3.3 Marco Conceptual\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 13\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"3.3 Marco Conceptual\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el Desarrolla 1 puntos temáticos/definiciones clave (3.3 Marco Conceptual).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Marco • Conceptual • Consiste • Definicion\r\n   1. Explicación central: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\r\n   2. Explicación central: lenguaje común entre el investigador y el lector.\r\n   3. 3.3 Marco Conceptual\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"3.3 Marco Conceptual\"\r\n     [2] \"Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\"\r\n     [3] \"lenguaje común entre el investigador y el lector.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"3.3 Marco Conceptual\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 13\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"3.3 Marco Conceptual\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el Desarrolla 1 puntos temáticos/definiciones clave (3.3 Marco Conceptual).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Marco • Conceptual • Consiste • Definicion\r\n   1. Explicación central: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\r\n   2. Explicación central: lenguaje común entre el investigador y el lector.\r\n   3. 3.3 Marco Conceptual\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_arco_triunfal_cinetico_dc_0b3a97dc",
+          "base_tipo": "base_tornamesa_circular_cobre",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_arco_triunfal_cinetico_dc_0b3a97dc",
+            "animacion": "ondas_dialogo",
+            "velocidad": 0.84
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tornamesa_circular_cobre",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_0b3a97dc",
+                  "estructura_macro": "arco_triunfal_cinetico",
+                  "nucleo_tematico": "volante_interrogante_problema",
+                  "mecanismo_cinetico": "arcos_puente_pulso",
+                  "corona_superior": "veleta_brujula_nautica",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "gold_walnut",
+                  "num_brazos": 6,
+                  "escala_vertical": 0.936,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Arco Triunfal Cinetico • Volante Interrogante Problema"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.11,
+                "scale": 1.04,
+                "frecuencia": 1.22,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_600054",
+            "escenografia_cinetica": "marco_perspectiva_cinematica",
+            "acabado_material": "amatista_plata_lunar",
+            "ritmo_cinematico": "fluido_armonico",
+            "angulo_escena": 0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 803784,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_0b3a97dc"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_0b3a97dc",
+            "estructura_macro": "arco_triunfal_cinetico",
+            "nucleo_tematico": "volante_interrogante_problema",
+            "mecanismo_cinetico": "arcos_puente_pulso",
+            "corona_superior": "veleta_brujula_nautica",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "gold_walnut",
+            "num_brazos": 6,
+            "escala_vertical": 0.936,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Arco Triunfal Cinetico • Volante Interrogante Problema"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.893,
+            1.029,
+            1.191
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.074,
+            -0.006,
+            0.075
+          ],
+          "trendAngleDeg": 22.161,
+          "trendLength": 1.795,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1168,
+          "sweepDurMs": 1964,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.994 5.400 5.032",
+            "rimPos": "-2.837 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.",
+        "targetIndex": 61,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"",
+        "textoExtraidoOCR": "\"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\n[1] \"3.3 Marco Conceptual\"\n[2] \"Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\"\n[3] \"lenguaje común entre el investigador y el lector.\"\n\"3.3 Marco Conceptual\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 13\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"3.3 Marco Conceptual\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el Desarrolla 1 puntos temáticos/definiciones clave (3.3 Marco Conceptual).\nConceptos nucleares identificados en el texto: Marco • Conceptual • Consiste • Definicion\n1. Explicación central: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\n2. Explicación central: lenguaje común entre el investigador y el lector.\n3. 3.3 Marco Conceptual\nBase única de generación: \"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [2] \"Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\" Organiza su contenido en torno a: [1] \"3.3 Marco Conceptual\", \"3.3 Marco Conceptual\", 3. 3.3 Marco Conceptual. Desarrolla 11 puntos temáticos/definiciones clave (\"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):; \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 13\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\"",
+          "Explicación central: [3] \"lenguaje común entre el investigador y el lector.\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 13\")",
+          "La diapositiva aborda de forma central el tema \"3.3 Marco Conceptual\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el Desarrolla 1 puntos temáticos/definiciones clave (3.3 Marco Conceptual).",
+          "Conceptos nucleares identificados en el texto: Marco • Conceptual • Consiste • Definicion",
+          "1. Explicación central: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el",
+          "2. Explicación central: lenguaje común entre el investigador y el lector.",
+          "Base única de generación: \"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"3.3 Marco Conceptual\"",
+          "Sección / Eje temático: 3. 3.3 Marco Conceptual"
+        ],
+        "subtemasDetectados": [
+          "\"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 13\")",
+          "La diapositiva aborda de forma central el tema \"3.3 Marco Conceptual\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el Desarrolla 1 puntos temáticos/definiciones clave (3.3 Marco Conceptual).",
+          "Conceptos nucleares identificados en el texto: Marco • Conceptual • Consiste • Definicion"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el\"",
+          "Explicación central: [3] \"lenguaje común entre el investigador y el lector.\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Marco",
+          "Conceptual",
+          "Consiste",
+          "Definicion"
+        ],
+        "cifrasDetectadas": [
+          "3.3",
+          "58%",
+          "74%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          24,
+          58,
+          74,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_arco_triunfal_cinetico_dc_0b3a97dc",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_arco_triunfal_cinetico_dc_0b3a97dc)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "marco"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "3.3 Marco Conceptual: Consiste en la definición detallada y fundamentada de los términos principales (variables) que integran el problema de investigación. Es el.",
+            "sustantivosClave": [
+              "Marco",
+              "Conceptual",
+              "Consiste",
+              "Definicion"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_arco_triunfal_cinetico_dc_0b3a97dc)",
+        "elementoVisualId": "naturaleza__desde_cero_arco_triunfal_cinetico_dc_0b3a97dc",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_arco_triunfal_cinetico_dc_0b3a97dc)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_pila_libros_fundamentos",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposición Analítica en Partes, Pila de Libros de Fundamentos y Marco Teórico, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_oro_azul_uabc|hero_mecanismo_autocorreccion|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_2368\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_arco_triunfal_cinetico_dc_0b3a97dc\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICIzLjMgTWFyY28gQ29uY2VwdHVhbDogQ29uc2lzdGUgZW4gbGEgZGVmaW5pY2nDs24gZGV0YWxsYWRhIHkgZnVuZGFtZW50YWRhIGRlIGxvcyB0w6lybWlub3MgcHJpbmNpcGFsZXMgKHZhcmlhYmxlcykgcXVlIGludGVncmFuIGVsIHByb2JsZW1hIGRlIGludmVzdGlnYWNpw7NuLiBFcyBlbC4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfMGIzYTk3ZGMiLCAiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfMGIzYTk3ZGMiLCAiYW5pbWFjaW9uIjogIm9uZGFzX2RpYWxvZ28iLCAidmVsb2NpZGFkIjogMC44NH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfdG9ybmFtZXNhX2NpcmN1bGFyX2NvYnJlIiwgImVzdGlsb19tb3ZpbWllbnRvIjogIm9yYml0YV9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMGIzYTk3ZGMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhcmNvX3RyaXVuZmFsX2NpbmV0aWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJ2b2xhbnRlX2ludGVycm9nYW50ZV9wcm9ibGVtYSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYXJjb3NfcHVlbnRlX3B1bHNvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJ2ZWxldGFfYnJ1anVsYV9uYXV0aWNhIiwgInpvY2Fsb19mb3JtYSI6ICJhbmlsbG9fZmxvdGFudGVfZG9ibGUiLCAicGFyX21hdGVyaWFsZXMiOiAiZ29sZF93YWxudXQiLCAibnVtX2JyYXpvcyI6IDYsICJlc2NhbGFfdmVydGljYWwiOiAwLjkzNiwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQXJjbyBUcml1bmZhbCBDaW5ldGljbyDigKIgVm9sYW50ZSBJbnRlcnJvZ2FudGUgUHJvYmxlbWEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTEsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4yMiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182MDAwNTQiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm1hcmNvX3BlcnNwZWN0aXZhX2NpbmVtYXRpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJhbWF0aXN0YV9wbGF0YV9sdW5hciIsICJyaXRtb19jaW5lbWF0aWNvIjogImZsdWlkb19hcm1vbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4xMSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA4MDM3ODQsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfMGIzYTk3ZGMifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18wYjNhOTdkYyIsICJlc3RydWN0dXJhX21hY3JvIjogImFyY29fdHJpdW5mYWxfY2luZXRpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInZvbGFudGVfaW50ZXJyb2dhbnRlX3Byb2JsZW1hIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhcmNvc19wdWVudGVfcHVsc28iLCAiY29yb25hX3N1cGVyaW9yIjogInZlbGV0YV9icnVqdWxhX25hdXRpY2EiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTM2LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBcmNvIFRyaXVuZmFsIENpbmV0aWNvIOKAoiBWb2xhbnRlIEludGVycm9nYW50ZSBQcm9ibGVtYSJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_13_1796268703996.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_13.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:31 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:31 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
