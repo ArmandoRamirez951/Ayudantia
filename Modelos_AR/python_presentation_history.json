@@ -1,35 +1,5 @@
 [
   {
-    "idDiapositiva": "1796251322075",
-    "nombrePresentacion": "Unidad III_ Marco Teórico",
-    "nombreDiapositiva": "diapositiva 8",
-    "arquetipoId": "arq_0_lab",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "orbita_radial_expansiva",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_microscopio_articulado",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_0_lab|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeOutBack|pal_esmeralda_solar|hero_microscopio_articulado|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
-    "idDiapositiva": "1796251416387",
-    "nombrePresentacion": "Unidad III_ Marco Teórico",
-    "nombreDiapositiva": "diapositiva 9",
-    "arquetipoId": "arq_6_comparativo",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "escalera_diagonal_3d",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_indigo_aurora",
-    "elementoVisualId": "hero_matriz_descomposicion_cognitiva",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutCubic|pal_indigo_aurora|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
     "idDiapositiva": "1796251493155",
     "nombrePresentacion": "Unidad III_ Marco Teórico",
     "nombreDiapositiva": "diapositiva 10",
@@ -87,6 +57,21 @@
     "elementoVisualId": "hero_mecanismo_autocorreccion",
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_oro_azul_uabc|hero_mecanismo_autocorreccion|solo_idea_principal",
+    "timestamp": 1
+  },
+  {
+    "idDiapositiva": "1796268757295",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 14",
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_indigo_aurora",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal",
     "timestamp": 1
   },
   {
@@ -1272,5 +1257,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_indigo_aurora|hero_arquitectura_estrategica|solo_idea_principal",
     "timestamp": 1796268750
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 15",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 15",
+    "targetIndex": 63,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_mapa_temario_modular",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_purpura_neon|hero_mapa_temario_modular|solo_idea_principal",
+    "timestamp": 1796268823
   }
 ]

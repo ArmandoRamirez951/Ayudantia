@@ -18541,6 +18541,324 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:32 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796268836760",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 15",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_97857\" data-anim-signature=\"arq_2_ejecutivo|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_purpura_neon|hero_mapa_temario_modular|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"naturaleza__desde_cero_catedral_costillas_goticas_dc_b53f2a2e\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_4695\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_catedral_costillas_goticas_dc_b53f2a2e\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhbmRvIGxvcyBDb25jZXB0b3M6IEVzIGxhIGRlZmluaWNpw7NuIHRlw7NyaWNhLCBsYSBxdWUgc2UgZW5jdWVudHJhIGVuIChFamVtcGxvLCBFamVtcGxvKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2NhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzX2RjX2I1M2YyYTJlIiwgImJhc2VfdGlwbyI6ICJiYXNlX2xhYm9yYXRvcmlvX2J1cmV0YXMiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXNfZGNfYjUzZjJhMmUiLCAiYW5pbWFjaW9uIjogImJyaXNhX29yZ2FuaWNhIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2xhYm9yYXRvcmlvX2J1cmV0YXMiLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYjUzZjJhMmUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJjYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhcyIsICJudWNsZW9fdGVtYXRpY28iOiAiZW5ncmFuYWplX3BsYW5ldGFyaW8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJjb3BwZXJfc2xhdGUiLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAxLjAxNiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQ2F0ZWRyYWwgQ29zdGlsbGFzIEdvdGljYXMg4oCiIEVuZ3JhbmFqZSBQbGFuZXRhcmlvIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuOTN9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzcyOTU0MyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAibWFyZmlsX2xhdG9uX2ltcGVyaWFsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiaW1wdWxzb19yZWxvamVybyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMDU1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDkzMzI3MywgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19iNTNmMmEyZSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2I1M2YyYTJlIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJlc3Blam9zX2hlbGlvc3RhdG8iLCAiY29yb25hX3N1cGVyaW9yIjogImN1cHVsYV9nZW9kZXNpY2FfYWJpZXJ0YSIsICJ6b2NhbG9fZm9ybWEiOiAiaGV4YWdvbm9fYmlzZWxhZG8iLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMTYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkNhdGVkcmFsIENvc3RpbGxhcyBHb3RpY2FzIOKAoiBFbmdyYW5hamUgUGxhbmV0YXJpbyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\r\n     [1] \"Estructurando los Conceptos\"\r\n     [2] \"1. Definición Conceptual\"\r\n     [3] \"2. Definición Operacional\"\r\n     [4] \"Es la definición teórica, la que se encuentra en\"\r\n     [5] \"Es la explicación de cómo se va a medir u\"\r\n     [6] \"libros especializados o enciclopedias. Establece\"\r\n     [7] \"observar ese concepto en la realidad empírica de\"\r\n     [8] \"qué es el término desde la teoría.\"\r\n     [9] \"nuestra investigación.\"\r\n     [10] \"Ejemplo: Estrés Laboral\"\r\n     [11] \"Ejemplo: Estrés Laboral\"\r\n     [12] \"\"Respuesta física y emocional dañina que se\"\r\n     [13] \"\"Puntuación obtenida por el empleado en la\"\r\n     [14] \"produce cuando las exigencias del trabajo no\"\r\n     [15] \"Escala de Estrés Percibido de Cohen (PSS-14),\"\r\n     [16] \"igualan las capacidades, los recursos o las\"\r\n     [17] \"evaluando síntomas físicos y carga mental\"\r\n     [18] \"necesidades del trabajador (OMS, 2010).\"\"\r\n     [19] \"durante el último mes.\"\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructurando los Conceptos\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 15\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructurando los Conceptos\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es la definición teórica, la que se encuentra en Organiza su contenido en torno a: 1. Definición Conceptual, 2. Definición Operacional, libros especializados o enciclopedias. Establece, nuestra investigación.. Desarrolla 2 puntos temáticos/definiciones clave (Ejemplo: Estrés Laboral; Ejemplo: Estrés Laboral).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estructurando • Conceptos • Definicion • Teorica\r\n   1. Explicación central: Es la definición teórica, la que se encuentra en\r\n   2. Explicación central: Es la explicación de cómo se va a medir u\r\n   3. Explicación central: observar ese concepto en la realidad empírica de\r\n   4. Explicación central: qué es el término desde la teoría.\r\n   5. Explicación central: \"Respuesta física y emocional dañina que se\r\n   6. Explicación central: \"Puntuación obtenida por el empleado en la\r\n   7. Explicación central: produce cuando las exigencias del trabajo no\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"\r\n   • Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (84%), Azul Marino Institucional (8%), Gris Pizarra (3%), Azul Celeste / Cian (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\r\n     [1] \"Estructurando los Conceptos\"\r\n     [2] \"1. Definición Conceptual\"\r\n     [3] \"2. Definición Operacional\"\r\n     [4] \"Es la definición teórica, la que se encuentra en\"\r\n     [5] \"Es la explicación de cómo se va a medir u\"\r\n     [6] \"libros especializados o enciclopedias. Establece\"\r\n     [7] \"observar ese concepto en la realidad empírica de\"\r\n     [8] \"qué es el término desde la teoría.\"\r\n     [9] \"nuestra investigación.\"\r\n     [10] \"Ejemplo: Estrés Laboral\"\r\n     [11] \"Ejemplo: Estrés Laboral\"\r\n     [12] \"\"Respuesta física y emocional dañina que se\"\r\n     [13] \"\"Puntuación obtenida por el empleado en la\"\r\n     [14] \"produce cuando las exigencias del trabajo no\"\r\n     [15] \"Escala de Estrés Percibido de Cohen (PSS-14),\"\r\n     [16] \"igualan las capacidades, los recursos o las\"\r\n     [17] \"evaluando síntomas físicos y carga mental\"\r\n     [18] \"necesidades del trabajador (OMS, 2010).\"\"\r\n     [19] \"durante el último mes.\"\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructurando los Conceptos\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 15\")\r\n   • Área / Clasificación disciplinar: Estructura, Temario, Fases y Pasos Secuenciales\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructurando los Conceptos\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es la definición teórica, la que se encuentra en Organiza su contenido en torno a: 1. Definición Conceptual, 2. Definición Operacional, libros especializados o enciclopedias. Establece, nuestra investigación.. Desarrolla 2 puntos temáticos/definiciones clave (Ejemplo: Estrés Laboral; Ejemplo: Estrés Laboral).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estructurando • Conceptos • Definicion • Teorica\r\n   1. Explicación central: Es la definición teórica, la que se encuentra en\r\n   2. Explicación central: Es la explicación de cómo se va a medir u\r\n   3. Explicación central: observar ese concepto en la realidad empírica de\r\n   4. Explicación central: qué es el término desde la teoría.\r\n   5. Explicación central: \"Respuesta física y emocional dañina que se\r\n   6. Explicación central: \"Puntuación obtenida por el empleado en la\r\n   7. Explicación central: produce cuando las exigencias del trabajo no\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"\r\n   • Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (84%), Azul Marino Institucional (8%), Gris Pizarra (3%), Azul Celeste / Cian (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_catedral_costillas_goticas_dc_b53f2a2e",
+          "base_tipo": "base_laboratorio_buretas",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_catedral_costillas_goticas_dc_b53f2a2e",
+            "animacion": "brisa_organica",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_laboratorio_buretas",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_b53f2a2e",
+                  "estructura_macro": "catedral_costillas_goticas",
+                  "nucleo_tematico": "engranaje_planetario",
+                  "mecanismo_cinetico": "espejos_heliostato",
+                  "corona_superior": "cupula_geodesica_abierta",
+                  "zocalo_forma": "hexagono_biselado",
+                  "par_materiales": "copper_slate",
+                  "num_brazos": 3,
+                  "escala_vertical": 1.016,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Catedral Costillas Goticas • Engranaje Planetario"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.055,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 0.93
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_729543",
+            "escenografia_cinetica": "anillos_giroscopio",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": -0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 933273,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_b53f2a2e"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_b53f2a2e",
+            "estructura_macro": "catedral_costillas_goticas",
+            "nucleo_tematico": "engranaje_planetario",
+            "mecanismo_cinetico": "espejos_heliostato",
+            "corona_superior": "cupula_geodesica_abierta",
+            "zocalo_forma": "hexagono_biselado",
+            "par_materiales": "copper_slate",
+            "num_brazos": 3,
+            "escala_vertical": 1.016,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Catedral Costillas Goticas • Engranaje Planetario"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.757,
+            0.902,
+            1.029,
+            1.191
+          ],
+          "barCenterY": [
+            -0.142,
+            -0.069,
+            -0.006,
+            0.075
+          ],
+          "trendAngleDeg": 16.754,
+          "trendLength": 1.744,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1015,
+          "sweepDurMs": 1645,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.11,
+          "studioLights": {
+            "keyPos": "2.180 5.400 5.968",
+            "rimPos": "-2.065 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).",
+        "targetIndex": 63,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"",
+        "textoExtraidoOCR": "\"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"\nTotal de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\n[1] \"Estructurando los Conceptos\"\n[2] \"1. Definición Conceptual\"\n[3] \"2. Definición Operacional\"\n[4] \"Es la definición teórica, la que se encuentra en\"\n[5] \"Es la explicación de cómo se va a medir u\"\n[6] \"libros especializados o enciclopedias. Establece\"\n[7] \"observar ese concepto en la realidad empírica de\"\n[8] \"qué es el término desde la teoría.\"\n[9] \"nuestra investigación.\"\n[10] \"Ejemplo: Estrés Laboral\"\n[11] \"Ejemplo: Estrés Laboral\"\n[12] \"\"Respuesta física y emocional dañina que se\"\n[13] \"\"Puntuación obtenida por el empleado en la\"\n[14] \"produce cuando las exigencias del trabajo no\"\n[15] \"Escala de Estrés Percibido de Cohen (PSS-14),\"\n[16] \"igualan las capacidades, los recursos o las\"\n[17] \"evaluando síntomas físicos y carga mental\"\n[18] \"necesidades del trabajador (OMS, 2010).\"\"\n[19] \"durante el último mes.\"\"\n\"Estructurando los Conceptos\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 15\")\nEstructura, Temario, Fases y Pasos Secuenciales\nLa diapositiva aborda de forma central el tema \"Estructurando los Conceptos\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es la definición teórica, la que se encuentra en Organiza su contenido en torno a: 1. Definición Conceptual, 2. Definición Operacional, libros especializados o enciclopedias. Establece, nuestra investigación.. Desarrolla 2 puntos temáticos/definiciones clave (Ejemplo: Estrés Laboral; Ejemplo: Estrés Laboral).\nConceptos nucleares identificados en el texto: Estructurando • Conceptos • Definicion • Teorica\n1. Explicación central: Es la definición teórica, la que se encuentra en\n2. Explicación central: Es la explicación de cómo se va a medir u\n3. Explicación central: observar ese concepto en la realidad empírica de\n4. Explicación central: qué es el término desde la teoría.\n5. Explicación central: \"Respuesta física y emocional dañina que se\n6. Explicación central: \"Puntuación obtenida por el empleado en la\n7. Explicación central: produce cuando las exigencias del trabajo no\nBase única de generación: \"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"\nModelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [4] \"Es la definición teórica, la que se encuentra en\" Organiza su contenido en torno a: [1] \"Estructurando los Conceptos\", [2] \"1. Definición Conceptual\", [3] \"2. Definición Operacional\", [9] \"nuestra investigación.\". Desarrolla 18 puntos temáticos/definiciones clave (\"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"; Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):; [10] \"Ejemplo: Estrés Laboral\").",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Es la definición teórica, la que se encuentra en\"",
+          "Explicación central: [5] \"Es la explicación de cómo se va a medir u\"",
+          "Explicación central: [6] \"libros especializados o enciclopedias. Establece\"",
+          "Explicación central: [7] \"observar ese concepto en la realidad empírica de\"",
+          "Explicación central: [8] \"qué es el término desde la teoría.\"",
+          "Explicación central: [12] \"\"Respuesta física y emocional dañina que se\"",
+          "Explicación central: [13] \"\"Puntuación obtenida por el empleado en la\"",
+          "Explicación central: [14] \"produce cuando las exigencias del trabajo no\"",
+          "Explicación central: [15] \"Escala de Estrés Percibido de Cohen (PSS-14),\"",
+          "Explicación central: [16] \"igualan las capacidades, los recursos o las\"",
+          "Explicación central: [17] \"evaluando síntomas físicos y carga mental\"",
+          "Explicación central: [18] \"necesidades del trabajador (OMS, 2010).\"\"",
+          "Explicación central: Estructura, Temario, Fases y Pasos Secuenciales",
+          "\"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):",
+          "[10] \"Ejemplo: Estrés Laboral\"",
+          "[11] \"Ejemplo: Estrés Laboral\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 15\")",
+          "La diapositiva aborda de forma central el tema \"Estructurando los Conceptos\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Es la definición teórica, la que se encuentra en Organiza su contenido en torno a: 1. Definición Conceptual, 2. Definición Operacional, libros especializados o enciclopedias. Establece, nuestra investigación.. Desarrolla 2 puntos temáticos/definiciones clave (Ejemplo: Estrés Laboral; Ejemplo: Estrés Laboral).",
+          "Conceptos nucleares identificados en el texto: Estructurando • Conceptos • Definicion • Teorica",
+          "1. Explicación central: Es la definición teórica, la que se encuentra en",
+          "2. Explicación central: Es la explicación de cómo se va a medir u",
+          "3. Explicación central: observar ese concepto en la realidad empírica de",
+          "4. Explicación central: qué es el término desde la teoría.",
+          "5. Explicación central: \"Respuesta física y emocional dañina que se",
+          "6. Explicación central: \"Puntuación obtenida por el empleado en la",
+          "7. Explicación central: produce cuando las exigencias del trabajo no",
+          "Base única de generación: \"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"",
+          "Modelo 3D principal seleccionado: Mapa Modular 3D de Estructura, Temario y Ruta Conceptual (hero_mapa_temario_modular)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Estructurando los Conceptos\"",
+          "Sección / Eje temático: [2] \"1. Definición Conceptual\"",
+          "Sección / Eje temático: [3] \"2. Definición Operacional\"",
+          "Sección / Eje temático: [9] \"nuestra investigación.\"",
+          "Sección / Eje temático: [19] \"durante el último mes.\"\""
+        ],
+        "subtemasDetectados": [
+          "\"Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):",
+          "[10] \"Ejemplo: Estrés Laboral\"",
+          "[11] \"Ejemplo: Estrés Laboral\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 15\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Es la definición teórica, la que se encuentra en\"",
+          "Explicación central: [5] \"Es la explicación de cómo se va a medir u\"",
+          "Explicación central: [6] \"libros especializados o enciclopedias. Establece\"",
+          "Explicación central: [7] \"observar ese concepto en la realidad empírica de\"",
+          "Explicación central: [8] \"qué es el término desde la teoría.\""
+        ],
+        "categoriaTematica": "estructura_pasos",
+        "etiquetaTema": "Estructura, Temario, Fases y Pasos Secuenciales",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Escalera Progresiva 3D de Fases y Etapas",
+        "conceptosClave": [
+          "Estructurando",
+          "Conceptos",
+          "Definicion",
+          "Teorica"
+        ],
+        "cifrasDetectadas": [
+          "42%",
+          "59%",
+          "74%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          42,
+          59,
+          74,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_catedral_costillas_goticas_dc_b53f2a2e",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_catedral_costillas_goticas_dc_b53f2a2e)",
+            "categoriaId": "estructura_pasos",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "ejemplo"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Estructurando los Conceptos: Es la definición teórica, la que se encuentra en (Ejemplo, Ejemplo).",
+            "sustantivosClave": [
+              "Estructurando",
+              "Conceptos",
+              "Definicion",
+              "Teorica"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estructura"
+            ],
+            "metaforaVisual": "Escalera Secuencial de Etapas"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_catedral_costillas_goticas_dc_b53f2a2e)",
+        "elementoVisualId": "naturaleza__desde_cero_catedral_costillas_goticas_dc_b53f2a2e",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_catedral_costillas_goticas_dc_b53f2a2e)",
+        "secundariosIds": [
+          "mod_indice_temario_escalonado",
+          "mod_brujula_ruta_temario",
+          "mod_carpeta_muestreo_datos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Índice Modular de Temario y Bases Epistemológicas, Brújula Señalizadora de Temario y Enfoques, Portapapeles de Muestreo y Registro de Datos)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_2_ejecutivo|procesos_secuencias|cascada_lateral_stagger|escalera_diagonal_3d|easeOutBack|pal_purpura_neon|hero_mapa_temario_modular|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_4695\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_catedral_costillas_goticas_dc_b53f2a2e\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhbmRvIGxvcyBDb25jZXB0b3M6IEVzIGxhIGRlZmluaWNpw7NuIHRlw7NyaWNhLCBsYSBxdWUgc2UgZW5jdWVudHJhIGVuIChFamVtcGxvLCBFamVtcGxvKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2NhdGVkcmFsX2Nvc3RpbGxhc19nb3RpY2FzX2RjX2I1M2YyYTJlIiwgImJhc2VfdGlwbyI6ICJiYXNlX2xhYm9yYXRvcmlvX2J1cmV0YXMiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXNfZGNfYjUzZjJhMmUiLCAiYW5pbWFjaW9uIjogImJyaXNhX29yZ2FuaWNhIiwgInZlbG9jaWRhZCI6IDAuNzh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2xhYm9yYXRvcmlvX2J1cmV0YXMiLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYjUzZjJhMmUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJjYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhcyIsICJudWNsZW9fdGVtYXRpY28iOiAiZW5ncmFuYWplX3BsYW5ldGFyaW8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJjb3BwZXJfc2xhdGUiLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAxLjAxNiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQ2F0ZWRyYWwgQ29zdGlsbGFzIEdvdGljYXMg4oCiIEVuZ3JhbmFqZSBQbGFuZXRhcmlvIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4wNTUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuOTN9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzcyOTU0MyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiYW5pbGxvc19naXJvc2NvcGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAibWFyZmlsX2xhdG9uX2ltcGVyaWFsIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiaW1wdWxzb19yZWxvamVybyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMDU1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDkzMzI3MywgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19iNTNmMmEyZSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2I1M2YyYTJlIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogImVuZ3JhbmFqZV9wbGFuZXRhcmlvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJlc3Blam9zX2hlbGlvc3RhdG8iLCAiY29yb25hX3N1cGVyaW9yIjogImN1cHVsYV9nZW9kZXNpY2FfYWJpZXJ0YSIsICJ6b2NhbG9fZm9ybWEiOiAiaGV4YWdvbm9fYmlzZWxhZG8iLCAicGFyX21hdGVyaWFsZXMiOiAiY29wcGVyX3NsYXRlIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMTYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkNhdGVkcmFsIENvc3RpbGxhcyBHb3RpY2FzIOKAoiBFbmdyYW5hamUgUGxhbmV0YXJpbyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_15_1796268836357.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_15.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:33 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:33 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
