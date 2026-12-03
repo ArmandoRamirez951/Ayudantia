@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 3",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 3",
-    "targetIndex": 25,
-    "arquetipoId": "arq_2_ejecutivo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_indigo_aurora",
-    "elementoVisualId": "hero_mecanismo_autocorreccion",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutSine|pal_indigo_aurora|hero_mecanismo_autocorreccion|solo_idea_principal",
-    "timestamp": 1796242777
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 4",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 4",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|metricas_datos|orbita_radial_expansiva|diamante_orbital|easeInOutCubic|pal_oro_azul_uabc|hero_servidor_holografico_cloud|solo_idea_principal",
     "timestamp": 1796277876
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 21",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 21",
+    "targetIndex": 94,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_escudo_multicapa_laser",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutQuad|pal_cian_esmeralda|hero_escudo_multicapa_laser|solo_idea_principal",
+    "timestamp": 1796277942
   }
 ]

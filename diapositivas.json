@@ -28133,6 +28133,317 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:04 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277948832",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 21",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_84214\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutQuad|pal_cian_esmeralda|hero_escudo_multicapa_laser|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__desde_cero_obelisco_telescopico_dc_4a08b5af\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_5223\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_obelisco_telescopico_dc_4a08b5af\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjEyIEludGVycHJldGFjacOzbiB5IFJlY29tZW5kYWNpb25lczogTG9zIG7Dum1lcm9zIHBvciBzw60gc29sb3Mgbm8gZXhwbGljYW4gbmFkYS4gRWwuIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fb2JlbGlzY29fdGVsZXNjb3BpY29fZGNfNGEwOGI1YWYiLCAiYmFzZV90aXBvIjogImJhc2VfYXRyaWxfaW5jbGluYWRvX3ZpZHJpbyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19vYmVsaXNjb190ZWxlc2NvcGljb19kY180YTA4YjVhZiIsICJhbmltYWNpb24iOiAiZWJ1bGxpY2lvbl9yZWFjdGl2YSIsICJ2ZWxvY2lkYWQiOiAwLjkyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9hdHJpbF9pbmNsaW5hZG9fdmlkcmlvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImluY2xpbmFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzRhMDhiNWFmIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAib2JlbGlzY29fdGVsZXNjb3BpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogImxlbnRlX2ludmVzdGlnYWNpb24iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJ2ZWxldGFfYnJ1anVsYV9uYXV0aWNhIiwgInpvY2Fsb19mb3JtYSI6ICJyb21ib19hcnF1aXRlY3RvbmljbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTM2LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS41NX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODUxMjI0IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJtYXJjb19wZXJzcGVjdGl2YV9jaW5lbWF0aWNhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAicGxhdGlub19jcmlzdGFsX3phZmlybyIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjAsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNTQ5NDUsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfNGEwOGI1YWYifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY180YTA4YjVhZiIsICJlc3RydWN0dXJhX21hY3JvIjogIm9iZWxpc2NvX3RlbGVzY29waWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJiYW5kZXJhc19wbGFjYXNfZ2lyYXRvcmlhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAidmVsZXRhX2JydWp1bGFfbmF1dGljYSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAicm9zZWdvbGRfaXZvcnkiLCAibnVtX2JyYXpvcyI6IDQsICJlc2NhbGFfdmVydGljYWwiOiAwLjkzNiwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiT2JlbGlzY28gVGVsZXNjb3BpY28g4oCiIExlbnRlIEludmVzdGlnYWNpb24ifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):\r\n     [1] \"4.12 Interpretación y Recomendaciones\"\r\n     [2] \"Interpretación de Hallazgos\"\r\n     [3] \"Contraste de Hipótesis\"\r\n     [4] \"Los números por sí solos no explican nada. El\"\r\n     [5] \"Declaración explícita sobre si la evidencia empírica\"\r\n     [6] \"investigador debe darles significado, explicando\"\r\n     [7] \"permitió aceptar o rechazar la hipótesis de\"\r\n     [8] \"por qué se obtuvieron esos resultados a la luz del\"\r\n     [9] \"investigación formulada en el Capítulo l.\"\r\n     [10] \"marco teórico.\"\r\n     [11] \"Conclusiones\"\r\n     [12] \"Recomendaciones\"\r\n     [13] \"Resumen sintético de los aprendizajes clave del\"\r\n     [14] \"Sugerencias prácticas para la organización o\"\r\n     [15] \"estudio. Deben responder directamente a las\"\r\n     [16] \"institución estudiada, orientadas a resolver el\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.12 Interpretación y Recomendaciones\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 21\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.12 Interpretación y Recomendaciones\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Los números por sí solos no explican nada. El Organiza su contenido en torno a: Interpretación de Hallazgos, Contraste de Hipótesis, investigador debe darles significado, explicando, marco teórico.. Desarrolla 1 puntos temáticos/definiciones clave (4.12 Interpretación y Recomendaciones).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Interpretacion • Recomendaciones • Numeros • Solos\r\n   1. Explicación central: Los números por sí solos no explican nada. El\r\n   2. Explicación central: Declaración explícita sobre si la evidencia empírica\r\n   3. Explicación central: permitió aceptar o rechazar la hipótesis de\r\n   4. Explicación central: por qué se obtuvieron esos resultados a la luz del\r\n   5. Explicación central: investigación formulada en el Capítulo l.\r\n   6. Explicación central: Resumen sintético de los aprendizajes clave del\r\n   7. Explicación central: Sugerencias prácticas para la organización o\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"\r\n   • Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 733 × 411 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (8%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):\r\n     [1] \"4.12 Interpretación y Recomendaciones\"\r\n     [2] \"Interpretación de Hallazgos\"\r\n     [3] \"Contraste de Hipótesis\"\r\n     [4] \"Los números por sí solos no explican nada. El\"\r\n     [5] \"Declaración explícita sobre si la evidencia empírica\"\r\n     [6] \"investigador debe darles significado, explicando\"\r\n     [7] \"permitió aceptar o rechazar la hipótesis de\"\r\n     [8] \"por qué se obtuvieron esos resultados a la luz del\"\r\n     [9] \"investigación formulada en el Capítulo l.\"\r\n     [10] \"marco teórico.\"\r\n     [11] \"Conclusiones\"\r\n     [12] \"Recomendaciones\"\r\n     [13] \"Resumen sintético de los aprendizajes clave del\"\r\n     [14] \"Sugerencias prácticas para la organización o\"\r\n     [15] \"estudio. Deben responder directamente a las\"\r\n     [16] \"institución estudiada, orientadas a resolver el\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.12 Interpretación y Recomendaciones\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 21\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.12 Interpretación y Recomendaciones\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Los números por sí solos no explican nada. El Organiza su contenido en torno a: Interpretación de Hallazgos, Contraste de Hipótesis, investigador debe darles significado, explicando, marco teórico.. Desarrolla 1 puntos temáticos/definiciones clave (4.12 Interpretación y Recomendaciones).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Interpretacion • Recomendaciones • Numeros • Solos\r\n   1. Explicación central: Los números por sí solos no explican nada. El\r\n   2. Explicación central: Declaración explícita sobre si la evidencia empírica\r\n   3. Explicación central: permitió aceptar o rechazar la hipótesis de\r\n   4. Explicación central: por qué se obtuvieron esos resultados a la luz del\r\n   5. Explicación central: investigación formulada en el Capítulo l.\r\n   6. Explicación central: Resumen sintético de los aprendizajes clave del\r\n   7. Explicación central: Sugerencias prácticas para la organización o\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"\r\n   • Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 733 × 411 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (8%), Azul Celeste / Cian (3%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_obelisco_telescopico_dc_4a08b5af",
+          "base_tipo": "base_atril_inclinado_vidrio",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_obelisco_telescopico_dc_4a08b5af",
+            "animacion": "ebullicion_reactiva",
+            "velocidad": 0.92
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_atril_inclinado_vidrio",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_4a08b5af",
+                  "estructura_macro": "obelisco_telescopico",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "banderas_placas_giratorias",
+                  "corona_superior": "veleta_brujula_nautica",
+                  "zocalo_forma": "rombo_arquitectonico",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 4,
+                  "escala_vertical": 0.936,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Obelisco Telescopico • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 1.55
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_851224",
+            "escenografia_cinetica": "marco_perspectiva_cinematica",
+            "acabado_material": "platino_cristal_zafiro",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": 0,
+            "es_actualizacion": false,
+            "semilla_creativa": 54945,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_4a08b5af"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_4a08b5af",
+            "estructura_macro": "obelisco_telescopico",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "banderas_placas_giratorias",
+            "corona_superior": "veleta_brujula_nautica",
+            "zocalo_forma": "rombo_arquitectonico",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 4,
+            "escala_vertical": 0.936,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Obelisco Telescopico • Lente Investigacion"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.944,
+            1.055,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.048,
+            0.007,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1123,
+          "sweepDurMs": 1891,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 18.1,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "1.842 5.400 6.223",
+            "rimPos": "-1.745 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.",
+        "targetIndex": 94,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"",
+        "textoExtraidoOCR": "\"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"\nTotal de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):\n[1] \"4.12 Interpretación y Recomendaciones\"\n[2] \"Interpretación de Hallazgos\"\n[3] \"Contraste de Hipótesis\"\n[4] \"Los números por sí solos no explican nada. El\"\n[5] \"Declaración explícita sobre si la evidencia empírica\"\n[6] \"investigador debe darles significado, explicando\"\n[7] \"permitió aceptar o rechazar la hipótesis de\"\n[8] \"por qué se obtuvieron esos resultados a la luz del\"\n[9] \"investigación formulada en el Capítulo l.\"\n[10] \"marco teórico.\"\n[11] \"Conclusiones\"\n[12] \"Recomendaciones\"\n[13] \"Resumen sintético de los aprendizajes clave del\"\n[14] \"Sugerencias prácticas para la organización o\"\n[15] \"estudio. Deben responder directamente a las\"\n[16] \"institución estudiada, orientadas a resolver el\"\n\"4.12 Interpretación y Recomendaciones\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 21\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"4.12 Interpretación y Recomendaciones\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Los números por sí solos no explican nada. El Organiza su contenido en torno a: Interpretación de Hallazgos, Contraste de Hipótesis, investigador debe darles significado, explicando, marco teórico.. Desarrolla 1 puntos temáticos/definiciones clave (4.12 Interpretación y Recomendaciones).\nConceptos nucleares identificados en el texto: Interpretacion • Recomendaciones • Numeros • Solos\n1. Explicación central: Los números por sí solos no explican nada. El\n2. Explicación central: Declaración explícita sobre si la evidencia empírica\n3. Explicación central: permitió aceptar o rechazar la hipótesis de\n4. Explicación central: por qué se obtuvieron esos resultados a la luz del\n5. Explicación central: investigación formulada en el Capítulo l.\n6. Explicación central: Resumen sintético de los aprendizajes clave del\n7. Explicación central: Sugerencias prácticas para la organización o\nBase única de generación: \"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"\nModelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [4] \"Los números por sí solos no explican nada. El\" Organiza su contenido en torno a: [1] \"4.12 Interpretación y Recomendaciones\", [2] \"Interpretación de Hallazgos\", [3] \"Contraste de Hipótesis\", [10] \"marco teórico.\". Desarrolla 16 puntos temáticos/definiciones clave (\"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"; Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 21\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Los números por sí solos no explican nada. El\"",
+          "Explicación central: [5] \"Declaración explícita sobre si la evidencia empírica\"",
+          "Explicación central: [6] \"investigador debe darles significado, explicando\"",
+          "Explicación central: [7] \"permitió aceptar o rechazar la hipótesis de\"",
+          "Explicación central: [8] \"por qué se obtuvieron esos resultados a la luz del\"",
+          "Explicación central: [9] \"investigación formulada en el Capítulo l.\"",
+          "Explicación central: [13] \"Resumen sintético de los aprendizajes clave del\"",
+          "Explicación central: [14] \"Sugerencias prácticas para la organización o\"",
+          "Explicación central: [15] \"estudio. Deben responder directamente a las\"",
+          "Explicación central: [16] \"institución estudiada, orientadas a resolver el\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 21\")",
+          "La diapositiva aborda de forma central el tema \"4.12 Interpretación y Recomendaciones\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Los números por sí solos no explican nada. El Organiza su contenido en torno a: Interpretación de Hallazgos, Contraste de Hipótesis, investigador debe darles significado, explicando, marco teórico.. Desarrolla 1 puntos temáticos/definiciones clave (4.12 Interpretación y Recomendaciones).",
+          "Conceptos nucleares identificados en el texto: Interpretacion • Recomendaciones • Numeros • Solos",
+          "1. Explicación central: Los números por sí solos no explican nada. El",
+          "2. Explicación central: Declaración explícita sobre si la evidencia empírica",
+          "3. Explicación central: permitió aceptar o rechazar la hipótesis de",
+          "4. Explicación central: por qué se obtuvieron esos resultados a la luz del",
+          "5. Explicación central: investigación formulada en el Capítulo l.",
+          "6. Explicación central: Resumen sintético de los aprendizajes clave del",
+          "7. Explicación central: Sugerencias prácticas para la organización o",
+          "Base única de generación: \"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"",
+          "Modelo 3D principal seleccionado: Escudo Hexagonal 3D con Candado Blindado y Verificación (hero_escudo_multicapa_laser)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"4.12 Interpretación y Recomendaciones\"",
+          "Sección / Eje temático: [2] \"Interpretación de Hallazgos\"",
+          "Sección / Eje temático: [3] \"Contraste de Hipótesis\"",
+          "Sección / Eje temático: [10] \"marco teórico.\"",
+          "Sección / Eje temático: [11] \"Conclusiones\"",
+          "Sección / Eje temático: [12] \"Recomendaciones\""
+        ],
+        "subtemasDetectados": [
+          "\"4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (16 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 21\")",
+          "La diapositiva aborda de forma central el tema \"4.12 Interpretación y Recomendaciones\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Los números por sí solos no explican nada. El Organiza su contenido en torno a: Interpretación de Hallazgos, Contraste de Hipótesis, investigador debe darles significado, explicando, marco teórico.. Desarrolla 1 puntos temáticos/definiciones clave (4.12 Interpretación y Recomendaciones).",
+          "Conceptos nucleares identificados en el texto: Interpretacion • Recomendaciones • Numeros • Solos"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Los números por sí solos no explican nada. El\"",
+          "Explicación central: [5] \"Declaración explícita sobre si la evidencia empírica\"",
+          "Explicación central: [6] \"investigador debe darles significado, explicando\"",
+          "Explicación central: [7] \"permitió aceptar o rechazar la hipótesis de\"",
+          "Explicación central: [8] \"por qué se obtuvieron esos resultados a la luz del\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Interpretacion",
+          "Recomendaciones",
+          "Numeros",
+          "Solos"
+        ],
+        "cifrasDetectadas": [
+          "4.12",
+          "64%",
+          "77%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          64,
+          77,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_obelisco_telescopico_dc_4a08b5af",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_obelisco_telescopico_dc_4a08b5af)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medición",
+              "palabrasClave": [
+                "numeros"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.12 Interpretación y Recomendaciones: Los números por sí solos no explican nada. El.",
+            "sustantivosClave": [
+              "Interpretacion",
+              "Recomendaciones",
+              "Numeros",
+              "Solos"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_obelisco_telescopico_dc_4a08b5af)",
+        "elementoVisualId": "laboratorio__desde_cero_obelisco_telescopico_dc_4a08b5af",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_obelisco_telescopico_dc_4a08b5af)",
+        "secundariosIds": [
+          "mod_calibrador_medicion",
+          "mod_prisma_sintesis_objetivo",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Calibrador Cuantitativo y Barras de Medición, Prisma de Síntesis y Objetivo Conceptual, Cubos de Descomposición Analítica en Partes)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutQuad|pal_cian_esmeralda|hero_escudo_multicapa_laser|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_5223\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_obelisco_telescopico_dc_4a08b5af\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjEyIEludGVycHJldGFjacOzbiB5IFJlY29tZW5kYWNpb25lczogTG9zIG7Dum1lcm9zIHBvciBzw60gc29sb3Mgbm8gZXhwbGljYW4gbmFkYS4gRWwuIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fb2JlbGlzY29fdGVsZXNjb3BpY29fZGNfNGEwOGI1YWYiLCAiYmFzZV90aXBvIjogImJhc2VfYXRyaWxfaW5jbGluYWRvX3ZpZHJpbyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19vYmVsaXNjb190ZWxlc2NvcGljb19kY180YTA4YjVhZiIsICJhbmltYWNpb24iOiAiZWJ1bGxpY2lvbl9yZWFjdGl2YSIsICJ2ZWxvY2lkYWQiOiAwLjkyfSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9hdHJpbF9pbmNsaW5hZG9fdmlkcmlvIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImluY2xpbmFjaW9uX29yYml0YWwiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzRhMDhiNWFmIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAib2JlbGlzY29fdGVsZXNjb3BpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogImxlbnRlX2ludmVzdGlnYWNpb24iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJ2ZWxldGFfYnJ1anVsYV9uYXV0aWNhIiwgInpvY2Fsb19mb3JtYSI6ICJyb21ib19hcnF1aXRlY3RvbmljbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNCwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTM2LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4wLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS41NX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfODUxMjI0IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJtYXJjb19wZXJzcGVjdGl2YV9jaW5lbWF0aWNhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAicGxhdGlub19jcmlzdGFsX3phZmlybyIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjAsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNTQ5NDUsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfNGEwOGI1YWYifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY180YTA4YjVhZiIsICJlc3RydWN0dXJhX21hY3JvIjogIm9iZWxpc2NvX3RlbGVzY29waWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJiYW5kZXJhc19wbGFjYXNfZ2lyYXRvcmlhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAidmVsZXRhX2JydWp1bGFfbmF1dGljYSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAicm9zZWdvbGRfaXZvcnkiLCAibnVtX2JyYXpvcyI6IDQsICJlc2NhbGFfdmVydGljYWwiOiAwLjkzNiwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiT2JlbGlzY28gVGVsZXNjb3BpY28g4oCiIExlbnRlIEludmVzdGlnYWNpb24ifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_21_1796277948667.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_21.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:05 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:05 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
