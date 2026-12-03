@@ -32460,6 +32460,306 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:25 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796279250193",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 11",
+      "codigoAnimacion": "<a-entity id=\"arq_7_multicapa_z_52783\" data-anim-signature=\"arq_7_multicapa_z|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|easeInOutSine|pal_cian_esmeralda|hero_ciclo_metodo_cientifico|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__desde_cero_jaula_astrolabio_cardan_dc_2e2aebef\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_2272\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_jaula_astrolabio_cardan_dc_2e2aebef\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFdmlkZW5jaWEgSW50ZWdyYWRvcmEgZGUgbGEgQXNpZ25hdHVyYTogQSBjb250aW51YWNpw7NuLCBzZSBkZXRhbGxhIGVsIGRlc2dsb3NlIGV4YWN0byBkZSBsb3MgMTQgZWxlbWVudG9zIHJlcXVlcmlkb3MgcGFyYSBlbCIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2phdWxhX2FzdHJvbGFiaW9fY2FyZGFuX2RjXzJlMmFlYmVmIiwgImJhc2VfdGlwbyI6ICJiYXNlX29ic2VydmF0b3Jpb19kb21vIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9famF1bGFfYXN0cm9sYWJpb19jYXJkYW5fZGNfMmUyYWViZWYiLCAiYW5pbWFjaW9uIjogImVidWxsaWNpb25fcmVhY3RpdmEiLCAidmVsb2NpZGFkIjogMC45Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2Vfb2JzZXJ2YXRvcmlvX2RvbW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFycmlkb19wYW5vcmFtaWNvIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjk1LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18yZTJhZWJlZiIsICJlc3RydWN0dXJhX21hY3JvIjogImphdWxhX2FzdHJvbGFiaW9fY2FyZGFuIiwgIm51Y2xlb190ZW1hdGljbyI6ICJyZWxval9hc3Ryb2xhYmlvX3RlbXBvcmFsIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJiYW5kZXJhc19wbGFjYXNfZ2lyYXRvcmlhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZGlhZGVtYV9hcmNvc19kb3JhZG9zIiwgInpvY2Fsb19mb3JtYSI6ICJhbmlsbG9fZmxvdGFudGVfZG9ibGUiLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTM2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiSmF1bGEgQXN0cm9sYWJpbyBDYXJkYW4g4oCiIFJlbG9qIEFzdHJvbGFiaW8gVGVtcG9yYWwifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMjIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS4yNH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTQ1MTgyIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwZWRlc3RhbF9lbGV2YWNpb25faGlkcmF1bGljYSIsICJhY2FiYWRvX21hdGVyaWFsIjogInRlcnJhY290YV9icm9uY2VfYW50aWd1byIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDM0NzkwNCwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY18yZTJhZWJlZiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMSwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzJlMmFlYmVmIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiamF1bGFfYXN0cm9sYWJpb19jYXJkYW4iLCAibnVjbGVvX3RlbWF0aWNvIjogInJlbG9qX2FzdHJvbGFiaW9fdGVtcG9yYWwiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA2LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MzYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgUmVsb2ogQXN0cm9sYWJpbyBUZW1wb3JhbCJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):\r\n     [1] \"Evidencia Integradora de la Asignatura\"\r\n     [2] \"Estructura del Trabajo Final\"\r\n     [3] \"A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\r\n     [4] \"reporte final de tu proyecto de investigación.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Evidencia Integradora de la Asignatura\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 11\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Evidencia Integradora de la Asignatura\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el Organiza su contenido en torno a: Estructura del Trabajo Final.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Evidencia • Integradora • Asignatura • Continuacion\r\n   1. Explicación central: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\r\n   2. Explicación central: reporte final de tu proyecto de investigación.\r\n   3. Sección / Eje temático: Estructura del Trabajo Final\r\n   4. Evidencia Integradora de la Asignatura\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\r\n   • Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 739 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Azul Marino Institucional (6%), Verde Neón / Menta (2%), Azul Corporativo (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):\r\n     [1] \"Evidencia Integradora de la Asignatura\"\r\n     [2] \"Estructura del Trabajo Final\"\r\n     [3] \"A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\r\n     [4] \"reporte final de tu proyecto de investigación.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Evidencia Integradora de la Asignatura\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 11\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Evidencia Integradora de la Asignatura\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el Organiza su contenido en torno a: Estructura del Trabajo Final.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Evidencia • Integradora • Asignatura • Continuacion\r\n   1. Explicación central: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\r\n   2. Explicación central: reporte final de tu proyecto de investigación.\r\n   3. Sección / Eje temático: Estructura del Trabajo Final\r\n   4. Evidencia Integradora de la Asignatura\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\r\n   • Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 739 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (89%), Azul Marino Institucional (6%), Verde Neón / Menta (2%), Azul Corporativo (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_jaula_astrolabio_cardan_dc_2e2aebef",
+          "base_tipo": "base_observatorio_domo",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "desde_cero_jaula_astrolabio_cardan_dc_2e2aebef",
+            "animacion": "ebullicion_reactiva",
+            "velocidad": 0.92
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_observatorio_domo",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_2e2aebef",
+                  "estructura_macro": "jaula_astrolabio_cardan",
+                  "nucleo_tematico": "reloj_astrolabio_temporal",
+                  "mecanismo_cinetico": "banderas_placas_giratorias",
+                  "corona_superior": "diadema_arcos_dorados",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 6,
+                  "escala_vertical": 0.936,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Jaula Astrolabio Cardan • Reloj Astrolabio Temporal"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.165,
+                "scale": 1.04,
+                "frecuencia": 1.22,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_145182",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "terracota_bronce_antiguo",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": 0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 347904,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_2e2aebef"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_2e2aebef",
+            "estructura_macro": "jaula_astrolabio_cardan",
+            "nucleo_tematico": "reloj_astrolabio_temporal",
+            "mecanismo_cinetico": "banderas_placas_giratorias",
+            "corona_superior": "diadema_arcos_dorados",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 6,
+            "escala_vertical": 0.936,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Jaula Astrolabio Cardan • Reloj Astrolabio Temporal"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.91,
+            1.029,
+            1.208
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.065,
+            -0.006,
+            0.084
+          ],
+          "trendAngleDeg": 22.738,
+          "trendLength": 1.801,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1052,
+          "sweepDurMs": 1693,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.014 5.400 6.101",
+            "rimPos": "-1.908 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el",
+        "targetIndex": 108,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"",
+        "textoExtraidoOCR": "\"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):\n[1] \"Evidencia Integradora de la Asignatura\"\n[2] \"Estructura del Trabajo Final\"\n[3] \"A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\n[4] \"reporte final de tu proyecto de investigación.\"\n\"Evidencia Integradora de la Asignatura\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 11\")\nCiencia, Experimentación y Método Científico\nLa diapositiva aborda de forma central el tema \"Evidencia Integradora de la Asignatura\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el Organiza su contenido en torno a: Estructura del Trabajo Final.\nConceptos nucleares identificados en el texto: Evidencia • Integradora • Asignatura • Continuacion\n1. Explicación central: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\n2. Explicación central: reporte final de tu proyecto de investigación.\n3. Sección / Eje temático: Estructura del Trabajo Final\n4. Evidencia Integradora de la Asignatura\nBase única de generación: \"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\nModelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "Esta diapositiva corresponde a la presentación introductoria/portada de \"\"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"\" (Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):), enfocada en \"\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 11\")\".",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"Evidencia Integradora de la Asignatura\"",
+          "Explicación central: [3] \"A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"",
+          "Explicación central: [4] \"reporte final de tu proyecto de investigación.\"",
+          "Explicación central: 4. Evidencia Integradora de la Asignatura",
+          "\"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 11\")",
+          "La diapositiva aborda de forma central el tema \"Evidencia Integradora de la Asignatura\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el Organiza su contenido en torno a: Estructura del Trabajo Final.",
+          "Conceptos nucleares identificados en el texto: Evidencia • Integradora • Asignatura • Continuacion",
+          "1. Explicación central: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el",
+          "2. Explicación central: reporte final de tu proyecto de investigación.",
+          "3. Sección / Eje temático: Estructura del Trabajo Final",
+          "Base única de generación: \"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"",
+          "Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [2] \"Estructura del Trabajo Final\"",
+          "Sección / Eje temático: Ciencia, Experimentación y Método Científico"
+        ],
+        "subtemasDetectados": [
+          "\"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (4 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 11\")",
+          "La diapositiva aborda de forma central el tema \"Evidencia Integradora de la Asignatura\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el Organiza su contenido en torno a: Estructura del Trabajo Final.",
+          "Conceptos nucleares identificados en el texto: Evidencia • Integradora • Asignatura • Continuacion"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"Evidencia Integradora de la Asignatura\"",
+          "Explicación central: [3] \"A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\"",
+          "Explicación central: [4] \"reporte final de tu proyecto de investigación.\"",
+          "Explicación central: 4. Evidencia Integradora de la Asignatura",
+          "\"Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el\""
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+        "conceptosClave": [
+          "Evidencia",
+          "Integradora",
+          "Asignatura",
+          "Continuacion"
+        ],
+        "cifrasDetectadas": [
+          "14",
+          "60%",
+          "74%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          24,
+          60,
+          74,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_jaula_astrolabio_cardan_dc_2e2aebef",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_jaula_astrolabio_cardan_dc_2e2aebef)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_telescopio_observacion",
+              "nombre": "Visor Óptico de Observación y Exploración",
+              "palabrasClave": [
+                "evidencia"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "elementos"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "asignatura"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Evidencia Integradora de la Asignatura: A continuación, se detalla el desglose exacto de los 14 elementos requeridos para el",
+            "sustantivosClave": [
+              "Evidencia",
+              "Integradora",
+              "Asignatura",
+              "Continuacion"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "ciencia_investigacion"
+            ],
+            "metaforaVisual": "Microscopio de Investigación Científica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_7_multicapa_z",
+        "arquetipoIndice": 7,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_jaula_astrolabio_cardan_dc_2e2aebef)",
+        "elementoVisualId": "laboratorio__desde_cero_jaula_astrolabio_cardan_dc_2e2aebef",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_jaula_astrolabio_cardan_dc_2e2aebef)",
+        "secundariosIds": [
+          "mod_telescopio_observacion",
+          "mod_cubos_descomposicion_analitica",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Visor Óptico de Observación y Exploración, Cubos de Descomposición Analítica en Partes, Pila de Libros de Fundamentos y Marco Teórico)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_7_multicapa_z|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|easeInOutSine|pal_cian_esmeralda|hero_ciclo_metodo_cientifico|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_2272\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_jaula_astrolabio_cardan_dc_2e2aebef\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFdmlkZW5jaWEgSW50ZWdyYWRvcmEgZGUgbGEgQXNpZ25hdHVyYTogQSBjb250aW51YWNpw7NuLCBzZSBkZXRhbGxhIGVsIGRlc2dsb3NlIGV4YWN0byBkZSBsb3MgMTQgZWxlbWVudG9zIHJlcXVlcmlkb3MgcGFyYSBlbCIsICJ0ZW1hX2NhdGFsb2dvIjogImxhYm9yYXRvcmlvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2phdWxhX2FzdHJvbGFiaW9fY2FyZGFuX2RjXzJlMmFlYmVmIiwgImJhc2VfdGlwbyI6ICJiYXNlX29ic2VydmF0b3Jpb19kb21vIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9famF1bGFfYXN0cm9sYWJpb19jYXJkYW5fZGNfMmUyYWViZWYiLCAiYW5pbWFjaW9uIjogImVidWxsaWNpb25fcmVhY3RpdmEiLCAidmVsb2NpZGFkIjogMC45Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2Vfb2JzZXJ2YXRvcmlvX2RvbW8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFycmlkb19wYW5vcmFtaWNvIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjk1LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18yZTJhZWJlZiIsICJlc3RydWN0dXJhX21hY3JvIjogImphdWxhX2FzdHJvbGFiaW9fY2FyZGFuIiwgIm51Y2xlb190ZW1hdGljbyI6ICJyZWxval9hc3Ryb2xhYmlvX3RlbXBvcmFsIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJiYW5kZXJhc19wbGFjYXNfZ2lyYXRvcmlhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZGlhZGVtYV9hcmNvc19kb3JhZG9zIiwgInpvY2Fsb19mb3JtYSI6ICJhbmlsbG9fZmxvdGFudGVfZG9ibGUiLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTM2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NTYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiSmF1bGEgQXN0cm9sYWJpbyBDYXJkYW4g4oCiIFJlbG9qIEFzdHJvbGFiaW8gVGVtcG9yYWwifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMjIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS4yNH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTQ1MTgyIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwZWRlc3RhbF9lbGV2YWNpb25faGlkcmF1bGljYSIsICJhY2FiYWRvX21hdGVyaWFsIjogInRlcnJhY290YV9icm9uY2VfYW50aWd1byIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDM0NzkwNCwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY18yZTJhZWJlZiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMSwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzJlMmFlYmVmIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiamF1bGFfYXN0cm9sYWJpb19jYXJkYW4iLCAibnVjbGVvX3RlbWF0aWNvIjogInJlbG9qX2FzdHJvbGFiaW9fdGVtcG9yYWwiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA2LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MzYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgUmVsb2ogQXN0cm9sYWJpbyBUZW1wb3JhbCJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_11_1796279249986.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_11.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:27 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:27 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

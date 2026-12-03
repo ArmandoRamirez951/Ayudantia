@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 17",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 17",
-    "targetIndex": 39,
-    "arquetipoId": "arq_6_comparativo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_celda_manufactura_robotica",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeInOutSine|pal_oro_azul_uabc|hero_celda_manufactura_robotica|solo_idea_principal",
-    "timestamp": 1796248392
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 18",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 18",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_1_cyber|conceptos_definiciones|eje_z_profundidad|diamante_orbital|easeInOutCubic|pal_purpura_neon|hero_microscopio_articulado|solo_idea_principal",
     "timestamp": 1796279147
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 11",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 11",
+    "targetIndex": 108,
+    "arquetipoId": "arq_7_multicapa_z",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_ciclo_metodo_cientifico",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_7_multicapa_z|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|easeInOutSine|pal_cian_esmeralda|hero_ciclo_metodo_cientifico|solo_idea_principal",
+    "timestamp": 1796279240
   }
 ]
