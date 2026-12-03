@@ -1,32 +1,17 @@
 [
   {
-    "idDiapositiva": "1796268899212",
+    "idDiapositiva": "1796269053215",
     "nombrePresentacion": "Unidad III_ Marco Teórico",
-    "nombreDiapositiva": "diaposiitiva 16",
-    "arquetipoId": "arq_5_espiral",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "orbita_radial_expansiva",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_escalera_etapas",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_5_espiral|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|easeInOutQuad|pal_esmeralda_solar|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1
-  },
-  {
-    "idDiapositiva": "1796268957154",
-    "nombrePresentacion": "Unidad III_ Marco Teórico",
-    "nombreDiapositiva": "diapositiva 17",
-    "arquetipoId": "arq_6_comparativo",
+    "nombreDiapositiva": "diapositiva 18",
+    "arquetipoId": "arq_2_ejecutivo",
     "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_coral_cobalto",
-    "elementoVisualId": "hero_ciclo_metodo_cientifico",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "escalera_diagonal_3d",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_arbol_taxonomico_metodos",
     "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|constelacion_multicapa_z|easeInOutSine|pal_coral_cobalto|hero_ciclo_metodo_cientifico|solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutCubic|pal_cian_esmeralda|hero_arbol_taxonomico_metodos|solo_idea_principal",
     "timestamp": 1
   },
   {
@@ -1276,5 +1261,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutCubic|pal_cian_esmeralda|hero_arbol_taxonomico_metodos|solo_idea_principal",
     "timestamp": 1796269048
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 19",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 19",
+    "targetIndex": 67,
+    "arquetipoId": "arq_5_espiral",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "ascenso_vertical_progresivo",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_servidor_holografico_cloud",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_5_espiral|comparativas_listas|ascenso_vertical_progresivo|constelacion_multicapa_z|linear|pal_coral_cobalto|hero_servidor_holografico_cloud|solo_idea_principal",
+    "timestamp": 1796269139
   }
 ]
