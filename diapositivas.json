@@ -34321,6 +34321,312 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:45 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796282891500",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 17",
+      "codigoAnimacion": "<a-entity id=\"arq_4_observatorio_91495\" data-anim-signature=\"arq_4_observatorio|metricas_datos|orbita_radial_expansiva|arco_panoramico|easeOutBack|pal_esmeralda_solar|hero_escudo_multicapa_laser|solo_idea_principal\" data-choreography=\"metricas_datos\" data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_ff584e7d\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_1624\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_ff584e7d\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZWZlcmVuY2lhcyBCaWJsaW9ncsOhZmljYXMgKFVuaWRhZCBWKTogRGF5LCBSLiBBLiAoMjAwNSkuIEPDs21vIGVzY3JpYmlyIHkgcHVibGljYXIgdHJhYmFqb3MgY2llbnRpZmljb3MgKDMuYSBlZC4gZW4gZXNwYcOxb2wpLiBPcmdhbml6YWNpw7NuIFBhbmFtZXJpY2FuYSBkZSBsYSBTYWx1ZCAoQW1lcmljYW4gUHN5Y2hvbG8qYWwgQXNzb2NpYXRpb24uICgyMDIwKS4gUHVibGljYXRpb24gbWFudWFsIG9mIHRoZSBBbWVyaWNhbiBQc3ljaG9sb2dpY2FsIEFzc29jaWF0am9uICg3LmEgZWQuKS4gaHR0cHMsIENyZXN3ZWxsLCBKLiBXLCAmIENyZXN3ZWxsLCBKLiBELiAoMjAxOCkuIFJlc2VhcmNoIGRlc2lnbiwgSGVybsOhbmRlei1TYW1waWVyaSwgUi4gLCAmIEMuIFAuICgyMDE4KS4gTWV0b2RvbG9nw61hIGRlIGludmVzdGlnYWNpw7NuKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FuZml0ZWF0cm9fdGVycmF6YXNfZGNfZmY1ODRlN2QiLCAiYmFzZV90aXBvIjogImJhc2VfYmFuY29fZXhwZXJpbWVudGFsIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY19mZjU4NGU3ZCIsICJhbmltYWNpb24iOiAib25kYXNfZGlhbG9nbyIsICJ2ZWxvY2lkYWQiOiAwLjg0fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9iYW5jb19leHBlcmltZW50YWwiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2ZmNTg0ZTdkIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFuaWxsb3NfY2FyZGFuX2luY2xpbmFkb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImRpYWRlbWFfYXJjb3NfZG9yYWRvcyIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAwLjk4NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDM2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFuZml0ZWF0cm8gVGVycmF6YXMg4oCiIFByZW5zYSBQZXJnYW1pbm8gQWNhZGVtaWNvIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMjIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi4xN31dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNzczNTg4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJvcmJpdGFfYXN0cm9sYWJpb19kb2JsZSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm1hcmZpbF9sYXRvbl9pbXBlcmlhbCIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9sZWFqZV9vcmdhbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4xMSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA5NzYzMDcsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZmY1ODRlN2QifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19mZjU4NGU3ZCIsICJlc3RydWN0dXJhX21hY3JvIjogImFuZml0ZWF0cm9fdGVycmF6YXMiLCAibnVjbGVvX3RlbWF0aWNvIjogInByZW5zYV9wZXJnYW1pbm9fYWNhZGVtaWNvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbmlsbG9zX2NhcmRhbl9pbmNsaW5hZG9zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45ODQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAzNiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBbmZpdGVhdHJvIFRlcnJhemFzIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (6 bloque(s) de información):\r\n     [1] \"Referencias Bibliográficas (Unidad V)\"\r\n     [2] \"American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"\r\n     [3] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.\"\r\n     [4] \"Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\"\r\n     [5] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.\"\r\n     [6] \"Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Referencias Bibliográficas (Unidad V)\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Referencias Bibliográficas (Unidad V)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud. Desarrolla 3 puntos temáticos/definiciones clave (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.; Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.; Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Unidad • Escribir\r\n   1. Explicación central: Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\r\n   2. Explicación central: Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.\r\n   3. American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\r\n   4. Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.\r\n   5. Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.\r\n   6. Referencias Bibliográficas (Unidad V)\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (9%), Azul Corporativo (2%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (6 bloque(s) de información):\r\n     [1] \"Referencias Bibliográficas (Unidad V)\"\r\n     [2] \"American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"\r\n     [3] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.\"\r\n     [4] \"Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\"\r\n     [5] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.\"\r\n     [6] \"Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Referencias Bibliográficas (Unidad V)\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 17\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Referencias Bibliográficas (Unidad V)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud. Desarrolla 3 puntos temáticos/definiciones clave (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.; Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.; Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Unidad • Escribir\r\n   1. Explicación central: Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\r\n   2. Explicación central: Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.\r\n   3. American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\r\n   4. Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.\r\n   5. Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.\r\n   6. Referencias Bibliográficas (Unidad V)\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (87%), Azul Marino Institucional (9%), Azul Corporativo (2%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_anfiteatro_terrazas_dc_ff584e7d",
+          "base_tipo": "base_banco_experimental",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_anfiteatro_terrazas_dc_ff584e7d",
+            "animacion": "ondas_dialogo",
+            "velocidad": 0.84
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_banco_experimental",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_ff584e7d",
+                  "estructura_macro": "anfiteatro_terrazas",
+                  "nucleo_tematico": "prensa_pergamino_academico",
+                  "mecanismo_cinetico": "anillos_cardan_inclinados",
+                  "corona_superior": "diadema_arcos_dorados",
+                  "zocalo_forma": "estrella_6_puntas",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 3,
+                  "escala_vertical": 0.984,
+                  "apertura_radial": 1.036,
+                  "etiqueta_escultura": "Anfiteatro Terrazas • Prensa Pergamino Academico"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.11,
+                "scale": 1.04,
+                "frecuencia": 1.22,
+                "amplitud": 0.04,
+                "fase": 2.17
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_773588",
+            "escenografia_cinetica": "orbita_astrolabio_doble",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": 0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 976307,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_ff584e7d"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_ff584e7d",
+            "estructura_macro": "anfiteatro_terrazas",
+            "nucleo_tematico": "prensa_pergamino_academico",
+            "mecanismo_cinetico": "anillos_cardan_inclinados",
+            "corona_superior": "diadema_arcos_dorados",
+            "zocalo_forma": "estrella_6_puntas",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 3,
+            "escala_vertical": 0.984,
+            "apertura_radial": 1.036,
+            "etiqueta_escultura": "Anfiteatro Terrazas • Prensa Pergamino Academico"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.868,
+            0.995,
+            0.604,
+            0.978
+          ],
+          "barCenterY": [
+            -0.086,
+            -0.023,
+            -0.218,
+            -0.031
+          ],
+          "trendAngleDeg": 4.388,
+          "trendLength": 1.684,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1024,
+          "sweepDurMs": 1943,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "3.291 5.400 4.500",
+            "rimPos": "-3.118 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).",
+        "targetIndex": 114,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"",
+        "textoExtraidoOCR": "\"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"\nTotal de bloques/líneas de texto leídos en la imagen: 9 línea(s) (6 bloque(s) de información):\n[1] \"Referencias Bibliográficas (Unidad V)\"\n[2] \"American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"\n[3] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.\"\n[4] \"Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\"\n[5] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.\"\n[6] \"Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.\"\n\"Referencias Bibliográficas (Unidad V)\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 17\")\nFinanzas, Métricas y Estadística\nLa diapositiva aborda de forma central el tema \"Referencias Bibliográficas (Unidad V)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud. Desarrolla 3 puntos temáticos/definiciones clave (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.; Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.; Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.).\nConceptos nucleares identificados en el texto: Referencias • Bibliograficas • Unidad • Escribir\n1. Explicación central: Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\n2. Explicación central: Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.\n3. American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\n4. Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.\n5. Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.\n6. Referencias Bibliográficas (Unidad V)\nBase única de generación: \"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [4] \"Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\" Organiza su contenido en torno a: [1] \"Referencias Bibliográficas (Unidad V)\", \"Referencias Bibliográficas (Unidad V)\", Finanzas, Métricas y Estadística, 6. Referencias Bibliográficas (Unidad V). Desarrolla 17 puntos temáticos/definiciones clave (\"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"; Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (6 bloque(s) de información):; [2] \"American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\").",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\"",
+          "Explicación central: [6] \"Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.\"",
+          "\"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (6 bloque(s) de información):",
+          "[2] \"American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"",
+          "[3] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.\"",
+          "[5] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 17\")",
+          "La diapositiva aborda de forma central el tema \"Referencias Bibliográficas (Unidad V)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud. Desarrolla 3 puntos temáticos/definiciones clave (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.; Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.; Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.).",
+          "Conceptos nucleares identificados en el texto: Referencias • Bibliograficas • Unidad • Escribir",
+          "1. Explicación central: Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.",
+          "2. Explicación central: Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.",
+          "3. American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.",
+          "4. Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.",
+          "5. Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.",
+          "Base única de generación: \"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Referencias Bibliográficas (Unidad V)\"",
+          "Sección / Eje temático: Finanzas, Métricas y Estadística",
+          "Sección / Eje temático: 6. Referencias Bibliográficas (Unidad V)"
+        ],
+        "subtemasDetectados": [
+          "\"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (6 bloque(s) de información):",
+          "[2] \"American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\"",
+          "[3] \"Creswell, J. W, & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods awoaches (5.2 ed.). SAGE Publicaüons.\"",
+          "[5] \"Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación: Las rutas cuantitativa, cualitativa y mixta. McGraw-Hll Interarnericzia.\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud.\"",
+          "Explicación central: [6] \"Mtrray, R. (2017). How to write a thesis (4.2 ed.). McGraw-Hal Education.\"",
+          "\"Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (6 bloque(s) de información):",
+          "[2] \"American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https://doi.org/1Q1037/0000165-OOO Bernal, C. A (2016). Metodología investigación: Administración, economia, humanida±s y ciencias sociales C4.a ed.). Pearson Educación.\""
+        ],
+        "categoriaTematica": "finanzas_metricas",
+        "etiquetaTema": "Finanzas, Métricas y Estadística",
+        "modoCoreografia": "metricas_datos",
+        "etiquetaCoreografia": "Gráfica de Barras 3D en Crecimiento y Flecha de Tendencia",
+        "conceptosClave": [
+          "Referencias",
+          "Bibliograficas",
+          "Unidad",
+          "Escribir"
+        ],
+        "cifrasDetectadas": [
+          "2005",
+          "2020",
+          "7",
+          "2018"
+        ],
+        "valoresNumericos": [
+          55,
+          70,
+          24,
+          68
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_anfiteatro_terrazas_dc_ff584e7d",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_ff584e7d)",
+            "categoriaId": "finanzas_metricas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "unidad",
+                "organiza"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "metodologia"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "referencia"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Referencias Bibliográficas (Unidad V): Day, R. A. (2005). Cómo escribir y publicar trabajos cientificos (3.a ed. en español). Organización Panamericana de la Salud (American Psycholo*al Association. (2020). Publication manual of the American Psychological Associatjon (7.a ed.). https, Creswell, J. W, & Creswell, J. D. (2018). Research design, Hernández-Sampieri, R. , & C. P. (2018). Metodología de investigación).",
+            "sustantivosClave": [
+              "Referencias",
+              "Bibliograficas",
+              "Unidad",
+              "Escribir"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "grafica",
+              "salud"
+            ],
+            "metaforaVisual": "Gráfica Cuantitativa 3D"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_ff584e7d)",
+        "elementoVisualId": "naturaleza__desde_cero_anfiteatro_terrazas_dc_ff584e7d",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_ff584e7d)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_pila_libros_fundamentos",
+          "mod_carpeta_muestreo_datos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Brújula Señalizadora de Temario y Enfoques, Pila de Libros de Fundamentos y Marco Teórico, Portapapeles de Muestreo y Registro de Datos)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_4_observatorio|metricas_datos|orbita_radial_expansiva|arco_panoramico|easeOutBack|pal_esmeralda_solar|hero_escudo_multicapa_laser|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_1624\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_ff584e7d\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZWZlcmVuY2lhcyBCaWJsaW9ncsOhZmljYXMgKFVuaWRhZCBWKTogRGF5LCBSLiBBLiAoMjAwNSkuIEPDs21vIGVzY3JpYmlyIHkgcHVibGljYXIgdHJhYmFqb3MgY2llbnRpZmljb3MgKDMuYSBlZC4gZW4gZXNwYcOxb2wpLiBPcmdhbml6YWNpw7NuIFBhbmFtZXJpY2FuYSBkZSBsYSBTYWx1ZCAoQW1lcmljYW4gUHN5Y2hvbG8qYWwgQXNzb2NpYXRpb24uICgyMDIwKS4gUHVibGljYXRpb24gbWFudWFsIG9mIHRoZSBBbWVyaWNhbiBQc3ljaG9sb2dpY2FsIEFzc29jaWF0am9uICg3LmEgZWQuKS4gaHR0cHMsIENyZXN3ZWxsLCBKLiBXLCAmIENyZXN3ZWxsLCBKLiBELiAoMjAxOCkuIFJlc2VhcmNoIGRlc2lnbiwgSGVybsOhbmRlei1TYW1waWVyaSwgUi4gLCAmIEMuIFAuICgyMDE4KS4gTWV0b2RvbG9nw61hIGRlIGludmVzdGlnYWNpw7NuKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FuZml0ZWF0cm9fdGVycmF6YXNfZGNfZmY1ODRlN2QiLCAiYmFzZV90aXBvIjogImJhc2VfYmFuY29fZXhwZXJpbWVudGFsIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY19mZjU4NGU3ZCIsICJhbmltYWNpb24iOiAib25kYXNfZGlhbG9nbyIsICJ2ZWxvY2lkYWQiOiAwLjg0fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9iYW5jb19leHBlcmltZW50YWwiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2ZmNTg0ZTdkIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAicHJlbnNhX3BlcmdhbWlub19hY2FkZW1pY28iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFuaWxsb3NfY2FyZGFuX2luY2xpbmFkb3MiLCAiY29yb25hX3N1cGVyaW9yIjogImRpYWRlbWFfYXJjb3NfZG9yYWRvcyIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDMsICJlc2NhbGFfdmVydGljYWwiOiAwLjk4NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDM2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFuZml0ZWF0cm8gVGVycmF6YXMg4oCiIFByZW5zYSBQZXJnYW1pbm8gQWNhZGVtaWNvIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjExLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMjIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi4xN31dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNzczNTg4IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJvcmJpdGFfYXN0cm9sYWJpb19kb2JsZSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm1hcmZpbF9sYXRvbl9pbXBlcmlhbCIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9sZWFqZV9vcmdhbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4xMSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA5NzYzMDcsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZmY1ODRlN2QifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19mZjU4NGU3ZCIsICJlc3RydWN0dXJhX21hY3JvIjogImFuZml0ZWF0cm9fdGVycmF6YXMiLCAibnVjbGVvX3RlbWF0aWNvIjogInByZW5zYV9wZXJnYW1pbm9fYWNhZGVtaWNvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbmlsbG9zX2NhcmRhbl9pbmNsaW5hZG9zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45ODQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAzNiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBbmZpdGVhdHJvIFRlcnJhemFzIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_17_1796282891302.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_17.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 11:28 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 11:28 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 23",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 23",
-    "targetIndex": 45,
-    "arquetipoId": "arq_2_ejecutivo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_indigo_aurora",
-    "elementoVisualId": "hero_arbol_taxonomico_metodos",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|constelacion_multicapa_z|easeInOutSine|pal_indigo_aurora|hero_arbol_taxonomico_metodos|solo_idea_principal",
-    "timestamp": 1796248995
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 24",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 24",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutQuad|pal_purpura_neon|hero_arquitectura_estrategica|solo_idea_principal",
     "timestamp": 1796280345
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 17",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 17",
+    "targetIndex": 114,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "metricas_datos",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_escudo_multicapa_laser",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|metricas_datos|orbita_radial_expansiva|arco_panoramico|easeOutBack|pal_esmeralda_solar|hero_escudo_multicapa_laser|solo_idea_principal",
+    "timestamp": 1796282882
   }
 ]
