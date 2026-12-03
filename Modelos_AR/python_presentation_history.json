@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "1796075741827",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 4",
-    "targetIndex": 3,
-    "arquetipoId": "arq_3_aula",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "arco_panoramico",
-    "patronMovimiento": "easeInOutSine",
-    "paletaId": "pal_cian_esmeralda",
-    "elementoVisualId": "hero_ciclo_metodo_cientifico",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|arco_panoramico|easeInOutSine|pal_cian_esmeralda|hero_ciclo_metodo_cientifico|solo_idea_principal",
-    "timestamp": 1796179228
-  },
-  {
     "idDiapositiva": "1796084743767",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapostiva 8",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|linear|pal_oro_azul_uabc|hero_mecanismo_autocorreccion|solo_idea_principal",
     "timestamp": 1796269907
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 1",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 1",
+    "targetIndex": 74,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_cian_esmeralda",
+    "elementoVisualId": "hero_libro_academico_abierto",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeOutBack|pal_cian_esmeralda|hero_libro_academico_abierto|solo_idea_principal",
+    "timestamp": 1796275046
   }
 ]

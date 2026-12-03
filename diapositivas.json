@@ -21931,6 +21931,351 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:51 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796275063152",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 1",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_36092\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeOutBack|pal_cian_esmeralda|hero_libro_academico_abierto|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_e5583f49\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"portada\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_2504\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_e5583f49\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.26 0.32\"\r\n        scale=\"1.22 1.22 1.22\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkludHJvZHVjY2nDs24gYWNhZMOpbWljYSBhIEZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiAoVW5pZGFkIElWOiBEaXNlw7FvIE1ldG9kb2zDs2dpY28pLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfZTU1ODNmNDkiLCAiYmFzZV90aXBvIjogImJhc2VfYnJ1anVsYV9vY3RhZ29uYWwiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfZTU1ODNmNDkiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZCI6IDAuNzJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFt7InRpcG8iOiAicGx1bWFfdGludGVybyIsICJhbmltYWNpb24iOiAib3NjaWxhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAibGVudGVzIiwgImFuaW1hY2lvbiI6ICJtaWNyb192aWJyYWNpb24ifSwgeyJ0aXBvIjogInBpbGFfbGlicm9zIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAidmVsYSIsICJhbmltYWNpb24iOiAicGFycGFkZW9fZmxhbWEifSwgeyJ0aXBvIjogInRhemFfY2FmZSIsICJhbmltYWNpb24iOiAidmFwb3JfYXNjZW5kZW50ZSJ9LCB7InRpcG8iOiAicmVsb2pfYm9sc2lsbG8iLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAibGFtcGFyYSIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfYnJ1anVsYV9vY3RhZ29uYWwiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2U1NTgzZjQ5IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicHVlbnRlX2NvbGdhbnRlX2N1cnZvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbmlsbG9zX2NhcmRhbl9pbmNsaW5hZG9zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlB1ZW50ZSBDb2xnYW50ZSBDdXJ2byDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMDRdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMC44LCAiZnJlY3VlbmNpYSI6IDEuNjQsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi40OH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfOTU1Mzc0IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJjb3JvbmFfZW5ncmFuYWplc19iYXNhbCIsICJhY2FiYWRvX21hdGVyaWFsIjogImJyb25jZV9ib3Rhbmljb19ub2dhbCIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9sZWFqZV9vcmdhbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4xMSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAxNTkwOTgsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZTU1ODNmNDkifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lNTU4M2Y0OSIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYW5pbGxvc19jYXJkYW5faW5jbGluYWRvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDcsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQdWVudGUgQ29sZ2FudGUgQ3Vydm8g4oCiIExlbnRlIEludmVzdGlnYWNpb24ifSwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIElWOiBEaXNlw7FvIE1ldG9kb2zDs2dpY28iLCAidGl0dWxvX3BvcnRhZGEiOiAiXCJJbnRyb2R1Y2Npw7NuIGFjYWTDqW1pY2EgYSBGdW5kYW1lbnRvcyBkZSBNZXRvZG9sb2fDrWEgZGUgbGEgSW52ZXN0aWdhY2nDs24gKFVuaWRhZCBJVjoiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw61hIGRlIGxhIEludmVzdGlnYWNpw7NuIn0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad IV: Diseño Metodológico\"\r\n     [4] \"Estrategias, Operacionalización y Planificación de la Investigación\"\r\n     [5] \"Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.\"\r\n     [6] \"Profesor: Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fundamentos de Metodología de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (Estrategias, Operacionalización y Planificación de la Investigación), enfocada en \"Unidad IV: Diseño Metodológico\", impartida por Profesor: Dr. Ricardo Rosales.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\r\n   1. Explicación central: Fundamentos de Metodología de la Investigación\r\n   2. Explicación central: Estrategias, Operacionalización y Planificación de la Investigación\r\n   3. Unidad IV: Diseño Metodológico\r\n   4. Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.\r\n   5. Profesor: Dr. Ricardo Rosales\r\n   6. Sección / Eje temático: Universidad Autónoma de Baja California\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"\r\n   • Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (7%), Azul Celeste / Cian (3%), Gris Plata (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):\r\n     [1] \"Universidad Autónoma de Baja California\"\r\n     [2] \"Fundamentos de Metodología de la Investigación\"\r\n     [3] \"Unidad IV: Diseño Metodológico\"\r\n     [4] \"Estrategias, Operacionalización y Planificación de la Investigación\"\r\n     [5] \"Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.\"\r\n     [6] \"Profesor: Dr. Ricardo Rosales\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fundamentos de Metodología de la Investigación\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 1\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (Estrategias, Operacionalización y Planificación de la Investigación), enfocada en \"Unidad IV: Diseño Metodológico\", impartida por Profesor: Dr. Ricardo Rosales.\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\r\n   1. Explicación central: Fundamentos de Metodología de la Investigación\r\n   2. Explicación central: Estrategias, Operacionalización y Planificación de la Investigación\r\n   3. Unidad IV: Diseño Metodológico\r\n   4. Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.\r\n   5. Profesor: Dr. Ricardo Rosales\r\n   6. Sección / Eje temático: Universidad Autónoma de Baja California\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"\r\n   • Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 413 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (7%), Azul Celeste / Cian (3%), Gris Plata (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": true,
+          "idea_principal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_puente_colgante_curvo_dc_e5583f49",
+          "base_tipo": "base_brujula_octagonal",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_puente_colgante_curvo_dc_e5583f49",
+            "animacion": "rotacion_suave",
+            "velocidad": 0.72
+          },
+          "objetos_secundarios": [
+            {
+              "tipo": "pluma_tintero",
+              "animacion": "oscilacion_sutil"
+            },
+            {
+              "tipo": "lentes",
+              "animacion": "micro_vibracion"
+            },
+            {
+              "tipo": "pila_libros",
+              "animacion": "respiracion_sutil"
+            },
+            {
+              "tipo": "vela",
+              "animacion": "parpadeo_flama"
+            },
+            {
+              "tipo": "taza_cafe",
+              "animacion": "vapor_ascendente"
+            },
+            {
+              "tipo": "reloj_bolsillo",
+              "animacion": "segundero_continuo"
+            },
+            {
+              "tipo": "lampara",
+              "animacion": "micro_balanceo"
+            }
+          ],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_brujula_octagonal",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_e5583f49",
+                  "estructura_macro": "puente_colgante_curvo",
+                  "nucleo_tematico": "lente_investigacion",
+                  "mecanismo_cinetico": "anillos_cardan_inclinados",
+                  "corona_superior": "anillo_saturno_doble",
+                  "zocalo_forma": "estrella_6_puntas",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 7,
+                  "escala_vertical": 0.92,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Puente Colgante Curvo • Lente Investigacion"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0.04
+                ],
+                "rotY": 0,
+                "scale": 0.8,
+                "frecuencia": 1.64,
+                "amplitud": 0.04,
+                "fase": 2.48
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_955374",
+            "escenografia_cinetica": "corona_engranajes_basal",
+            "acabado_material": "bronce_botanico_nogal",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": 0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 159098,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_e5583f49"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_e5583f49",
+            "estructura_macro": "puente_colgante_curvo",
+            "nucleo_tematico": "lente_investigacion",
+            "mecanismo_cinetico": "anillos_cardan_inclinados",
+            "corona_superior": "anillo_saturno_doble",
+            "zocalo_forma": "estrella_6_puntas",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 7,
+            "escala_vertical": 0.92,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Puente Colgante Curvo • Lente Investigacion"
+          },
+          "insignia_portada": "Unidad IV: Diseño Metodológico",
+          "titulo_portada": "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV:",
+          "subtitulo_portada": "Fundamentos de Metodología de la Investigación"
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.766,
+            0.91,
+            1.029,
+            1.165
+          ],
+          "barCenterY": [
+            -0.137,
+            -0.065,
+            -0.006,
+            0.063
+          ],
+          "trendAngleDeg": 15.506,
+          "trendLength": 1.734,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 924,
+          "sweepDurMs": 1709,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "3.223 5.400 4.638",
+            "rimPos": "-3.053 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).",
+        "targetIndex": 74,
+        "es_portada": true,
+        "esPortada": true,
+        "mostrarTextoEnAR": true,
+        "textoAnimado": {
+          "tituloPrincipal": "Introduccion academica a Fundamentos de Metodologia de",
+          "subtituloBienvenida": "Introduccion academica a Fundamentos de Metodologia de la Investigac",
+          "insigniaPortada": "DIAPOSITIVA 1 - PORTADA"
+        },
+        "tituloDetectadoEnImagen": "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"",
+        "textoExtraidoOCR": "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"\nTotal de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):\n[1] \"Universidad Autónoma de Baja California\"\n[2] \"Fundamentos de Metodología de la Investigación\"\n[3] \"Unidad IV: Diseño Metodológico\"\n[4] \"Estrategias, Operacionalización y Planificación de la Investigación\"\n[5] \"Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.\"\n[6] \"Profesor: Dr. Ricardo Rosales\"\n\"Fundamentos de Metodología de la Investigación\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 1\")\nFundamentos Académicos, Marco Conceptual y Educación\nEsta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (Estrategias, Operacionalización y Planificación de la Investigación), enfocada en \"Unidad IV: Diseño Metodológico\", impartida por Profesor: Dr. Ricardo Rosales.\nConceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad\n1. Explicación central: Fundamentos de Metodología de la Investigación\n2. Explicación central: Estrategias, Operacionalización y Planificación de la Investigación\n3. Unidad IV: Diseño Metodológico\n4. Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.\n5. Profesor: Dr. Ricardo Rosales\n6. Sección / Eje temático: Universidad Autónoma de Baja California\nBase única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"\nModelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)",
+        "deQueTrataLaDiapositiva": "Esta diapositiva corresponde a la presentación introductoria/portada de \"\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"\" (Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):), enfocada en \"\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"\", impartida por [6] \"Profesor: Dr. Ricardo Rosales\".",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"Universidad Autónoma de Baja California\"",
+          "Explicación central: [2] \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: [4] \"Estrategias, Operacionalización y Planificación de la Investigación\"",
+          "Explicación central: \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):",
+          "[3] \"Unidad IV: Diseño Metodológico\"",
+          "[5] \"Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.\"",
+          "[6] \"Profesor: Dr. Ricardo Rosales\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 1\")",
+          "Esta diapositiva corresponde a la presentación introductoria/portada de \"Fundamentos de Metodología de la Investigación\" (Estrategias, Operacionalización y Planificación de la Investigación), enfocada en \"Unidad IV: Diseño Metodológico\", impartida por Profesor: Dr. Ricardo Rosales.",
+          "Conceptos nucleares identificados en el texto: Fundamentos • Metodologia • Investigacion • Unidad",
+          "1. Explicación central: Fundamentos de Metodología de la Investigación",
+          "2. Explicación central: Estrategias, Operacionalización y Planificación de la Investigación",
+          "3. Unidad IV: Diseño Metodológico",
+          "4. Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.",
+          "5. Profesor: Dr. Ricardo Rosales",
+          "6. Sección / Eje temático: Universidad Autónoma de Baja California",
+          "Base única de generación: \"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"",
+          "Modelo 3D principal seleccionado: Libro Académico Abierto 3D con Página Móvil y Accesorios (hero_libro_academico_abierto)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Medio-Alto (adecuado para seguimiento estable en cámara AR)"
+        ],
+        "subtemasDetectados": [
+          "\"Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 7 línea(s) (6 bloque(s) de información):",
+          "[3] \"Unidad IV: Diseño Metodológico\"",
+          "[5] \"Competencia: Examinar los elementos del diseño metodológico, a partir de la comparación de enfoques, para definir el diseño de la investigación con actitud analítica y objetiva.\"",
+          "[6] \"Profesor: Dr. Ricardo Rosales\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"Universidad Autónoma de Baja California\"",
+          "Explicación central: [2] \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: [4] \"Estrategias, Operacionalización y Planificación de la Investigación\"",
+          "Explicación central: \"Fundamentos de Metodología de la Investigación\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Fundamentos",
+          "Metodologia",
+          "Investigacion",
+          "Unidad"
+        ],
+        "cifrasDetectadas": [
+          "43%",
+          "60%",
+          "74%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          43,
+          60,
+          74,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_puente_colgante_curvo_dc_e5583f49",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_e5583f49)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              -0.32,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "fundamentos",
+                "introduccion",
+                "metodologia"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "unidad",
+                "diseno"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "diseno",
+                "unidad"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Introducción académica a Fundamentos de Metodología de la Investigación (Unidad IV: Diseño Metodológico).",
+            "sustantivosClave": [
+              "Fundamentos",
+              "Metodologia",
+              "Investigacion",
+              "Unidad"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "fundamentos"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_e5583f49)",
+        "elementoVisualId": "estudio_clasico__desde_cero_puente_colgante_curvo_dc_e5583f49",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_e5583f49)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_brujula_ruta_temario",
+          "mod_indice_temario_escalonado"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Brújula Señalizadora de Temario y Enfoques, Índice Modular de Temario y Bases Epistemológicas)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|diamante_orbital|easeOutBack|pal_cian_esmeralda|hero_libro_academico_abierto|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_2504\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_e5583f49\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.26 0.32\"\n        scale=\"1.22 1.22 1.22\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogdHJ1ZSwgImlkZWFfcHJpbmNpcGFsIjogIkludHJvZHVjY2nDs24gYWNhZMOpbWljYSBhIEZ1bmRhbWVudG9zIGRlIE1ldG9kb2xvZ8OtYSBkZSBsYSBJbnZlc3RpZ2FjacOzbiAoVW5pZGFkIElWOiBEaXNlw7FvIE1ldG9kb2zDs2dpY28pLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfZTU1ODNmNDkiLCAiYmFzZV90aXBvIjogImJhc2VfYnJ1anVsYV9vY3RhZ29uYWwiLCAiaWx1bWluYWNpb24iOiAiY2FsaWRhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfZTU1ODNmNDkiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZCI6IDAuNzJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFt7InRpcG8iOiAicGx1bWFfdGludGVybyIsICJhbmltYWNpb24iOiAib3NjaWxhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAibGVudGVzIiwgImFuaW1hY2lvbiI6ICJtaWNyb192aWJyYWNpb24ifSwgeyJ0aXBvIjogInBpbGFfbGlicm9zIiwgImFuaW1hY2lvbiI6ICJyZXNwaXJhY2lvbl9zdXRpbCJ9LCB7InRpcG8iOiAidmVsYSIsICJhbmltYWNpb24iOiAicGFycGFkZW9fZmxhbWEifSwgeyJ0aXBvIjogInRhemFfY2FmZSIsICJhbmltYWNpb24iOiAidmFwb3JfYXNjZW5kZW50ZSJ9LCB7InRpcG8iOiAicmVsb2pfYm9sc2lsbG8iLCAiYW5pbWFjaW9uIjogInNlZ3VuZGVyb19jb250aW51byJ9LCB7InRpcG8iOiAibGFtcGFyYSIsICJhbmltYWNpb24iOiAibWljcm9fYmFsYW5jZW8ifV0sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfYnJ1anVsYV9vY3RhZ29uYWwiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiYmFsYW5jZW9fcGVuZHVsYXIiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuODEsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2U1NTgzZjQ5IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicHVlbnRlX2NvbGdhbnRlX2N1cnZvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJsZW50ZV9pbnZlc3RpZ2FjaW9uIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbmlsbG9zX2NhcmRhbl9pbmNsaW5hZG9zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlB1ZW50ZSBDb2xnYW50ZSBDdXJ2byDigKIgTGVudGUgSW52ZXN0aWdhY2lvbiJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMDRdLCAicm90WSI6IDAuMCwgInNjYWxlIjogMC44LCAiZnJlY3VlbmNpYSI6IDEuNjQsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi40OH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfOTU1Mzc0IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJjb3JvbmFfZW5ncmFuYWplc19iYXNhbCIsICJhY2FiYWRvX21hdGVyaWFsIjogImJyb25jZV9ib3Rhbmljb19ub2dhbCIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9sZWFqZV9vcmdhbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4xMSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiAxNTkwOTgsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfZTU1ODNmNDkifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19lNTU4M2Y0OSIsICJlc3RydWN0dXJhX21hY3JvIjogInB1ZW50ZV9jb2xnYW50ZV9jdXJ2byIsICJudWNsZW9fdGVtYXRpY28iOiAibGVudGVfaW52ZXN0aWdhY2lvbiIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYW5pbGxvc19jYXJkYW5faW5jbGluYWRvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDcsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQdWVudGUgQ29sZ2FudGUgQ3Vydm8g4oCiIExlbnRlIEludmVzdGlnYWNpb24ifSwgImluc2lnbmlhX3BvcnRhZGEiOiAiVW5pZGFkIElWOiBEaXNlw7FvIE1ldG9kb2zDs2dpY28iLCAidGl0dWxvX3BvcnRhZGEiOiAiXCJJbnRyb2R1Y2Npw7NuIGFjYWTDqW1pY2EgYSBGdW5kYW1lbnRvcyBkZSBNZXRvZG9sb2fDrWEgZGUgbGEgSW52ZXN0aWdhY2nDs24gKFVuaWRhZCBJVjoiLCAic3VidGl0dWxvX3BvcnRhZGEiOiAiRnVuZGFtZW50b3MgZGUgTWV0b2RvbG9nw61hIGRlIGxhIEludmVzdGlnYWNpw7NuIn0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": true,
+      "esPortada": true,
+      "foto": "Diapositivas/diapositiva_1_1796275062949.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_1.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:17 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:17 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
