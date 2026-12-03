@@ -30309,6 +30309,312 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:14 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796278516186",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 4",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_33124\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|linear|pal_esmeralda_solar|hero_arquitectura_estrategica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_8813\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbCBSZWNlcHRvciBkZWwgTWVuc2FqZTogcXVpw6luIHZhIMO6aWdpZG8gZXN0ZSBkb2N1bmVudG8/IEVsIGxlbmd1YWplIHkgbGEgZXh0ZW5zacOzbiBjYW1iaWFuIGRyw6FzdGljYW1lbnRlIHNlZ8O6biBlbCBsZWN0b3IgKEFudGVzIGRlIHJlZGFjdGFyLCBlbCBpbnZlc3RpZ2Fkb3IgZGViZSBwcmVndW50YXJzZSkuIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfN2Y4YjJmYjUiLCAiYmFzZV90aXBvIjogImJhc2VfcHVlbnRlX2luZHVzdHJpYWxfcmllbGVzIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYXJjb190cml1bmZhbF9jaW5ldGljb19kY183ZjhiMmZiNSIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcHVlbnRlX2luZHVzdHJpYWxfcmllbGVzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfN2Y4YjJmYjUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhcmNvX3RyaXVuZmFsX2NpbmV0aWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmVuc2FfcGVyZ2FtaW5vX2FjYWRlbWljbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYXJjb3NfcHVlbnRlX3B1bHNvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBcmNvIFRyaXVuZmFsIENpbmV0aWNvIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMDU1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjMxfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ180MTQ0NTgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImVzdGFjaW9uX2x1bWluYXJpYV9lc3R1ZGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib3JiaXRhbF9jaW5lbWF0b2dyYWZpY28iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjA1NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MTcxODEsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfN2Y4YjJmYjUifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY183ZjhiMmZiNSIsICJlc3RydWN0dXJhX21hY3JvIjogImFyY29fdHJpdW5mYWxfY2luZXRpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInByZW5zYV9wZXJnYW1pbm9fYWNhZGVtaWNvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhcmNvc19wdWVudGVfcHVsc28iLCAiY29yb25hX3N1cGVyaW9yIjogImRpYWRlbWFfYXJjb3NfZG9yYWRvcyIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTU2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFyY28gVHJpdW5mYWwgQ2luZXRpY28g4oCiIFByZW5zYSBQZXJnYW1pbm8gQWNhZGVtaWNvIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (13 bloque(s) de información):\r\n     [1] \"El Receptor del Mensaje\"\r\n     [2] \"Elige tu enfoque\"\r\n     [3] \"Contexto\"\r\n     [4] \"Antes de redactar, el investigador debe preguntarse:\"\r\n     [5] \"Rocoptcx\"\r\n     [6] \"quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\"\r\n     [7] \"Especializao\"\r\n     [8] \"tv'ensc*e\"\r\n     [9] \"Académicos, cientificos o jurados. Exigen rigor metodológico\"\r\n     [10] \"Card\"\r\n     [11] \"absoluto, citas precisas CAPA) y lengu3e técnico.\"\r\n     [12] \"No EQe&li.zao\"\r\n     [13] \"Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"El Receptor del Mensaje\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 4\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"El Receptor del Mensaje\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector. Organiza su contenido en torno a: Elige tu enfoque, Contexto, Rocoptcx, Especializao. Desarrolla 1 puntos temáticos/definiciones clave (Antes de redactar, el investigador debe preguntarse:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Receptor • Mensaje • Quien • Uigido\r\n   1. Explicación central: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\r\n   2. Explicación central: Académicos, cientificos o jurados. Exigen rigor metodológico\r\n   3. Explicación central: absoluto, citas precisas CAPA) y lengu3e técnico.\r\n   4. Explicación central: Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).\r\n   5. Antes de redactar, el investigador debe preguntarse:\r\n   6. Sección / Eje temático: Elige tu enfoque\r\n   7. Sección / Eje temático: Contexto\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (73%), Blanco / Gris Muy Claro (8%), Gris Plata (8%), Azul Marino Institucional (3%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (13 bloque(s) de información):\r\n     [1] \"El Receptor del Mensaje\"\r\n     [2] \"Elige tu enfoque\"\r\n     [3] \"Contexto\"\r\n     [4] \"Antes de redactar, el investigador debe preguntarse:\"\r\n     [5] \"Rocoptcx\"\r\n     [6] \"quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\"\r\n     [7] \"Especializao\"\r\n     [8] \"tv'ensc*e\"\r\n     [9] \"Académicos, cientificos o jurados. Exigen rigor metodológico\"\r\n     [10] \"Card\"\r\n     [11] \"absoluto, citas precisas CAPA) y lengu3e técnico.\"\r\n     [12] \"No EQe&li.zao\"\r\n     [13] \"Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"El Receptor del Mensaje\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 4\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"El Receptor del Mensaje\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector. Organiza su contenido en torno a: Elige tu enfoque, Contexto, Rocoptcx, Especializao. Desarrolla 1 puntos temáticos/definiciones clave (Antes de redactar, el investigador debe preguntarse:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Receptor • Mensaje • Quien • Uigido\r\n   1. Explicación central: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\r\n   2. Explicación central: Académicos, cientificos o jurados. Exigen rigor metodológico\r\n   3. Explicación central: absoluto, citas precisas CAPA) y lengu3e técnico.\r\n   4. Explicación central: Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).\r\n   5. Antes de redactar, el investigador debe preguntarse:\r\n   6. Sección / Eje temático: Elige tu enfoque\r\n   7. Sección / Eje temático: Contexto\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"\r\n   • Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (73%), Blanco / Gris Muy Claro (8%), Gris Plata (8%), Azul Marino Institucional (3%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5",
+          "base_tipo": "base_puente_industrial_rieles",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_puente_industrial_rieles",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_7f8b2fb5",
+                  "estructura_macro": "arco_triunfal_cinetico",
+                  "nucleo_tematico": "prensa_pergamino_academico",
+                  "mecanismo_cinetico": "arcos_puente_pulso",
+                  "corona_superior": "diadema_arcos_dorados",
+                  "zocalo_forma": "estrella_6_puntas",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 5,
+                  "escala_vertical": 1.064,
+                  "apertura_radial": 0.956,
+                  "etiqueta_escultura": "Arco Triunfal Cinetico • Prensa Pergamino Academico"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.055,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 0.31
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_414458",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "obsidiana_oro_rosa",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": -0.055,
+            "es_actualizacion": false,
+            "semilla_creativa": 617181,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_7f8b2fb5"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_7f8b2fb5",
+            "estructura_macro": "arco_triunfal_cinetico",
+            "nucleo_tematico": "prensa_pergamino_academico",
+            "mecanismo_cinetico": "arcos_puente_pulso",
+            "corona_superior": "diadema_arcos_dorados",
+            "zocalo_forma": "estrella_6_puntas",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 5,
+            "escala_vertical": 1.064,
+            "apertura_radial": 0.956,
+            "etiqueta_escultura": "Arco Triunfal Cinetico • Prensa Pergamino Academico"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.791,
+            0.944,
+            1.08,
+            1.208
+          ],
+          "barCenterY": [
+            -0.125,
+            -0.048,
+            0.02,
+            0.084
+          ],
+          "trendAngleDeg": 16.132,
+          "trendLength": 1.739,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1153,
+          "sweepDurMs": 1787,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.070 5.400 6.058",
+            "rimPos": "-1.961 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).",
+        "targetIndex": 101,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"",
+        "textoExtraidoOCR": "\"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"\nTotal de bloques/líneas de texto leídos en la imagen: 16 línea(s) (13 bloque(s) de información):\n[1] \"El Receptor del Mensaje\"\n[2] \"Elige tu enfoque\"\n[3] \"Contexto\"\n[4] \"Antes de redactar, el investigador debe preguntarse:\"\n[5] \"Rocoptcx\"\n[6] \"quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\"\n[7] \"Especializao\"\n[8] \"tv'ensc*e\"\n[9] \"Académicos, cientificos o jurados. Exigen rigor metodológico\"\n[10] \"Card\"\n[11] \"absoluto, citas precisas CAPA) y lengu3e técnico.\"\n[12] \"No EQe&li.zao\"\n[13] \"Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).\"\n\"El Receptor del Mensaje\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 4\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"El Receptor del Mensaje\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector. Organiza su contenido en torno a: Elige tu enfoque, Contexto, Rocoptcx, Especializao. Desarrolla 1 puntos temáticos/definiciones clave (Antes de redactar, el investigador debe preguntarse:).\nConceptos nucleares identificados en el texto: Receptor • Mensaje • Quien • Uigido\n1. Explicación central: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\n2. Explicación central: Académicos, cientificos o jurados. Exigen rigor metodológico\n3. Explicación central: absoluto, citas precisas CAPA) y lengu3e técnico.\n4. Explicación central: Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).\n5. Antes de redactar, el investigador debe preguntarse:\n6. Sección / Eje temático: Elige tu enfoque\n7. Sección / Eje temático: Contexto\nBase única de generación: \"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"\nModelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [6] \"quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\" Organiza su contenido en torno a: [1] \"El Receptor del Mensaje\", [2] \"Elige tu enfoque\", [3] \"Contexto\", [5] \"Rocoptcx\". Desarrolla 17 puntos temáticos/definiciones clave (\"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"; Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (13 bloque(s) de información):; [4] \"Antes de redactar, el investigador debe preguntarse:\").",
+        "informacionQueProporciona": [
+          "Explicación central: [6] \"quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\"",
+          "Explicación central: [9] \"Académicos, cientificos o jurados. Exigen rigor metodológico\"",
+          "Explicación central: [11] \"absoluto, citas precisas CAPA) y lengu3e técnico.\"",
+          "Explicación central: [13] \"Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (13 bloque(s) de información):",
+          "[4] \"Antes de redactar, el investigador debe preguntarse:\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 4\")",
+          "La diapositiva aborda de forma central el tema \"El Receptor del Mensaje\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector. Organiza su contenido en torno a: Elige tu enfoque, Contexto, Rocoptcx, Especializao. Desarrolla 1 puntos temáticos/definiciones clave (Antes de redactar, el investigador debe preguntarse:).",
+          "Conceptos nucleares identificados en el texto: Receptor • Mensaje • Quien • Uigido",
+          "1. Explicación central: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.",
+          "2. Explicación central: Académicos, cientificos o jurados. Exigen rigor metodológico",
+          "3. Explicación central: absoluto, citas precisas CAPA) y lengu3e técnico.",
+          "4. Explicación central: Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).",
+          "5. Antes de redactar, el investigador debe preguntarse:",
+          "6. Sección / Eje temático: Elige tu enfoque",
+          "7. Sección / Eje temático: Contexto",
+          "Base única de generación: \"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"",
+          "Modelo 3D principal seleccionado: Mecanismo Calibrador 3D de Autocorrección y Nuevos Hallazgos (hero_mecanismo_autocorreccion)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+          "Sección / Eje temático: [1] \"El Receptor del Mensaje\"",
+          "Sección / Eje temático: [2] \"Elige tu enfoque\"",
+          "Sección / Eje temático: [3] \"Contexto\"",
+          "Sección / Eje temático: [5] \"Rocoptcx\"",
+          "Sección / Eje temático: [7] \"Especializao\"",
+          "Sección / Eje temático: [8] \"tv'ensc*e\"",
+          "Sección / Eje temático: [10] \"Card\"",
+          "Sección / Eje temático: [12] \"No EQe&li.zao\""
+        ],
+        "subtemasDetectados": [
+          "\"El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 16 línea(s) (13 bloque(s) de información):",
+          "[4] \"Antes de redactar, el investigador debe preguntarse:\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 4\")",
+          "La diapositiva aborda de forma central el tema \"El Receptor del Mensaje\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector. Organiza su contenido en torno a: Elige tu enfoque, Contexto, Rocoptcx, Especializao. Desarrolla 1 puntos temáticos/definiciones clave (Antes de redactar, el investigador debe preguntarse:)."
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [6] \"quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector.\"",
+          "Explicación central: [9] \"Académicos, cientificos o jurados. Exigen rigor metodológico\"",
+          "Explicación central: [11] \"absoluto, citas precisas CAPA) y lengu3e técnico.\"",
+          "Explicación central: [13] \"Directivos empresas, púb5co general o inversiorüstas. Buscan sintesis, aplicat*idad, gráficos claros y lenguaje accesible (sin jerga innecesaria).\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación"
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Receptor",
+          "Mensaje",
+          "Quien",
+          "Uigido"
+        ],
+        "cifrasDetectadas": [
+          "46%",
+          "64%",
+          "80%",
+          "95%"
+        ],
+        "valoresNumericos": [
+          46,
+          64,
+          80,
+          95
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "El Receptor del Mensaje: quién va úigido este docunento? El lenguaje y la extensión cambian drásticamente según el lector (Antes de redactar, el investigador debe preguntarse).",
+            "sustantivosClave": [
+              "Receptor",
+              "Mensaje",
+              "Quien",
+              "Uigido"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "red"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5)",
+        "elementoVisualId": "estudio_clasico__desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_cubos_descomposicion_analitica",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Cubos de Descomposición Analítica en Partes, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|linear|pal_esmeralda_solar|hero_arquitectura_estrategica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_8813\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_arco_triunfal_cinetico_dc_7f8b2fb5\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbCBSZWNlcHRvciBkZWwgTWVuc2FqZTogcXVpw6luIHZhIMO6aWdpZG8gZXN0ZSBkb2N1bmVudG8/IEVsIGxlbmd1YWplIHkgbGEgZXh0ZW5zacOzbiBjYW1iaWFuIGRyw6FzdGljYW1lbnRlIHNlZ8O6biBlbCBsZWN0b3IgKEFudGVzIGRlIHJlZGFjdGFyLCBlbCBpbnZlc3RpZ2Fkb3IgZGViZSBwcmVndW50YXJzZSkuIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FyY29fdHJpdW5mYWxfY2luZXRpY29fZGNfN2Y4YjJmYjUiLCAiYmFzZV90aXBvIjogImJhc2VfcHVlbnRlX2luZHVzdHJpYWxfcmllbGVzIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYXJjb190cml1bmZhbF9jaW5ldGljb19kY183ZjhiMmZiNSIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcHVlbnRlX2luZHVzdHJpYWxfcmllbGVzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfN2Y4YjJmYjUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhcmNvX3RyaXVuZmFsX2NpbmV0aWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJwcmVuc2FfcGVyZ2FtaW5vX2FjYWRlbWljbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYXJjb3NfcHVlbnRlX3B1bHNvIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogImVzdHJlbGxhXzZfcHVudGFzIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wNjQsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk1NiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBcmNvIFRyaXVuZmFsIENpbmV0aWNvIOKAoiBQcmVuc2EgUGVyZ2FtaW5vIEFjYWRlbWljbyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMDU1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjMxfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ180MTQ0NTgiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImVzdGFjaW9uX2x1bWluYXJpYV9lc3R1ZGlvIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib2JzaWRpYW5hX29yb19yb3NhIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib3JiaXRhbF9jaW5lbWF0b2dyYWZpY28iLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjA1NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA2MTcxODEsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfN2Y4YjJmYjUifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDEsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY183ZjhiMmZiNSIsICJlc3RydWN0dXJhX21hY3JvIjogImFyY29fdHJpdW5mYWxfY2luZXRpY28iLCAibnVjbGVvX3RlbWF0aWNvIjogInByZW5zYV9wZXJnYW1pbm9fYWNhZGVtaWNvIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhcmNvc19wdWVudGVfcHVsc28iLCAiY29yb25hX3N1cGVyaW9yIjogImRpYWRlbWFfYXJjb3NfZG9yYWRvcyIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAic3RlZWxfb2JzaWRpYW4iLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAxLjA2NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTU2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkFyY28gVHJpdW5mYWwgQ2luZXRpY28g4oCiIFByZW5zYSBQZXJnYW1pbm8gQWNhZGVtaWNvIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_4_1796278516027.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_4.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:15 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:15 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 10",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 10",
-    "targetIndex": 32,
-    "arquetipoId": "arq_7_multicapa_z",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "cascada_lateral_stagger",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_indigo_aurora",
-    "elementoVisualId": "hero_microscopio_articulado",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_7_multicapa_z|conceptos_definiciones|cascada_lateral_stagger|diamante_orbital|easeOutBack|pal_indigo_aurora|hero_microscopio_articulado|solo_idea_principal",
-    "timestamp": 1796244075
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 11",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 11",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_0_lab|comparativas_listas|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_oro_azul_uabc|hero_columnas_comparativas|solo_idea_principal",
     "timestamp": 1796278442
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 4",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 4",
+    "targetIndex": 101,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "linear",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_arquitectura_estrategica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|linear|pal_esmeralda_solar|hero_arquitectura_estrategica|solo_idea_principal",
+    "timestamp": 1796278510
   }
 ]
