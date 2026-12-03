@@ -30011,6 +30011,304 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:13 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796278456116",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 3",
+      "codigoAnimacion": "<a-entity id=\"arq_0_lab_50204\" data-anim-signature=\"arq_0_lab|comparativas_listas|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_oro_azul_uabc|hero_columnas_comparativas|solo_idea_principal\" data-choreography=\"comparativas_listas\" data-visual-element=\"laboratorio__desde_cero_pabellon_voladizo_dc_c34249f9\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_3538\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_pabellon_voladizo_dc_c34249f9\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI1LjEgVGlwb3MgZGUgUmVwb3J0ZXM6IExhIGludmVzdGlnYWNpw7NuIG5vIHRlcm1pbmEgY29uIGVsIGFuw6FsaXNpcyBkZSBsb3MgZGF0b3MsIHNpbm8gY3VhbmRvIGxvcyByZXN1bHRhZG9zIHNvbiBjb211bmljYWRvcy4gTG8gcXVlIG5vIHNlIHB1YmxpY2EgbyByZXBvcnRhLC4iLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wYWJlbGxvbl92b2xhZGl6b19kY19jMzQyNDlmOSIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX3JlZG9uZGFfbm9nYWwiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcGFiZWxsb25fdm9sYWRpem9fZGNfYzM0MjQ5ZjkiLCAiYW5pbWFjaW9uIjogImVidWxsaWNpb25fcmVhY3RpdmEiLCAidmVsb2NpZGFkIjogMC45Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbWVzYV9yZWRvbmRhX25vZ2FsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhbGFuY2VvX3BlbmR1bGFyIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAxLjAyLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19jMzQyNDlmOSIsICJlc3RydWN0dXJhX21hY3JvIjogInBhYmVsbG9uX3ZvbGFkaXpvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJtYXRyaXpfZGF0b3Nfdml2YSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYWxhc19jaW5ldGljYXNfYXJ0aWN1bGFkYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiYW5pbGxvX2Zsb3RhbnRlX2RvYmxlIiwgInBhcl9tYXRlcmlhbGVzIjogImdvbGRfd2FsbnV0IiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBNYXRyaXogRGF0b3MgVml2YSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMjIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS4yNH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMzQ4Mjc0IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJjb3JvbmFfZW5ncmFuYWplc19iYXNhbCIsICJhY2FiYWRvX21hdGVyaWFsIjogInRlcnJhY290YV9icm9uY2VfYW50aWd1byIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4xNjUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNTUxOTk0LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2MzNDI0OWY5In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYzM0MjQ5ZjkiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwYWJlbGxvbl92b2xhZGl6byIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTUyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQYWJlbGxvbiBWb2xhZGl6byDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"5.1 Tipos de Reportes\"\r\n     [2] \"La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\"\r\n     [3] \"simplemente no existe para la ciencia.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"5.1 Tipos de Reportes\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 3\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"5.1 Tipos de Reportes\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta, Desarrolla 1 puntos temáticos/definiciones clave (5.1 Tipos de Reportes).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Tipos • Reportes • Investigacion • Termina\r\n   1. Explicación central: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\r\n   2. Explicación central: simplemente no existe para la ciencia.\r\n   3. 5.1 Tipos de Reportes\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"\r\n   • Modelo 3D principal seleccionado: Columnas Comparativas Duales 3D de Atributos (hero_columnas_comparativas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"5.1 Tipos de Reportes\"\r\n     [2] \"La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\"\r\n     [3] \"simplemente no existe para la ciencia.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"5.1 Tipos de Reportes\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 3\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"5.1 Tipos de Reportes\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta, Desarrolla 1 puntos temáticos/definiciones clave (5.1 Tipos de Reportes).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Tipos • Reportes • Investigacion • Termina\r\n   1. Explicación central: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\r\n   2. Explicación central: simplemente no existe para la ciencia.\r\n   3. 5.1 Tipos de Reportes\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"\r\n   • Modelo 3D principal seleccionado: Columnas Comparativas Duales 3D de Atributos (hero_columnas_comparativas)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (95%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_pabellon_voladizo_dc_c34249f9",
+          "base_tipo": "base_mesa_redonda_nogal",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_pabellon_voladizo_dc_c34249f9",
+            "animacion": "ebullicion_reactiva",
+            "velocidad": 0.92
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_mesa_redonda_nogal",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_c34249f9",
+                  "estructura_macro": "pabellon_voladizo",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "alas_cineticas_articuladas",
+                  "corona_superior": "halos_concentricos_pulso",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "gold_walnut",
+                  "num_brazos": 7,
+                  "escala_vertical": 0.952,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Pabellon Voladizo • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.165,
+                "scale": 1.04,
+                "frecuencia": 1.22,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_348274",
+            "escenografia_cinetica": "corona_engranajes_basal",
+            "acabado_material": "terracota_bronce_antiguo",
+            "ritmo_cinematico": "orbital_cinematografico",
+            "angulo_escena": -0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 551994,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_c34249f9"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_c34249f9",
+            "estructura_macro": "pabellon_voladizo",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "alas_cineticas_articuladas",
+            "corona_superior": "halos_concentricos_pulso",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "gold_walnut",
+            "num_brazos": 7,
+            "escala_vertical": 0.952,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Pabellon Voladizo • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.91,
+            1.063,
+            1.216
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.065,
+            0.012,
+            0.088
+          ],
+          "trendAngleDeg": 23.025,
+          "trendLength": 1.805,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1078,
+          "sweepDurMs": 1925,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 14.8,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.443 5.400 5.724",
+            "rimPos": "-2.314 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.",
+        "targetIndex": 100,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"",
+        "textoExtraidoOCR": "\"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\n[1] \"5.1 Tipos de Reportes\"\n[2] \"La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\"\n[3] \"simplemente no existe para la ciencia.\"\n\"5.1 Tipos de Reportes\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 3\")\nClasificación, Tipologías y Comparación de Enfoques\nLa diapositiva aborda de forma central el tema \"5.1 Tipos de Reportes\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta, Desarrolla 1 puntos temáticos/definiciones clave (5.1 Tipos de Reportes).\nConceptos nucleares identificados en el texto: Tipos • Reportes • Investigacion • Termina\n1. Explicación central: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\n2. Explicación central: simplemente no existe para la ciencia.\n3. 5.1 Tipos de Reportes\nBase única de generación: \"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"\nModelo 3D principal seleccionado: Columnas Comparativas Duales 3D de Atributos (hero_columnas_comparativas)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [2] \"La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\" Organiza su contenido en torno a: [1] \"5.1 Tipos de Reportes\", \"5.1 Tipos de Reportes\", 3. 5.1 Tipos de Reportes. Desarrolla 11 puntos temáticos/definiciones clave (\"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):; \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 3\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\"",
+          "Explicación central: [3] \"simplemente no existe para la ciencia.\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "\"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 3\")",
+          "La diapositiva aborda de forma central el tema \"5.1 Tipos de Reportes\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta, Desarrolla 1 puntos temáticos/definiciones clave (5.1 Tipos de Reportes).",
+          "Conceptos nucleares identificados en el texto: Tipos • Reportes • Investigacion • Termina",
+          "1. Explicación central: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,",
+          "2. Explicación central: simplemente no existe para la ciencia.",
+          "Base única de generación: \"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"",
+          "Modelo 3D principal seleccionado: Columnas Comparativas Duales 3D de Atributos (hero_columnas_comparativas)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"5.1 Tipos de Reportes\"",
+          "Sección / Eje temático: 3. 5.1 Tipos de Reportes"
+        ],
+        "subtemasDetectados": [
+          "\"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 3\")",
+          "La diapositiva aborda de forma central el tema \"5.1 Tipos de Reportes\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta, Desarrolla 1 puntos temáticos/definiciones clave (5.1 Tipos de Reportes).",
+          "Conceptos nucleares identificados en el texto: Tipos • Reportes • Investigacion • Termina"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,\"",
+          "Explicación central: [3] \"simplemente no existe para la ciencia.\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "\"5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):"
+        ],
+        "categoriaTematica": "clasificacion_comparativa",
+        "etiquetaTema": "Clasificación, Tipologías y Comparación de Enfoques",
+        "modoCoreografia": "comparativas_listas",
+        "etiquetaCoreografia": "Balanza Analítica 3D de Clasificación y Contraste",
+        "conceptosClave": [
+          "Tipos",
+          "Reportes",
+          "Investigacion",
+          "Termina"
+        ],
+        "cifrasDetectadas": [
+          "5.1",
+          "60%",
+          "78%",
+          "96%"
+        ],
+        "valoresNumericos": [
+          24,
+          60,
+          78,
+          96
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_pabellon_voladizo_dc_c34249f9",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_pabellon_voladizo_dc_c34249f9)",
+            "categoriaId": "clasificacion_comparativa",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "resultado"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "datos"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "tipos"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "5.1 Tipos de Reportes: La investigación no termina con el análisis de los datos, sino cuando los resultados son comunicados. Lo que no se publica o reporta,.",
+            "sustantivosClave": [
+              "Tipos",
+              "Reportes",
+              "Investigacion",
+              "Termina"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "tipos"
+            ],
+            "metaforaVisual": "Balanza de Clasificación Comparativa"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_0_lab",
+        "arquetipoIndice": 0,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_pabellon_voladizo_dc_c34249f9)",
+        "elementoVisualId": "laboratorio__desde_cero_pabellon_voladizo_dc_c34249f9",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_pabellon_voladizo_dc_c34249f9)",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_carpeta_muestreo_datos",
+          "mod_brujula_ruta_temario"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de Síntesis y Objetivo Conceptual, Portapapeles de Muestreo y Registro de Datos, Brújula Señalizadora de Temario y Enfoques)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeOutBack",
+        "staggerMs": 520,
+        "durBase": 2800,
+        "firma": "arq_0_lab|comparativas_listas|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_oro_azul_uabc|hero_columnas_comparativas|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_3538\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_pabellon_voladizo_dc_c34249f9\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI1LjEgVGlwb3MgZGUgUmVwb3J0ZXM6IExhIGludmVzdGlnYWNpw7NuIG5vIHRlcm1pbmEgY29uIGVsIGFuw6FsaXNpcyBkZSBsb3MgZGF0b3MsIHNpbm8gY3VhbmRvIGxvcyByZXN1bHRhZG9zIHNvbiBjb211bmljYWRvcy4gTG8gcXVlIG5vIHNlIHB1YmxpY2EgbyByZXBvcnRhLC4iLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wYWJlbGxvbl92b2xhZGl6b19kY19jMzQyNDlmOSIsICJiYXNlX3RpcG8iOiAiYmFzZV9tZXNhX3JlZG9uZGFfbm9nYWwiLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcGFiZWxsb25fdm9sYWRpem9fZGNfYzM0MjQ5ZjkiLCAiYW5pbWFjaW9uIjogImVidWxsaWNpb25fcmVhY3RpdmEiLCAidmVsb2NpZGFkIjogMC45Mn0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfbWVzYV9yZWRvbmRhX25vZ2FsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhbGFuY2VvX3BlbmR1bGFyIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAxLjAyLCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19jMzQyNDlmOSIsICJlc3RydWN0dXJhX21hY3JvIjogInBhYmVsbG9uX3ZvbGFkaXpvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJtYXRyaXpfZGF0b3Nfdml2YSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYWxhc19jaW5ldGljYXNfYXJ0aWN1bGFkYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImhhbG9zX2NvbmNlbnRyaWNvc19wdWxzbyIsICJ6b2NhbG9fZm9ybWEiOiAiYW5pbGxvX2Zsb3RhbnRlX2RvYmxlIiwgInBhcl9tYXRlcmlhbGVzIjogImdvbGRfd2FsbnV0IiwgIm51bV9icmF6b3MiOiA3LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBNYXRyaXogRGF0b3MgVml2YSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMjIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS4yNH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMzQ4Mjc0IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJjb3JvbmFfZW5ncmFuYWplc19iYXNhbCIsICJhY2FiYWRvX21hdGVyaWFsIjogInRlcnJhY290YV9icm9uY2VfYW50aWd1byIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9yYml0YWxfY2luZW1hdG9ncmFmaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4xNjUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNTUxOTk0LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2MzNDI0OWY5In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYzM0MjQ5ZjkiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwYWJlbGxvbl92b2xhZGl6byIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJoYWxvc19jb25jZW50cmljb3NfcHVsc28iLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJnb2xkX3dhbG51dCIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTUyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQYWJlbGxvbiBWb2xhZGl6byDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_3_1796278455933.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_3.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:14 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:14 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 9",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 9",
-    "targetIndex": 31,
-    "arquetipoId": "arq_6_comparativo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_escalera_etapas",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|columnas_opuestas_duales|easeInOutQuad|pal_oro_azul_uabc|hero_escalera_etapas|solo_idea_principal",
-    "timestamp": 1796243842
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 10",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 10",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_4_observatorio|comparativas_listas|eje_z_profundidad|constelacion_multicapa_z|easeInOutQuad|pal_coral_cobalto|hero_arbol_taxonomico_metodos|solo_idea_principal",
     "timestamp": 1796278373
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 3",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 3",
+    "targetIndex": 100,
+    "arquetipoId": "arq_0_lab",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "cascada_lateral_stagger",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeOutBack",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_columnas_comparativas",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_0_lab|comparativas_listas|cascada_lateral_stagger|arco_panoramico|easeOutBack|pal_oro_azul_uabc|hero_columnas_comparativas|solo_idea_principal",
+    "timestamp": 1796278442
   }
 ]
