@@ -22276,6 +22276,321 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:17 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796275139121",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 2",
+      "codigoAnimacion": "<a-entity id=\"arq_0_lab_14652\" data-anim-signature=\"arq_0_lab|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|easeInOutQuad|pal_coral_cobalto|hero_microscopio_articulado|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__desde_cero_anfiteatro_terrazas_dc_4db38f06\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_2957\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_anfiteatro_terrazas_dc_4db38f06\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIGRlIGxhIFVuaWRhZDogNC4xIEZvcm11bGFjacOzbiBkZSBoaXDDs3Rlc2lzOyA0LjcgU2VsZWNjacOzbiBkZSBsYSBtdWVzdHJhOyA0LjIgQ2FyYWN0ZXLDrXN0aWNhcyBkZSB1bmEgaGlww7N0ZXNpcy4iLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19hbmZpdGVhdHJvX3RlcnJhemFzX2RjXzRkYjM4ZjA2IiwgImJhc2VfdGlwbyI6ICJiYXNlX3BlZGVzdGFsX21hcm1vbF9ldGljYSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19hbmZpdGVhdHJvX3RlcnJhemFzX2RjXzRkYjM4ZjA2IiwgImFuaW1hY2lvbiI6ICJlbmZvcXVlX3Jldm9sdmVyIiwgInZlbG9jaWRhZCI6IDAuODh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3BlZGVzdGFsX21hcm1vbF9ldGljYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJsZXZpdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjk1LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY180ZGIzOGYwNiIsICJlc3RydWN0dXJhX21hY3JvIjogImFuZml0ZWF0cm9fdGVycmF6YXMiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwZW5kdWxvc19jb250cmFmYXNlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJlc3RyZWxsYV9hc3Ryb2xhYmlvIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJjb3BwZXJfc2xhdGUiLCAibnVtX2JyYXpvcyI6IDYsICJlc2NhbGFfdmVydGljYWwiOiAwLjk4NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTEsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4wOCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjkzfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18wMjg2ODAiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm1hcmNvX3BlcnNwZWN0aXZhX2NpbmVtYXRpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JhbHRvX2NvYnJlX2NlcGlsbGFkbyIsICJyaXRtb19jaW5lbWF0aWNvIjogInByZWNpc2lvbl9lc2NhbG9uYWRhIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjExLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDIzMjQwMywgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY180ZGIzOGYwNiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzRkYjM4ZjA2IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImVzdHJlbGxhX2FzdHJvbGFiaW8iLCAiem9jYWxvX2Zvcm1hIjogImhleGFnb25vX2Jpc2VsYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogImNvcHBlcl9zbGF0ZSIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTg0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBbmZpdGVhdHJvIFRlcnJhemFzIOKAoiBNYXRyaXogRGF0b3MgVml2YSJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (13 bloque(s) de información):\r\n     [1] \"Estructura de la Unidad\"\r\n     [2] \"4.1 Formulación de hipótesis\"\r\n     [3] \"4.7 Selección de la muestra\"\r\n     [4] \"4.2 Características de una hipótesis\"\r\n     [5] \"4.8 Tipos de muestreo\"\r\n     [6] \"4.3 Tipos de hipótesis\"\r\n     [7] \"4.9 Variables\"\r\n     [8] \"4.10 Operacionalización de variables\"\r\n     [9] \"4.4 Relación con preguntas y objetivos\"\r\n     [10] \"4.5 Tipos de diseño de investigación\"\r\n     [11] \"4.11 Análisis de datos\"\r\n     [12] \"4.6 Población y tipos de muestra\"\r\n     [13] \"4.12 Interpretación y recomendaciones\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructura de la Unidad\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 2\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad IV_ Diseño Metodológico\". Desarrolla 12 puntos temáticos/definiciones clave (4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estructura • Unidad • Formulacion • Hipotesis\r\n   1. 4.1 Formulación de hipótesis\r\n   2. 4.7 Selección de la muestra\r\n   3. 4.2 Características de una hipótesis\r\n   4. 4.8 Tipos de muestreo\r\n   5. 4.3 Tipos de hipótesis\r\n   6. 4.9 Variables\r\n   7. 4.10 Operacionalización de variables\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"\r\n   • Modelo 3D principal seleccionado: Estación de Microscopio Binocular, Matraz y Tubos de Ensayo (hero_microscopio_articulado)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (92%), Azul Marino Institucional (4%), Azul Corporativo (1%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (13 bloque(s) de información):\r\n     [1] \"Estructura de la Unidad\"\r\n     [2] \"4.1 Formulación de hipótesis\"\r\n     [3] \"4.7 Selección de la muestra\"\r\n     [4] \"4.2 Características de una hipótesis\"\r\n     [5] \"4.8 Tipos de muestreo\"\r\n     [6] \"4.3 Tipos de hipótesis\"\r\n     [7] \"4.9 Variables\"\r\n     [8] \"4.10 Operacionalización de variables\"\r\n     [9] \"4.4 Relación con preguntas y objetivos\"\r\n     [10] \"4.5 Tipos de diseño de investigación\"\r\n     [11] \"4.11 Análisis de datos\"\r\n     [12] \"4.6 Población y tipos de muestra\"\r\n     [13] \"4.12 Interpretación y recomendaciones\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructura de la Unidad\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 2\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad IV_ Diseño Metodológico\". Desarrolla 12 puntos temáticos/definiciones clave (4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estructura • Unidad • Formulacion • Hipotesis\r\n   1. 4.1 Formulación de hipótesis\r\n   2. 4.7 Selección de la muestra\r\n   3. 4.2 Características de una hipótesis\r\n   4. 4.8 Tipos de muestreo\r\n   5. 4.3 Tipos de hipótesis\r\n   6. 4.9 Variables\r\n   7. 4.10 Operacionalización de variables\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"\r\n   • Modelo 3D principal seleccionado: Estación de Microscopio Binocular, Matraz y Tubos de Ensayo (hero_microscopio_articulado)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (92%), Azul Marino Institucional (4%), Azul Corporativo (1%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_anfiteatro_terrazas_dc_4db38f06",
+          "base_tipo": "base_pedestal_marmol_etica",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_anfiteatro_terrazas_dc_4db38f06",
+            "animacion": "enfoque_revolver",
+            "velocidad": 0.88
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_pedestal_marmol_etica",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_4db38f06",
+                  "estructura_macro": "anfiteatro_terrazas",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "pendulos_contrafase",
+                  "corona_superior": "estrella_astrolabio",
+                  "zocalo_forma": "hexagono_biselado",
+                  "par_materiales": "copper_slate",
+                  "num_brazos": 6,
+                  "escala_vertical": 0.984,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Anfiteatro Terrazas • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.11,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 0.93
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_028680",
+            "escenografia_cinetica": "marco_perspectiva_cinematica",
+            "acabado_material": "cobalto_cobre_cepillado",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": 0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 232403,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_4db38f06"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_4db38f06",
+            "estructura_macro": "anfiteatro_terrazas",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "pendulos_contrafase",
+            "corona_superior": "estrella_astrolabio",
+            "zocalo_forma": "hexagono_biselado",
+            "par_materiales": "copper_slate",
+            "num_brazos": 6,
+            "escala_vertical": 0.984,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Anfiteatro Terrazas • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.604,
+            0.604,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.218,
+            -0.218,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1157,
+          "sweepDurMs": 1671,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "1.842 5.400 6.223",
+            "rimPos": "-1.745 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.",
+        "targetIndex": 75,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"",
+        "textoExtraidoOCR": "\"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"\nTotal de bloques/líneas de texto leídos en la imagen: 13 línea(s) (13 bloque(s) de información):\n[1] \"Estructura de la Unidad\"\n[2] \"4.1 Formulación de hipótesis\"\n[3] \"4.7 Selección de la muestra\"\n[4] \"4.2 Características de una hipótesis\"\n[5] \"4.8 Tipos de muestreo\"\n[6] \"4.3 Tipos de hipótesis\"\n[7] \"4.9 Variables\"\n[8] \"4.10 Operacionalización de variables\"\n[9] \"4.4 Relación con preguntas y objetivos\"\n[10] \"4.5 Tipos de diseño de investigación\"\n[11] \"4.11 Análisis de datos\"\n[12] \"4.6 Población y tipos de muestra\"\n[13] \"4.12 Interpretación y recomendaciones\"\n\"Estructura de la Unidad\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 2\")\nCiencia, Experimentación y Método Científico\nLa diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad IV_ Diseño Metodológico\". Desarrolla 12 puntos temáticos/definiciones clave (4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis).\nConceptos nucleares identificados en el texto: Estructura • Unidad • Formulacion • Hipotesis\n1. 4.1 Formulación de hipótesis\n2. 4.7 Selección de la muestra\n3. 4.2 Características de una hipótesis\n4. 4.8 Tipos de muestreo\n5. 4.3 Tipos de hipótesis\n6. 4.9 Variables\n7. 4.10 Operacionalización de variables\nBase única de generación: \"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"\nModelo 3D principal seleccionado: Estación de Microscopio Binocular, Matraz y Tubos de Ensayo (hero_microscopio_articulado)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [3] \"4.7 Selección de la muestra\" Organiza su contenido en torno a: [1] \"Estructura de la Unidad\", [2] \"4.1 Formulación de hipótesis\", [5] \"4.8 Tipos de muestreo\", [6] \"4.3 Tipos de hipótesis\". Desarrolla 8 puntos temáticos/definiciones clave (\"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"; Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (13 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 2\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"4.7 Selección de la muestra\"",
+          "Explicación central: [4] \"4.2 Características de una hipótesis\"",
+          "Explicación central: [9] \"4.4 Relación con preguntas y objetivos\"",
+          "Explicación central: [10] \"4.5 Tipos de diseño de investigación\"",
+          "Explicación central: [12] \"4.6 Población y tipos de muestra\"",
+          "Explicación central: La diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad IV_ Diseño Metodológico\". Desarrolla 12 puntos temáticos/definiciones clave (4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis).",
+          "Explicación central: 2. 4.7 Selección de la muestra",
+          "Explicación central: 3. 4.2 Características de una hipótesis",
+          "\"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (13 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 2\")",
+          "Conceptos nucleares identificados en el texto: Estructura • Unidad • Formulacion • Hipotesis",
+          "Base única de generación: \"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"",
+          "Modelo 3D principal seleccionado: Estación de Microscopio Binocular, Matraz y Tubos de Ensayo (hero_microscopio_articulado)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Estructura de la Unidad\"",
+          "Sección / Eje temático: [2] \"4.1 Formulación de hipótesis\"",
+          "Sección / Eje temático: [5] \"4.8 Tipos de muestreo\"",
+          "Sección / Eje temático: [6] \"4.3 Tipos de hipótesis\"",
+          "Sección / Eje temático: [7] \"4.9 Variables\"",
+          "Sección / Eje temático: [8] \"4.10 Operacionalización de variables\"",
+          "Sección / Eje temático: [11] \"4.11 Análisis de datos\"",
+          "Sección / Eje temático: [13] \"4.12 Interpretación y recomendaciones\"",
+          "Sección / Eje temático: Ciencia, Experimentación y Método Científico",
+          "Sección / Eje temático: 1. 4.1 Formulación de hipótesis",
+          "Sección / Eje temático: 4. 4.8 Tipos de muestreo",
+          "Sección / Eje temático: 5. 4.3 Tipos de hipótesis",
+          "Sección / Eje temático: 6. 4.9 Variables",
+          "Sección / Eje temático: 7. 4.10 Operacionalización de variables"
+        ],
+        "subtemasDetectados": [
+          "\"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 13 línea(s) (13 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 2\")",
+          "Conceptos nucleares identificados en el texto: Estructura • Unidad • Formulacion • Hipotesis",
+          "Base única de generación: \"Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"4.7 Selección de la muestra\"",
+          "Explicación central: [4] \"4.2 Características de una hipótesis\"",
+          "Explicación central: [9] \"4.4 Relación con preguntas y objetivos\"",
+          "Explicación central: [10] \"4.5 Tipos de diseño de investigación\"",
+          "Explicación central: [12] \"4.6 Población y tipos de muestra\""
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+        "conceptosClave": [
+          "Estructura",
+          "Unidad",
+          "Formulacion",
+          "Hipotesis"
+        ],
+        "cifrasDetectadas": [
+          "4.1",
+          "4.7",
+          "4.2",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          24,
+          24,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_anfiteatro_terrazas_dc_4db38f06",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_anfiteatro_terrazas_dc_4db38f06)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "estructura",
+                "unidad"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura",
+                "unidad"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "caracteristicas"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Estructura de la Unidad: 4.1 Formulación de hipótesis; 4.7 Selección de la muestra; 4.2 Características de una hipótesis.",
+            "sustantivosClave": [
+              "Estructura",
+              "Unidad",
+              "Formulacion",
+              "Hipotesis"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "hipotesis",
+              "estructura"
+            ],
+            "metaforaVisual": "Microscopio de Investigación Científica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_0_lab",
+        "arquetipoIndice": 0,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_anfiteatro_terrazas_dc_4db38f06)",
+        "elementoVisualId": "laboratorio__desde_cero_anfiteatro_terrazas_dc_4db38f06",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_anfiteatro_terrazas_dc_4db38f06)",
+        "secundariosIds": [
+          "mod_indice_temario_escalonado",
+          "mod_brujula_ruta_temario",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Índice Modular de Temario y Bases Epistemológicas, Brújula Señalizadora de Temario y Enfoques, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energético & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_0_lab|conceptos_definiciones|orbita_radial_expansiva|escalera_diagonal_3d|easeInOutQuad|pal_coral_cobalto|hero_microscopio_articulado|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_2957\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_anfiteatro_terrazas_dc_4db38f06\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIGRlIGxhIFVuaWRhZDogNC4xIEZvcm11bGFjacOzbiBkZSBoaXDDs3Rlc2lzOyA0LjcgU2VsZWNjacOzbiBkZSBsYSBtdWVzdHJhOyA0LjIgQ2FyYWN0ZXLDrXN0aWNhcyBkZSB1bmEgaGlww7N0ZXNpcy4iLCAidGVtYV9jYXRhbG9nbyI6ICJsYWJvcmF0b3JpbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19hbmZpdGVhdHJvX3RlcnJhemFzX2RjXzRkYjM4ZjA2IiwgImJhc2VfdGlwbyI6ICJiYXNlX3BlZGVzdGFsX21hcm1vbF9ldGljYSIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19hbmZpdGVhdHJvX3RlcnJhemFzX2RjXzRkYjM4ZjA2IiwgImFuaW1hY2lvbiI6ICJlbmZvcXVlX3Jldm9sdmVyIiwgInZlbG9jaWRhZCI6IDAuODh9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3BlZGVzdGFsX21hcm1vbF9ldGljYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJsZXZpdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZF9nbG9iYWwiOiAwLjk1LCAiYWN0b3Jlc18zZCI6IFt7InJvbCI6ICJwcmluY2lwYWwiLCAidGlwbyI6ICJlc2N1bHR1cmFfZGVzZGVfY2VybyIsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY180ZGIzOGYwNiIsICJlc3RydWN0dXJhX21hY3JvIjogImFuZml0ZWF0cm9fdGVycmF6YXMiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJwZW5kdWxvc19jb250cmFmYXNlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJlc3RyZWxsYV9hc3Ryb2xhYmlvIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJjb3BwZXJfc2xhdGUiLCAibnVtX2JyYXpvcyI6IDYsICJlc2NhbGFfdmVydGljYWwiOiAwLjk4NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTEsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4wOCwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjkzfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ18wMjg2ODAiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogIm1hcmNvX3BlcnNwZWN0aXZhX2NpbmVtYXRpY2EiLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JhbHRvX2NvYnJlX2NlcGlsbGFkbyIsICJyaXRtb19jaW5lbWF0aWNvIjogInByZWNpc2lvbl9lc2NhbG9uYWRhIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjExLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDIzMjQwMywgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY180ZGIzOGYwNiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzRkYjM4ZjA2IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiYW5maXRlYXRyb190ZXJyYXphcyIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImVzdHJlbGxhX2FzdHJvbGFiaW8iLCAiem9jYWxvX2Zvcm1hIjogImhleGFnb25vX2Jpc2VsYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogImNvcHBlcl9zbGF0ZSIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTg0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJBbmZpdGVhdHJvIFRlcnJhemFzIOKAoiBNYXRyaXogRGF0b3MgVml2YSJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_2_1796275139013.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_2.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:18 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:18 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
