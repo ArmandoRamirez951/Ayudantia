@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 20",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 20",
-    "targetIndex": 42,
-    "arquetipoId": "arq_6_comparativo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_mesa_dialogo_cualitativo",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|columnas_opuestas_duales|easeInOutCubic|pal_oro_azul_uabc|hero_mesa_dialogo_cualitativo|solo_idea_principal",
-    "timestamp": 1796248669
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 21",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 21",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|columnas_opuestas_duales|linear|pal_purpura_neon|hero_matriz_descomposicion_cognitiva|solo_idea_principal",
     "timestamp": 1796279507
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 14",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 14",
+    "targetIndex": 111,
+    "arquetipoId": "arq_3_aula",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "arco_panoramico",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_estacion_matraces_lab",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|arco_panoramico|easeInOutCubic|pal_esmeralda_solar|hero_estacion_matraces_lab|solo_idea_principal",
+    "timestamp": 1796279600
   }
 ]

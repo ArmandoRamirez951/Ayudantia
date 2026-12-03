@@ -33385,6 +33385,325 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:31 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796279609420",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 14",
+      "codigoAnimacion": "<a-entity id=\"arq_3_aula_85792\" data-anim-signature=\"arq_3_aula|conceptos_definiciones|eje_z_profundidad|arco_panoramico|easeInOutCubic|pal_esmeralda_solar|hero_estacion_matraces_lab|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_espiral_nautilus_dorada_dc_dc88e619\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_7293\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_espiral_nautilus_dorada_dc_dc88e619\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGYXNlIDM6IEZ1bmRhbWVudGFjacOzbiAoQ2FwLjogRXMgZWwgc29wb3J0ZSBjb25jZXB0dWEgZGVsIGVzdHVkaW8uIE5vIGVzIHVuIGdsb3NhcmlvLCBlcyB1bmEgKEZhc2UgMywgRW5mb3F1ZSwgQWxjYW5jZSB5IERpc2XDsW8sIFBvYmxhY2nDs24geSBNdWVzdHJhKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fZXNwaXJhbF9uYXV0aWx1c19kb3JhZGFfZGNfZGM4OGU2MTkiLCAiYmFzZV90aXBvIjogImJhc2VfbGFib3JhdG9yaW9fYnVyZXRhcyIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2VzcGlyYWxfbmF1dGlsdXNfZG9yYWRhX2RjX2RjODhlNjE5IiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjc4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9sYWJvcmF0b3Jpb19idXJldGFzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZGM4OGU2MTkiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJlc3BpcmFsX25hdXRpbHVzX2RvcmFkYSIsICJudWNsZW9fdGVtYXRpY28iOiAib3JiZV9jYXJ0b2dyYWZpY29fbWVyaWRpYW5vcyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiY29yb25hX2VuZ3JhbmFqZXNfZmxvdGFudGUiLCAiY29yb25hX3N1cGVyaW9yIjogImVzdHJlbGxhX2FzdHJvbGFiaW8iLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAicm9zZWdvbGRfaXZvcnkiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAwLjk4NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDM2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkVzcGlyYWwgTmF1dGlsdXMgRG9yYWRhIOKAoiBPcmJlIENhcnRvZ3JhZmljbyBNZXJpZGlhbm9zIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4xMSwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjM2LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuODZ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzUwMTk2NCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiZXN0YWNpb25fbHVtaW5hcmlhX2VzdHVkaW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjExLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDcwNDY4NiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19kYzg4ZTYxOSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMSwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2RjODhlNjE5IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiZXNwaXJhbF9uYXV0aWx1c19kb3JhZGEiLCAibnVjbGVvX3RlbWF0aWNvIjogIm9yYmVfY2FydG9ncmFmaWNvX21lcmlkaWFub3MiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImNvcm9uYV9lbmdyYW5hamVzX2Zsb3RhbnRlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJlc3RyZWxsYV9hc3Ryb2xhYmlvIiwgInpvY2Fsb19mb3JtYSI6ICJvY3RhZ29ub19lc2NhbG9uYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45ODQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAzNiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJFc3BpcmFsIE5hdXRpbHVzIERvcmFkYSDigKIgT3JiZSBDYXJ0b2dyYWZpY28gTWVyaWRpYW5vcyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\r\n     [1] \"Fase 3: Fundamentación (Cap.\"\r\n     [2] \"09. Marco Teórico\"\r\n     [3] \"10. Metodología Aplicada\"\r\n     [4] \"Es el soporte conceptua del estudio. No es un glosario, es una\"\r\n     [5] \"La •ingenieria• del proyecto. Describe el proceso exacto que se\"\r\n     [6] \"redacción hiada.\"\r\n     [7] \"sigüó (o se propone seguir).\"\r\n     [8] \"Desarrollo de las teorías que respaldan la\"\r\n     [9] \"Enfoque: Cuali, Cuanti o Mixto.\"\r\n     [10] \"investigación.\"\r\n     [11] \"Alcance y Diseño: Exploratorio, Descriptivo,\"\r\n     [12] \"Definición teórica y operacional de las variables\"\r\n     [13] \"Correlacional.\"\r\n     [14] \"de estudio.\"\r\n     [15] \"Población y Muestra: Quiénes participan.\"\r\n     [16] \"Marco referencial/legal de la organización (si\"\r\n     [17] \"Instrunento: Encuesta, entrevista\"\r\n     [18] \"aplica).\"\r\n     [19] \"(Operacionalización).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fase 3: Fundamentación (Cap.\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Fase 3: Fundamentación (Cap.\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Es el soporte conceptua del estudio. No es un glosario, es una Organiza su contenido en torno a: 09. Marco Teórico, 10. Metodología Aplicada, redacción hiada., sigüó (o se propone seguir).. Desarrolla 5 puntos temáticos/definiciones clave (Fase 3: Fundamentación (Cap.; Enfoque: Cuali, Cuanti o Mixto.; Alcance y Diseño: Exploratorio, Descriptivo,).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fase • Fundamentacion • Soporte • Conceptua\r\n   1. Explicación central: Es el soporte conceptua del estudio. No es un glosario, es una\r\n   2. Explicación central: La •ingenieria• del proyecto. Describe el proceso exacto que se\r\n   3. Explicación central: Desarrollo de las teorías que respaldan la\r\n   4. Explicación central: Definición teórica y operacional de las variables\r\n   5. Explicación central: Marco referencial/legal de la organización (si\r\n   6. Fase 3: Fundamentación (Cap.\r\n   7. Enfoque: Cuali, Cuanti o Mixto.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"\r\n   • Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\r\n     [1] \"Fase 3: Fundamentación (Cap.\"\r\n     [2] \"09. Marco Teórico\"\r\n     [3] \"10. Metodología Aplicada\"\r\n     [4] \"Es el soporte conceptua del estudio. No es un glosario, es una\"\r\n     [5] \"La •ingenieria• del proyecto. Describe el proceso exacto que se\"\r\n     [6] \"redacción hiada.\"\r\n     [7] \"sigüó (o se propone seguir).\"\r\n     [8] \"Desarrollo de las teorías que respaldan la\"\r\n     [9] \"Enfoque: Cuali, Cuanti o Mixto.\"\r\n     [10] \"investigación.\"\r\n     [11] \"Alcance y Diseño: Exploratorio, Descriptivo,\"\r\n     [12] \"Definición teórica y operacional de las variables\"\r\n     [13] \"Correlacional.\"\r\n     [14] \"de estudio.\"\r\n     [15] \"Población y Muestra: Quiénes participan.\"\r\n     [16] \"Marco referencial/legal de la organización (si\"\r\n     [17] \"Instrunento: Encuesta, entrevista\"\r\n     [18] \"aplica).\"\r\n     [19] \"(Operacionalización).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Fase 3: Fundamentación (Cap.\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Ciencia, Experimentación y Método Científico\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Fase 3: Fundamentación (Cap.\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Es el soporte conceptua del estudio. No es un glosario, es una Organiza su contenido en torno a: 09. Marco Teórico, 10. Metodología Aplicada, redacción hiada., sigüó (o se propone seguir).. Desarrolla 5 puntos temáticos/definiciones clave (Fase 3: Fundamentación (Cap.; Enfoque: Cuali, Cuanti o Mixto.; Alcance y Diseño: Exploratorio, Descriptivo,).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Fase • Fundamentacion • Soporte • Conceptua\r\n   1. Explicación central: Es el soporte conceptua del estudio. No es un glosario, es una\r\n   2. Explicación central: La •ingenieria• del proyecto. Describe el proceso exacto que se\r\n   3. Explicación central: Desarrollo de las teorías que respaldan la\r\n   4. Explicación central: Definición teórica y operacional de las variables\r\n   5. Explicación central: Marco referencial/legal de la organización (si\r\n   6. Fase 3: Fundamentación (Cap.\r\n   7. Enfoque: Cuali, Cuanti o Mixto.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"\r\n   • Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 738 × 415 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (85%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_espiral_nautilus_dorada_dc_dc88e619",
+          "base_tipo": "base_laboratorio_buretas",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "desde_cero_espiral_nautilus_dorada_dc_dc88e619",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.78
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_laboratorio_buretas",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_dc88e619",
+                  "estructura_macro": "espiral_nautilus_dorada",
+                  "nucleo_tematico": "orbe_cartografico_meridianos",
+                  "mecanismo_cinetico": "corona_engranajes_flotante",
+                  "corona_superior": "estrella_astrolabio",
+                  "zocalo_forma": "octagono_escalonado",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 5,
+                  "escala_vertical": 0.984,
+                  "apertura_radial": 1.036,
+                  "etiqueta_escultura": "Espiral Nautilus Dorada • Orbe Cartografico Meridianos"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.11,
+                "scale": 1.04,
+                "frecuencia": 1.36,
+                "amplitud": 0.04,
+                "fase": 1.86
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_501964",
+            "escenografia_cinetica": "estacion_luminaria_estudio",
+            "acabado_material": "cobre_industrial_acero",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": -0.11,
+            "es_actualizacion": false,
+            "semilla_creativa": 704686,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_dc88e619"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_dc88e619",
+            "estructura_macro": "espiral_nautilus_dorada",
+            "nucleo_tematico": "orbe_cartografico_meridianos",
+            "mecanismo_cinetico": "corona_engranajes_flotante",
+            "corona_superior": "estrella_astrolabio",
+            "zocalo_forma": "octagono_escalonado",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 5,
+            "escala_vertical": 0.984,
+            "apertura_radial": 1.036,
+            "etiqueta_escultura": "Espiral Nautilus Dorada • Orbe Cartografico Meridianos"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.91,
+            1.072,
+            1.191
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.065,
+            0.016,
+            0.075
+          ],
+          "trendAngleDeg": 16.132,
+          "trendLength": 1.739,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 933,
+          "sweepDurMs": 1673,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.868 5.400 5.218",
+            "rimPos": "-2.717 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).",
+        "targetIndex": 111,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"",
+        "textoExtraidoOCR": "\"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"\nTotal de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):\n[1] \"Fase 3: Fundamentación (Cap.\"\n[2] \"09. Marco Teórico\"\n[3] \"10. Metodología Aplicada\"\n[4] \"Es el soporte conceptua del estudio. No es un glosario, es una\"\n[5] \"La •ingenieria• del proyecto. Describe el proceso exacto que se\"\n[6] \"redacción hiada.\"\n[7] \"sigüó (o se propone seguir).\"\n[8] \"Desarrollo de las teorías que respaldan la\"\n[9] \"Enfoque: Cuali, Cuanti o Mixto.\"\n[10] \"investigación.\"\n[11] \"Alcance y Diseño: Exploratorio, Descriptivo,\"\n[12] \"Definición teórica y operacional de las variables\"\n[13] \"Correlacional.\"\n[14] \"de estudio.\"\n[15] \"Población y Muestra: Quiénes participan.\"\n[16] \"Marco referencial/legal de la organización (si\"\n[17] \"Instrunento: Encuesta, entrevista\"\n[18] \"aplica).\"\n[19] \"(Operacionalización).\"\n\"Fase 3: Fundamentación (Cap.\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 14\")\nCiencia, Experimentación y Método Científico\nLa diapositiva aborda de forma central el tema \"Fase 3: Fundamentación (Cap.\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Es el soporte conceptua del estudio. No es un glosario, es una Organiza su contenido en torno a: 09. Marco Teórico, 10. Metodología Aplicada, redacción hiada., sigüó (o se propone seguir).. Desarrolla 5 puntos temáticos/definiciones clave (Fase 3: Fundamentación (Cap.; Enfoque: Cuali, Cuanti o Mixto.; Alcance y Diseño: Exploratorio, Descriptivo,).\nConceptos nucleares identificados en el texto: Fase • Fundamentacion • Soporte • Conceptua\n1. Explicación central: Es el soporte conceptua del estudio. No es un glosario, es una\n2. Explicación central: La •ingenieria• del proyecto. Describe el proceso exacto que se\n3. Explicación central: Desarrollo de las teorías que respaldan la\n4. Explicación central: Definición teórica y operacional de las variables\n5. Explicación central: Marco referencial/legal de la organización (si\n6. Fase 3: Fundamentación (Cap.\n7. Enfoque: Cuali, Cuanti o Mixto.\nBase única de generación: \"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"\nModelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [4] \"Es el soporte conceptua del estudio. No es un glosario, es una\" Organiza su contenido en torno a: [2] \"09. Marco Teórico\", [3] \"10. Metodología Aplicada\", [6] \"redacción hiada.\", [10] \"investigación.\". Desarrolla 22 puntos temáticos/definiciones clave (\"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"; Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):; [1] \"Fase 3: Fundamentación (Cap.\").",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Es el soporte conceptua del estudio. No es un glosario, es una\"",
+          "Explicación central: [5] \"La •ingenieria• del proyecto. Describe el proceso exacto que se\"",
+          "Explicación central: [7] \"sigüó (o se propone seguir).\"",
+          "Explicación central: [8] \"Desarrollo de las teorías que respaldan la\"",
+          "Explicación central: [12] \"Definición teórica y operacional de las variables\"",
+          "Explicación central: [16] \"Marco referencial/legal de la organización (si\"",
+          "\"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):",
+          "[1] \"Fase 3: Fundamentación (Cap.\"",
+          "[9] \"Enfoque: Cuali, Cuanti o Mixto.\"",
+          "[11] \"Alcance y Diseño: Exploratorio, Descriptivo,\"",
+          "[15] \"Población y Muestra: Quiénes participan.\"",
+          "[17] \"Instrunento: Encuesta, entrevista\"",
+          "\"Fase 3: Fundamentación (Cap.\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 14\")",
+          "La diapositiva aborda de forma central el tema \"Fase 3: Fundamentación (Cap.\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: Es el soporte conceptua del estudio. No es un glosario, es una Organiza su contenido en torno a: 09. Marco Teórico, 10. Metodología Aplicada, redacción hiada., sigüó (o se propone seguir).. Desarrolla 5 puntos temáticos/definiciones clave (Fase 3: Fundamentación (Cap.; Enfoque: Cuali, Cuanti o Mixto.; Alcance y Diseño: Exploratorio, Descriptivo,).",
+          "Conceptos nucleares identificados en el texto: Fase • Fundamentacion • Soporte • Conceptua",
+          "1. Explicación central: Es el soporte conceptua del estudio. No es un glosario, es una",
+          "2. Explicación central: La •ingenieria• del proyecto. Describe el proceso exacto que se",
+          "3. Explicación central: Desarrollo de las teorías que respaldan la",
+          "4. Explicación central: Definición teórica y operacional de las variables",
+          "5. Explicación central: Marco referencial/legal de la organización (si",
+          "6. Fase 3: Fundamentación (Cap.",
+          "7. Enfoque: Cuali, Cuanti o Mixto.",
+          "Base única de generación: \"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"",
+          "Modelo 3D principal seleccionado: Lupa Científica 3D Inspeccionando Evidencia y Realidad Empírica (hero_lupa_evidencia_empirica)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [2] \"09. Marco Teórico\"",
+          "Sección / Eje temático: [3] \"10. Metodología Aplicada\"",
+          "Sección / Eje temático: [6] \"redacción hiada.\"",
+          "Sección / Eje temático: [10] \"investigación.\"",
+          "Sección / Eje temático: [13] \"Correlacional.\"",
+          "Sección / Eje temático: [14] \"de estudio.\"",
+          "Sección / Eje temático: [18] \"aplica).\"",
+          "Sección / Eje temático: [19] \"(Operacionalización).\"",
+          "Sección / Eje temático: Ciencia, Experimentación y Método Científico"
+        ],
+        "subtemasDetectados": [
+          "\"Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 19 línea(s) (19 bloque(s) de información):",
+          "[1] \"Fase 3: Fundamentación (Cap.\"",
+          "[9] \"Enfoque: Cuali, Cuanti o Mixto.\"",
+          "[11] \"Alcance y Diseño: Exploratorio, Descriptivo,\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Es el soporte conceptua del estudio. No es un glosario, es una\"",
+          "Explicación central: [5] \"La •ingenieria• del proyecto. Describe el proceso exacto que se\"",
+          "Explicación central: [7] \"sigüó (o se propone seguir).\"",
+          "Explicación central: [8] \"Desarrollo de las teorías que respaldan la\"",
+          "Explicación central: [12] \"Definición teórica y operacional de las variables\""
+        ],
+        "categoriaTematica": "ciencia_investigacion",
+        "etiquetaTema": "Ciencia, Experimentación y Método Científico",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Microscopio Óptico Articulado 3D de Investigación",
+        "conceptosClave": [
+          "Fase",
+          "Fundamentacion",
+          "Soporte",
+          "Conceptua"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "60%",
+          "79%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          44,
+          60,
+          79,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_espiral_nautilus_dorada_dc_dc88e619",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_espiral_nautilus_dorada_dc_dc88e619)",
+            "categoriaId": "ciencia_investigacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "diseno"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "diseno"
+              ]
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "estudio"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Fase 3: Fundamentación (Cap.: Es el soporte conceptua del estudio. No es un glosario, es una (Fase 3, Enfoque, Alcance y Diseño, Población y Muestra).",
+            "sustantivosClave": [
+              "Fase",
+              "Fundamentacion",
+              "Soporte",
+              "Conceptua"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "ciencia_investigacion"
+            ],
+            "metaforaVisual": "Microscopio de Investigación Científica"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_3_aula",
+        "arquetipoIndice": 3,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_espiral_nautilus_dorada_dc_dc88e619)",
+        "elementoVisualId": "estudio_clasico__desde_cero_espiral_nautilus_dorada_dc_dc88e619",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_espiral_nautilus_dorada_dc_dc88e619)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_indice_temario_escalonado",
+          "mod_pila_libros_fundamentos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Brújula Señalizadora de Temario y Enfoques, Índice Modular de Temario y Bases Epistemológicas, Pila de Libros de Fundamentos y Marco Teórico)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_3_aula|conceptos_definiciones|eje_z_profundidad|arco_panoramico|easeInOutCubic|pal_esmeralda_solar|hero_estacion_matraces_lab|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_7293\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_espiral_nautilus_dorada_dc_dc88e619\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJGYXNlIDM6IEZ1bmRhbWVudGFjacOzbiAoQ2FwLjogRXMgZWwgc29wb3J0ZSBjb25jZXB0dWEgZGVsIGVzdHVkaW8uIE5vIGVzIHVuIGdsb3NhcmlvLCBlcyB1bmEgKEZhc2UgMywgRW5mb3F1ZSwgQWxjYW5jZSB5IERpc2XDsW8sIFBvYmxhY2nDs24geSBNdWVzdHJhKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fZXNwaXJhbF9uYXV0aWx1c19kb3JhZGFfZGNfZGM4OGU2MTkiLCAiYmFzZV90aXBvIjogImJhc2VfbGFib3JhdG9yaW9fYnVyZXRhcyIsICJpbHVtaW5hY2lvbiI6ICJuZXV0cmEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX2VzcGlyYWxfbmF1dGlsdXNfZG9yYWRhX2RjX2RjODhlNjE5IiwgImFuaW1hY2lvbiI6ICJob2plYXJfcGFnaW5hcyIsICJ2ZWxvY2lkYWQiOiAwLjc4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9sYWJvcmF0b3Jpb19idXJldGFzIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZGM4OGU2MTkiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJlc3BpcmFsX25hdXRpbHVzX2RvcmFkYSIsICJudWNsZW9fdGVtYXRpY28iOiAib3JiZV9jYXJ0b2dyYWZpY29fbWVyaWRpYW5vcyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiY29yb25hX2VuZ3JhbmFqZXNfZmxvdGFudGUiLCAiY29yb25hX3N1cGVyaW9yIjogImVzdHJlbGxhX2FzdHJvbGFiaW8iLCAiem9jYWxvX2Zvcm1hIjogIm9jdGFnb25vX2VzY2Fsb25hZG8iLCAicGFyX21hdGVyaWFsZXMiOiAicm9zZWdvbGRfaXZvcnkiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAwLjk4NCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDM2LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIkVzcGlyYWwgTmF1dGlsdXMgRG9yYWRhIOKAoiBPcmJlIENhcnRvZ3JhZmljbyBNZXJpZGlhbm9zIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4xMSwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjM2LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuODZ9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzUwMTk2NCIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAiZXN0YWNpb25fbHVtaW5hcmlhX2VzdHVkaW8iLCAiYWNhYmFkb19tYXRlcmlhbCI6ICJjb2JyZV9pbmR1c3RyaWFsX2FjZXJvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjExLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDcwNDY4NiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19kYzg4ZTYxOSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMSwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2RjODhlNjE5IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiZXNwaXJhbF9uYXV0aWx1c19kb3JhZGEiLCAibnVjbGVvX3RlbWF0aWNvIjogIm9yYmVfY2FydG9ncmFmaWNvX21lcmlkaWFub3MiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImNvcm9uYV9lbmdyYW5hamVzX2Zsb3RhbnRlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJlc3RyZWxsYV9hc3Ryb2xhYmlvIiwgInpvY2Fsb19mb3JtYSI6ICJvY3RhZ29ub19lc2NhbG9uYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInJvc2Vnb2xkX2l2b3J5IiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45ODQsICJhcGVydHVyYV9yYWRpYWwiOiAxLjAzNiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJFc3BpcmFsIE5hdXRpbHVzIERvcmFkYSDigKIgT3JiZSBDYXJ0b2dyYWZpY28gTWVyaWRpYW5vcyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_14_1796279609283.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_14.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:33 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:33 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
