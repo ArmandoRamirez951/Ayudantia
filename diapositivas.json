@@ -22591,6 +22591,300 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:18 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796275756565",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 3",
+      "codigoAnimacion": "<a-entity id=\"arq_4_observatorio_97943\" data-anim-signature=\"arq_4_observatorio|metricas_datos|ascenso_vertical_progresivo|columnas_opuestas_duales|linear|pal_oro_azul_uabc|hero_grafica_barras_tendencia|solo_idea_principal\" data-choreography=\"metricas_datos\" data-visual-element=\"naturaleza__desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_6176\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjEgRm9ybXVsYWNpw7NuIGRlIEhpcMOzdGVzaXM6IDQuMSBGb3JtdWxhY2nDs24gZGUgSGlww7N0ZXNpczsgVW5hIHZleiBwbGFudGVhZG8gZWwgcHJvYmxlbWEgeSByZXZpc2FkYSBsYSBsaXRlcmF0dXJhLCBlbCBpbnZlc3RpZ2Fkb3Igc2UgY3Vlc3Rpb25hOiDCv0N1w6FsIGVzIGxhIHJlc3B1ZXN0YSBwcm9iYWJsZSBhIG1pIHByZWd1bnRhPyBMYXMuIiwgInRlbWFfY2F0YWxvZ28iOiAibmF0dXJhbGV6YSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19qYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbl9kY19hNGZkZWZiNSIsICJiYXNlX3RpcG8iOiAiYmFzZV90cmlhbmd1bG9fZXF1aWxhdGVybyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19qYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbl9kY19hNGZkZWZiNSIsICJhbmltYWNpb24iOiAib25kYXNfZGlhbG9nbyIsICJ2ZWxvY2lkYWQiOiAwLjg0fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90cmlhbmd1bG9fZXF1aWxhdGVybyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYTRmZGVmYjUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInRvcnJlc19iYXJvbWV0cmljYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImN1cHVsYV9nZW9kZXNpY2FfYWJpZXJ0YSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiSmF1bGEgQXN0cm9sYWJpbyBDYXJkYW4g4oCiIFZvbGFudGUgSW50ZXJyb2dhbnRlIFByb2JsZW1hIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4xNjUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4zNiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjYyfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182NDM2MDkiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInBlZGVzdGFsX2VsZXZhY2lvbl9oaWRyYXVsaWNhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiZXNtZXJhbGRhX29yb19tYXRlIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjE2NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA4NDczMzIsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfYTRmZGVmYjUifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNGZkZWZiNSIsICJlc3RydWN0dXJhX21hY3JvIjogImphdWxhX2FzdHJvbGFiaW9fY2FyZGFuIiwgIm51Y2xlb190ZW1hdGljbyI6ICJ2b2xhbnRlX2ludGVycm9nYW50ZV9wcm9ibGVtYSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAidG9ycmVzX2Jhcm9tZXRyaWNhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJyb21ib19hcnF1aXRlY3RvbmljbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDQsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgVm9sYW50ZSBJbnRlcnJvZ2FudGUgUHJvYmxlbWEifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"4.1 Formulación de Hipótesis\"\r\n     [2] \"Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\"\r\n     [3] \"hipótesis son esas respuestas tentativas.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.1 Formulación de Hipótesis\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 3\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.1 Formulación de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: hipótesis son esas respuestas tentativas.. Desarrolla 2 puntos temáticos/definiciones clave (4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Formulacion • Hipotesis • Planteado • Problema\r\n   1. 4.1 Formulación de Hipótesis\r\n   2. Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\r\n   3. Sección / Eje temático: hipótesis son esas respuestas tentativas.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"\r\n   • Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (2%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"4.1 Formulación de Hipótesis\"\r\n     [2] \"Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\"\r\n     [3] \"hipótesis son esas respuestas tentativas.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.1 Formulación de Hipótesis\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 3\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.1 Formulación de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: hipótesis son esas respuestas tentativas.. Desarrolla 2 puntos temáticos/definiciones clave (4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Formulacion • Hipotesis • Planteado • Problema\r\n   1. 4.1 Formulación de Hipótesis\r\n   2. Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\r\n   3. Sección / Eje temático: hipótesis son esas respuestas tentativas.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"\r\n   • Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (2%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5",
+          "base_tipo": "base_triangulo_equilatero",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5",
+            "animacion": "ondas_dialogo",
+            "velocidad": 0.84
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_triangulo_equilatero",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_a4fdefb5",
+                  "estructura_macro": "jaula_astrolabio_cardan",
+                  "nucleo_tematico": "volante_interrogante_problema",
+                  "mecanismo_cinetico": "torres_barometricas",
+                  "corona_superior": "cupula_geodesica_abierta",
+                  "zocalo_forma": "rombo_arquitectonico",
+                  "par_materiales": "brass_marble",
+                  "num_brazos": 4,
+                  "escala_vertical": 0.92,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Jaula Astrolabio Cardan • Volante Interrogante Problema"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.165,
+                "scale": 1.04,
+                "frecuencia": 1.36,
+                "amplitud": 0.04,
+                "fase": 0.62
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_643609",
+            "escenografia_cinetica": "pedestal_elevacion_hidraulica",
+            "acabado_material": "esmeralda_oro_mate",
+            "ritmo_cinematico": "precision_escalonada",
+            "angulo_escena": -0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 847332,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_a4fdefb5"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_a4fdefb5",
+            "estructura_macro": "jaula_astrolabio_cardan",
+            "nucleo_tematico": "volante_interrogante_problema",
+            "mecanismo_cinetico": "torres_barometricas",
+            "corona_superior": "cupula_geodesica_abierta",
+            "zocalo_forma": "rombo_arquitectonico",
+            "par_materiales": "brass_marble",
+            "num_brazos": 4,
+            "escala_vertical": 0.92,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Jaula Astrolabio Cardan • Volante Interrogante Problema"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.604,
+            1.063,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.218,
+            0.012,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 936,
+          "sweepDurMs": 1702,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.124,
+          "studioLights": {
+            "keyPos": "2.733 5.400 5.395",
+            "rimPos": "-2.590 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.",
+        "targetIndex": 76,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"",
+        "textoExtraidoOCR": "\"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\n[1] \"4.1 Formulación de Hipótesis\"\n[2] \"Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\"\n[3] \"hipótesis son esas respuestas tentativas.\"\n\"4.1 Formulación de Hipótesis\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 3\")\nFinanzas, Métricas y Estadística\nLa diapositiva aborda de forma central el tema \"4.1 Formulación de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: hipótesis son esas respuestas tentativas.. Desarrolla 2 puntos temáticos/definiciones clave (4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las).\nConceptos nucleares identificados en el texto: Formulacion • Hipotesis • Planteado • Problema\n1. 4.1 Formulación de Hipótesis\n2. Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\n3. Sección / Eje temático: hipótesis son esas respuestas tentativas.\nBase única de generación: \"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"\nModelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [3] \"hipótesis son esas respuestas tentativas.\" Organiza su contenido en torno a: [1] \"4.1 Formulación de Hipótesis\", \"4.1 Formulación de Hipótesis\", Finanzas, Métricas y Estadística, 1. 4.1 Formulación de Hipótesis. Desarrolla 12 puntos temáticos/definiciones clave (\"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):; [2] \"Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\").",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"hipótesis son esas respuestas tentativas.\"",
+          "\"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "[2] \"Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 3\")",
+          "La diapositiva aborda de forma central el tema \"4.1 Formulación de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: hipótesis son esas respuestas tentativas.. Desarrolla 2 puntos temáticos/definiciones clave (4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las).",
+          "Conceptos nucleares identificados en el texto: Formulacion • Hipotesis • Planteado • Problema",
+          "2. Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las",
+          "3. Sección / Eje temático: hipótesis son esas respuestas tentativas.",
+          "Base única de generación: \"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"",
+          "Modelo 3D principal seleccionado: Estación Cuantitativa 3D: Gráfica de Barras, Ejes y Tendencia (hero_grafica_barras_tendencia)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"4.1 Formulación de Hipótesis\"",
+          "Sección / Eje temático: Finanzas, Métricas y Estadística",
+          "Sección / Eje temático: 1. 4.1 Formulación de Hipótesis"
+        ],
+        "subtemasDetectados": [
+          "\"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "[2] \"Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 3\")",
+          "La diapositiva aborda de forma central el tema \"4.1 Formulación de Hipótesis\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: hipótesis son esas respuestas tentativas.. Desarrolla 2 puntos temáticos/definiciones clave (4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las)."
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"hipótesis son esas respuestas tentativas.\"",
+          "\"4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "[2] \"Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 3\")"
+        ],
+        "categoriaTematica": "finanzas_metricas",
+        "etiquetaTema": "Finanzas, Métricas y Estadística",
+        "modoCoreografia": "metricas_datos",
+        "etiquetaCoreografia": "Gráfica de Barras 3D en Crecimiento y Flecha de Tendencia",
+        "conceptosClave": [
+          "Formulacion",
+          "Hipotesis",
+          "Planteado",
+          "Problema"
+        ],
+        "cifrasDetectadas": [
+          "4.1",
+          "4.1",
+          "78%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          24,
+          78,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5)",
+            "categoriaId": "finanzas_metricas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "problema"
+              ]
+            },
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medición",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.1 Formulación de Hipótesis: 4.1 Formulación de Hipótesis; Una vez planteado el problema y revisada la literatura, el investigador se cuestiona: ¿Cuál es la respuesta probable a mi pregunta? Las.",
+            "sustantivosClave": [
+              "Formulacion",
+              "Hipotesis",
+              "Planteado",
+              "Problema"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "hipotesis"
+            ],
+            "metaforaVisual": "Gráfica Cuantitativa 3D"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Emergencia Vertical desde la Plataforma Base"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5)",
+        "elementoVisualId": "naturaleza__desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_calibrador_medicion",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposición Analítica en Partes, Calibrador Cuantitativo y Barras de Medición, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "ascenso_vertical_progresivo",
+        "direccionEtiqueta": "Emergencia Vertical desde la Plataforma Base",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_4_observatorio|metricas_datos|ascenso_vertical_progresivo|columnas_opuestas_duales|linear|pal_oro_azul_uabc|hero_grafica_barras_tendencia|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_6176\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_jaula_astrolabio_cardan_dc_a4fdefb5\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjEgRm9ybXVsYWNpw7NuIGRlIEhpcMOzdGVzaXM6IDQuMSBGb3JtdWxhY2nDs24gZGUgSGlww7N0ZXNpczsgVW5hIHZleiBwbGFudGVhZG8gZWwgcHJvYmxlbWEgeSByZXZpc2FkYSBsYSBsaXRlcmF0dXJhLCBlbCBpbnZlc3RpZ2Fkb3Igc2UgY3Vlc3Rpb25hOiDCv0N1w6FsIGVzIGxhIHJlc3B1ZXN0YSBwcm9iYWJsZSBhIG1pIHByZWd1bnRhPyBMYXMuIiwgInRlbWFfY2F0YWxvZ28iOiAibmF0dXJhbGV6YSIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19qYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbl9kY19hNGZkZWZiNSIsICJiYXNlX3RpcG8iOiAiYmFzZV90cmlhbmd1bG9fZXF1aWxhdGVybyIsICJpbHVtaW5hY2lvbiI6ICJmcmlhIiwgIm9iamV0b19wcmluY2lwYWwiOiB7InRpcG8iOiAiZGVzZGVfY2Vyb19qYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbl9kY19hNGZkZWZiNSIsICJhbmltYWNpb24iOiAib25kYXNfZGlhbG9nbyIsICJ2ZWxvY2lkYWQiOiAwLjg0fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90cmlhbmd1bG9fZXF1aWxhdGVybyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMS4wMiwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYTRmZGVmYjUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAidm9sYW50ZV9pbnRlcnJvZ2FudGVfcHJvYmxlbWEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInRvcnJlc19iYXJvbWV0cmljYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImN1cHVsYV9nZW9kZXNpY2FfYWJpZXJ0YSIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA0LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiSmF1bGEgQXN0cm9sYWJpbyBDYXJkYW4g4oCiIFZvbGFudGUgSW50ZXJyb2dhbnRlIFByb2JsZW1hIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAtMC4xNjUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS4zNiwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAwLjYyfV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182NDM2MDkiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogInBlZGVzdGFsX2VsZXZhY2lvbl9oaWRyYXVsaWNhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAiZXNtZXJhbGRhX29yb19tYXRlIiwgInJpdG1vX2NpbmVtYXRpY28iOiAicHJlY2lzaW9uX2VzY2Fsb25hZGEiLCAiYW5ndWxvX2VzY2VuYSI6IC0wLjE2NSwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA4NDczMzIsICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfYTRmZGVmYjUifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY19hNGZkZWZiNSIsICJlc3RydWN0dXJhX21hY3JvIjogImphdWxhX2FzdHJvbGFiaW9fY2FyZGFuIiwgIm51Y2xlb190ZW1hdGljbyI6ICJ2b2xhbnRlX2ludGVycm9nYW50ZV9wcm9ibGVtYSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAidG9ycmVzX2Jhcm9tZXRyaWNhcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJyb21ib19hcnF1aXRlY3RvbmljbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJicmFzc19tYXJibGUiLCAibnVtX2JyYXpvcyI6IDQsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgVm9sYW50ZSBJbnRlcnJvZ2FudGUgUHJvYmxlbWEifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_3_1796275756400.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_3.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:29 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:29 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
