@@ -27526,6 +27526,304 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:02 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277790156",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 19",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_34339\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"laboratorio__desde_cero_catedral_costillas_goticas_dc_bb36b957\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Esmeralda Biomédico & Ámbar Solar) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#10b981\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#38bdf8\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_7464\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_catedral_costillas_goticas_dc_bb36b957\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbsOhbGlzaXMgZGUgRGF0b3MgeSBSZXN1bHRhZG9zOiBSZWNvbGVjY2lvbmFyIGxvcyBkYXRvcyBlcyBzb2xvIGxhIG1pdGFkIGRlbCBjYW1pbm8uIFRyYW5zZm9ybWFyIGxvcyBuw7ptZXJvcyBlbiBicnV0byBvIGxhcyB0cmFuc2NyaXBjaW9uZXMgZW4gY29ub2NpbWllbnRvIMO6dGlsIGVzIGxhIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXNfZGNfYmIzNmI5NTciLCAiYmFzZV90aXBvIjogImJhc2VfdHJpYW5ndWxvX2VxdWlsYXRlcm8iLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXNfZGNfYmIzNmI5NTciLCAiYW5pbWFjaW9uIjogImJhcnJpZG9fb3B0aWNvIiwgInZlbG9jaWRhZCI6IDAuOH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfdHJpYW5ndWxvX2VxdWlsYXRlcm8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC45NSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYmIzNmI5NTciLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJjYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhcyIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImNvcm9uYV9lbmdyYW5hamVzX2Zsb3RhbnRlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjdXB1bGFfZ2VvZGVzaWNhX2FiaWVydGEiLCAiem9jYWxvX2Zvcm1hIjogImhleGFnb25vX2Jpc2VsYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182ODcxOTMiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvcm9uYV9lbmdyYW5hamVzX2Jhc2FsIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDg5MDkxNCwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19iYjM2Yjk1NyJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2JiMzZiOTU3IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJjb3JvbmFfZW5ncmFuYWplc19mbG90YW50ZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQ2F0ZWRyYWwgQ29zdGlsbGFzIEdvdGljYXMg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"Análisis de Datos y Resultados\"\r\n     [2] \"Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\r\n     [3] \"esencia del trabajo metodológico.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Análisis de Datos y Resultados\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 19\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Análisis de Datos y Resultados\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la Organiza su contenido en torno a: esencia del trabajo metodológico..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Analisis • Datos • Resultados • Recoleccionar\r\n   1. Explicación central: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\r\n   2. Sección / Eje temático: esencia del trabajo metodológico.\r\n   3. Análisis de Datos y Resultados\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\r\n   • Modelo 3D principal seleccionado: Doble Hélice de ADN 3D sobre Soporte de Laboratorio (hero_doble_helice_adn)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 740 × 412 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (91%), Azul Marino Institucional (3%), Gris Pizarra (3%), Verde Neón / Menta (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\r\n     [1] \"Análisis de Datos y Resultados\"\r\n     [2] \"Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\r\n     [3] \"esencia del trabajo metodológico.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Análisis de Datos y Resultados\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 19\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Análisis de Datos y Resultados\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la Organiza su contenido en torno a: esencia del trabajo metodológico..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Analisis • Datos • Resultados • Recoleccionar\r\n   1. Explicación central: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\r\n   2. Sección / Eje temático: esencia del trabajo metodológico.\r\n   3. Análisis de Datos y Resultados\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\r\n   • Modelo 3D principal seleccionado: Doble Hélice de ADN 3D sobre Soporte de Laboratorio (hero_doble_helice_adn)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 740 × 412 px (Relación 1.80:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (91%), Azul Marino Institucional (3%), Gris Pizarra (3%), Verde Neón / Menta (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_catedral_costillas_goticas_dc_bb36b957",
+          "base_tipo": "base_triangulo_equilatero",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_catedral_costillas_goticas_dc_bb36b957",
+            "animacion": "barrido_optico",
+            "velocidad": 0.8
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_triangulo_equilatero",
+            "estilo_movimiento": "levitacion_suave",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_bb36b957",
+                  "estructura_macro": "catedral_costillas_goticas",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "corona_engranajes_flotante",
+                  "corona_superior": "cupula_geodesica_abierta",
+                  "zocalo_forma": "hexagono_biselado",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 5,
+                  "escala_vertical": 0.92,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Catedral Costillas Goticas • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.165,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_687193",
+            "escenografia_cinetica": "corona_engranajes_basal",
+            "acabado_material": "oro_veneciano_caoba",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": 0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 890914,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_bb36b957"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_bb36b957",
+            "estructura_macro": "catedral_costillas_goticas",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "corona_engranajes_flotante",
+            "corona_superior": "cupula_geodesica_abierta",
+            "zocalo_forma": "hexagono_biselado",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 5,
+            "escala_vertical": 0.92,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Catedral Costillas Goticas • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.927,
+            1.038,
+            1.165
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.056,
+            -0.001,
+            0.063
+          ],
+          "trendAngleDeg": 15.191,
+          "trendLength": 1.732,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 944,
+          "sweepDurMs": 1646,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.340 5.400 5.825",
+            "rimPos": "-2.216 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la",
+        "targetIndex": 92,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"",
+        "textoExtraidoOCR": "\"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\nTotal de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):\n[1] \"Análisis de Datos y Resultados\"\n[2] \"Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\n[3] \"esencia del trabajo metodológico.\"\n\"Análisis de Datos y Resultados\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 19\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Análisis de Datos y Resultados\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la Organiza su contenido en torno a: esencia del trabajo metodológico..\nConceptos nucleares identificados en el texto: Analisis • Datos • Resultados • Recoleccionar\n1. Explicación central: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\n2. Sección / Eje temático: esencia del trabajo metodológico.\n3. Análisis de Datos y Resultados\nBase única de generación: \"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\nModelo 3D principal seleccionado: Doble Hélice de ADN 3D sobre Soporte de Laboratorio (hero_doble_helice_adn)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [1] \"Análisis de Datos y Resultados\" Organiza su contenido en torno a: [3] \"esencia del trabajo metodológico.\", \"Análisis de Datos y Resultados\". Desarrolla 11 puntos temáticos/definiciones clave (\"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"; Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):; \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 19\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"Análisis de Datos y Resultados\"",
+          "Explicación central: [2] \"Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "Explicación central: 3. Análisis de Datos y Resultados",
+          "\"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 19\")",
+          "La diapositiva aborda de forma central el tema \"Análisis de Datos y Resultados\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la Organiza su contenido en torno a: esencia del trabajo metodológico..",
+          "Conceptos nucleares identificados en el texto: Analisis • Datos • Resultados • Recoleccionar",
+          "1. Explicación central: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la",
+          "2. Sección / Eje temático: esencia del trabajo metodológico.",
+          "Base única de generación: \"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"",
+          "Modelo 3D principal seleccionado: Doble Hélice de ADN 3D sobre Soporte de Laboratorio (hero_doble_helice_adn)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [3] \"esencia del trabajo metodológico.\""
+        ],
+        "subtemasDetectados": [
+          "\"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 4 línea(s) (3 bloque(s) de información):",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 19\")",
+          "La diapositiva aborda de forma central el tema \"Análisis de Datos y Resultados\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la Organiza su contenido en torno a: esencia del trabajo metodológico..",
+          "Conceptos nucleares identificados en el texto: Analisis • Datos • Resultados • Recoleccionar"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"Análisis de Datos y Resultados\"",
+          "Explicación central: [2] \"Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "Explicación central: 3. Análisis de Datos y Resultados",
+          "\"Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Analisis",
+          "Datos",
+          "Resultados",
+          "Recoleccionar"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "62%",
+          "75%",
+          "90%"
+        ],
+        "valoresNumericos": [
+          44,
+          62,
+          75,
+          90
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_catedral_costillas_goticas_dc_bb36b957",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_catedral_costillas_goticas_dc_bb36b957)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "conocimiento"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "resultado"
+              ]
+            },
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medición",
+              "palabrasClave": [
+                "numeros"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Análisis de Datos y Resultados: Recoleccionar los datos es solo la mitad del camino. Transformar los números en bruto o las transcripciones en conocimiento útil es la",
+            "sustantivosClave": [
+              "Analisis",
+              "Datos",
+              "Resultados",
+              "Recoleccionar"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "conocimiento"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Convergencia desde Ejes Opuestos en Contraste"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_catedral_costillas_goticas_dc_bb36b957)",
+        "elementoVisualId": "laboratorio__desde_cero_catedral_costillas_goticas_dc_bb36b957",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_catedral_costillas_goticas_dc_bb36b957)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_prisma_sintesis_objetivo",
+          "mod_calibrador_medicion"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Prisma de Síntesis y Objetivo Conceptual, Calibrador Cuantitativo y Barras de Medición)",
+        "paleta": {
+          "id": "pal_esmeralda_solar",
+          "nombre": "Esmeralda Biomédico & Ámbar Solar",
+          "primario": "#10b981",
+          "secundario": "#fbbf24",
+          "acento": "#38bdf8",
+          "contraste": "#f43f5e",
+          "hudBg": "#021510",
+          "badgeBg": "#065f46"
+        },
+        "direccionEntrada": "ejes_opuestos_alternados",
+        "direccionEtiqueta": "Convergencia desde Ejes Opuestos en Contraste",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_7464\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_catedral_costillas_goticas_dc_bb36b957\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJBbsOhbGlzaXMgZGUgRGF0b3MgeSBSZXN1bHRhZG9zOiBSZWNvbGVjY2lvbmFyIGxvcyBkYXRvcyBlcyBzb2xvIGxhIG1pdGFkIGRlbCBjYW1pbm8uIFRyYW5zZm9ybWFyIGxvcyBuw7ptZXJvcyBlbiBicnV0byBvIGxhcyB0cmFuc2NyaXBjaW9uZXMgZW4gY29ub2NpbWllbnRvIMO6dGlsIGVzIGxhIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXNfZGNfYmIzNmI5NTciLCAiYmFzZV90aXBvIjogImJhc2VfdHJpYW5ndWxvX2VxdWlsYXRlcm8iLCAiaWx1bWluYWNpb24iOiAiZnJpYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXNfZGNfYmIzNmI5NTciLCAiYW5pbWFjaW9uIjogImJhcnJpZG9fb3B0aWNvIiwgInZlbG9jaWRhZCI6IDAuOH0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfdHJpYW5ndWxvX2VxdWlsYXRlcm8iLCAiZXN0aWxvX21vdmltaWVudG8iOiAibGV2aXRhY2lvbl9zdWF2ZSIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC45NSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYmIzNmI5NTciLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJjYXRlZHJhbF9jb3N0aWxsYXNfZ290aWNhcyIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImNvcm9uYV9lbmdyYW5hamVzX2Zsb3RhbnRlIiwgImNvcm9uYV9zdXBlcmlvciI6ICJjdXB1bGFfZ2VvZGVzaWNhX2FiaWVydGEiLCAiem9jYWxvX2Zvcm1hIjogImhleGFnb25vX2Jpc2VsYWRvIiwgInBhcl9tYXRlcmlhbGVzIjogInRpdGFuaXVtX2VtZXJhbGQiLCAibnVtX2JyYXpvcyI6IDUsICJlc2NhbGFfdmVydGljYWwiOiAwLjkyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJDYXRlZHJhbCBDb3N0aWxsYXMgR290aWNhcyDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuNSwgImFtcGxpdHVkIjogMC4wNCwgImZhc2UiOiAxLjI0fV19LCAiYWRuX29yaWdpbmFsaWRhZCI6IHsiZmlybWFfdW5pY2EiOiAib3JpZ182ODcxOTMiLCAiZXNjZW5vZ3JhZmlhX2NpbmV0aWNhIjogImNvcm9uYV9lbmdyYW5hamVzX2Jhc2FsIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAib3JvX3ZlbmVjaWFub19jYW9iYSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDg5MDkxNCwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19iYjM2Yjk1NyJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2JiMzZiOTU3IiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAiY2F0ZWRyYWxfY29zdGlsbGFzX2dvdGljYXMiLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJjb3JvbmFfZW5ncmFuYWplc19mbG90YW50ZSIsICJjb3JvbmFfc3VwZXJpb3IiOiAiY3VwdWxhX2dlb2Rlc2ljYV9hYmllcnRhIiwgInpvY2Fsb19mb3JtYSI6ICJoZXhhZ29ub19iaXNlbGFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45MiwgImFwZXJ0dXJhX3JhZGlhbCI6IDAuOTQsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQ2F0ZWRyYWwgQ29zdGlsbGFzIEdvdGljYXMg4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_19_1796277790041.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_19.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:03 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:03 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

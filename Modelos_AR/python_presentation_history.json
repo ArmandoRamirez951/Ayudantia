@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "1796169566651",
-    "nombrePresentacion": "Unidad I_Fundamentos de MetodologÃ­a_Actualizada",
-    "nombreDiapositiva": "diapositiva 19",
-    "targetIndex": 18,
-    "arquetipoId": "arq_6_comparativo",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "eje_z_profundidad",
-    "disposicionEspacial": "columnas_opuestas_duales",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_oro_azul_uabc",
-    "elementoVisualId": "hero_piramide_deductiva_inductiva",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_6_comparativo|procesos_secuencias|eje_z_profundidad|columnas_opuestas_duales|easeOutBack|pal_oro_azul_uabc|hero_piramide_deductiva_inductiva|solo_idea_principal",
-    "timestamp": 1796197816
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 2",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 2",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_1_cyber|procesos_secuencias|orbita_radial_expansiva|arco_panoramico|easeInOutSine|pal_indigo_aurora|hero_celda_manufactura_robotica|solo_idea_principal",
     "timestamp": 1796277714
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 19",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 19",
+    "targetIndex": 92,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "ejes_opuestos_alternados",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_esmeralda_solar",
+    "elementoVisualId": "hero_doble_helice_adn",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
+    "timestamp": 1796277778
   }
 ]
