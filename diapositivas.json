@@ -19464,6 +19464,321 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:35 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796269053215",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 18",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_75871\" data-anim-signature=\"arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutCubic|pal_cian_esmeralda|hero_arbol_taxonomico_metodos|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"estudio_clasico__desde_cero_jaula_astrolabio_cardan_dc_042356f4\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Cian Cuántico & Esmeralda) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#00f0ff\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_5287\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_jaula_astrolabio_cardan_dc_042356f4\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbGVtZW50b3MgZGVsIE1hcmNvIE1ldG9kb2zDs2dpY286IERlZmluaXIgeSBmdW5kYW1lbnRhciBzaSBlbCBlc3R1ZGlvIGVzIGN1YW50aXRhdGl2bywiLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9famF1bGFfYXN0cm9sYWJpb19jYXJkYW5fZGNfMDQyMzU2ZjQiLCAiYmFzZV90aXBvIjogImJhc2VfcGxhdGFmb3JtYV9kdWFsX2RpdmlkaWRhIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9famF1bGFfYXN0cm9sYWJpb19jYXJkYW5fZGNfMDQyMzU2ZjQiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuODV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3BsYXRhZm9ybWFfZHVhbF9kaXZpZGlkYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMDQyMzU2ZjQiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImFuaWxsb19zYXR1cm5vX2RvYmxlIiwgInpvY2Fsb19mb3JtYSI6ICJlc3RyZWxsYV82X3B1bnRhcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJzdGVlbF9vYnNpZGlhbiIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTg0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuMH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfOTU0NTMwIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJjb2x1bW5hdGFfaGV4YWdvbmFsX2x1eiIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9ic2lkaWFuYV9vcm9fcm9zYSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMjIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTU4MjYwLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzA0MjM1NmY0In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMDQyMzU2ZjQiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImFuaWxsb19zYXR1cm5vX2RvYmxlIiwgInpvY2Fsb19mb3JtYSI6ICJlc3RyZWxsYV82X3B1bnRhcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJzdGVlbF9vYnNpZGlhbiIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTg0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):\r\n     [1] \"Elementos del Marco Metodológico\"\r\n     [2] \"Paradigma y Enfoque\"\r\n     [3] \"Diseño y Alcance\"\r\n     [4] \"Definir y fundamentar si el estudio es cuantitativo,\"\r\n     [5] \"Especificar si es un diseño experimental o no\"\r\n     [6] \"cualitativo o mixto, apoyándose en teóricos\"\r\n     [7] \"experimental, y su alcance (exploratorio,\"\r\n     [8] \"metodológicos.\"\r\n     [9] \"descriptivo, etc.).\"\r\n     [10] \"Población y Muestra\"\r\n     [11] \"Técnicas e Instrumentos\"\r\n     [12] \"Definir la unidad de análisis (quiénes), el tamaño de\"\r\n     [13] \"Justificar el uso de encuestas, entrevistas o\"\r\n     [14] \"la población y la técnica de muestreo a utilizar.\"\r\n     [15] \"equipos técnicos, e incluir su proceso de validación\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Elementos del Marco Metodológico\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Elementos del Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Definir y fundamentar si el estudio es cuantitativo, Organiza su contenido en torno a: Paradigma y Enfoque, Diseño y Alcance, experimental, y su alcance (exploratorio,, metodológicos..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Elementos • Marco • Metodologico • Definir\r\n   1. Explicación central: Definir y fundamentar si el estudio es cuantitativo,\r\n   2. Explicación central: Especificar si es un diseño experimental o no\r\n   3. Explicación central: cualitativo o mixto, apoyándose en teóricos\r\n   4. Explicación central: Definir la unidad de análisis (quiénes), el tamaño de\r\n   5. Explicación central: Justificar el uso de encuestas, entrevistas o\r\n   6. Explicación central: la población y la técnica de muestreo a utilizar.\r\n   7. Explicación central: equipos técnicos, e incluir su proceso de validación\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"\r\n   • Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 415 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (6%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):\r\n     [1] \"Elementos del Marco Metodológico\"\r\n     [2] \"Paradigma y Enfoque\"\r\n     [3] \"Diseño y Alcance\"\r\n     [4] \"Definir y fundamentar si el estudio es cuantitativo,\"\r\n     [5] \"Especificar si es un diseño experimental o no\"\r\n     [6] \"cualitativo o mixto, apoyándose en teóricos\"\r\n     [7] \"experimental, y su alcance (exploratorio,\"\r\n     [8] \"metodológicos.\"\r\n     [9] \"descriptivo, etc.).\"\r\n     [10] \"Población y Muestra\"\r\n     [11] \"Técnicas e Instrumentos\"\r\n     [12] \"Definir la unidad de análisis (quiénes), el tamaño de\"\r\n     [13] \"Justificar el uso de encuestas, entrevistas o\"\r\n     [14] \"la población y la técnica de muestreo a utilizar.\"\r\n     [15] \"equipos técnicos, e incluir su proceso de validación\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Elementos del Marco Metodológico\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 18\")\r\n   • Área / Clasificación disciplinar: Fundamentos Académicos, Marco Conceptual y Educación\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Elementos del Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Definir y fundamentar si el estudio es cuantitativo, Organiza su contenido en torno a: Paradigma y Enfoque, Diseño y Alcance, experimental, y su alcance (exploratorio,, metodológicos..\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Elementos • Marco • Metodologico • Definir\r\n   1. Explicación central: Definir y fundamentar si el estudio es cuantitativo,\r\n   2. Explicación central: Especificar si es un diseño experimental o no\r\n   3. Explicación central: cualitativo o mixto, apoyándose en teóricos\r\n   4. Explicación central: Definir la unidad de análisis (quiénes), el tamaño de\r\n   5. Explicación central: Justificar el uso de encuestas, entrevistas o\r\n   6. Explicación central: la población y la técnica de muestreo a utilizar.\r\n   7. Explicación central: equipos técnicos, e incluir su proceso de validación\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"\r\n   • Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 415 px (Relación 1.77:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (88%), Azul Marino Institucional (6%), Azul Celeste / Cian (2%), Verde Neón / Menta (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_jaula_astrolabio_cardan_dc_042356f4",
+          "base_tipo": "base_plataforma_dual_dividida",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_jaula_astrolabio_cardan_dc_042356f4",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_plataforma_dual_dividida",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.88,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_042356f4",
+                  "estructura_macro": "jaula_astrolabio_cardan",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "pendulos_contrafase",
+                  "corona_superior": "anillo_saturno_doble",
+                  "zocalo_forma": "estrella_6_puntas",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 7,
+                  "escala_vertical": 0.984,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Jaula Astrolabio Cardan • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.22,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 0
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_954530",
+            "escenografia_cinetica": "columnata_hexagonal_luz",
+            "acabado_material": "obsidiana_oro_rosa",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": 0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 158260,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_042356f4"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_042356f4",
+            "estructura_macro": "jaula_astrolabio_cardan",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "pendulos_contrafase",
+            "corona_superior": "anillo_saturno_doble",
+            "zocalo_forma": "estrella_6_puntas",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 7,
+            "escala_vertical": 0.984,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Jaula Astrolabio Cardan • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.766,
+            0.919,
+            1.063,
+            1.199
+          ],
+          "barCenterY": [
+            -0.137,
+            -0.061,
+            0.012,
+            0.079
+          ],
+          "trendAngleDeg": 16.754,
+          "trendLength": 1.744,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 927,
+          "sweepDurMs": 2038,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 12.6,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "3.113 5.400 4.838",
+            "rimPos": "-2.949 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,",
+        "targetIndex": 66,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"",
+        "textoExtraidoOCR": "\"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"\nTotal de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):\n[1] \"Elementos del Marco Metodológico\"\n[2] \"Paradigma y Enfoque\"\n[3] \"Diseño y Alcance\"\n[4] \"Definir y fundamentar si el estudio es cuantitativo,\"\n[5] \"Especificar si es un diseño experimental o no\"\n[6] \"cualitativo o mixto, apoyándose en teóricos\"\n[7] \"experimental, y su alcance (exploratorio,\"\n[8] \"metodológicos.\"\n[9] \"descriptivo, etc.).\"\n[10] \"Población y Muestra\"\n[11] \"Técnicas e Instrumentos\"\n[12] \"Definir la unidad de análisis (quiénes), el tamaño de\"\n[13] \"Justificar el uso de encuestas, entrevistas o\"\n[14] \"la población y la técnica de muestreo a utilizar.\"\n[15] \"equipos técnicos, e incluir su proceso de validación\"\n\"Elementos del Marco Metodológico\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 18\")\nFundamentos Académicos, Marco Conceptual y Educación\nLa diapositiva aborda de forma central el tema \"Elementos del Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Definir y fundamentar si el estudio es cuantitativo, Organiza su contenido en torno a: Paradigma y Enfoque, Diseño y Alcance, experimental, y su alcance (exploratorio,, metodológicos..\nConceptos nucleares identificados en el texto: Elementos • Marco • Metodologico • Definir\n1. Explicación central: Definir y fundamentar si el estudio es cuantitativo,\n2. Explicación central: Especificar si es un diseño experimental o no\n3. Explicación central: cualitativo o mixto, apoyándose en teóricos\n4. Explicación central: Definir la unidad de análisis (quiénes), el tamaño de\n5. Explicación central: Justificar el uso de encuestas, entrevistas o\n6. Explicación central: la población y la técnica de muestreo a utilizar.\n7. Explicación central: equipos técnicos, e incluir su proceso de validación\nBase única de generación: \"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"\nModelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [4] \"Definir y fundamentar si el estudio es cuantitativo,\" Organiza su contenido en torno a: [1] \"Elementos del Marco Metodológico\", [2] \"Paradigma y Enfoque\", [3] \"Diseño y Alcance\", [8] \"metodológicos.\". Desarrolla 16 puntos temáticos/definiciones clave (\"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"; Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):; \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 18\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Definir y fundamentar si el estudio es cuantitativo,\"",
+          "Explicación central: [5] \"Especificar si es un diseño experimental o no\"",
+          "Explicación central: [6] \"cualitativo o mixto, apoyándose en teóricos\"",
+          "Explicación central: [7] \"experimental, y su alcance (exploratorio,\"",
+          "Explicación central: [12] \"Definir la unidad de análisis (quiénes), el tamaño de\"",
+          "Explicación central: [13] \"Justificar el uso de encuestas, entrevistas o\"",
+          "Explicación central: [14] \"la población y la técnica de muestreo a utilizar.\"",
+          "Explicación central: [15] \"equipos técnicos, e incluir su proceso de validación\"",
+          "Explicación central: Fundamentos Académicos, Marco Conceptual y Educación",
+          "\"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 18\")",
+          "La diapositiva aborda de forma central el tema \"Elementos del Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Definir y fundamentar si el estudio es cuantitativo, Organiza su contenido en torno a: Paradigma y Enfoque, Diseño y Alcance, experimental, y su alcance (exploratorio,, metodológicos..",
+          "Conceptos nucleares identificados en el texto: Elementos • Marco • Metodologico • Definir",
+          "1. Explicación central: Definir y fundamentar si el estudio es cuantitativo,",
+          "2. Explicación central: Especificar si es un diseño experimental o no",
+          "3. Explicación central: cualitativo o mixto, apoyándose en teóricos",
+          "4. Explicación central: Definir la unidad de análisis (quiénes), el tamaño de",
+          "5. Explicación central: Justificar el uso de encuestas, entrevistas o",
+          "6. Explicación central: la población y la técnica de muestreo a utilizar.",
+          "7. Explicación central: equipos técnicos, e incluir su proceso de validación",
+          "Base única de generación: \"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"",
+          "Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Elementos del Marco Metodológico\"",
+          "Sección / Eje temático: [2] \"Paradigma y Enfoque\"",
+          "Sección / Eje temático: [3] \"Diseño y Alcance\"",
+          "Sección / Eje temático: [8] \"metodológicos.\"",
+          "Sección / Eje temático: [9] \"descriptivo, etc.).\"",
+          "Sección / Eje temático: [10] \"Población y Muestra\"",
+          "Sección / Eje temático: [11] \"Técnicas e Instrumentos\""
+        ],
+        "subtemasDetectados": [
+          "\"Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 15 línea(s) (15 bloque(s) de información):",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 18\")",
+          "La diapositiva aborda de forma central el tema \"Elementos del Marco Metodológico\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Definir y fundamentar si el estudio es cuantitativo, Organiza su contenido en torno a: Paradigma y Enfoque, Diseño y Alcance, experimental, y su alcance (exploratorio,, metodológicos..",
+          "Conceptos nucleares identificados en el texto: Elementos • Marco • Metodologico • Definir"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Definir y fundamentar si el estudio es cuantitativo,\"",
+          "Explicación central: [5] \"Especificar si es un diseño experimental o no\"",
+          "Explicación central: [6] \"cualitativo o mixto, apoyándose en teóricos\"",
+          "Explicación central: [7] \"experimental, y su alcance (exploratorio,\"",
+          "Explicación central: [12] \"Definir la unidad de análisis (quiénes), el tamaño de\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Elementos",
+          "Marco",
+          "Metodologico",
+          "Definir"
+        ],
+        "cifrasDetectadas": [
+          "43%",
+          "61%",
+          "78%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          43,
+          61,
+          78,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_jaula_astrolabio_cardan_dc_042356f4",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_jaula_astrolabio_cardan_dc_042356f4)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": [
+                "marco",
+                "estudio"
+              ]
+            },
+            {
+              "id": "mod_calibrador_medicion",
+              "nombre": "Calibrador Cuantitativo y Barras de Medición",
+              "palabrasClave": [
+                "cuantitativo"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "elementos"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Elementos del Marco Metodológico: Definir y fundamentar si el estudio es cuantitativo,",
+            "sustantivosClave": [
+              "Elementos",
+              "Marco",
+              "Metodologico",
+              "Definir"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "estrategia_educacion"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_jaula_astrolabio_cardan_dc_042356f4)",
+        "elementoVisualId": "estudio_clasico__desde_cero_jaula_astrolabio_cardan_dc_042356f4",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_jaula_astrolabio_cardan_dc_042356f4)",
+        "secundariosIds": [
+          "mod_pila_libros_fundamentos",
+          "mod_calibrador_medicion",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Pila de Libros de Fundamentos y Marco Teórico, Calibrador Cuantitativo y Barras de Medición, Cubos de Descomposición Analítica en Partes)",
+        "paleta": {
+          "id": "pal_cian_esmeralda",
+          "nombre": "Cian Cuántico & Esmeralda",
+          "primario": "#00f0ff",
+          "secundario": "#10b981",
+          "acento": "#fbbf24",
+          "contraste": "#ec4899",
+          "hudBg": "#030712",
+          "badgeBg": "#092468"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_2_ejecutivo|conceptos_definiciones|cascada_lateral_stagger|escalera_diagonal_3d|easeInOutCubic|pal_cian_esmeralda|hero_arbol_taxonomico_metodos|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_5287\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_jaula_astrolabio_cardan_dc_042356f4\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFbGVtZW50b3MgZGVsIE1hcmNvIE1ldG9kb2zDs2dpY286IERlZmluaXIgeSBmdW5kYW1lbnRhciBzaSBlbCBlc3R1ZGlvIGVzIGN1YW50aXRhdGl2bywiLCAidGVtYV9jYXRhbG9nbyI6ICJlc3R1ZGlvX2NsYXNpY28iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9famF1bGFfYXN0cm9sYWJpb19jYXJkYW5fZGNfMDQyMzU2ZjQiLCAiYmFzZV90aXBvIjogImJhc2VfcGxhdGFmb3JtYV9kdWFsX2RpdmlkaWRhIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9famF1bGFfYXN0cm9sYWJpb19jYXJkYW5fZGNfMDQyMzU2ZjQiLCAiYW5pbWFjaW9uIjogImhvamVhcl9wYWdpbmFzIiwgInZlbG9jaWRhZCI6IDAuODV9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX3BsYXRhZm9ybWFfZHVhbF9kaXZpZGlkYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44OCwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMDQyMzU2ZjQiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImFuaWxsb19zYXR1cm5vX2RvYmxlIiwgInpvY2Fsb19mb3JtYSI6ICJlc3RyZWxsYV82X3B1bnRhcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJzdGVlbF9vYnNpZGlhbiIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTg0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgTWF0cml6IERhdG9zIFZpdmEifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IDAuMjIsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDAuMH1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfOTU0NTMwIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJjb2x1bW5hdGFfaGV4YWdvbmFsX2x1eiIsICJhY2FiYWRvX21hdGVyaWFsIjogIm9ic2lkaWFuYV9vcm9fcm9zYSIsICJyaXRtb19jaW5lbWF0aWNvIjogImltcHVsc29fcmVsb2plcm8iLCAiYW5ndWxvX2VzY2VuYSI6IDAuMjIsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogMTU4MjYwLCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjXzA0MjM1NmY0In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMDQyMzU2ZjQiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJqYXVsYV9hc3Ryb2xhYmlvX2NhcmRhbiIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogInBlbmR1bG9zX2NvbnRyYWZhc2UiLCAiY29yb25hX3N1cGVyaW9yIjogImFuaWxsb19zYXR1cm5vX2RvYmxlIiwgInpvY2Fsb19mb3JtYSI6ICJlc3RyZWxsYV82X3B1bnRhcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJzdGVlbF9vYnNpZGlhbiIsICJudW1fYnJhem9zIjogNywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTg0LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJKYXVsYSBBc3Ryb2xhYmlvIENhcmRhbiDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_18_1796269053119.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_18.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:37 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:37 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
