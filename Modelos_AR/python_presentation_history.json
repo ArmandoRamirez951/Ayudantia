@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "1796063362593",
-    "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
-    "nombreDiapositiva": "diapositiva 3",
-    "targetIndex": 2,
-    "arquetipoId": "arq_0_lab",
-    "modoCoreografia": "comparativas_listas",
-    "direccionEntrada": "ejes_opuestos_alternados",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutCubic",
-    "paletaId": "pal_purpura_neon",
-    "elementoVisualId": "hero_arbol_taxonomico_metodos",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_0_lab|comparativas_listas|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutCubic|pal_purpura_neon|hero_arbol_taxonomico_metodos|solo_idea_principal",
-    "timestamp": 1796179227
-  },
-  {
     "idDiapositiva": "1796084352028",
     "nombrePresentacion": "Unidad I_Fundamentos de Metodología_Actualizada",
     "nombreDiapositiva": "diapositiva 6",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_3_aula|procesos_secuencias|cascada_lateral_stagger|columnas_opuestas_duales|easeInOutCubic|pal_cian_esmeralda|hero_doble_helice_adn|solo_idea_principal",
     "timestamp": 1796269578
+  },
+  {
+    "idDiapositiva": "Unidad III_ Marco Teórico__diapositiva 23",
+    "nombrePresentacion": "Unidad III_ Marco Teórico",
+    "nombreDiapositiva": "diapositiva 23",
+    "targetIndex": 71,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "procesos_secuencias",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutSine",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_servidor_holografico_cloud",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutSine|pal_oro_azul_uabc|hero_servidor_holografico_cloud|solo_idea_principal",
+    "timestamp": 1796269640
   }
 ]

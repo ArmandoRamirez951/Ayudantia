@@ -21021,6 +21021,320 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 7:46 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796269645605",
+      "nombrePresentacion": "Unidad III_ Marco Teórico",
+      "nombreDiapositiva": "diapositiva 23",
+      "codigoAnimacion": "<a-entity id=\"arq_4_observatorio_42909\" data-anim-signature=\"arq_4_observatorio|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutSine|pal_oro_azul_uabc|hero_servidor_holografico_cloud|solo_idea_principal\" data-choreography=\"procesos_secuencias\" data-visual-element=\"naturaleza__desde_cero_obelisco_telescopico_dc_37cf73ae\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Oro Institucional & Azul UABC) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f5b316\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#22c55e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_3938\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_obelisco_telescopico_dc_37cf73ae\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJUYWxsZXIgUHLDoWN0aWNvOiBNYXBlbyBkZSBMaXRlcmF0dXJhOiBVc2FyIEdvb2dsZSBTY2hvbGFyIG8gYmFzZSBkZSBkYXRvcyBwYXJhIGhhbGxhciAzIHp0w4l0aW9zIChUYWxsZXIgUHLDoWN0aWNvLCBQYXNvIDEsIFBhc28gMiwgRGUgY2FkYSB6dGljdWxvLCBleHRyYWVyKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX29iZWxpc2NvX3RlbGVzY29waWNvX2RjXzM3Y2Y3M2FlIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX211ZXN0cmVvIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX29iZWxpc2NvX3RlbGVzY29waWNvX2RjXzM3Y2Y3M2FlIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX29wdGljbyIsICJ2ZWxvY2lkYWQiOiAwLjc1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wb2Rpb19tdWVzdHJlbyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMzdjZjczYWUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJvYmVsaXNjb190ZWxlc2NvcGljbyIsICJudWNsZW9fdGVtYXRpY28iOiAiZW5ncmFuYWplX3BsYW5ldGFyaW8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogInJvbWJvX2FycXVpdGVjdG9uaWNvIiwgInBhcl9tYXRlcmlhbGVzIjogImJyYXNzX21hcmJsZSIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgRW5ncmFuYWplIFBsYW5ldGFyaW8ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjIyLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMjIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNTQ3MTEwIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwYWJlbGxvbl9jb2x1bW5hc19jbGFzaWNhcyIsICJhY2FiYWRvX21hdGVyaWFsIjogImFtYXRpc3RhX3BsYXRhX2x1bmFyIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiZmx1aWRvX2FybW9uaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3NTA4MzksICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfMzdjZjczYWUifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18zN2NmNzNhZSIsICJlc3RydWN0dXJhX21hY3JvIjogIm9iZWxpc2NvX3RlbGVzY29waWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJlbmdyYW5hamVfcGxhbmV0YXJpbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYmFuZGVyYXNfcGxhY2FzX2dpcmF0b3JpYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImRpYWRlbWFfYXJjb3NfZG9yYWRvcyIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA2LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMTYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIk9iZWxpc2NvIFRlbGVzY29waWNvIOKAoiBFbmdyYW5hamUgUGxhbmV0YXJpbyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 18 línea(s) (18 bloque(s) de información):\r\n     [1] \"Taller Práctico: Mapeo de Literatura\"\r\n     [2] \"Paso 1: Búsqueda\"\r\n     [3] \"Usar Google Scholar o base de datos para hallar 3 ztÉtios\"\r\n     [4] \"Dinámica de Sesión\"\r\n     [5] \"cÉntfficos sobre el tema.\"\r\n     [6] \"Con base en el problema seleccionado en la\"\r\n     [7] \"Paso 2: Extracción (M. Empírico)\"\r\n     [8] \"Unidad II, iniciar la búsqueda de literatura y\"\r\n     [9] \"De cada zticulo, extraer: Autor(año), Objetivo, Muestra y Resultado\"\r\n     [10] \"estructura teórica.\"\r\n     [11] \"principal.\"\r\n     [12] \"Entregable por equipo:\"\r\n     [13] \"Paso 3: M. Conceptual\"\r\n     [14] \"IJna matriz bibliográfica (Tabla de Excel/Word)\"\r\n     [15] \"Identificar las 2 de su y redactar su\"\r\n     [16] \"con al menos 3 fuentes y un esbozo de los\"\r\n     [17] \"definición teórica (citada).\"\r\n     [18] \"marcos.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Taller Práctico: Mapeo de Literatura\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 23\")\r\n   • Área / Clasificación disciplinar: Tecnología, Software, Sistemas e IA\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Taller Práctico: Mapeo de Literatura\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Usar Google Scholar o base de datos para hallar 3 ztÉtios Organiza su contenido en torno a: Dinámica de Sesión, cÉntfficos sobre el tema., estructura teórica., principal.. Desarrolla 6 puntos temáticos/definiciones clave (Taller Práctico: Mapeo de Literatura; Paso 1: Búsqueda; Paso 2: Extracción (M. Empírico)).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Taller • Practico • Mapeo • Literatura\r\n   1. Explicación central: Usar Google Scholar o base de datos para hallar 3 ztÉtios\r\n   2. Explicación central: Con base en el problema seleccionado en la\r\n   3. Explicación central: Unidad II, iniciar la búsqueda de literatura y\r\n   4. Explicación central: IJna matriz bibliográfica (Tabla de Excel/Word)\r\n   5. Explicación central: Identificar las 2 de su y redactar su\r\n   6. Explicación central: con al menos 3 fuentes y un esbozo de los\r\n   7. Taller Práctico: Mapeo de Literatura\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"\r\n   • Modelo 3D principal seleccionado: Torre Servidor Blade 3D con LEDs y Turbina (hero_servidor_holografico_cloud)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (61%), Azul Marino Institucional (32%), Verde Neón / Menta (2%), Azul Celeste / Cian (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 18 línea(s) (18 bloque(s) de información):\r\n     [1] \"Taller Práctico: Mapeo de Literatura\"\r\n     [2] \"Paso 1: Búsqueda\"\r\n     [3] \"Usar Google Scholar o base de datos para hallar 3 ztÉtios\"\r\n     [4] \"Dinámica de Sesión\"\r\n     [5] \"cÉntfficos sobre el tema.\"\r\n     [6] \"Con base en el problema seleccionado en la\"\r\n     [7] \"Paso 2: Extracción (M. Empírico)\"\r\n     [8] \"Unidad II, iniciar la búsqueda de literatura y\"\r\n     [9] \"De cada zticulo, extraer: Autor(año), Objetivo, Muestra y Resultado\"\r\n     [10] \"estructura teórica.\"\r\n     [11] \"principal.\"\r\n     [12] \"Entregable por equipo:\"\r\n     [13] \"Paso 3: M. Conceptual\"\r\n     [14] \"IJna matriz bibliográfica (Tabla de Excel/Word)\"\r\n     [15] \"Identificar las 2 de su y redactar su\"\r\n     [16] \"con al menos 3 fuentes y un esbozo de los\"\r\n     [17] \"definición teórica (citada).\"\r\n     [18] \"marcos.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Taller Práctico: Mapeo de Literatura\"\r\n   • Presentación / Unidad: \"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 23\")\r\n   • Área / Clasificación disciplinar: Tecnología, Software, Sistemas e IA\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Taller Práctico: Mapeo de Literatura\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Usar Google Scholar o base de datos para hallar 3 ztÉtios Organiza su contenido en torno a: Dinámica de Sesión, cÉntfficos sobre el tema., estructura teórica., principal.. Desarrolla 6 puntos temáticos/definiciones clave (Taller Práctico: Mapeo de Literatura; Paso 1: Búsqueda; Paso 2: Extracción (M. Empírico)).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Taller • Practico • Mapeo • Literatura\r\n   1. Explicación central: Usar Google Scholar o base de datos para hallar 3 ztÉtios\r\n   2. Explicación central: Con base en el problema seleccionado en la\r\n   3. Explicación central: Unidad II, iniciar la búsqueda de literatura y\r\n   4. Explicación central: IJna matriz bibliográfica (Tabla de Excel/Word)\r\n   5. Explicación central: Identificar las 2 de su y redactar su\r\n   6. Explicación central: con al menos 3 fuentes y un esbozo de los\r\n   7. Taller Práctico: Mapeo de Literatura\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"\r\n   • Modelo 3D principal seleccionado: Torre Servidor Blade 3D con LEDs y Turbina (hero_servidor_holografico_cloud)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 736 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (61%), Azul Marino Institucional (32%), Verde Neón / Menta (2%), Azul Celeste / Cian (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_obelisco_telescopico_dc_37cf73ae",
+          "base_tipo": "base_podio_muestreo",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_obelisco_telescopico_dc_37cf73ae",
+            "animacion": "barrido_optico",
+            "velocidad": 0.75
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_podio_muestreo",
+            "estilo_movimiento": "balanceo_pendular",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_37cf73ae",
+                  "estructura_macro": "obelisco_telescopico",
+                  "nucleo_tematico": "engranaje_planetario",
+                  "mecanismo_cinetico": "banderas_placas_giratorias",
+                  "corona_superior": "diadema_arcos_dorados",
+                  "zocalo_forma": "rombo_arquitectonico",
+                  "par_materiales": "brass_marble",
+                  "num_brazos": 6,
+                  "escala_vertical": 1.016,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Obelisco Telescopico • Engranaje Planetario"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.22,
+                "scale": 1.04,
+                "frecuencia": 1.22,
+                "amplitud": 0.04,
+                "fase": 2.79
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_547110",
+            "escenografia_cinetica": "pabellon_columnas_clasicas",
+            "acabado_material": "amatista_plata_lunar",
+            "ritmo_cinematico": "fluido_armonico",
+            "angulo_escena": -0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 750839,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_37cf73ae"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_37cf73ae",
+            "estructura_macro": "obelisco_telescopico",
+            "nucleo_tematico": "engranaje_planetario",
+            "mecanismo_cinetico": "banderas_placas_giratorias",
+            "corona_superior": "diadema_arcos_dorados",
+            "zocalo_forma": "rombo_arquitectonico",
+            "par_materiales": "brass_marble",
+            "num_brazos": 6,
+            "escala_vertical": 1.016,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Obelisco Telescopico • Engranaje Planetario"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.774,
+            0.893,
+            1.029,
+            1.191
+          ],
+          "barCenterY": [
+            -0.133,
+            -0.074,
+            -0.006,
+            0.075
+          ],
+          "trendAngleDeg": 16.132,
+          "trendLength": 1.739,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1218,
+          "sweepDurMs": 1708,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.234 5.400 5.921",
+            "rimPos": "-2.116 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).",
+        "targetIndex": 71,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"",
+        "textoExtraidoOCR": "\"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"\nTotal de bloques/líneas de texto leídos en la imagen: 18 línea(s) (18 bloque(s) de información):\n[1] \"Taller Práctico: Mapeo de Literatura\"\n[2] \"Paso 1: Búsqueda\"\n[3] \"Usar Google Scholar o base de datos para hallar 3 ztÉtios\"\n[4] \"Dinámica de Sesión\"\n[5] \"cÉntfficos sobre el tema.\"\n[6] \"Con base en el problema seleccionado en la\"\n[7] \"Paso 2: Extracción (M. Empírico)\"\n[8] \"Unidad II, iniciar la búsqueda de literatura y\"\n[9] \"De cada zticulo, extraer: Autor(año), Objetivo, Muestra y Resultado\"\n[10] \"estructura teórica.\"\n[11] \"principal.\"\n[12] \"Entregable por equipo:\"\n[13] \"Paso 3: M. Conceptual\"\n[14] \"IJna matriz bibliográfica (Tabla de Excel/Word)\"\n[15] \"Identificar las 2 de su y redactar su\"\n[16] \"con al menos 3 fuentes y un esbozo de los\"\n[17] \"definición teórica (citada).\"\n[18] \"marcos.\"\n\"Taller Práctico: Mapeo de Literatura\"\n\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 23\")\nTecnología, Software, Sistemas e IA\nLa diapositiva aborda de forma central el tema \"Taller Práctico: Mapeo de Literatura\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Usar Google Scholar o base de datos para hallar 3 ztÉtios Organiza su contenido en torno a: Dinámica de Sesión, cÉntfficos sobre el tema., estructura teórica., principal.. Desarrolla 6 puntos temáticos/definiciones clave (Taller Práctico: Mapeo de Literatura; Paso 1: Búsqueda; Paso 2: Extracción (M. Empírico)).\nConceptos nucleares identificados en el texto: Taller • Practico • Mapeo • Literatura\n1. Explicación central: Usar Google Scholar o base de datos para hallar 3 ztÉtios\n2. Explicación central: Con base en el problema seleccionado en la\n3. Explicación central: Unidad II, iniciar la búsqueda de literatura y\n4. Explicación central: IJna matriz bibliográfica (Tabla de Excel/Word)\n5. Explicación central: Identificar las 2 de su y redactar su\n6. Explicación central: con al menos 3 fuentes y un esbozo de los\n7. Taller Práctico: Mapeo de Literatura\nBase única de generación: \"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"\nModelo 3D principal seleccionado: Torre Servidor Blade 3D con LEDs y Turbina (hero_servidor_holografico_cloud)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: [3] \"Usar Google Scholar o base de datos para hallar 3 ztÉtios\" Organiza su contenido en torno a: [4] \"Dinámica de Sesión\", [5] \"cÉntfficos sobre el tema.\", [10] \"estructura teórica.\", [11] \"principal.\". Desarrolla 23 puntos temáticos/definiciones clave (\"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"; Total de bloques/líneas de texto leídos en la imagen: 18 línea(s) (18 bloque(s) de información):; [1] \"Taller Práctico: Mapeo de Literatura\").",
+        "informacionQueProporciona": [
+          "Explicación central: [3] \"Usar Google Scholar o base de datos para hallar 3 ztÉtios\"",
+          "Explicación central: [6] \"Con base en el problema seleccionado en la\"",
+          "Explicación central: [8] \"Unidad II, iniciar la búsqueda de literatura y\"",
+          "Explicación central: [14] \"IJna matriz bibliográfica (Tabla de Excel/Word)\"",
+          "Explicación central: [15] \"Identificar las 2 de su y redactar su\"",
+          "Explicación central: [16] \"con al menos 3 fuentes y un esbozo de los\"",
+          "\"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 18 línea(s) (18 bloque(s) de información):",
+          "[1] \"Taller Práctico: Mapeo de Literatura\"",
+          "[2] \"Paso 1: Búsqueda\"",
+          "[7] \"Paso 2: Extracción (M. Empírico)\"",
+          "[9] \"De cada zticulo, extraer: Autor(año), Objetivo, Muestra y Resultado\"",
+          "[12] \"Entregable por equipo:\"",
+          "[13] \"Paso 3: M. Conceptual\"",
+          "\"Taller Práctico: Mapeo de Literatura\"",
+          "\"Unidad III_ Marco Teórico\" (Diapositiva: \"diapositiva 23\")",
+          "La diapositiva aborda de forma central el tema \"Taller Práctico: Mapeo de Literatura\" dentro de \"Unidad III_ Marco Teórico\". Expone específicamente que: Usar Google Scholar o base de datos para hallar 3 ztÉtios Organiza su contenido en torno a: Dinámica de Sesión, cÉntfficos sobre el tema., estructura teórica., principal.. Desarrolla 6 puntos temáticos/definiciones clave (Taller Práctico: Mapeo de Literatura; Paso 1: Búsqueda; Paso 2: Extracción (M. Empírico)).",
+          "Conceptos nucleares identificados en el texto: Taller • Practico • Mapeo • Literatura",
+          "1. Explicación central: Usar Google Scholar o base de datos para hallar 3 ztÉtios",
+          "2. Explicación central: Con base en el problema seleccionado en la",
+          "3. Explicación central: Unidad II, iniciar la búsqueda de literatura y",
+          "4. Explicación central: IJna matriz bibliográfica (Tabla de Excel/Word)",
+          "5. Explicación central: Identificar las 2 de su y redactar su",
+          "6. Explicación central: con al menos 3 fuentes y un esbozo de los",
+          "7. Taller Práctico: Mapeo de Literatura",
+          "Base única de generación: \"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"",
+          "Modelo 3D principal seleccionado: Torre Servidor Blade 3D con LEDs y Turbina (hero_servidor_holografico_cloud)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [4] \"Dinámica de Sesión\"",
+          "Sección / Eje temático: [5] \"cÉntfficos sobre el tema.\"",
+          "Sección / Eje temático: [10] \"estructura teórica.\"",
+          "Sección / Eje temático: [11] \"principal.\"",
+          "Sección / Eje temático: [17] \"definición teórica (citada).\"",
+          "Sección / Eje temático: [18] \"marcos.\"",
+          "Sección / Eje temático: Tecnología, Software, Sistemas e IA"
+        ],
+        "subtemasDetectados": [
+          "\"Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 18 línea(s) (18 bloque(s) de información):",
+          "[1] \"Taller Práctico: Mapeo de Literatura\"",
+          "[2] \"Paso 1: Búsqueda\"",
+          "[7] \"Paso 2: Extracción (M. Empírico)\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [3] \"Usar Google Scholar o base de datos para hallar 3 ztÉtios\"",
+          "Explicación central: [6] \"Con base en el problema seleccionado en la\"",
+          "Explicación central: [8] \"Unidad II, iniciar la búsqueda de literatura y\"",
+          "Explicación central: [14] \"IJna matriz bibliográfica (Tabla de Excel/Word)\"",
+          "Explicación central: [15] \"Identificar las 2 de su y redactar su\""
+        ],
+        "categoriaTematica": "tecnologia_redes_ia",
+        "etiquetaTema": "Tecnología, Software, Sistemas e IA",
+        "modoCoreografia": "procesos_secuencias",
+        "etiquetaCoreografia": "Torre Servidor y Unidad de Procesamiento Digital 3D",
+        "conceptosClave": [
+          "Taller",
+          "Practico",
+          "Mapeo",
+          "Literatura"
+        ],
+        "cifrasDetectadas": [
+          "44%",
+          "58%",
+          "74%",
+          "93%"
+        ],
+        "valoresNumericos": [
+          44,
+          58,
+          74,
+          93
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_obelisco_telescopico_dc_37cf73ae",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_obelisco_telescopico_dc_37cf73ae)",
+            "categoriaId": "tecnologia_redes_ia",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "datos"
+              ]
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Taller Práctico: Mapeo de Literatura: Usar Google Scholar o base de datos para hallar 3 ztÉtios (Taller Práctico, Paso 1, Paso 2, De cada zticulo, extraer).",
+            "sustantivosClave": [
+              "Taller",
+              "Practico",
+              "Mapeo",
+              "Literatura"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "base de datos"
+            ],
+            "metaforaVisual": "Servidor y Procesador Digital"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_obelisco_telescopico_dc_37cf73ae)",
+        "elementoVisualId": "naturaleza__desde_cero_obelisco_telescopico_dc_37cf73ae",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_obelisco_telescopico_dc_37cf73ae)",
+        "secundariosIds": [
+          "mod_carpeta_muestreo_datos",
+          "mod_prisma_sintesis_objetivo",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Portapapeles de Muestreo y Registro de Datos, Prisma de Síntesis y Objetivo Conceptual, Cubos de Descomposición Analítica en Partes)",
+        "paleta": {
+          "id": "pal_oro_azul_uabc",
+          "nombre": "Oro Institucional & Azul UABC",
+          "primario": "#f5b316",
+          "secundario": "#38bdf8",
+          "acento": "#22c55e",
+          "contraste": "#a855f7",
+          "hudBg": "#061539",
+          "badgeBg": "#00843d"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutSine",
+        "staggerMs": 260,
+        "durBase": 2100,
+        "firma": "arq_4_observatorio|procesos_secuencias|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutSine|pal_oro_azul_uabc|hero_servidor_holografico_cloud|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_3938\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_obelisco_telescopico_dc_37cf73ae\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJUYWxsZXIgUHLDoWN0aWNvOiBNYXBlbyBkZSBMaXRlcmF0dXJhOiBVc2FyIEdvb2dsZSBTY2hvbGFyIG8gYmFzZSBkZSBkYXRvcyBwYXJhIGhhbGxhciAzIHp0w4l0aW9zIChUYWxsZXIgUHLDoWN0aWNvLCBQYXNvIDEsIFBhc28gMiwgRGUgY2FkYSB6dGljdWxvLCBleHRyYWVyKS4iLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX29iZWxpc2NvX3RlbGVzY29waWNvX2RjXzM3Y2Y3M2FlIiwgImJhc2VfdGlwbyI6ICJiYXNlX3BvZGlvX211ZXN0cmVvIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX29iZWxpc2NvX3RlbGVzY29waWNvX2RjXzM3Y2Y3M2FlIiwgImFuaW1hY2lvbiI6ICJiYXJyaWRvX29wdGljbyIsICJ2ZWxvY2lkYWQiOiAwLjc1fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9wb2Rpb19tdWVzdHJlbyIsICJlc3RpbG9fbW92aW1pZW50byI6ICJiYWxhbmNlb19wZW5kdWxhciIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfMzdjZjczYWUiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJvYmVsaXNjb190ZWxlc2NvcGljbyIsICJudWNsZW9fdGVtYXRpY28iOiAiZW5ncmFuYWplX3BsYW5ldGFyaW8iLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImJhbmRlcmFzX3BsYWNhc19naXJhdG9yaWFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJkaWFkZW1hX2FyY29zX2RvcmFkb3MiLCAiem9jYWxvX2Zvcm1hIjogInJvbWJvX2FycXVpdGVjdG9uaWNvIiwgInBhcl9tYXRlcmlhbGVzIjogImJyYXNzX21hcmJsZSIsICJudW1fYnJhem9zIjogNiwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJPYmVsaXNjbyBUZWxlc2NvcGljbyDigKIgRW5ncmFuYWplIFBsYW5ldGFyaW8ifSwgInBvcyI6IFswLjAsIC0wLjQ2LCAwLjBdLCAicm90WSI6IC0wLjIyLCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMjIsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMi43OX1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfNTQ3MTEwIiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJwYWJlbGxvbl9jb2x1bW5hc19jbGFzaWNhcyIsICJhY2FiYWRvX21hdGVyaWFsIjogImFtYXRpc3RhX3BsYXRhX2x1bmFyIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiZmx1aWRvX2FybW9uaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAtMC4yMiwgImVzX2FjdHVhbGl6YWNpb24iOiBmYWxzZSwgInNlbWlsbGFfY3JlYXRpdmEiOiA3NTA4MzksICJtb2RvX2Rlc2RlX2Nlcm8iOiB0cnVlLCAiZmlybWFfcGxhbm8iOiAiZGNfMzdjZjczYWUifSwgInBhbGV0YV92aXN1YWwiOiBbIiMzOGJkZjgiLCAiIzEwYjk4MSIsICIjZjViMzE2Il0sICJ2YXJpYW50ZV9pbmRleCI6IDAsICJwbGFub19kZXNkZV9jZXJvIjogeyJmaXJtYV9wbGFubyI6ICJkY18zN2NmNzNhZSIsICJlc3RydWN0dXJhX21hY3JvIjogIm9iZWxpc2NvX3RlbGVzY29waWNvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJlbmdyYW5hamVfcGxhbmV0YXJpbyIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYmFuZGVyYXNfcGxhY2FzX2dpcmF0b3JpYXMiLCAiY29yb25hX3N1cGVyaW9yIjogImRpYWRlbWFfYXJjb3NfZG9yYWRvcyIsICJ6b2NhbG9fZm9ybWEiOiAicm9tYm9fYXJxdWl0ZWN0b25pY28iLCAicGFyX21hdGVyaWFsZXMiOiAiYnJhc3NfbWFyYmxlIiwgIm51bV9icmF6b3MiOiA2LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wMTYsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIk9iZWxpc2NvIFRlbGVzY29waWNvIOKAoiBFbmdyYW5hamUgUGxhbmV0YXJpbyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_23_1796269645406.png",
+      "mindFile": "Modelos_AR/Unidad_III__Marco_Teorico_diapositiva_23.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 7:47 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 7:47 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
