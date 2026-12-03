@@ -25655,6 +25655,634 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 9:52 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277301852",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 13",
+      "codigoAnimacion": "<a-entity id=\"arq_4_observatorio_78725\" data-anim-signature=\"arq_4_observatorio|metricas_datos|cascada_lateral_stagger|diamante_orbital|easeInOutCubic|pal_coral_cobalto|hero_arquitectura_estrategica|solo_idea_principal\" data-choreography=\"metricas_datos\" data-visual-element=\"estudio_clasico__desde_cero_pabellon_voladizo_dc_9138ddbf\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_8903\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_pabellon_voladizo_dc_9138ddbf\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjcgU2VsZWNjacOzbiBkZSBsYSBNdWVzdHJhOiA0LjcgU2VsZWNjacOzbiBkZSBsYSBNdWVzdHJhOyBMYSBzZWxlY2Npw7NuIHJlcXVpZXJlIGRlZmluaXIgY2xhcmFtZW50ZSBsYSB1bmlkYWQgZGUgYW7DoWxpc2lzIChwZXJzb25hcywgZW1wcmVzYXMsIGV4cGVkaWVudGVzKSB5IGVzdGFibGVjZXIgY3JpdGVyaW9zIGVzdHJpY3RvcyBkZSBlbGVnaWJpbGlkYWQ6OyBDcml0ZXJpb3MgZGUgaGNsdXNpw7NuOiBDYXJhY3RlcsOtc3RpY2FzIHF1ZSBkZWJlbiB0ZW5lciBsb3Mgc3VqZXRvcyBwYXJhIHBhcnRpY2lwYXIgKEVqLiBNYXlvciBkZSBlZGFkLCAyIGHDsW9zIGRlIGFudGlnw7xlZGFkKS4uIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3BhYmVsbG9uX3ZvbGFkaXpvX2RjXzkxMzhkZGJmIiwgImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcGFiZWxsb25fdm9sYWRpem9fZGNfOTEzOGRkYmYiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZCI6IDAuNzJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC45NSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfOTEzOGRkYmYiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwYWJlbGxvbl92b2xhZGl6byIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFyY29zX3B1ZW50ZV9wdWxzbyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZXN0cmVsbGFfYXN0cm9sYWJpbyIsICJ6b2NhbG9fZm9ybWEiOiAiYW5pbGxvX2Zsb3RhbnRlX2RvYmxlIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBNYXRyaXogRGF0b3MgVml2YSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4yMiwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjUsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS44Nn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTg4OTQ1IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhbmlsbG9zX3BlbmR1bG9fb3JiaXRhbCIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYmFsdG9fY29icmVfY2VwaWxsYWRvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib2xlYWplX29yZ2FuaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDM5MjY2NiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY185MTM4ZGRiZiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzkxMzhkZGJmIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGFiZWxsb25fdm9sYWRpem8iLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhcmNvc19wdWVudGVfcHVsc28iLCAiY29yb25hX3N1cGVyaW9yIjogImVzdHJlbGxhX2FzdHJvbGFiaW8iLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJzdGVlbF9vYnNpZGlhbiIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTUyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQYWJlbGxvbiBWb2xhZGl6byDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):\r\n     [1] \"4.7 Selección de la Muestra\"\r\n     [2] \"Delimitación de Casos\"\r\n     [3] \"La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\"\r\n     [4] \"Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).\"\r\n     [5] \"Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).\"\r\n     [6] \"Criterios de Elininación: Razones para descartar datos ya recolectados (Ej. Encuestas incompletas).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.7 Selección de la Muestra\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 13\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.7 Selección de la Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: Delimitación de Casos. Desarrolla 5 puntos temáticos/definiciones clave (4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Seleccion • Muestra • Requiere • Definir\r\n   1. 4.7 Selección de la Muestra\r\n   2. La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\r\n   3. Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).\r\n   4. Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).\r\n   5. Criterios de Elininación: Razones para descartar datos ya recolectados (Ej. Encuestas incompletas).\r\n   6. Sección / Eje temático: Delimitación de Casos\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"\r\n   • Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (78%), Blanco / Gris Muy Claro (8%), Azul Marino Institucional (5%), Azul Celeste / Cian (2%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):\r\n     [1] \"4.7 Selección de la Muestra\"\r\n     [2] \"Delimitación de Casos\"\r\n     [3] \"La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\"\r\n     [4] \"Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).\"\r\n     [5] \"Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).\"\r\n     [6] \"Criterios de Elininación: Razones para descartar datos ya recolectados (Ej. Encuestas incompletas).\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.7 Selección de la Muestra\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 13\")\r\n   • Área / Clasificación disciplinar: Finanzas, Métricas y Estadística\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.7 Selección de la Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: Delimitación de Casos. Desarrolla 5 puntos temáticos/definiciones clave (4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Seleccion • Muestra • Requiere • Definir\r\n   1. 4.7 Selección de la Muestra\r\n   2. La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\r\n   3. Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).\r\n   4. Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).\r\n   5. Criterios de Elininación: Razones para descartar datos ya recolectados (Ej. Encuestas incompletas).\r\n   6. Sección / Eje temático: Delimitación de Casos\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"\r\n   • Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 412 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (78%), Blanco / Gris Muy Claro (8%), Azul Marino Institucional (5%), Azul Celeste / Cian (2%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_pabellon_voladizo_dc_9138ddbf",
+          "base_tipo": "base_brujula_octagonal",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_pabellon_voladizo_dc_9138ddbf",
+            "animacion": "rotacion_suave",
+            "velocidad": 0.72
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_brujula_octagonal",
+            "estilo_movimiento": "barrido_panoramico",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_9138ddbf",
+                  "estructura_macro": "pabellon_voladizo",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "arcos_puente_pulso",
+                  "corona_superior": "estrella_astrolabio",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "steel_obsidian",
+                  "num_brazos": 3,
+                  "escala_vertical": 0.952,
+                  "apertura_radial": 0.94,
+                  "etiqueta_escultura": "Pabellon Voladizo • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.22,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 1.86
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_188945",
+            "escenografia_cinetica": "anillos_pendulo_orbital",
+            "acabado_material": "cobalto_cobre_cepillado",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": 0.22,
+            "es_actualizacion": false,
+            "semilla_creativa": 392666,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_9138ddbf"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_9138ddbf",
+            "estructura_macro": "pabellon_voladizo",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "arcos_puente_pulso",
+            "corona_superior": "estrella_astrolabio",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "steel_obsidian",
+            "num_brazos": 3,
+            "escala_vertical": 0.952,
+            "apertura_radial": 0.94,
+            "etiqueta_escultura": "Pabellon Voladizo • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.604,
+            1.038,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.218,
+            -0.001,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1203,
+          "sweepDurMs": 1663,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 13.7,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.953 5.400 5.095",
+            "rimPos": "-2.798 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..",
+        "targetIndex": 86,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"",
+        "textoExtraidoOCR": "\"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"\nTotal de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):\n[1] \"4.7 Selección de la Muestra\"\n[2] \"Delimitación de Casos\"\n[3] \"La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\"\n[4] \"Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).\"\n[5] \"Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).\"\n[6] \"Criterios de Elininación: Razones para descartar datos ya recolectados (Ej. Encuestas incompletas).\"\n\"4.7 Selección de la Muestra\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 13\")\nFinanzas, Métricas y Estadística\nLa diapositiva aborda de forma central el tema \"4.7 Selección de la Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: Delimitación de Casos. Desarrolla 5 puntos temáticos/definiciones clave (4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).).\nConceptos nucleares identificados en el texto: Seleccion • Muestra • Requiere • Definir\n1. 4.7 Selección de la Muestra\n2. La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\n3. Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).\n4. Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).\n5. Criterios de Elininación: Razones para descartar datos ya recolectados (Ej. Encuestas incompletas).\n6. Sección / Eje temático: Delimitación de Casos\nBase única de generación: \"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"\nModelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [1] \"4.7 Selección de la Muestra\" Organiza su contenido en torno a: [2] \"Delimitación de Casos\", \"4.7 Selección de la Muestra\", Finanzas, Métricas y Estadística. Desarrolla 18 puntos temáticos/definiciones clave (\"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"; Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):; [3] \"La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\").",
+        "informacionQueProporciona": [
+          "Explicación central: [1] \"4.7 Selección de la Muestra\"",
+          "Explicación central: 1. 4.7 Selección de la Muestra",
+          "\"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):",
+          "[3] \"La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\"",
+          "[4] \"Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).\"",
+          "[5] \"Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).\"",
+          "[6] \"Criterios de Elininación: Razones para descartar datos ya recolectados (Ej. Encuestas incompletas).\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 13\")",
+          "La diapositiva aborda de forma central el tema \"4.7 Selección de la Muestra\" dentro de \"Unidad IV_ Diseño Metodológico\". Organiza su contenido en torno a: Delimitación de Casos. Desarrolla 5 puntos temáticos/definiciones clave (4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).).",
+          "Conceptos nucleares identificados en el texto: Seleccion • Muestra • Requiere • Definir",
+          "2. La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:",
+          "3. Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).",
+          "4. Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).",
+          "5. Criterios de Elininación: Razones para descartar datos ya recolectados (Ej. Encuestas incompletas).",
+          "6. Sección / Eje temático: Delimitación de Casos",
+          "Base única de generación: \"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"",
+          "Modelo 3D principal seleccionado: Templete Conceptual 3D de 4 Pilares y Síntesis (hero_arquitectura_estrategica)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Alto (óptimo para detección inmediata por cámara AR)",
+          "Sección / Eje temático: [2] \"Delimitación de Casos\"",
+          "Sección / Eje temático: Finanzas, Métricas y Estadística"
+        ],
+        "subtemasDetectados": [
+          "\"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):",
+          "[3] \"La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\"",
+          "[4] \"Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad).\"",
+          "[5] \"Criterios de Exclusión: Características que descalifican al sujeto (Ej. Estar en periodo de prueba).\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [1] \"4.7 Selección de la Muestra\"",
+          "Explicación central: 1. 4.7 Selección de la Muestra",
+          "\"4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 12 línea(s) (6 bloque(s) de información):",
+          "[3] \"La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:\""
+        ],
+        "categoriaTematica": "finanzas_metricas",
+        "etiquetaTema": "Finanzas, Métricas y Estadística",
+        "modoCoreografia": "metricas_datos",
+        "etiquetaCoreografia": "Gráfica de Barras 3D en Crecimiento y Flecha de Tendencia",
+        "conceptosClave": [
+          "Seleccion",
+          "Muestra",
+          "Requiere",
+          "Definir"
+        ],
+        "cifrasDetectadas": [
+          "4.7",
+          "4.7",
+          "75%",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          24,
+          75,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_pabellon_voladizo_dc_9138ddbf",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_pabellon_voladizo_dc_9138ddbf)",
+            "categoriaId": "finanzas_metricas",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": [
+                "caracteristicas"
+              ]
+            },
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "unidad"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "unidad"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.7 Selección de la Muestra: 4.7 Selección de la Muestra; La selección requiere definir claramente la unidad de análisis (personas, empresas, expedientes) y establecer criterios estrictos de elegibilidad:; Criterios de hclusión: Características que deben tener los sujetos para participar (Ej. Mayor de edad, 2 años de antigüedad)..",
+            "sustantivosClave": [
+              "Seleccion",
+              "Muestra",
+              "Requiere",
+              "Definir"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "finanzas_metricas"
+            ],
+            "metaforaVisual": "Gráfica Cuantitativa 3D"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Despliegue Lateral Escalonado (Stagger Direccional)"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_pabellon_voladizo_dc_9138ddbf)",
+        "elementoVisualId": "estudio_clasico__desde_cero_pabellon_voladizo_dc_9138ddbf",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_pabellon_voladizo_dc_9138ddbf)",
+        "secundariosIds": [
+          "mod_prisma_sintesis_objetivo",
+          "mod_brujula_ruta_temario",
+          "mod_indice_temario_escalonado"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Prisma de Síntesis y Objetivo Conceptual, Brújula Señalizadora de Temario y Enfoques, Índice Modular de Temario y Bases Epistemológicas)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energético & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "cascada_lateral_stagger",
+        "direccionEtiqueta": "Despliegue Lateral Escalonado (Stagger Direccional)",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_4_observatorio|metricas_datos|cascada_lateral_stagger|diamante_orbital|easeInOutCubic|pal_coral_cobalto|hero_arquitectura_estrategica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_8903\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_pabellon_voladizo_dc_9138ddbf\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjcgU2VsZWNjacOzbiBkZSBsYSBNdWVzdHJhOiA0LjcgU2VsZWNjacOzbiBkZSBsYSBNdWVzdHJhOyBMYSBzZWxlY2Npw7NuIHJlcXVpZXJlIGRlZmluaXIgY2xhcmFtZW50ZSBsYSB1bmlkYWQgZGUgYW7DoWxpc2lzIChwZXJzb25hcywgZW1wcmVzYXMsIGV4cGVkaWVudGVzKSB5IGVzdGFibGVjZXIgY3JpdGVyaW9zIGVzdHJpY3RvcyBkZSBlbGVnaWJpbGlkYWQ6OyBDcml0ZXJpb3MgZGUgaGNsdXNpw7NuOiBDYXJhY3RlcsOtc3RpY2FzIHF1ZSBkZWJlbiB0ZW5lciBsb3Mgc3VqZXRvcyBwYXJhIHBhcnRpY2lwYXIgKEVqLiBNYXlvciBkZSBlZGFkLCAyIGHDsW9zIGRlIGFudGlnw7xlZGFkKS4uIiwgInRlbWFfY2F0YWxvZ28iOiAiZXN0dWRpb19jbGFzaWNvIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX3BhYmVsbG9uX3ZvbGFkaXpvX2RjXzkxMzhkZGJmIiwgImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImlsdW1pbmFjaW9uIjogImNhbGlkYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fcGFiZWxsb25fdm9sYWRpem9fZGNfOTEzOGRkYmYiLCAiYW5pbWFjaW9uIjogInJvdGFjaW9uX3N1YXZlIiwgInZlbG9jaWRhZCI6IDAuNzJ9LCAib2JqZXRvc19zZWN1bmRhcmlvcyI6IFtdLCAicGFydGljdWxhcyI6ICJuaW5ndW5hIiwgIm1pY3JvX21vdmltaWVudG9fZ2xvYmFsIjogdHJ1ZSwgImNvcmVvZ3JhZmlhX2Rlc2RlX2Nlcm8iOiB7ImJhc2VfdGlwbyI6ICJiYXNlX2JydWp1bGFfb2N0YWdvbmFsIiwgImVzdGlsb19tb3ZpbWllbnRvIjogImJhcnJpZG9fcGFub3JhbWljbyIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC45NSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfOTEzOGRkYmYiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwYWJlbGxvbl92b2xhZGl6byIsICJudWNsZW9fdGVtYXRpY28iOiAibWF0cml6X2RhdG9zX3ZpdmEiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFyY29zX3B1ZW50ZV9wdWxzbyIsICJjb3JvbmFfc3VwZXJpb3IiOiAiZXN0cmVsbGFfYXN0cm9sYWJpbyIsICJ6b2NhbG9fZm9ybWEiOiAiYW5pbGxvX2Zsb3RhbnRlX2RvYmxlIiwgInBhcl9tYXRlcmlhbGVzIjogInN0ZWVsX29ic2lkaWFuIiwgIm51bV9icmF6b3MiOiAzLCAiZXNjYWxhX3ZlcnRpY2FsIjogMC45NTIsICJhcGVydHVyYV9yYWRpYWwiOiAwLjk0LCAiZXRpcXVldGFfZXNjdWx0dXJhIjogIlBhYmVsbG9uIFZvbGFkaXpvIOKAoiBNYXRyaXogRGF0b3MgVml2YSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4yMiwgInNjYWxlIjogMS4wNCwgImZyZWN1ZW5jaWEiOiAxLjUsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS44Nn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMTg4OTQ1IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhbmlsbG9zX3BlbmR1bG9fb3JiaXRhbCIsICJhY2FiYWRvX21hdGVyaWFsIjogImNvYmFsdG9fY29icmVfY2VwaWxsYWRvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAib2xlYWplX29yZ2FuaWNvIiwgImFuZ3Vsb19lc2NlbmEiOiAwLjIyLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDM5MjY2NiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY185MTM4ZGRiZiJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjXzkxMzhkZGJmIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicGFiZWxsb25fdm9sYWRpem8iLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhcmNvc19wdWVudGVfcHVsc28iLCAiY29yb25hX3N1cGVyaW9yIjogImVzdHJlbGxhX2FzdHJvbGFiaW8iLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJzdGVlbF9vYnNpZGlhbiIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDAuOTUyLCAiYXBlcnR1cmFfcmFkaWFsIjogMC45NCwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQYWJlbGxvbiBWb2xhZGl6byDigKIgTWF0cml6IERhdG9zIFZpdmEifX0=\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_13_1796277301620.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_13.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:55 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:55 p.m.",
+      "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796277429712",
+      "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+      "nombreDiapositiva": "diapositiva 14",
+      "codigoAnimacion": "<a-entity id=\"arq_2_ejecutivo_93475\" data-anim-signature=\"arq_2_ejecutivo|comparativas_listas|orbita_radial_expansiva|arco_panoramico|linear|pal_purpura_neon|hero_triada_enfoques_3d|solo_idea_principal\" data-choreography=\"comparativas_listas\" data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_a47aaa53\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_estudio_clasico_3562\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_a47aaa53\"\r\n        data-tema-catalogo=\"estudio_clasico\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjggVGlwb3MgZGUgTXVlc3RyZW86IFRvZG9zIGxvcyBlbGVtZW50b3MgZGUgbGEgcG9ibGFjacOzbiB0aWVuZW4gbGEgKEFsZWF0b3JpbyBTaW1wbGUsIFBvciBDb252ZW5pZW5jaWEsIEJvbGEgZGUgTmlldmUpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfYTQ3YWFhNTMiLCAiYmFzZV90aXBvIjogImJhc2VfcGlzdGFfY2F1c2FsX2xpbmVhbCIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX3B1ZW50ZV9jb2xnYW50ZV9jdXJ2b19kY19hNDdhYWE1MyIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcGlzdGFfY2F1c2FsX2xpbmVhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2E0N2FhYTUzIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicHVlbnRlX2NvbGdhbnRlX2N1cnZvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJtYXRyaXpfZGF0b3Nfdml2YSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYW5pbGxvc19jYXJkYW5faW5jbGluYWRvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAidmVsZXRhX2JydWp1bGFfbmF1dGljYSIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUHVlbnRlIENvbGdhbnRlIEN1cnZvIOKAoiBNYXRyaXogRGF0b3MgVml2YSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4xNjUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuMjR9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzMyNzEwMyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAidGVycmFjb3RhX2Jyb25jZV9hbnRpZ3VvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiaW1wdWxzb19yZWxvamVybyIsICJhbmd1bG9fZXNjZW5hIjogMC4xNjUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNTMwODI0LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2E0N2FhYTUzIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYTQ3YWFhNTMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwdWVudGVfY29sZ2FudGVfY3Vydm8iLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbmlsbG9zX2NhcmRhbl9pbmNsaW5hZG9zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJ2ZWxldGFfYnJ1anVsYV9uYXV0aWNhIiwgInpvY2Fsb19mb3JtYSI6ICJlc3RyZWxsYV82X3B1bnRhcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQdWVudGUgQ29sZ2FudGUgQ3Vydm8g4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 26 línea(s) (25 bloque(s) de información):\r\n     [1] \"4.8 Tipos de Muestreo\"\r\n     [2] \"Muestreo Probabilístico\"\r\n     [3] \"Muestreo No Probabilístico\"\r\n     [4] \"Todos los elementos de la población tienen la\"\r\n     [5] \"La elección de los elementos no depende de la\"\r\n     [6] \"misma probabiidad de ser elegidos. Permite\"\r\n     [7] \"probabilidad, sino de causas relacionadas con\"\r\n     [8] \"generalizar resultados (inferencia).\"\r\n     [9] \"las características de la investigación o el\"\r\n     [10] \"Aleatorio Simple: Sorteo o tómbola estadística\"\r\n     [11] \"investigador.\"\r\n     [12] \"Por Conveniencia: Sujetos fácilmente\"\r\n     [13] \"pura.\"\r\n     [14] \"accesibles.\"\r\n     [15] \"Estratificado Divide a la población en\"\r\n     [16] \"Bola de Nieve: Un sujeto clave recomienda a\"\r\n     [17] \"subgrupos (estratos) y selecciona\"\r\n     [18] \"otro. Útil en poblaciones ocultas o marginales.\"\r\n     [19] \"aleatoriamente de cada uno.\"\r\n     [20] \"Por Conglomerados (Clusters):\"\r\n     [21] \"Selección\"\r\n     [22] \"Por Cuotas:\"\r\n     [23] \"Asignación predeterminada (Ej.\"\r\n     [24] \"aleatoria de grupos geográficos/institucionales.\"\r\n     [25] \"50 hombres, 50 mujeres) sin aleatoriedad.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.8 Tipos de Muestreo\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.8 Tipos de Muestreo\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Todos los elementos de la población tienen la Organiza su contenido en torno a: Muestreo Probabilístico, Muestreo No Probabilístico, generalizar resultados (inferencia)., investigador.. Desarrolla 6 puntos temáticos/definiciones clave (4.8 Tipos de Muestreo; Aleatorio Simple: Sorteo o tómbola estadística; Por Conveniencia: Sujetos fácilmente).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Tipos • Muestreo • Todos • Elementos\r\n   1. Explicación central: Todos los elementos de la población tienen la\r\n   2. Explicación central: La elección de los elementos no depende de la\r\n   3. Explicación central: misma probabiidad de ser elegidos. Permite\r\n   4. Explicación central: probabilidad, sino de causas relacionadas con\r\n   5. Explicación central: las características de la investigación o el\r\n   6. Explicación central: Estratificado Divide a la población en\r\n   7. Explicación central: otro. Útil en poblaciones ocultas o marginales.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"\r\n   • Modelo 3D principal seleccionado: Tríada 3D de los Tres Grandes Enfoques de Investigación (hero_triada_enfoques_3d)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (10%), Azul Celeste / Cian (3%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 26 línea(s) (25 bloque(s) de información):\r\n     [1] \"4.8 Tipos de Muestreo\"\r\n     [2] \"Muestreo Probabilístico\"\r\n     [3] \"Muestreo No Probabilístico\"\r\n     [4] \"Todos los elementos de la población tienen la\"\r\n     [5] \"La elección de los elementos no depende de la\"\r\n     [6] \"misma probabiidad de ser elegidos. Permite\"\r\n     [7] \"probabilidad, sino de causas relacionadas con\"\r\n     [8] \"generalizar resultados (inferencia).\"\r\n     [9] \"las características de la investigación o el\"\r\n     [10] \"Aleatorio Simple: Sorteo o tómbola estadística\"\r\n     [11] \"investigador.\"\r\n     [12] \"Por Conveniencia: Sujetos fácilmente\"\r\n     [13] \"pura.\"\r\n     [14] \"accesibles.\"\r\n     [15] \"Estratificado Divide a la población en\"\r\n     [16] \"Bola de Nieve: Un sujeto clave recomienda a\"\r\n     [17] \"subgrupos (estratos) y selecciona\"\r\n     [18] \"otro. Útil en poblaciones ocultas o marginales.\"\r\n     [19] \"aleatoriamente de cada uno.\"\r\n     [20] \"Por Conglomerados (Clusters):\"\r\n     [21] \"Selección\"\r\n     [22] \"Por Cuotas:\"\r\n     [23] \"Asignación predeterminada (Ej.\"\r\n     [24] \"aleatoria de grupos geográficos/institucionales.\"\r\n     [25] \"50 hombres, 50 mujeres) sin aleatoriedad.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"4.8 Tipos de Muestreo\"\r\n   • Presentación / Unidad: \"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 14\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"4.8 Tipos de Muestreo\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Todos los elementos de la población tienen la Organiza su contenido en torno a: Muestreo Probabilístico, Muestreo No Probabilístico, generalizar resultados (inferencia)., investigador.. Desarrolla 6 puntos temáticos/definiciones clave (4.8 Tipos de Muestreo; Aleatorio Simple: Sorteo o tómbola estadística; Por Conveniencia: Sujetos fácilmente).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Tipos • Muestreo • Todos • Elementos\r\n   1. Explicación central: Todos los elementos de la población tienen la\r\n   2. Explicación central: La elección de los elementos no depende de la\r\n   3. Explicación central: misma probabiidad de ser elegidos. Permite\r\n   4. Explicación central: probabilidad, sino de causas relacionadas con\r\n   5. Explicación central: las características de la investigación o el\r\n   6. Explicación central: Estratificado Divide a la población en\r\n   7. Explicación central: otro. Útil en poblaciones ocultas o marginales.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"\r\n   • Modelo 3D principal seleccionado: Tríada 3D de los Tres Grandes Enfoques de Investigación (hero_triada_enfoques_3d)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 737 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (83%), Azul Marino Institucional (10%), Azul Celeste / Cian (3%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).",
+          "tema_catalogo": "estudio_clasico",
+          "escena_unica_id": "desde_cero_puente_colgante_curvo_dc_a47aaa53",
+          "base_tipo": "base_pista_causal_lineal",
+          "iluminacion": "calida",
+          "objeto_principal": {
+            "tipo": "desde_cero_puente_colgante_curvo_dc_a47aaa53",
+            "animacion": "hojear_paginas",
+            "velocidad": 0.85
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_pista_causal_lineal",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 0.95,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_a47aaa53",
+                  "estructura_macro": "puente_colgante_curvo",
+                  "nucleo_tematico": "matriz_datos_viva",
+                  "mecanismo_cinetico": "anillos_cardan_inclinados",
+                  "corona_superior": "veleta_brujula_nautica",
+                  "zocalo_forma": "estrella_6_puntas",
+                  "par_materiales": "titanium_emerald",
+                  "num_brazos": 5,
+                  "escala_vertical": 1,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Puente Colgante Curvo • Matriz Datos Viva"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0.165,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 1.24
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_327103",
+            "escenografia_cinetica": "museo_vitrina_abierta",
+            "acabado_material": "terracota_bronce_antiguo",
+            "ritmo_cinematico": "impulso_relojero",
+            "angulo_escena": 0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 530824,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_a47aaa53"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_a47aaa53",
+            "estructura_macro": "puente_colgante_curvo",
+            "nucleo_tematico": "matriz_datos_viva",
+            "mecanismo_cinetico": "anillos_cardan_inclinados",
+            "corona_superior": "veleta_brujula_nautica",
+            "zocalo_forma": "estrella_6_puntas",
+            "par_materiales": "titanium_emerald",
+            "num_brazos": 5,
+            "escala_vertical": 1,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Puente Colgante Curvo • Matriz Datos Viva"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.927,
+            1.063,
+            1.199
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.056,
+            0.012,
+            0.079
+          ],
+          "trendAngleDeg": 22.45,
+          "trendLength": 1.798,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 1222,
+          "sweepDurMs": 1654,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 15.9,
+          "verticalLiftAmp": 0.138,
+          "studioLights": {
+            "keyPos": "2.014 5.400 6.101",
+            "rimPos": "-1.908 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).",
+        "targetIndex": 87,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"",
+        "textoExtraidoOCR": "\"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"\nTotal de bloques/líneas de texto leídos en la imagen: 26 línea(s) (25 bloque(s) de información):\n[1] \"4.8 Tipos de Muestreo\"\n[2] \"Muestreo Probabilístico\"\n[3] \"Muestreo No Probabilístico\"\n[4] \"Todos los elementos de la población tienen la\"\n[5] \"La elección de los elementos no depende de la\"\n[6] \"misma probabiidad de ser elegidos. Permite\"\n[7] \"probabilidad, sino de causas relacionadas con\"\n[8] \"generalizar resultados (inferencia).\"\n[9] \"las características de la investigación o el\"\n[10] \"Aleatorio Simple: Sorteo o tómbola estadística\"\n[11] \"investigador.\"\n[12] \"Por Conveniencia: Sujetos fácilmente\"\n[13] \"pura.\"\n[14] \"accesibles.\"\n[15] \"Estratificado Divide a la población en\"\n[16] \"Bola de Nieve: Un sujeto clave recomienda a\"\n[17] \"subgrupos (estratos) y selecciona\"\n[18] \"otro. Útil en poblaciones ocultas o marginales.\"\n[19] \"aleatoriamente de cada uno.\"\n[20] \"Por Conglomerados (Clusters):\"\n[21] \"Selección\"\n[22] \"Por Cuotas:\"\n[23] \"Asignación predeterminada (Ej.\"\n[24] \"aleatoria de grupos geográficos/institucionales.\"\n[25] \"50 hombres, 50 mujeres) sin aleatoriedad.\"\n\"4.8 Tipos de Muestreo\"\n\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 14\")\nClasificación, Tipologías y Comparación de Enfoques\nLa diapositiva aborda de forma central el tema \"4.8 Tipos de Muestreo\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Todos los elementos de la población tienen la Organiza su contenido en torno a: Muestreo Probabilístico, Muestreo No Probabilístico, generalizar resultados (inferencia)., investigador.. Desarrolla 6 puntos temáticos/definiciones clave (4.8 Tipos de Muestreo; Aleatorio Simple: Sorteo o tómbola estadística; Por Conveniencia: Sujetos fácilmente).\nConceptos nucleares identificados en el texto: Tipos • Muestreo • Todos • Elementos\n1. Explicación central: Todos los elementos de la población tienen la\n2. Explicación central: La elección de los elementos no depende de la\n3. Explicación central: misma probabiidad de ser elegidos. Permite\n4. Explicación central: probabilidad, sino de causas relacionadas con\n5. Explicación central: las características de la investigación o el\n6. Explicación central: Estratificado Divide a la población en\n7. Explicación central: otro. Útil en poblaciones ocultas o marginales.\nBase única de generación: \"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"\nModelo 3D principal seleccionado: Tríada 3D de los Tres Grandes Enfoques de Investigación (hero_triada_enfoques_3d)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: [4] \"Todos los elementos de la población tienen la\" Organiza su contenido en torno a: [1] \"4.8 Tipos de Muestreo\", [2] \"Muestreo Probabilístico\", [3] \"Muestreo No Probabilístico\", [8] \"generalizar resultados (inferencia).\". Desarrolla 21 puntos temáticos/definiciones clave (\"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"; Total de bloques/líneas de texto leídos en la imagen: 26 línea(s) (25 bloque(s) de información):; [10] \"Aleatorio Simple: Sorteo o tómbola estadística\").",
+        "informacionQueProporciona": [
+          "Explicación central: [4] \"Todos los elementos de la población tienen la\"",
+          "Explicación central: [5] \"La elección de los elementos no depende de la\"",
+          "Explicación central: [6] \"misma probabiidad de ser elegidos. Permite\"",
+          "Explicación central: [7] \"probabilidad, sino de causas relacionadas con\"",
+          "Explicación central: [9] \"las características de la investigación o el\"",
+          "Explicación central: [15] \"Estratificado Divide a la población en\"",
+          "Explicación central: [18] \"otro. Útil en poblaciones ocultas o marginales.\"",
+          "Explicación central: [25] \"50 hombres, 50 mujeres) sin aleatoriedad.\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "\"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 26 línea(s) (25 bloque(s) de información):",
+          "[10] \"Aleatorio Simple: Sorteo o tómbola estadística\"",
+          "[12] \"Por Conveniencia: Sujetos fácilmente\"",
+          "[16] \"Bola de Nieve: Un sujeto clave recomienda a\"",
+          "[20] \"Por Conglomerados (Clusters):\"",
+          "[22] \"Por Cuotas:\"",
+          "\"Unidad IV_ Diseño Metodológico\" (Diapositiva: \"diapositiva 14\")",
+          "La diapositiva aborda de forma central el tema \"4.8 Tipos de Muestreo\" dentro de \"Unidad IV_ Diseño Metodológico\". Expone específicamente que: Todos los elementos de la población tienen la Organiza su contenido en torno a: Muestreo Probabilístico, Muestreo No Probabilístico, generalizar resultados (inferencia)., investigador.. Desarrolla 6 puntos temáticos/definiciones clave (4.8 Tipos de Muestreo; Aleatorio Simple: Sorteo o tómbola estadística; Por Conveniencia: Sujetos fácilmente).",
+          "Conceptos nucleares identificados en el texto: Tipos • Muestreo • Todos • Elementos",
+          "1. Explicación central: Todos los elementos de la población tienen la",
+          "2. Explicación central: La elección de los elementos no depende de la",
+          "3. Explicación central: misma probabiidad de ser elegidos. Permite",
+          "4. Explicación central: probabilidad, sino de causas relacionadas con",
+          "5. Explicación central: las características de la investigación o el",
+          "6. Explicación central: Estratificado Divide a la población en",
+          "7. Explicación central: otro. Útil en poblaciones ocultas o marginales.",
+          "Base única de generación: \"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"",
+          "Modelo 3D principal seleccionado: Tríada 3D de los Tres Grandes Enfoques de Investigación (hero_triada_enfoques_3d)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"4.8 Tipos de Muestreo\"",
+          "Sección / Eje temático: [2] \"Muestreo Probabilístico\"",
+          "Sección / Eje temático: [3] \"Muestreo No Probabilístico\"",
+          "Sección / Eje temático: [8] \"generalizar resultados (inferencia).\"",
+          "Sección / Eje temático: [11] \"investigador.\"",
+          "Sección / Eje temático: [13] \"pura.\"",
+          "Sección / Eje temático: [14] \"accesibles.\"",
+          "Sección / Eje temático: [17] \"subgrupos (estratos) y selecciona\"",
+          "Sección / Eje temático: [19] \"aleatoriamente de cada uno.\"",
+          "Sección / Eje temático: [21] \"Selección\"",
+          "Sección / Eje temático: [23] \"Asignación predeterminada (Ej.\"",
+          "Sección / Eje temático: [24] \"aleatoria de grupos geográficos/institucionales.\""
+        ],
+        "subtemasDetectados": [
+          "\"4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 26 línea(s) (25 bloque(s) de información):",
+          "[10] \"Aleatorio Simple: Sorteo o tómbola estadística\"",
+          "[12] \"Por Conveniencia: Sujetos fácilmente\"",
+          "[16] \"Bola de Nieve: Un sujeto clave recomienda a\""
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [4] \"Todos los elementos de la población tienen la\"",
+          "Explicación central: [5] \"La elección de los elementos no depende de la\"",
+          "Explicación central: [6] \"misma probabiidad de ser elegidos. Permite\"",
+          "Explicación central: [7] \"probabilidad, sino de causas relacionadas con\"",
+          "Explicación central: [9] \"las características de la investigación o el\""
+        ],
+        "categoriaTematica": "clasificacion_comparativa",
+        "etiquetaTema": "Clasificación, Tipologías y Comparación de Enfoques",
+        "modoCoreografia": "comparativas_listas",
+        "etiquetaCoreografia": "Balanza Analítica 3D de Clasificación y Contraste",
+        "conceptosClave": [
+          "Tipos",
+          "Muestreo",
+          "Todos",
+          "Elementos"
+        ],
+        "cifrasDetectadas": [
+          "4.8",
+          "62%",
+          "78%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          24,
+          62,
+          78,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).",
+          "heroObject": {
+            "id": "estudio_clasico__desde_cero_puente_colgante_curvo_dc_a47aaa53",
+            "nombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_a47aaa53)",
+            "categoriaId": "clasificacion_comparativa",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_muestra_estadistica_matriz",
+              "nombre": "Matriz de Muestreo Poblacional y Probanza",
+              "palabrasClave": [
+                "muestreo"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "elementos"
+              ]
+            },
+            {
+              "id": "mod_carpeta_muestreo_datos",
+              "nombre": "Portapapeles de Muestreo y Registro de Datos",
+              "palabrasClave": [
+                "muestreo"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "4.8 Tipos de Muestreo: Todos los elementos de la población tienen la (Aleatorio Simple, Por Conveniencia, Bola de Nieve).",
+            "sustantivosClave": [
+              "Tipos",
+              "Muestreo",
+              "Todos",
+              "Elementos"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "tipos"
+            ],
+            "metaforaVisual": "Balanza de Clasificación Comparativa"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Expansión Radial desde el Núcleo del Marcador"
+        },
+        "arquetipoId": "arq_2_ejecutivo",
+        "arquetipoIndice": 2,
+        "arquetipoNombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_a47aaa53)",
+        "elementoVisualId": "estudio_clasico__desde_cero_puente_colgante_curvo_dc_a47aaa53",
+        "elementoVisualNombre": "Escena Modular PBR (estudio_clasico: desde_cero_puente_colgante_curvo_dc_a47aaa53)",
+        "secundariosIds": [
+          "mod_muestra_estadistica_matriz",
+          "mod_cubos_descomposicion_analitica",
+          "mod_carpeta_muestreo_datos"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Matriz de Muestreo Poblacional y Probanza, Cubos de Descomposición Analítica en Partes, Portapapeles de Muestreo y Registro de Datos)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "orbita_radial_expansiva",
+        "direccionEtiqueta": "Expansión Radial desde el Núcleo del Marcador",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "linear",
+        "staggerMs": 300,
+        "durBase": 2300,
+        "firma": "arq_2_ejecutivo|comparativas_listas|orbita_radial_expansiva|arco_panoramico|linear|pal_purpura_neon|hero_triada_enfoques_3d|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_estudio_clasico_3562\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"estudio_clasico__desde_cero_puente_colgante_curvo_dc_a47aaa53\"\n        data-tema-catalogo=\"estudio_clasico\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICI0LjggVGlwb3MgZGUgTXVlc3RyZW86IFRvZG9zIGxvcyBlbGVtZW50b3MgZGUgbGEgcG9ibGFjacOzbiB0aWVuZW4gbGEgKEFsZWF0b3JpbyBTaW1wbGUsIFBvciBDb252ZW5pZW5jaWEsIEJvbGEgZGUgTmlldmUpLiIsICJ0ZW1hX2NhdGFsb2dvIjogImVzdHVkaW9fY2xhc2ljbyIsICJlc2NlbmFfdW5pY2FfaWQiOiAiZGVzZGVfY2Vyb19wdWVudGVfY29sZ2FudGVfY3Vydm9fZGNfYTQ3YWFhNTMiLCAiYmFzZV90aXBvIjogImJhc2VfcGlzdGFfY2F1c2FsX2xpbmVhbCIsICJpbHVtaW5hY2lvbiI6ICJjYWxpZGEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX3B1ZW50ZV9jb2xnYW50ZV9jdXJ2b19kY19hNDdhYWE1MyIsICJhbmltYWNpb24iOiAiaG9qZWFyX3BhZ2luYXMiLCAidmVsb2NpZGFkIjogMC44NX0sICJvYmpldG9zX3NlY3VuZGFyaW9zIjogW10sICJwYXJ0aWN1bGFzIjogIm5pbmd1bmEiLCAibWljcm9fbW92aW1pZW50b19nbG9iYWwiOiB0cnVlLCAiY29yZW9ncmFmaWFfZGVzZGVfY2VybyI6IHsiYmFzZV90aXBvIjogImJhc2VfcGlzdGFfY2F1c2FsX2xpbmVhbCIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDAuOTUsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2E0N2FhYTUzIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAicHVlbnRlX2NvbGdhbnRlX2N1cnZvIiwgIm51Y2xlb190ZW1hdGljbyI6ICJtYXRyaXpfZGF0b3Nfdml2YSIsICJtZWNhbmlzbW9fY2luZXRpY28iOiAiYW5pbGxvc19jYXJkYW5faW5jbGluYWRvcyIsICJjb3JvbmFfc3VwZXJpb3IiOiAidmVsZXRhX2JydWp1bGFfbmF1dGljYSIsICJ6b2NhbG9fZm9ybWEiOiAiZXN0cmVsbGFfNl9wdW50YXMiLCAicGFyX21hdGVyaWFsZXMiOiAidGl0YW5pdW1fZW1lcmFsZCIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMCwgImFwZXJ0dXJhX3JhZGlhbCI6IDEuMDIsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiUHVlbnRlIENvbGdhbnRlIEN1cnZvIOKAoiBNYXRyaXogRGF0b3MgVml2YSJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogMC4xNjUsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDEuMjR9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzMyNzEwMyIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibXVzZW9fdml0cmluYV9hYmllcnRhIiwgImFjYWJhZG9fbWF0ZXJpYWwiOiAidGVycmFjb3RhX2Jyb25jZV9hbnRpZ3VvIiwgInJpdG1vX2NpbmVtYXRpY28iOiAiaW1wdWxzb19yZWxvamVybyIsICJhbmd1bG9fZXNjZW5hIjogMC4xNjUsICJlc19hY3R1YWxpemFjaW9uIjogZmFsc2UsICJzZW1pbGxhX2NyZWF0aXZhIjogNTMwODI0LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2E0N2FhYTUzIn0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAwLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfYTQ3YWFhNTMiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJwdWVudGVfY29sZ2FudGVfY3Vydm8iLCAibnVjbGVvX3RlbWF0aWNvIjogIm1hdHJpel9kYXRvc192aXZhIiwgIm1lY2FuaXNtb19jaW5ldGljbyI6ICJhbmlsbG9zX2NhcmRhbl9pbmNsaW5hZG9zIiwgImNvcm9uYV9zdXBlcmlvciI6ICJ2ZWxldGFfYnJ1anVsYV9uYXV0aWNhIiwgInpvY2Fsb19mb3JtYSI6ICJlc3RyZWxsYV82X3B1bnRhcyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJ0aXRhbml1bV9lbWVyYWxkIiwgIm51bV9icmF6b3MiOiA1LCAiZXNjYWxhX3ZlcnRpY2FsIjogMS4wLCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJQdWVudGUgQ29sZ2FudGUgQ3Vydm8g4oCiIE1hdHJpeiBEYXRvcyBWaXZhIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_14_1796277429510.png",
+      "mindFile": "Modelos_AR/Unidad_IV__Diseno_Metodologico_diapositiva_14.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 9:57 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 9:57 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
