@@ -31540,6 +31540,319 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:21 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796278977468",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 8",
+      "codigoAnimacion": "<a-entity id=\"arq_6_comparativo_13962\" data-anim-signature=\"arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutCubic|pal_purpura_neon|hero_celda_manufactura_robotica|solo_idea_principal\" data-choreography=\"conceptos_definiciones\" data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_d49e7c88\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Púrpura Cibernético & Cian) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#a855f7\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#f43f5e\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_naturaleza_6583\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_d49e7c88\"\r\n        data-tema-catalogo=\"naturaleza\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZXNwb25zYWJpbGlkYWQgeSBIb25lc3RpZGFkIChBUEEpOiBMYSBjb21wZXRlbmNpYSBleGlnZSByZWRhY3RhciBjb24gJ3Jlc3BvbnNhYmlsaWRhZCB5IGhvbmVzdGlkYWQiLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FuZml0ZWF0cm9fdGVycmF6YXNfZGNfZDQ5ZTdjODgiLCAiYmFzZV90aXBvIjogImJhc2VfY29ycmVsYWNpb25fcHVlbnRlIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY19kNDllN2M4OCIsICJhbmltYWNpb24iOiAib25kYXNfZGlhbG9nbyIsICJ2ZWxvY2lkYWQiOiAwLjg0fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9jb3JyZWxhY2lvbl9wdWVudGUiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiaW5jbGluYWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZDQ5ZTdjODgiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhbmZpdGVhdHJvX3RlcnJhemFzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJyZWRfbm9kb3Nfc2luYXBzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMzYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgUmVkIE5vZG9zIFNpbmFwc2lzIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuNDh9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzg2NDU4NSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibWFyY29fcGVyc3BlY3RpdmFfY2luZW1hdGljYSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm1hcmZpbF9sYXRvbl9pbXBlcmlhbCIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9sZWFqZV9vcmdhbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4wLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDY3MzA4LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2Q0OWU3Yzg4In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZDQ5ZTdjODgiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhbmZpdGVhdHJvX3RlcnJhemFzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJyZWRfbm9kb3Nfc2luYXBzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMzYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgUmVkIE5vZG9zIFNpbmFwc2lzIn19\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (20 bloque(s) de información):\r\n     [1] \"Responsabilidad y Honestidad (APA)\"\r\n     [2] \"El Valor de la Originalidad\"\r\n     [3] \"APensamiento Crítico\"\r\n     [4] \"La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito\"\r\n     [5] \"Copiar y pegar información (incluso citándola\"\r\n     [6] \"correspondiente a los autores originales y evitar a toda\"\r\n     [7] \"excesivamente) no es investigar. El pensamiento\"\r\n     [8] \"costa el plagio.\"\r\n     [9] \"crítico exige que el investigador anaEce, contraste\"\r\n     [10] \"Formato APA (7ma Edición)\"\r\n     [11] \"y süitetice a los autores con su propia voz.\"\r\n     [12] \"Es el estándar de la Asociación Estadounidense de\"\r\n     [13] \"El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para\"\r\n     [14] \"Psicología. Regula:\"\r\n     [15] \"generar el documento íntegro simulando autoría\"\r\n     [16] \"Tipografía y márgenes (Ej. Times New Roman 12,\"\r\n     [17] \"humana.\"\r\n     [18] \"interlineado doble).\"\r\n     [19] \"Citas en el texto (Directas o Parafraseadas).\"\r\n     [20] \"Lista de referencias al final del documento.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Responsabilidad y Honestidad (APA)\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 8\")\r\n   • Área / Clasificación disciplinar: Tecnología, Software, Sistemas e IA\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Responsabilidad y Honestidad (APA)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito Organiza su contenido en torno a: El Valor de la Originalidad, APensamiento Crítico, costa el plagio., Formato APA (7ma Edición). Desarrolla 2 puntos temáticos/definiciones clave (El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para; Psicología. Regula:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Responsabilidad • Honestidad • Competencia • Exige\r\n   1. Explicación central: La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito\r\n   2. Explicación central: Copiar y pegar información (incluso citándola\r\n   3. Explicación central: correspondiente a los autores originales y evitar a toda\r\n   4. Explicación central: excesivamente) no es investigar. El pensamiento\r\n   5. Explicación central: crítico exige que el investigador anaEce, contraste\r\n   6. Explicación central: y süitetice a los autores con su propia voz.\r\n   7. Explicación central: Es el estándar de la Asociación Estadounidense de\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"\r\n   • Modelo 3D principal seleccionado: Torre Servidor Blade 3D con LEDs y Turbina (hero_servidor_holografico_cloud)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (84%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (20 bloque(s) de información):\r\n     [1] \"Responsabilidad y Honestidad (APA)\"\r\n     [2] \"El Valor de la Originalidad\"\r\n     [3] \"APensamiento Crítico\"\r\n     [4] \"La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito\"\r\n     [5] \"Copiar y pegar información (incluso citándola\"\r\n     [6] \"correspondiente a los autores originales y evitar a toda\"\r\n     [7] \"excesivamente) no es investigar. El pensamiento\"\r\n     [8] \"costa el plagio.\"\r\n     [9] \"crítico exige que el investigador anaEce, contraste\"\r\n     [10] \"Formato APA (7ma Edición)\"\r\n     [11] \"y süitetice a los autores con su propia voz.\"\r\n     [12] \"Es el estándar de la Asociación Estadounidense de\"\r\n     [13] \"El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para\"\r\n     [14] \"Psicología. Regula:\"\r\n     [15] \"generar el documento íntegro simulando autoría\"\r\n     [16] \"Tipografía y márgenes (Ej. Times New Roman 12,\"\r\n     [17] \"humana.\"\r\n     [18] \"interlineado doble).\"\r\n     [19] \"Citas en el texto (Directas o Parafraseadas).\"\r\n     [20] \"Lista de referencias al final del documento.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Responsabilidad y Honestidad (APA)\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 8\")\r\n   • Área / Clasificación disciplinar: Tecnología, Software, Sistemas e IA\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Responsabilidad y Honestidad (APA)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito Organiza su contenido en torno a: El Valor de la Originalidad, APensamiento Crítico, costa el plagio., Formato APA (7ma Edición). Desarrolla 2 puntos temáticos/definiciones clave (El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para; Psicología. Regula:).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Responsabilidad • Honestidad • Competencia • Exige\r\n   1. Explicación central: La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito\r\n   2. Explicación central: Copiar y pegar información (incluso citándola\r\n   3. Explicación central: correspondiente a los autores originales y evitar a toda\r\n   4. Explicación central: excesivamente) no es investigar. El pensamiento\r\n   5. Explicación central: crítico exige que el investigador anaEce, contraste\r\n   6. Explicación central: y süitetice a los autores con su propia voz.\r\n   7. Explicación central: Es el estándar de la Asociación Estadounidense de\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"\r\n   • Modelo 3D principal seleccionado: Torre Servidor Blade 3D con LEDs y Turbina (hero_servidor_holografico_cloud)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 735 × 411 px (Relación 1.79:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (84%), Azul Marino Institucional (9%), Azul Celeste / Cian (2%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad",
+          "tema_catalogo": "naturaleza",
+          "escena_unica_id": "desde_cero_anfiteatro_terrazas_dc_d49e7c88",
+          "base_tipo": "base_correlacion_puente",
+          "iluminacion": "neutra",
+          "objeto_principal": {
+            "tipo": "desde_cero_anfiteatro_terrazas_dc_d49e7c88",
+            "animacion": "ondas_dialogo",
+            "velocidad": 0.84
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_correlacion_puente",
+            "estilo_movimiento": "inclinacion_orbital",
+            "velocidad_global": 0.81,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_d49e7c88",
+                  "estructura_macro": "anfiteatro_terrazas",
+                  "nucleo_tematico": "red_nodos_sinapsis",
+                  "mecanismo_cinetico": "espejos_heliostato",
+                  "corona_superior": "anillo_saturno_doble",
+                  "zocalo_forma": "anillo_flotante_doble",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 3,
+                  "escala_vertical": 1.016,
+                  "apertura_radial": 1.036,
+                  "etiqueta_escultura": "Anfiteatro Terrazas • Red Nodos Sinapsis"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": 0,
+                "scale": 1.04,
+                "frecuencia": 1.5,
+                "amplitud": 0.04,
+                "fase": 2.48
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_864585",
+            "escenografia_cinetica": "marco_perspectiva_cinematica",
+            "acabado_material": "marfil_laton_imperial",
+            "ritmo_cinematico": "oleaje_organico",
+            "angulo_escena": 0,
+            "es_actualizacion": false,
+            "semilla_creativa": 67308,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_d49e7c88"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 1,
+          "plano_desde_cero": {
+            "firma_plano": "dc_d49e7c88",
+            "estructura_macro": "anfiteatro_terrazas",
+            "nucleo_tematico": "red_nodos_sinapsis",
+            "mecanismo_cinetico": "espejos_heliostato",
+            "corona_superior": "anillo_saturno_doble",
+            "zocalo_forma": "anillo_flotante_doble",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 3,
+            "escala_vertical": 1.016,
+            "apertura_radial": 1.036,
+            "etiqueta_escultura": "Anfiteatro Terrazas • Red Nodos Sinapsis"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.808,
+            0.944,
+            1.055,
+            1.199
+          ],
+          "barCenterY": [
+            -0.116,
+            -0.048,
+            0.007,
+            0.079
+          ],
+          "trendAngleDeg": 15.191,
+          "trendLength": 1.732,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 943,
+          "sweepDurMs": 1811,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 18.1,
+          "verticalLiftAmp": 0.152,
+          "studioLights": {
+            "keyPos": "2.391 5.400 5.775",
+            "rimPos": "-2.266 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad",
+        "targetIndex": 105,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"",
+        "textoExtraidoOCR": "\"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"\nTotal de bloques/líneas de texto leídos en la imagen: 22 línea(s) (20 bloque(s) de información):\n[1] \"Responsabilidad y Honestidad (APA)\"\n[2] \"El Valor de la Originalidad\"\n[3] \"APensamiento Crítico\"\n[4] \"La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito\"\n[5] \"Copiar y pegar información (incluso citándola\"\n[6] \"correspondiente a los autores originales y evitar a toda\"\n[7] \"excesivamente) no es investigar. El pensamiento\"\n[8] \"costa el plagio.\"\n[9] \"crítico exige que el investigador anaEce, contraste\"\n[10] \"Formato APA (7ma Edición)\"\n[11] \"y süitetice a los autores con su propia voz.\"\n[12] \"Es el estándar de la Asociación Estadounidense de\"\n[13] \"El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para\"\n[14] \"Psicología. Regula:\"\n[15] \"generar el documento íntegro simulando autoría\"\n[16] \"Tipografía y márgenes (Ej. Times New Roman 12,\"\n[17] \"humana.\"\n[18] \"interlineado doble).\"\n[19] \"Citas en el texto (Directas o Parafraseadas).\"\n[20] \"Lista de referencias al final del documento.\"\n\"Responsabilidad y Honestidad (APA)\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 8\")\nTecnología, Software, Sistemas e IA\nLa diapositiva aborda de forma central el tema \"Responsabilidad y Honestidad (APA)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito Organiza su contenido en torno a: El Valor de la Originalidad, APensamiento Crítico, costa el plagio., Formato APA (7ma Edición). Desarrolla 2 puntos temáticos/definiciones clave (El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para; Psicología. Regula:).\nConceptos nucleares identificados en el texto: Responsabilidad • Honestidad • Competencia • Exige\n1. Explicación central: La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito\n2. Explicación central: Copiar y pegar información (incluso citándola\n3. Explicación central: correspondiente a los autores originales y evitar a toda\n4. Explicación central: excesivamente) no es investigar. El pensamiento\n5. Explicación central: crítico exige que el investigador anaEce, contraste\n6. Explicación central: y süitetice a los autores con su propia voz.\n7. Explicación central: Es el estándar de la Asociación Estadounidense de\nBase única de generación: \"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"\nModelo 3D principal seleccionado: Torre Servidor Blade 3D con LEDs y Turbina (hero_servidor_holografico_cloud)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [2] \"El Valor de la Originalidad\" Organiza su contenido en torno a: [1] \"Responsabilidad y Honestidad (APA)\", [3] \"APensamiento Crítico\", [8] \"costa el plagio.\", [10] \"Formato APA (7ma Edición)\". Desarrolla 18 puntos temáticos/definiciones clave (\"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"; Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (20 bloque(s) de información):; [13] \"El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para\").",
+        "informacionQueProporciona": [
+          "Explicación central: [2] \"El Valor de la Originalidad\"",
+          "Explicación central: [4] \"La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito\"",
+          "Explicación central: [5] \"Copiar y pegar información (incluso citándola\"",
+          "Explicación central: [6] \"correspondiente a los autores originales y evitar a toda\"",
+          "Explicación central: [7] \"excesivamente) no es investigar. El pensamiento\"",
+          "Explicación central: [9] \"crítico exige que el investigador anaEce, contraste\"",
+          "Explicación central: [11] \"y süitetice a los autores con su propia voz.\"",
+          "Explicación central: [12] \"Es el estándar de la Asociación Estadounidense de\"",
+          "Explicación central: [15] \"generar el documento íntegro simulando autoría\"",
+          "Explicación central: [16] \"Tipografía y márgenes (Ej. Times New Roman 12,\"",
+          "Explicación central: [19] \"Citas en el texto (Directas o Parafraseadas).\"",
+          "Explicación central: [20] \"Lista de referencias al final del documento.\"",
+          "\"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (20 bloque(s) de información):",
+          "[13] \"El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para\"",
+          "[14] \"Psicología. Regula:\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 8\")",
+          "La diapositiva aborda de forma central el tema \"Responsabilidad y Honestidad (APA)\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito Organiza su contenido en torno a: El Valor de la Originalidad, APensamiento Crítico, costa el plagio., Formato APA (7ma Edición). Desarrolla 2 puntos temáticos/definiciones clave (El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para; Psicología. Regula:).",
+          "Conceptos nucleares identificados en el texto: Responsabilidad • Honestidad • Competencia • Exige",
+          "1. Explicación central: La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito",
+          "2. Explicación central: Copiar y pegar información (incluso citándola",
+          "3. Explicación central: correspondiente a los autores originales y evitar a toda",
+          "4. Explicación central: excesivamente) no es investigar. El pensamiento",
+          "5. Explicación central: crítico exige que el investigador anaEce, contraste",
+          "6. Explicación central: y süitetice a los autores con su propia voz.",
+          "7. Explicación central: Es el estándar de la Asociación Estadounidense de",
+          "Base única de generación: \"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"",
+          "Modelo 3D principal seleccionado: Torre Servidor Blade 3D con LEDs y Turbina (hero_servidor_holografico_cloud)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Responsabilidad y Honestidad (APA)\"",
+          "Sección / Eje temático: [3] \"APensamiento Crítico\"",
+          "Sección / Eje temático: [8] \"costa el plagio.\"",
+          "Sección / Eje temático: [10] \"Formato APA (7ma Edición)\"",
+          "Sección / Eje temático: [17] \"humana.\"",
+          "Sección / Eje temático: [18] \"interlineado doble).\"",
+          "Sección / Eje temático: Tecnología, Software, Sistemas e IA"
+        ],
+        "subtemasDetectados": [
+          "\"Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito (El uso de herramientas de Inteligencia Artificial debe ser ético, Psicología. Regula).\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 22 línea(s) (20 bloque(s) de información):",
+          "[13] \"El uso de herramientas de Inteligencia Artificial debe ser ético: sirven para pulir ideas, no para\"",
+          "[14] \"Psicología. Regula:\"",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 8\")"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [2] \"El Valor de la Originalidad\"",
+          "Explicación central: [4] \"La competencia exige redactar con 'responsabilidad y honestidad\". Esto significa otorgar el crédito\"",
+          "Explicación central: [5] \"Copiar y pegar información (incluso citándola\"",
+          "Explicación central: [6] \"correspondiente a los autores originales y evitar a toda\"",
+          "Explicación central: [7] \"excesivamente) no es investigar. El pensamiento\""
+        ],
+        "categoriaTematica": "estrategia_educacion",
+        "etiquetaTema": "Fundamentos Académicos, Marco Conceptual y Educación",
+        "modoCoreografia": "conceptos_definiciones",
+        "etiquetaCoreografia": "Libro Académico Abierto 3D sobre Atril",
+        "conceptosClave": [
+          "Responsabilidad",
+          "Honestidad",
+          "Competencia",
+          "Exige"
+        ],
+        "cifrasDetectadas": [
+          "48%",
+          "64%",
+          "77%",
+          "94%"
+        ],
+        "valoresNumericos": [
+          48,
+          64,
+          77,
+          94
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad",
+          "heroObject": {
+            "id": "naturaleza__desde_cero_anfiteatro_terrazas_dc_d49e7c88",
+            "nombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_d49e7c88)",
+            "categoriaId": "estrategia_educacion",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_pila_libros_fundamentos",
+              "nombre": "Pila de Libros de Fundamentos y Marco Teórico",
+              "palabrasClave": []
+            },
+            {
+              "id": "mod_prisma_sintesis_objetivo",
+              "nombre": "Prisma de Síntesis y Objetivo Conceptual",
+              "palabrasClave": []
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Responsabilidad y Honestidad (APA): La competencia exige redactar con 'responsabilidad y honestidad",
+            "sustantivosClave": [
+              "Responsabilidad",
+              "Honestidad",
+              "Competencia",
+              "Exige"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "red"
+            ],
+            "metaforaVisual": "Libro Académico de Conocimiento"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_6_comparativo",
+        "arquetipoIndice": 6,
+        "arquetipoNombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_d49e7c88)",
+        "elementoVisualId": "naturaleza__desde_cero_anfiteatro_terrazas_dc_d49e7c88",
+        "elementoVisualNombre": "Escena Modular PBR (naturaleza: desde_cero_anfiteatro_terrazas_dc_d49e7c88)",
+        "secundariosIds": [
+          "mod_cubos_descomposicion_analitica",
+          "mod_pila_libros_fundamentos",
+          "mod_prisma_sintesis_objetivo"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Cubos de Descomposición Analítica en Partes, Pila de Libros de Fundamentos y Marco Teórico, Prisma de Síntesis y Objetivo Conceptual)",
+        "paleta": {
+          "id": "pal_purpura_neon",
+          "nombre": "Púrpura Cibernético & Cian",
+          "primario": "#a855f7",
+          "secundario": "#00f0ff",
+          "acento": "#f43f5e",
+          "contraste": "#fbbf24",
+          "hudBg": "#090418",
+          "badgeBg": "#3b0764"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutCubic",
+        "staggerMs": 420,
+        "durBase": 2500,
+        "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutCubic|pal_purpura_neon|hero_celda_manufactura_robotica|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_naturaleza_6583\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"naturaleza__desde_cero_anfiteatro_terrazas_dc_d49e7c88\"\n        data-tema-catalogo=\"naturaleza\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJSZXNwb25zYWJpbGlkYWQgeSBIb25lc3RpZGFkIChBUEEpOiBMYSBjb21wZXRlbmNpYSBleGlnZSByZWRhY3RhciBjb24gJ3Jlc3BvbnNhYmlsaWRhZCB5IGhvbmVzdGlkYWQiLCAidGVtYV9jYXRhbG9nbyI6ICJuYXR1cmFsZXphIiwgImVzY2VuYV91bmljYV9pZCI6ICJkZXNkZV9jZXJvX2FuZml0ZWF0cm9fdGVycmF6YXNfZGNfZDQ5ZTdjODgiLCAiYmFzZV90aXBvIjogImJhc2VfY29ycmVsYWNpb25fcHVlbnRlIiwgImlsdW1pbmFjaW9uIjogIm5ldXRyYSIsICJvYmpldG9fcHJpbmNpcGFsIjogeyJ0aXBvIjogImRlc2RlX2Nlcm9fYW5maXRlYXRyb190ZXJyYXphc19kY19kNDllN2M4OCIsICJhbmltYWNpb24iOiAib25kYXNfZGlhbG9nbyIsICJ2ZWxvY2lkYWQiOiAwLjg0fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV9jb3JyZWxhY2lvbl9wdWVudGUiLCAiZXN0aWxvX21vdmltaWVudG8iOiAiaW5jbGluYWNpb25fb3JiaXRhbCIsICJ2ZWxvY2lkYWRfZ2xvYmFsIjogMC44MSwgImFjdG9yZXNfM2QiOiBbeyJyb2wiOiAicHJpbmNpcGFsIiwgInRpcG8iOiAiZXNjdWx0dXJhX2Rlc2RlX2Nlcm8iLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZDQ5ZTdjODgiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhbmZpdGVhdHJvX3RlcnJhemFzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJyZWRfbm9kb3Nfc2luYXBzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMzYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgUmVkIE5vZG9zIFNpbmFwc2lzIn0sICJwb3MiOiBbMC4wLCAtMC40NiwgMC4wXSwgInJvdFkiOiAwLjAsICJzY2FsZSI6IDEuMDQsICJmcmVjdWVuY2lhIjogMS41LCAiYW1wbGl0dWQiOiAwLjA0LCAiZmFzZSI6IDIuNDh9XX0sICJhZG5fb3JpZ2luYWxpZGFkIjogeyJmaXJtYV91bmljYSI6ICJvcmlnXzg2NDU4NSIsICJlc2Nlbm9ncmFmaWFfY2luZXRpY2EiOiAibWFyY29fcGVyc3BlY3RpdmFfY2luZW1hdGljYSIsICJhY2FiYWRvX21hdGVyaWFsIjogIm1hcmZpbF9sYXRvbl9pbXBlcmlhbCIsICJyaXRtb19jaW5lbWF0aWNvIjogIm9sZWFqZV9vcmdhbmljbyIsICJhbmd1bG9fZXNjZW5hIjogMC4wLCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDY3MzA4LCAibW9kb19kZXNkZV9jZXJvIjogdHJ1ZSwgImZpcm1hX3BsYW5vIjogImRjX2Q0OWU3Yzg4In0sICJwYWxldGFfdmlzdWFsIjogWyIjMzhiZGY4IiwgIiMxMGI5ODEiLCAiI2Y1YjMxNiJdLCAidmFyaWFudGVfaW5kZXgiOiAxLCAicGxhbm9fZGVzZGVfY2VybyI6IHsiZmlybWFfcGxhbm8iOiAiZGNfZDQ5ZTdjODgiLCAiZXN0cnVjdHVyYV9tYWNybyI6ICJhbmZpdGVhdHJvX3RlcnJhemFzIiwgIm51Y2xlb190ZW1hdGljbyI6ICJyZWRfbm9kb3Nfc2luYXBzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImVzcGVqb3NfaGVsaW9zdGF0byIsICJjb3JvbmFfc3VwZXJpb3IiOiAiYW5pbGxvX3NhdHVybm9fZG9ibGUiLCAiem9jYWxvX2Zvcm1hIjogImFuaWxsb19mbG90YW50ZV9kb2JsZSIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogMywgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDE2LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMzYsICJldGlxdWV0YV9lc2N1bHR1cmEiOiAiQW5maXRlYXRybyBUZXJyYXphcyDigKIgUmVkIE5vZG9zIFNpbmFwc2lzIn19\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_8_1796278977063.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_8.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:22 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:22 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }

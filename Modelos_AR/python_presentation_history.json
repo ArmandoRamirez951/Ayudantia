@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 14",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 14",
-    "targetIndex": 36,
-    "arquetipoId": "arq_2_ejecutivo",
-    "modoCoreografia": "conceptos_definiciones",
-    "direccionEntrada": "orbita_radial_expansiva",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeInOutQuad",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_ciclo_metodo_cientifico",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_2_ejecutivo|conceptos_definiciones|orbita_radial_expansiva|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_ciclo_metodo_cientifico|solo_idea_principal",
-    "timestamp": 1796248151
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositva 15",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositva 15",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_7_multicapa_z|conceptos_definiciones|ejes_opuestos_alternados|arco_panoramico|easeInOutSine|pal_cian_esmeralda|hero_triada_enfoques_3d|solo_idea_principal",
     "timestamp": 1796278879
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 8",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 8",
+    "targetIndex": 105,
+    "arquetipoId": "arq_6_comparativo",
+    "modoCoreografia": "conceptos_definiciones",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "columnas_opuestas_duales",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_purpura_neon",
+    "elementoVisualId": "hero_celda_manufactura_robotica",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_6_comparativo|conceptos_definiciones|eje_z_profundidad|columnas_opuestas_duales|easeInOutCubic|pal_purpura_neon|hero_celda_manufactura_robotica|solo_idea_principal",
+    "timestamp": 1796278962
   }
 ]
