@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 2",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 2",
-    "targetIndex": 24,
-    "arquetipoId": "arq_4_observatorio",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "ascenso_vertical_progresivo",
-    "disposicionEspacial": "constelacion_multicapa_z",
-    "patronMovimiento": "easeOutBack",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_doble_helice_adn",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_4_observatorio|procesos_secuencias|ascenso_vertical_progresivo|constelacion_multicapa_z|easeOutBack|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
-    "timestamp": 1796242684
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 3",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 3",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|ejes_opuestos_alternados|constelacion_multicapa_z|easeInOutQuad|pal_esmeralda_solar|hero_doble_helice_adn|solo_idea_principal",
     "timestamp": 1796277778
+  },
+  {
+    "idDiapositiva": "Unidad IV_ Diseño Metodológico__diapositiva 20",
+    "nombrePresentacion": "Unidad IV_ Diseño Metodológico",
+    "nombreDiapositiva": "diapositiva 20",
+    "targetIndex": 93,
+    "arquetipoId": "arq_2_ejecutivo",
+    "modoCoreografia": "metricas_datos",
+    "direccionEntrada": "orbita_radial_expansiva",
+    "disposicionEspacial": "diamante_orbital",
+    "patronMovimiento": "easeInOutCubic",
+    "paletaId": "pal_oro_azul_uabc",
+    "elementoVisualId": "hero_servidor_holografico_cloud",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_2_ejecutivo|metricas_datos|orbita_radial_expansiva|diamante_orbital|easeInOutCubic|pal_oro_azul_uabc|hero_servidor_holografico_cloud|solo_idea_principal",
+    "timestamp": 1796277876
   }
 ]
