@@ -1,21 +1,5 @@
 [
   {
-    "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 8",
-    "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
-    "nombreDiapositiva": "diapositiva 8",
-    "targetIndex": 30,
-    "arquetipoId": "arq_7_multicapa_z",
-    "modoCoreografia": "procesos_secuencias",
-    "direccionEntrada": "orbita_radial_expansiva",
-    "disposicionEspacial": "diamante_orbital",
-    "patronMovimiento": "linear",
-    "paletaId": "pal_esmeralda_solar",
-    "elementoVisualId": "hero_piramide_deductiva_inductiva",
-    "secundariosClave": "solo_idea_principal",
-    "firma": "arq_7_multicapa_z|procesos_secuencias|orbita_radial_expansiva|diamante_orbital|linear|pal_esmeralda_solar|hero_piramide_deductiva_inductiva|solo_idea_principal",
-    "timestamp": 1796243728
-  },
-  {
     "idDiapositiva": "Unidad II_ Planteamiento del Problema__diapositiva 9",
     "nombrePresentacion": "Unidad II_ Planteamiento del Problema",
     "nombreDiapositiva": "diapositiva 9",
@@ -1278,5 +1262,21 @@
     "secundariosClave": "solo_idea_principal",
     "firma": "arq_6_comparativo|conceptos_definiciones|ascenso_vertical_progresivo|escalera_diagonal_3d|easeInOutCubic|pal_purpura_neon|hero_libro_academico_abierto|solo_idea_principal",
     "timestamp": 1796278306
+  },
+  {
+    "idDiapositiva": "Unidad V_ Reporte de Anteproyecto__diapositiva 2",
+    "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+    "nombreDiapositiva": "diapositiva 2",
+    "targetIndex": 99,
+    "arquetipoId": "arq_4_observatorio",
+    "modoCoreografia": "comparativas_listas",
+    "direccionEntrada": "eje_z_profundidad",
+    "disposicionEspacial": "constelacion_multicapa_z",
+    "patronMovimiento": "easeInOutQuad",
+    "paletaId": "pal_coral_cobalto",
+    "elementoVisualId": "hero_arbol_taxonomico_metodos",
+    "secundariosClave": "solo_idea_principal",
+    "firma": "arq_4_observatorio|comparativas_listas|eje_z_profundidad|constelacion_multicapa_z|easeInOutQuad|pal_coral_cobalto|hero_arbol_taxonomico_metodos|solo_idea_principal",
+    "timestamp": 1796278373
   }
 ]

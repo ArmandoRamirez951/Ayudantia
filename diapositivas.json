@@ -29699,6 +29699,318 @@
       "actualizadoPor": "Administrador General (@admin)",
       "fechaActualizacion": "02/12/26, 10:11 p.m.",
       "ultimoEstado": "Creado"
+    },
+    {
+      "id": "1796278383494",
+      "nombrePresentacion": "Unidad V_ Reporte de Anteproyecto",
+      "nombreDiapositiva": "diapositiva 2",
+      "codigoAnimacion": "<a-entity id=\"arq_4_observatorio_80221\" data-anim-signature=\"arq_4_observatorio|comparativas_listas|eje_z_profundidad|constelacion_multicapa_z|easeInOutQuad|pal_coral_cobalto|hero_arbol_taxonomico_metodos|solo_idea_principal\" data-choreography=\"comparativas_listas\" data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_c0fb1e31\" data-visual-zone=\"centro_idea_principal\" data-slide-role=\"contenido-visual-puro\" data-zero-text=\"true\" position=\"0 0 0\" scale=\"0.14 0.14 0.14\">\r\n\r\n    <!-- 1. ILUMINACIÓN PBR DE ESTUDIO (Coral Energético & Cobalto) -->\r\n    <a-light type=\"ambient\" color=\"#cbd5e1\" intensity=\"0.72\"></a-light>\r\n    <a-light type=\"hemisphere\" color=\"#f43f5e\" groundColor=\"#091326\" intensity=\"0.82\"></a-light>\r\n    <a-light type=\"directional\" color=\"#ffffff\" intensity=\"1.45\" position=\"3.5 7.5 6.0\"></a-light>\r\n    <a-light type=\"point\" color=\"#fbbf24\" intensity=\"0.90\" distance=\"14\" position=\"-3.5 3.2 3.5\"></a-light>\r\n\r\n    <!-- 2. MODELO 3D DIRECTO DE LA IDEA PRINCIPAL DE LA DIAPOSITIVA (SIN ELEMENTOS DE RELLENO) -->\r\n    \r\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\r\n    <a-entity id=\"py_mod3d_laboratorio_6109\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\r\n        data-python-generated=\"true\"\r\n        data-modular-catalog=\"true\"\r\n        data-java-calibrated=\"true\"\r\n        data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_c0fb1e31\"\r\n        data-tema-catalogo=\"laboratorio\"\r\n        position=\"0 -0.08 0.32\"\r\n        scale=\"1.34 1.34 1.34\"\r\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIGRlIGxhIFVuaWRhZDogNS4xIFRpcG9zIGRlIHJlcG9ydGVzIGRlIHByZXNlbnRhY2nDs24gZGUgcmVzdWx0YWRvczsgNS4yIEVzdHJ1Y3R1cmEgZGUgdW4gcmVwb3J0ZSBkZSBpbnZlc3RpZ2FjacOzbjsgNS4zIEVsZW1lbnRvcyBwYXJhIGxhIHByZXNlbnRhY2nDs24uIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2MwZmIxZTMxIiwgImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9jcm9ub2dyYW1hIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX3RvcnJlX2hlbGljZV9kb2JsZV9kY19jMGZiMWUzMSIsICJhbmltYWNpb24iOiAiZW5mb3F1ZV9yZXZvbHZlciIsICJ2ZWxvY2lkYWQiOiAwLjg4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDEuMDIsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2MwZmIxZTMxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAidG9ycmVfaGVsaWNlX2RvYmxlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJmbG9yX2xvdG9fc2ludGVzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIEZsb3IgTG90byBTaW50ZXNpcyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS44Nn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMjcxODQ2IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhbmlsbG9zX3BlbmR1bG9fb3JiaXRhbCIsICJhY2FiYWRvX21hdGVyaWFsIjogImVzbWVyYWxkYV9vcm9fbWF0ZSIsICJyaXRtb19jaW5lbWF0aWNvIjogImZsdWlkb19hcm1vbmljbyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDQ3NTU2NiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19jMGZiMWUzMSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2MwZmIxZTMxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAidG9ycmVfaGVsaWNlX2RvYmxlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJmbG9yX2xvdG9fc2ludGVzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIEZsb3IgTG90byBTaW50ZXNpcyJ9fQ==\">\r\n    </a-entity>\r\n\r\n    \r\n\r\n</a-entity>",
+      "descripcionDiapositiva": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (9 bloque(s) de información):\r\n     [1] \"Estructura de la Unidad\"\r\n     [2] \"Contenido Teórico\"\r\n     [3] \"Evidencia Integradora\"\r\n     [4] \"Desarrollo del Trab* Final.\"\r\n     [5] \"5.1 Tipos de reportes de presentación de resultados\"\r\n     [6] \"5.2 Estructura de un reporte de investigación\"\r\n     [7] \"14 elementos estructurales.\"\r\n     [8] \"5.3 Elementos para la presentación\"\r\n     [9] \"Defensa ante la audiencia.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructura de la Unidad\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 2\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: Contenido Teórico, Evidencia Integradora, Desarrollo del Trab* Final., 14 elementos estructurales.. Desarrolla 3 puntos temáticos/definiciones clave (5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estructura • Unidad • Tipos • Reportes\r\n   1. 5.1 Tipos de reportes de presentación de resultados\r\n   2. 5.2 Estructura de un reporte de investigación\r\n   3. 5.3 Elementos para la presentación\r\n   4. Sección / Eje temático: Contenido Teórico\r\n   5. Sección / Eje temático: Evidencia Integradora\r\n   6. Sección / Eje temático: Desarrollo del Trab* Final.\r\n   7. Sección / Eje temático: 14 elementos estructurales.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"\r\n   • Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+      "analisisSistema": "⭐ IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Idea principal de la diapositiva: \"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"\r\n\r\n📝 1. TEXTO EXTRAÍDO DE LA DIAPOSITIVA (LECTURA LITERAL COMPLETA)\r\n   • Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (9 bloque(s) de información):\r\n     [1] \"Estructura de la Unidad\"\r\n     [2] \"Contenido Teórico\"\r\n     [3] \"Evidencia Integradora\"\r\n     [4] \"Desarrollo del Trab* Final.\"\r\n     [5] \"5.1 Tipos de reportes de presentación de resultados\"\r\n     [6] \"5.2 Estructura de un reporte de investigación\"\r\n     [7] \"14 elementos estructurales.\"\r\n     [8] \"5.3 Elementos para la presentación\"\r\n     [9] \"Defensa ante la audiencia.\"\r\n\r\n📖 2. ¿DE QUÉ TRATA LA DIAPOSITIVA? (SÍNTESIS TEMÁTICA DEL CONTENIDO)\r\n   • Título / Tema central detectado: \"Estructura de la Unidad\"\r\n   • Presentación / Unidad: \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 2\")\r\n   • Área / Clasificación disciplinar: Clasificación, Tipologías y Comparación de Enfoques\r\n   • Síntesis temática: La diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: Contenido Teórico, Evidencia Integradora, Desarrollo del Trab* Final., 14 elementos estructurales.. Desarrolla 3 puntos temáticos/definiciones clave (5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación).\r\n\r\n💡 3. INFORMACIÓN Y CONOCIMIENTO QUE PROPORCIONA LA DIAPOSITIVA\r\n   • Conceptos nucleares identificados en el texto: Estructura • Unidad • Tipos • Reportes\r\n   1. 5.1 Tipos de reportes de presentación de resultados\r\n   2. 5.2 Estructura de un reporte de investigación\r\n   3. 5.3 Elementos para la presentación\r\n   4. Sección / Eje temático: Contenido Teórico\r\n   5. Sección / Eje temático: Evidencia Integradora\r\n   6. Sección / Eje temático: Desarrollo del Trab* Final.\r\n   7. Sección / Eje temático: 14 elementos estructurales.\r\n\r\n🎬 4. ANIMACIÓN 3D BASADA EXCLUSIVAMENTE EN LA IDEA PRINCIPAL DE LA DIAPOSITIVA\r\n   • Base única de generación: \"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"\r\n   • Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\r\n   • Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\r\n\r\n🖼️ 5. COMPOSICIÓN VISUAL DE LA IMAGEN Y PATRÓN AR (.MIND)\r\n   • Dimensiones y formato: 734 × 413 px (Relación 1.78:1) sobre fondo oscuro / modo presentación de alto impacto\r\n   • Contraste y calidad de rastreo AR: Moderado\r\n   • Paleta cromática dominante: Negro / Azul Noche Profundo (94%), Azul Marino Institucional (2%), Verde Neón / Menta (1%), Azul Corporativo (1%)",
+      "pythonCoreografia": {
+        "motor": "ModularJSON_ThreeJS_PBR_Catalog_v6",
+        "escenaModularJson": {
+          "es_portada": false,
+          "idea_principal": "Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.",
+          "tema_catalogo": "laboratorio",
+          "escena_unica_id": "desde_cero_torre_helice_doble_dc_c0fb1e31",
+          "base_tipo": "base_tarima_cronograma",
+          "iluminacion": "fria",
+          "objeto_principal": {
+            "tipo": "desde_cero_torre_helice_doble_dc_c0fb1e31",
+            "animacion": "enfoque_revolver",
+            "velocidad": 0.88
+          },
+          "objetos_secundarios": [],
+          "particulas": "ninguna",
+          "micro_movimiento_global": true,
+          "coreografia_desde_cero": {
+            "base_tipo": "base_tarima_cronograma",
+            "estilo_movimiento": "orbita_suave",
+            "velocidad_global": 1.02,
+            "actores_3d": [
+              {
+                "rol": "principal",
+                "tipo": "escultura_desde_cero",
+                "plano_desde_cero": {
+                  "firma_plano": "dc_c0fb1e31",
+                  "estructura_macro": "torre_helice_doble",
+                  "nucleo_tematico": "flor_loto_sintesis",
+                  "mecanismo_cinetico": "alas_cineticas_articuladas",
+                  "corona_superior": "anillo_saturno_doble",
+                  "zocalo_forma": "octagono_escalonado",
+                  "par_materiales": "rosegold_ivory",
+                  "num_brazos": 5,
+                  "escala_vertical": 1.064,
+                  "apertura_radial": 1.02,
+                  "etiqueta_escultura": "Torre Helice Doble • Flor Loto Sintesis"
+                },
+                "pos": [
+                  0,
+                  -0.46,
+                  0
+                ],
+                "rotY": -0.165,
+                "scale": 1.04,
+                "frecuencia": 1.08,
+                "amplitud": 0.04,
+                "fase": 1.86
+              }
+            ]
+          },
+          "adn_originalidad": {
+            "firma_unica": "orig_271846",
+            "escenografia_cinetica": "anillos_pendulo_orbital",
+            "acabado_material": "esmeralda_oro_mate",
+            "ritmo_cinematico": "fluido_armonico",
+            "angulo_escena": -0.165,
+            "es_actualizacion": false,
+            "semilla_creativa": 475566,
+            "modo_desde_cero": true,
+            "firma_plano": "dc_c0fb1e31"
+          },
+          "paleta_visual": [
+            "#38bdf8",
+            "#10b981",
+            "#f5b316"
+          ],
+          "variante_index": 0,
+          "plano_desde_cero": {
+            "firma_plano": "dc_c0fb1e31",
+            "estructura_macro": "torre_helice_doble",
+            "nucleo_tematico": "flor_loto_sintesis",
+            "mecanismo_cinetico": "alas_cineticas_articuladas",
+            "corona_superior": "anillo_saturno_doble",
+            "zocalo_forma": "octagono_escalonado",
+            "par_materiales": "rosegold_ivory",
+            "num_brazos": 5,
+            "escala_vertical": 1.064,
+            "apertura_radial": 1.02,
+            "etiqueta_escultura": "Torre Helice Doble • Flor Loto Sintesis"
+          }
+        },
+        "motorJavaActivo": true,
+        "cinematicaJava": {
+          "barHeights": [
+            0.604,
+            0.604,
+            0.604,
+            1.182
+          ],
+          "barCenterY": [
+            -0.218,
+            -0.218,
+            -0.218,
+            0.071
+          ],
+          "trendAngleDeg": 21.87,
+          "trendLength": 1.792,
+          "gearDurationsMs": [
+            5200,
+            4018,
+            2954
+          ],
+          "keplerOrbitDurationsMs": [
+            3600,
+            4615,
+            5710
+          ],
+          "pulseDurMs": 969,
+          "sweepDurMs": 1727,
+          "phaseDelaysMs": [
+            0,
+            259,
+            518,
+            777
+          ],
+          "pendulumSwingDeg": 11.5,
+          "verticalLiftAmp": 0.166,
+          "studioLights": {
+            "keyPos": "2.779 5.400 5.337",
+            "rimPos": "-2.633 3.800 -3.400",
+            "fillPos": "-2.800 1.900 4.200"
+          }
+        },
+        "ideaPrincipal": "Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.",
+        "targetIndex": 99,
+        "es_portada": false,
+        "esPortada": false,
+        "mostrarTextoEnAR": false,
+        "textoAnimado": null,
+        "tituloDetectadoEnImagen": "\"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"",
+        "textoExtraidoOCR": "\"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"\nTotal de bloques/líneas de texto leídos en la imagen: 9 línea(s) (9 bloque(s) de información):\n[1] \"Estructura de la Unidad\"\n[2] \"Contenido Teórico\"\n[3] \"Evidencia Integradora\"\n[4] \"Desarrollo del Trab* Final.\"\n[5] \"5.1 Tipos de reportes de presentación de resultados\"\n[6] \"5.2 Estructura de un reporte de investigación\"\n[7] \"14 elementos estructurales.\"\n[8] \"5.3 Elementos para la presentación\"\n[9] \"Defensa ante la audiencia.\"\n\"Estructura de la Unidad\"\n\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 2\")\nClasificación, Tipologías y Comparación de Enfoques\nLa diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: Contenido Teórico, Evidencia Integradora, Desarrollo del Trab* Final., 14 elementos estructurales.. Desarrolla 3 puntos temáticos/definiciones clave (5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación).\nConceptos nucleares identificados en el texto: Estructura • Unidad • Tipos • Reportes\n1. 5.1 Tipos de reportes de presentación de resultados\n2. 5.2 Estructura de un reporte de investigación\n3. 5.3 Elementos para la presentación\n4. Sección / Eje temático: Contenido Teórico\n5. Sección / Eje temático: Evidencia Integradora\n6. Sección / Eje temático: Desarrollo del Trab* Final.\n7. Sección / Eje temático: 14 elementos estructurales.\nBase única de generación: \"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"\nModelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)\nEnfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.\nContraste y calidad de rastreo AR: Moderado",
+        "deQueTrataLaDiapositiva": "La diapositiva aborda de forma central el tema \"\"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Expone específicamente que: [5] \"5.1 Tipos de reportes de presentación de resultados\" Organiza su contenido en torno a: [1] \"Estructura de la Unidad\", [2] \"Contenido Teórico\", [3] \"Evidencia Integradora\", [4] \"Desarrollo del Trab* Final.\". Desarrolla 13 puntos temáticos/definiciones clave (\"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"; Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (9 bloque(s) de información):; \"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 2\")).",
+        "informacionQueProporciona": [
+          "Explicación central: [5] \"5.1 Tipos de reportes de presentación de resultados\"",
+          "Explicación central: [6] \"5.2 Estructura de un reporte de investigación\"",
+          "Explicación central: [8] \"5.3 Elementos para la presentación\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "Explicación central: 1. 5.1 Tipos de reportes de presentación de resultados",
+          "Explicación central: 2. 5.2 Estructura de un reporte de investigación",
+          "Explicación central: 3. 5.3 Elementos para la presentación",
+          "\"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (9 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 2\")",
+          "La diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: Contenido Teórico, Evidencia Integradora, Desarrollo del Trab* Final., 14 elementos estructurales.. Desarrolla 3 puntos temáticos/definiciones clave (5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación).",
+          "Conceptos nucleares identificados en el texto: Estructura • Unidad • Tipos • Reportes",
+          "4. Sección / Eje temático: Contenido Teórico",
+          "5. Sección / Eje temático: Evidencia Integradora",
+          "6. Sección / Eje temático: Desarrollo del Trab* Final.",
+          "7. Sección / Eje temático: 14 elementos estructurales.",
+          "Base única de generación: \"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"",
+          "Modelo 3D principal seleccionado: Árbol Taxonómico 3D de Tipos y Clasificación de Métodos (hero_arbol_taxonomico_metodos)",
+          "Enfoque visual limpio: Sin anillos, esferas ni objetos decorativos de relleno.",
+          "Contraste y calidad de rastreo AR: Moderado",
+          "Sección / Eje temático: [1] \"Estructura de la Unidad\"",
+          "Sección / Eje temático: [2] \"Contenido Teórico\"",
+          "Sección / Eje temático: [3] \"Evidencia Integradora\"",
+          "Sección / Eje temático: [4] \"Desarrollo del Trab* Final.\"",
+          "Sección / Eje temático: [7] \"14 elementos estructurales.\"",
+          "Sección / Eje temático: [9] \"Defensa ante la audiencia.\""
+        ],
+        "subtemasDetectados": [
+          "\"Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.\"",
+          "Total de bloques/líneas de texto leídos en la imagen: 9 línea(s) (9 bloque(s) de información):",
+          "\"Unidad V_ Reporte de Anteproyecto\" (Diapositiva: \"diapositiva 2\")",
+          "La diapositiva aborda de forma central el tema \"Estructura de la Unidad\" dentro de \"Unidad V_ Reporte de Anteproyecto\". Organiza su contenido en torno a: Contenido Teórico, Evidencia Integradora, Desarrollo del Trab* Final., 14 elementos estructurales.. Desarrolla 3 puntos temáticos/definiciones clave (5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación).",
+          "Conceptos nucleares identificados en el texto: Estructura • Unidad • Tipos • Reportes"
+        ],
+        "datosClaveDetectados": [
+          "Explicación central: [5] \"5.1 Tipos de reportes de presentación de resultados\"",
+          "Explicación central: [6] \"5.2 Estructura de un reporte de investigación\"",
+          "Explicación central: [8] \"5.3 Elementos para la presentación\"",
+          "Explicación central: Clasificación, Tipologías y Comparación de Enfoques",
+          "Explicación central: 1. 5.1 Tipos de reportes de presentación de resultados"
+        ],
+        "categoriaTematica": "clasificacion_comparativa",
+        "etiquetaTema": "Clasificación, Tipologías y Comparación de Enfoques",
+        "modoCoreografia": "comparativas_listas",
+        "etiquetaCoreografia": "Balanza Analítica 3D de Clasificación y Contraste",
+        "conceptosClave": [
+          "Estructura",
+          "Unidad",
+          "Tipos",
+          "Reportes"
+        ],
+        "cifrasDetectadas": [
+          "5.1",
+          "5.2",
+          "5.3",
+          "92%"
+        ],
+        "valoresNumericos": [
+          24,
+          24,
+          24,
+          92
+        ],
+        "descriptorEscenaCompuesta": {
+          "ideaPrincipalBase": "Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.",
+          "heroObject": {
+            "id": "laboratorio__desde_cero_torre_helice_doble_dc_c0fb1e31",
+            "nombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_c0fb1e31)",
+            "categoriaId": "clasificacion_comparativa",
+            "posicion": [
+              0,
+              0.08,
+              0.35
+            ]
+          },
+          "secondaryElements": [
+            {
+              "id": "mod_brujula_ruta_temario",
+              "nombre": "Brújula Señalizadora de Temario y Enfoques",
+              "palabrasClave": [
+                "estructura",
+                "unidad",
+                "tipos"
+              ]
+            },
+            {
+              "id": "mod_indice_temario_escalonado",
+              "nombre": "Índice Modular de Temario y Bases Epistemológicas",
+              "palabrasClave": [
+                "estructura",
+                "unidad"
+              ]
+            },
+            {
+              "id": "mod_cubos_descomposicion_analitica",
+              "nombre": "Cubos de Descomposición Analítica en Partes",
+              "palabrasClave": [
+                "elementos"
+              ]
+            }
+          ],
+          "extraccionSemantica": {
+            "ideaPrincipal": "Estructura de la Unidad: 5.1 Tipos de reportes de presentación de resultados; 5.2 Estructura de un reporte de investigación; 5.3 Elementos para la presentación.",
+            "sustantivosClave": [
+              "Estructura",
+              "Unidad",
+              "Tipos",
+              "Reportes"
+            ],
+            "accionesDetectadas": [
+              "analizar"
+            ],
+            "herramientasDetectadas": [
+              "tipos",
+              "estructura"
+            ],
+            "metaforaVisual": "Balanza de Clasificación Comparativa"
+          },
+          "jerarquiaEspacial": "Modelo Protagonista + 3 Módulos Temáticos Directos de la Idea Principal",
+          "anguloEntrada": "Revelado Multicapa desde Profundidad Z"
+        },
+        "arquetipoId": "arq_4_observatorio",
+        "arquetipoIndice": 4,
+        "arquetipoNombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_c0fb1e31)",
+        "elementoVisualId": "laboratorio__desde_cero_torre_helice_doble_dc_c0fb1e31",
+        "elementoVisualNombre": "Escena Modular PBR (laboratorio: desde_cero_torre_helice_doble_dc_c0fb1e31)",
+        "secundariosIds": [
+          "mod_brujula_ruta_temario",
+          "mod_indice_temario_escalonado",
+          "mod_cubos_descomposicion_analitica"
+        ],
+        "zonaElementoId": "centro_idea_principal",
+        "zonaElementoEtiqueta": "Escena Compuesta de la Idea Principal (Brújula Señalizadora de Temario y Enfoques, Índice Modular de Temario y Bases Epistemológicas, Cubos de Descomposición Analítica en Partes)",
+        "paleta": {
+          "id": "pal_coral_cobalto",
+          "nombre": "Coral Energético & Cobalto",
+          "primario": "#f43f5e",
+          "secundario": "#38bdf8",
+          "acento": "#fbbf24",
+          "contraste": "#10b981",
+          "hudBg": "#160612",
+          "badgeBg": "#881337"
+        },
+        "direccionEntrada": "eje_z_profundidad",
+        "direccionEtiqueta": "Revelado Multicapa desde Profundidad Z",
+        "disposicionEspacial": "centro_idea_principal",
+        "disposicionEtiqueta": "Enfoque Directo en la Idea Principal",
+        "patronMovimiento": "easeInOutQuad",
+        "staggerMs": 340,
+        "durBase": 1850,
+        "firma": "arq_4_observatorio|comparativas_listas|eje_z_profundidad|constelacion_multicapa_z|easeInOutQuad|pal_coral_cobalto|hero_arbol_taxonomico_metodos|solo_idea_principal",
+        "recursoVisualPython": {
+          "generadoCon": "procedural_3d_puro",
+          "archivoRelativo": ""
+        },
+        "fragmentosAFrame": {
+          "elemento3DTematicoHtml": "\n    <!-- ESCENA 3D MODULAR THREE.JS PBR (JSON ESTRUCTURADO + CATÁLOGO DETALLADO + MICRO-ANIMACIONES ORGÁNICAS) -->\n    <a-entity id=\"py_mod3d_laboratorio_6109\" class=\"ar-thematic-visual-element ar-modular-pbr-scene\"\n        data-python-generated=\"true\"\n        data-modular-catalog=\"true\"\n        data-java-calibrated=\"true\"\n        data-visual-element=\"laboratorio__desde_cero_torre_helice_doble_dc_c0fb1e31\"\n        data-tema-catalogo=\"laboratorio\"\n        position=\"0 -0.08 0.32\"\n        scale=\"1.34 1.34 1.34\"\n        modular-three-scene=\"configB64: eyJlc19wb3J0YWRhIjogZmFsc2UsICJpZGVhX3ByaW5jaXBhbCI6ICJFc3RydWN0dXJhIGRlIGxhIFVuaWRhZDogNS4xIFRpcG9zIGRlIHJlcG9ydGVzIGRlIHByZXNlbnRhY2nDs24gZGUgcmVzdWx0YWRvczsgNS4yIEVzdHJ1Y3R1cmEgZGUgdW4gcmVwb3J0ZSBkZSBpbnZlc3RpZ2FjacOzbjsgNS4zIEVsZW1lbnRvcyBwYXJhIGxhIHByZXNlbnRhY2nDs24uIiwgInRlbWFfY2F0YWxvZ28iOiAibGFib3JhdG9yaW8iLCAiZXNjZW5hX3VuaWNhX2lkIjogImRlc2RlX2Nlcm9fdG9ycmVfaGVsaWNlX2RvYmxlX2RjX2MwZmIxZTMxIiwgImJhc2VfdGlwbyI6ICJiYXNlX3RhcmltYV9jcm9ub2dyYW1hIiwgImlsdW1pbmFjaW9uIjogImZyaWEiLCAib2JqZXRvX3ByaW5jaXBhbCI6IHsidGlwbyI6ICJkZXNkZV9jZXJvX3RvcnJlX2hlbGljZV9kb2JsZV9kY19jMGZiMWUzMSIsICJhbmltYWNpb24iOiAiZW5mb3F1ZV9yZXZvbHZlciIsICJ2ZWxvY2lkYWQiOiAwLjg4fSwgIm9iamV0b3Nfc2VjdW5kYXJpb3MiOiBbXSwgInBhcnRpY3VsYXMiOiAibmluZ3VuYSIsICJtaWNyb19tb3ZpbWllbnRvX2dsb2JhbCI6IHRydWUsICJjb3Jlb2dyYWZpYV9kZXNkZV9jZXJvIjogeyJiYXNlX3RpcG8iOiAiYmFzZV90YXJpbWFfY3Jvbm9ncmFtYSIsICJlc3RpbG9fbW92aW1pZW50byI6ICJvcmJpdGFfc3VhdmUiLCAidmVsb2NpZGFkX2dsb2JhbCI6IDEuMDIsICJhY3RvcmVzXzNkIjogW3sicm9sIjogInByaW5jaXBhbCIsICJ0aXBvIjogImVzY3VsdHVyYV9kZXNkZV9jZXJvIiwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2MwZmIxZTMxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAidG9ycmVfaGVsaWNlX2RvYmxlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJmbG9yX2xvdG9fc2ludGVzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIEZsb3IgTG90byBTaW50ZXNpcyJ9LCAicG9zIjogWzAuMCwgLTAuNDYsIDAuMF0sICJyb3RZIjogLTAuMTY1LCAic2NhbGUiOiAxLjA0LCAiZnJlY3VlbmNpYSI6IDEuMDgsICJhbXBsaXR1ZCI6IDAuMDQsICJmYXNlIjogMS44Nn1dfSwgImFkbl9vcmlnaW5hbGlkYWQiOiB7ImZpcm1hX3VuaWNhIjogIm9yaWdfMjcxODQ2IiwgImVzY2Vub2dyYWZpYV9jaW5ldGljYSI6ICJhbmlsbG9zX3BlbmR1bG9fb3JiaXRhbCIsICJhY2FiYWRvX21hdGVyaWFsIjogImVzbWVyYWxkYV9vcm9fbWF0ZSIsICJyaXRtb19jaW5lbWF0aWNvIjogImZsdWlkb19hcm1vbmljbyIsICJhbmd1bG9fZXNjZW5hIjogLTAuMTY1LCAiZXNfYWN0dWFsaXphY2lvbiI6IGZhbHNlLCAic2VtaWxsYV9jcmVhdGl2YSI6IDQ3NTU2NiwgIm1vZG9fZGVzZGVfY2VybyI6IHRydWUsICJmaXJtYV9wbGFubyI6ICJkY19jMGZiMWUzMSJ9LCAicGFsZXRhX3Zpc3VhbCI6IFsiIzM4YmRmOCIsICIjMTBiOTgxIiwgIiNmNWIzMTYiXSwgInZhcmlhbnRlX2luZGV4IjogMCwgInBsYW5vX2Rlc2RlX2Nlcm8iOiB7ImZpcm1hX3BsYW5vIjogImRjX2MwZmIxZTMxIiwgImVzdHJ1Y3R1cmFfbWFjcm8iOiAidG9ycmVfaGVsaWNlX2RvYmxlIiwgIm51Y2xlb190ZW1hdGljbyI6ICJmbG9yX2xvdG9fc2ludGVzaXMiLCAibWVjYW5pc21vX2NpbmV0aWNvIjogImFsYXNfY2luZXRpY2FzX2FydGljdWxhZGFzIiwgImNvcm9uYV9zdXBlcmlvciI6ICJhbmlsbG9fc2F0dXJub19kb2JsZSIsICJ6b2NhbG9fZm9ybWEiOiAib2N0YWdvbm9fZXNjYWxvbmFkbyIsICJwYXJfbWF0ZXJpYWxlcyI6ICJyb3NlZ29sZF9pdm9yeSIsICJudW1fYnJhem9zIjogNSwgImVzY2FsYV92ZXJ0aWNhbCI6IDEuMDY0LCAiYXBlcnR1cmFfcmFkaWFsIjogMS4wMiwgImV0aXF1ZXRhX2VzY3VsdHVyYSI6ICJUb3JyZSBIZWxpY2UgRG9ibGUg4oCiIEZsb3IgTG90byBTaW50ZXNpcyJ9fQ==\">\n    </a-entity>",
+          "panelHolograficoPythonHtml": ""
+        }
+      },
+      "es_portada": false,
+      "esPortada": false,
+      "foto": "Diapositivas/diapositiva_2_1796278383297.png",
+      "mindFile": "Modelos_AR/Unidad_V__Reporte_de_Anteproyecto_diapositiva_2.mind",
+      "usuarioCreador": "admin",
+      "creadoPor": "Administrador General (@admin)",
+      "fechaCreacion": "02/12/26, 10:13 p.m.",
+      "actualizadoPor": "Administrador General (@admin)",
+      "fechaActualizacion": "02/12/26, 10:13 p.m.",
+      "ultimoEstado": "Creado"
     }
   ]
 }
