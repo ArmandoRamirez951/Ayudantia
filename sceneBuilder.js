@@ -283,16 +283,18 @@
                     entryNodes.push(stageWrap);
                 }
             }
-        } else if (escenaUnicaId && escenaUnicaId !== 'estudio_clasico_portada' && global.ModularUniqueScenes && typeof global.ModularUniqueScenes.buildUniqueScene === 'function') {
-            diorama = global.ModularUniqueScenes.buildUniqueScene(THREE, tex, config, registerUpdate);
-            entryNodes.push(diorama);
+        } else if (global.ModularActorLibrary && typeof global.ModularActorLibrary.createActor === 'function') {
+            diorama = new THREE.Group();
+            const builtFallback = global.ModularActorLibrary.createActor(
+                THREE, tex, { tipo: 'prisma_sintesis', pos: [0, -0.46, 0], scale: 1.0 }, config.paleta_visual
+            );
+            if (builtFallback && builtFallback.group) {
+                diorama.add(builtFallback.group);
+                entryNodes.push(builtFallback.group);
+                if (typeof builtFallback.update === 'function') registerUpdate(builtFallback.update);
+            }
         } else {
-            const builderFn = catalog[tema] || catalog.generico;
-            diorama = builderFn ? builderFn(THREE, tex, config, registerUpdate) : new THREE.Group();
-            const wrap = new THREE.Group();
-            wrap.add(diorama);
-            diorama = wrap;
-            entryNodes.push(wrap.children[0]);
+            diorama = new THREE.Group();
         }
 
         if (craft && typeof craft.enableShadows === 'function') {
