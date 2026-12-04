@@ -4,83 +4,26 @@ document.addEventListener("DOMContentLoaded", () => {
     const scannerText = document.querySelector('.scanner-text');
     const arContent = document.getElementById('ar-content');
     const finishedMsg = document.getElementById('finished-msg');
-    const unitSelect = document.getElementById('camera-unit-select');
-    const unitHint = document.getElementById('camera-unit-hint');
 
-    const STORAGE_KEY_UNIT = 'ayudantia_ar_unidad_activa_v1';
-
-    // Agrupa nombres de presentación equivalentes (p. ej. "Unidad I_..._Actualizada" junto con "Unidad I_...")
-    // sin modificar diapositivas.json, para que portada + diapositivas internas de cada Unidad vayan siempre juntas.
-    function normalizarGrupoPresentacion(nombrePres) {
-        const raw = String(nombrePres || 'Sin Unidad').trim();
-        return raw.replace(/_Actualizada$/i, '').replace(/\s+/g, ' ').trim();
-    }
-
-    function obtenerEtiquetaCortaUnidad(grupoKey) {
-        return String(grupoKey || 'Unidad').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
-    }
-
-    function actualizarSelectorUnidades(listaCompleta) {
-        if (!unitSelect) return '';
-        const gruposMap = new Map();
-        for (const item of listaCompleta) {
-            const key = normalizarGrupoPresentacion(item.nombrePresentacion);
-            if (!gruposMap.has(key)) gruposMap.set(key, []);
-            gruposMap.get(key).push(item);
-        }
-
-        const clavesUnidades = Array.from(gruposMap.keys());
-        if (clavesUnidades.length === 0) return '';
-
-        let unidadGuardada = '';
-        try {
-            unidadGuardada = localStorage.getItem(STORAGE_KEY_UNIT) || '';
-        } catch (e) {}
-        // Quitar cualquier selección previa "ALL" y asegurar siempre una Unidad válida
-        if (!unidadGuardada || unidadGuardada === 'ALL' || !gruposMap.has(unidadGuardada)) {
-            unidadGuardada = clavesUnidades[0];
-            try {
-                localStorage.setItem(STORAGE_KEY_UNIT, unidadGuardada);
-            } catch (e) {}
-        }
-
-        const firmaOpciones = JSON.stringify(clavesUnidades);
-        if (unitSelect.dataset.optionsSig !== firmaOpciones) {
-            unitSelect.innerHTML = '';
-            for (const key of clavesUnidades) {
-                const opt = document.createElement('option');
-                opt.value = key;
-                opt.textContent = obtenerEtiquetaCortaUnidad(key);
-                unitSelect.appendChild(opt);
-            }
-            unitSelect.dataset.optionsSig = firmaOpciones;
-        }
-        unitSelect.value = unidadGuardada;
-
-        if (unitHint) {
-            unitHint.style.display = 'none';
-        }
-        return unidadGuardada;
-    }
-
-    // Descarga en paralelo por lotes (12 simultáneos) y combina los .mind (MsgPack v2) en un Blob multi-target
+    // Descarga en paralelo por lotes (16 simultáneos) con caché versionada por fecha de actualización
+    // y combina los .mind (MsgPack v2) de TODAS las presentaciones en un único Blob multi-target
     // manteniendo correspondencia estricta 1-a-1 entre targetIndex y listaValida.
     async function construirUrlMindMultiTarget(listaDiapositivas, onProgress = null) {
         if (!Array.isArray(listaDiapositivas) || listaDiapositivas.length === 0) {
             return { url: '', listaValida: [] };
         }
         if (listaDiapositivas.length === 1) {
+            const ver0 = encodeURIComponent(String(listaDiapositivas[0].fechaActualizacion || listaDiapositivas[0].fechaCreacion || listaDiapositivas[0].id || '1'));
             return {
-                url: listaDiapositivas[0].mindFile + '?t=' + Date.now(),
+                url: `${listaDiapositivas[0].mindFile}?v=${ver0}`,
                 listaValida: [listaDiapositivas[0]]
             };
         }
 
         const total = listaDiapositivas.length;
         const resultados = new Array(total).fill(null);
-        const cacheBust = Date.now();
         let completados = 0;
-        const BATCH_SIZE = 12;
+        const BATCH_SIZE = 16;
 
         for (let start = 0; start < total; start += BATCH_SIZE) {
             const slice = listaDiapositivas.slice(start, start + BATCH_SIZE);
@@ -91,7 +34,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     return;
                 }
                 try {
-                    const res = await fetch(item.mindFile + '?t=' + cacheBust, { cache: 'no-store' });
+                    const verTag = encodeURIComponent(String(item.fechaActualizacion || item.fechaCreacion || item.id || '1'));
+                    const res = await fetch(`${item.mindFile}?v=${verTag}`);
                     if (!res.ok) {
                         console.warn("Omitiendo target por error HTTP al cargar .mind:", item.mindFile, res.status);
                         return;
@@ -182,26 +126,21 @@ document.addEventListener("DOMContentLoaded", () => {
     let targetMontadoActual = null;
     let timerDesmontajeGracia = null;
 
-    function calcularFirmaCatalogo(lista, unidadKey) {
-        return JSON.stringify({
-            u: unidadKey,
-            items: lista.map(d => ({
-                id: d.id,
-                mindFile: d.mindFile,
-                fecha: d.fechaActualizacion || d.fechaCreacion || '',
-                len: (d.codigoAnimacion || '').length
-            }))
-        });
+    function calcularFirmaCatalogo(lista) {
+        return JSON.stringify(lista.map(d => ({
+            id: d.id,
+            mindFile: d.mindFile,
+            fecha: d.fechaActualizacion || d.fechaCreacion || '',
+            len: (d.codigoAnimacion || '').length
+        })));
     }
 
-    function calcularFirmaTargetsMind(lista, unidadKey) {
-        return JSON.stringify({
-            u: unidadKey,
-            items: lista.map(d => ({
-                id: d.id,
-                mindFile: d.mindFile
-            }))
-        });
+    function calcularFirmaTargetsMind(lista) {
+        return JSON.stringify(lista.map(d => ({
+            id: d.id,
+            mindFile: d.mindFile,
+            fecha: d.fechaActualizacion || d.fechaCreacion || ''
+        })));
     }
 
     // Libera recursos WebGL / Three.js (geometrías, materiales y texturas) de un nodo target antes de desmontarlo
@@ -449,6 +388,10 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
                 }
 
+                if (window.__MindARSmartMatcher && typeof window.__MindARSmartMatcher.install === 'function') {
+                    window.__MindARSmartMatcher.install();
+                }
+
                 // warmupTolerance: 1 y missTolerance: 4 permiten enganche inmediato y cambio ágil de una diapositiva a otra
                 sceneEl.setAttribute(
                     'mindar-image',
@@ -477,35 +420,27 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // Carga o actualiza el catálogo desde diapositivas.json (respetando la Unidad seleccionada)
-    async function sincronizarCatalogoDiapositivas(esActualizacionEnVivo = false, forzarRecargaUnidad = false) {
+    // Carga o actualiza TODAS las diapositivas de TODAS las presentaciones simultáneamente desde diapositivas.json
+    async function sincronizarCatalogoDiapositivas(esActualizacionEnVivo = false) {
         if (recargandoTargets) {
             recargaPendiente = true;
             return;
         }
         recargandoTargets = true;
         try {
-            let listaCompleta = ultimaListaCompleta;
-            if (!forzarRecargaUnidad || listaCompleta.length === 0) {
-                const response = await fetch('diapositivas.json?t=' + Date.now(), { cache: 'no-store' });
-                const data = await response.json();
-                listaCompleta = (data && Array.isArray(data.diapositivas))
-                    ? data.diapositivas.filter(d => d && d.mindFile && d.codigoAnimacion)
-                    : [];
-                ultimaListaCompleta = listaCompleta;
-            }
+            const response = await fetch('diapositivas.json?t=' + Date.now(), { cache: 'no-store' });
+            const data = await response.json();
+            const lista = (data && Array.isArray(data.diapositivas))
+                ? data.diapositivas.filter(d => d && d.mindFile && d.codigoAnimacion)
+                : [];
+            ultimaListaCompleta = lista;
 
-            const unidadActiva = actualizarSelectorUnidades(listaCompleta);
-            const lista = unidadActiva
-                ? listaCompleta.filter(d => normalizarGrupoPresentacion(d.nombrePresentacion) === unidadActiva)
-                : listaCompleta;
-
-            const nuevaFirma = calcularFirmaCatalogo(lista, unidadActiva);
-            if (esActualizacionEnVivo && !forzarRecargaUnidad && nuevaFirma === firmaCatalogoActual) {
+            const nuevaFirma = calcularFirmaCatalogo(lista);
+            if (esActualizacionEnVivo && nuevaFirma === firmaCatalogoActual) {
                 return;
             }
-            const nuevaFirmaTargets = calcularFirmaTargetsMind(lista, unidadActiva);
-            const cambiaronTargetsMind = !esActualizacionEnVivo || forzarRecargaUnidad || (nuevaFirmaTargets !== firmaTargetsMindActual);
+            const nuevaFirmaTargets = calcularFirmaTargetsMind(lista);
+            const cambiaronTargetsMind = !esActualizacionEnVivo || (nuevaFirmaTargets !== firmaTargetsMindActual);
 
             firmaCatalogoActual = nuevaFirma;
             firmaTargetsMindActual = nuevaFirmaTargets;
@@ -528,19 +463,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
             let listaActiva = lista;
             if (cambiaronTargetsMind) {
+                let ultimoPct = -1;
                 if (scannerText) {
                     scannerText.style.display = 'block';
                     scannerText.innerHTML = `
                         <h2>⏳ Preparando Cámara AR</h2>
-                        <p>Cargando reconocimiento de la unidad...</p>
+                        <p>Cargando reconocimiento visual...</p>
                     `;
                 }
                 const prevBlobUrl = urlBlobMindActual;
-                const { url: targetUrl, listaValida } = await construirUrlMindMultiTarget(lista);
+                const { url: targetUrl, listaValida } = await construirUrlMindMultiTarget(lista, (done, tot) => {
+                    const pct = Math.min(100, Math.round((done / Math.max(1, tot)) * 100));
+                    if (pct !== ultimoPct && (pct === 100 || pct - ultimoPct >= 10)) {
+                        ultimoPct = pct;
+                        if (scannerText) {
+                            scannerText.innerHTML = `
+                                <h2>⏳ Preparando Cámara AR</h2>
+                                <p>Cargando reconocimiento visual (${pct}%)...</p>
+                            `;
+                        }
+                    }
+                });
                 listaActiva = (Array.isArray(listaValida) && listaValida.length > 0) ? listaValida : lista;
                 aplicarEntidadesTargetEnEscena(listaActiva);
                 urlBlobMindActual = targetUrl;
-                iniciarMindARConTarget(targetUrl, esActualizacionEnVivo || forzarRecargaUnidad);
+                iniciarMindARConTarget(targetUrl, esActualizacionEnVivo);
                 if (prevBlobUrl && prevBlobUrl.startsWith('blob:')) {
                     setTimeout(() => {
                         try { URL.revokeObjectURL(prevBlobUrl); } catch (e) {}
@@ -558,7 +505,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 `;
             }
 
-            console.log(`Cámara AR lista (${listaActiva.length} diapositiva(s), modo Lazy Mount 1-escena)`);
+            console.log(`Cámara AR lista en modo universal (${listaActiva.length} objetivos activos, motor paralelo multi-núcleo + Lazy Mount)`);
         } catch (err) {
             console.error("Error sincronizando diapositivas.json:", err);
         } finally {
@@ -568,16 +515,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 sincronizarCatalogoDiapositivas(true);
             }
         }
-    }
-
-    if (unitSelect) {
-        unitSelect.addEventListener('change', () => {
-            const nuevaUnidad = unitSelect.value || '';
-            try {
-                localStorage.setItem(STORAGE_KEY_UNIT, nuevaUnidad);
-            } catch (e) {}
-            sincronizarCatalogoDiapositivas(true, true);
-        });
     }
 
     // Carga inicial al abrir camara.html
@@ -996,7 +933,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }, { passive: true, capture: true });
 
     window.addEventListener('wheel', (e) => {
-        if (e.target && e.target.closest && (e.target.closest('#camera-zoom-controls') || e.target.closest('#camera-unit-selector'))) return;
+        if (e.target && e.target.closest && e.target.closest('#camera-zoom-controls')) return;
         const delta = e.deltaY < 0 ? 0.2 : -0.2;
         aplicarZoomCamara(zoomActual + delta);
     }, { passive: true });

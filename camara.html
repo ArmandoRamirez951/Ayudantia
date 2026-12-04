@@ -9,8 +9,9 @@
     <!-- Incluimos los estilos CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Incluimos A-Frame y MindAR -->
+    <!-- Incluimos A-Frame, Motor Paralelo Anti-Conflictos y MindAR -->
     <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <script src="mindar-smart-matcher.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
 
     <!-- NUEVO: Librería necesaria para reproducir las animaciones profesionales de los archivos .glb -->
@@ -38,16 +39,6 @@
 </head>
 
 <body>
-
-    <!-- Selector rápido de Unidad / Presentación -->
-    <div id="camera-unit-selector" aria-label="Seleccionar unidad o presentación">
-        <div class="unit-selector-row">
-            <span class="unit-selector-label">📂 Unidad:</span>
-            <select id="camera-unit-select" title="Selecciona la unidad de tu presentación">
-                <option value="">Cargando unidades...</option>
-            </select>
-        </div>
-    </div>
 
     <!-- Interfaz de usuario (overlay) -->
     <div id="ui-container">
